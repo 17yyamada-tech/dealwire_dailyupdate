@@ -1,0 +1,61 @@
+{
+  "edition": "2026-11-29-1530",
+  "edition_label": "29 Nov 2026 · 15:30 SGT",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T07:33:41Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "Homeplus staff exodus tops 2,261 in three months as Korea retailer's sale talks stall",
+      "summary": "South Korea's distressed retailer Homeplus has lost 2,261 employees over the past three months as prolonged store suspensions and an uncertain sale outlook take their toll, Japan M&A reported. The continuing closures are making the acquisition negotiations for the retailer more difficult.",
+      "why_it_matters": "An accelerating staff exodus adds pressure on bidders and creditors to resolve the sale quickly, since a shrinking workforce risks eroding the value of the business under negotiation.",
+      "summary_ja": "経営難の韓国ホームプラスでは、店舗の営業停止が続き買収先の見通しが立たないまま、過去3カ月で2,261人の従業員が退社した、とJapan M&Aが報じた。営業停止の継続が買収交渉を一段と難しくしている。",
+      "why_it_matters_ja": "従業員の流出が加速すれば、買い手候補や債権者には売却協議を急ぐ圧力が強まる一方、人員減少が交渉中の事業価値を損なう可能性もある。",
+      "status": "update",
+      "prev": {"edition": "2026-11-28-1530", "index": 3},
+      "key": "homeplus-korea-sale-loi",
+      "ids": ["3b518e7ae3b684", "f7e7d7fc965c87"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uOFBMa3dPUzdvcDQ0QldDYXd5cWxDc2pJbzhPNk1hd25rdk43c0o0WmpRcXN5SkNscWpfNWo0MjZoamt5ZU5aeEZPLThLV3JmT28w?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhRUpFWmpndzF2VmNNbE5QYTVHRkZ1eVZhRDlwM0pJNFA3OXo2ZGxyTE5vLTlNT1JNQ0NSbjFrWGxtMFpLOE1ibko0eFlmZmw3MllWSHM0aDhPLWQ3RlY5czlMdUd5TU43RmxBVzNqZDdxaVRt?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Mitsubishi Corp lifts dividend to forecast ¥125 a share, flags up to ¥1tn buyback",
+      "summary": "Mitsubishi Corp's annual dividend has climbed from ¥50 to ¥110 per share over the past five fiscal periods under its progressive dividend policy, with this period's payout forecast at ¥125, the company disclosed. The trading house also flagged a share buyback programme of up to ¥1 trillion.",
+      "why_it_matters": "The steady dividend progression and large buyback ceiling underscore the cash generation of Japan's trading houses and their continued push to return capital to shareholders.",
+      "summary_ja": "三菱商事の累進的な配当政策のもと、年間配当金は過去5期で1株50円から110円に増加し、今期は125円を予想していることが開示された。同社はさらに上限1兆円の自社株買いも示した。",
+      "why_it_matters_ja": "着実な増配と大規模な自社株買いの上限設定は、日本の総合商社の高い現金創出力と株主還元姿勢の強さを改めて示している。",
+      "status": "new",
+      "prev": null,
+      "key": "mitsubishi-corp-dividend-buyback",
+      "ids": ["ac2485b998ed98"],
+      "links": [
+        {"source": "Japan disclosures", "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iQ29BWDRteU9BR3BJWjVRV0hZdmFhakJfeDFFY1kzWE9iSEVDQjlyZHVsREVuSWpaRFJYU3dzbXVhY3pHU2t2YWg5bXctWS1sUUoyUm92Qi1vVmU4bmdNLXp0ODkxbHlJTXhjMzBGZnJtaDRockZTWm53eEN1aUU?oc=5"}
+      ],
+      "categories": [],
+      "countries": ["JP"],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Singapore's Peter Kwee ruling puts family trust structures under legal scrutiny",
+      "summary": "A Singapore court ruling in the Peter Kwee case has put family trust structures under scrutiny, with lawyers saying such structures must clearly reflect genuine ownership and intention, The Business Times reported.",
+      "why_it_matters": "The ruling raises the bar for how family offices and wealth structures document ownership, with implications for PE sponsors and credit providers who rely on trust vehicles in deal structures.",
+      "summary_ja": "シンガポールのピーター・クウィー事件の判決を受け、ファミリートラストの仕組みが法的な注目を集めている。弁護士は、トラスト構造が実質的な所有関係と意図を明確に反映している必要があると指摘している、とThe Business Timesが報じた。",
+      "why_it_matters_ja": "この判決は、ファミリーオフィスや資産構造が所有関係をどのように文書化すべきかの基準を高めるもので、取引構造でトラストを活用するPEスポンサーや貸し手にも影響し得る。",
+      "status": "new",
+      "prev": null,
+      "key": "peter-kwee-trust-ruling",
+      "ids": ["21ae77b873c734"],
+      "links": [
+        {"source": "The Business Times", "url": "https://www.businesstimes.com.sg/property/peter-kwee-ruling-puts-family-trusts-under-scrutiny"}
+      ],
+      "categories": [],
+      "countries": ["SG", "SEA"],
+      "sectors": ["Other"]
+    }
+  ]
+}

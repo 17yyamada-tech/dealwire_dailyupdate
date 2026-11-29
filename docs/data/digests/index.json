@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-11-29-1530",
+      "label": "29 Nov 2026 · 15:30 SGT",
+      "generated_at": "2026-11-29T07:33:41Z",
+      "items": 3,
+      "headlines": [
+        "Homeplus staff exodus tops 2,261 in three months as Korea retailer's sale talks stall",
+        "Mitsubishi Corp lifts dividend to forecast ¥125 a share, flags up to ¥1tn buyback",
+        "Singapore's Peter Kwee ruling puts family trust structures under legal scrutiny"
+      ]
+    },
+    {
       "id": "2026-11-29-0830",
       "label": "29 Nov 2026 · 08:30 SGT",
       "generated_at": "2026-11-29T00:35:56Z",
