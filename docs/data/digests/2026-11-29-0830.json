@@ -1,0 +1,135 @@
+{
+  "edition": "2026-11-29-0830",
+  "edition_label": "29 Nov 2026 · 08:30 SGT",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T00:35:56Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "ANA to acquire a mid-tier Japanese carrier in first industry consolidation move in 30 years",
+      "summary": "All Nippon Airways is moving to acquire a mid-tier Japanese airline, Jiji Press reported, as sliding domestic flight revenue pushes the industry toward consolidation. It would be the first such domestic airline acquisition in three decades, with ANA aiming to maintain its route network.",
+      "why_it_matters": "A domestic airline tie-up of this scale would be Japan's biggest airline consolidation in a generation, reshaping route economics as carriers contend with weak domestic demand. It also signals further consolidation may follow as smaller operators struggle to compete alone.",
+      "summary_ja": "全日本空輸（ANA）は国内線収益の低迷を受け、中堅航空会社の買収に動いている。時事通信の報道によると、実現すれば30年ぶりとなる国内航空業界の再編であり、路線網の維持が狙いとされる。",
+      "why_it_matters_ja": "実現すれば日本の航空業界で一世代ぶりとなる大型再編となり、国内需要の弱さに苦しむ各社の路線収益構造を塗り替える可能性がある。中堅各社が単独では競争力を維持しにくくなっている中、さらなる業界再編の先駆けとなる可能性も示す。",
+      "status": "new",
+      "prev": null,
+      "key": "ana-midtier-carrier-acquisition",
+      "ids": [
+        "f3e50c4db307bb",
+        "d9b0e89767d495",
+        "f5c3dda9f278f8"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZUhZaHFWeTRsc29xSk5NUUd0V3VKbmc3UHlpTzZ6MnZoV1Vka3gtb2FtVDY3TTNZaDJCZG41X3V0UHZVeEU4elpjOUhaQTFiOUpaekVqdzAyelNZdzlrOWdkLXYtQXhDNS1maWVzcGJMTVpmbmlnbmV2amhxQ2dJMmhkZWRLTk0?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlZ2FEN1Facmp4c0JLYTdHTWdRY3h4U196QlJYWHNYTEwzNmxaWmxCX3NzVW4zMll1UzlxNDBKU0dXTENGcG9KSW8yRzFXVXBhVF9XYWxZQ29TNDZDcU1NV3ozZUhGaUdBb2hyWXJGcV9aTG50N2l5STA2UXJTeGs?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxeGdzdzVRXzVOSnEyVW1IZDdybW0wdzFmLWp5VkFER2hSbXFFWjdMcFlGNFdfTVV0Nl95Rjk3X2FZckNYcFlPb2x6bW1RLXhubDRkSTRQQ2Z3ZGV5UWQ2Y0pvV3ZKSEgwUmQ4OEFqTGZMbHd5YmI1OE1qbWlfMUU?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "TMT"
+      ]
+    },
+    {
+      "headline": "Itochu names Malaysian cloud firm G-AsiaPacific as $22.8m acquisition target",
+      "summary": "Itochu has disclosed that the Southeast Asian cloud-services acquisition it announced is G-AsiaPacific, a Malaysia-based cloud services company, for about $22.8m (roughly ¥4bn), a Japan M&A newswire report said. Itochu's entry into the Southeast Asian cloud market was first reported without the target's identity.",
+      "why_it_matters": "Naming the target confirms Itochu's cloud push is aimed squarely at Malaysia's digital infrastructure market, giving a clearer read on the trading house's Southeast Asian technology strategy.",
+      "summary_ja": "伊藤忠商事は、先に報じられた東南アジアでのクラウドサービス買収の対象が、マレーシアのクラウドサービス企業G-AsiaPacificであり、買収額は約2,280万ドル（約40億円）であることを明らかにした。対象企業は当初の報道では明らかにされていなかった。",
+      "why_it_matters_ja": "買収対象の開示により、伊藤忠のクラウド事業戦略がマレーシアのデジタル基盤市場を明確な標的としていることが裏付けられ、東南アジアでの同社のテクノロジー戦略の読み筋がより鮮明になる。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-11-28-0830",
+        "index": 7
+      },
+      "key": "itochu-sea-cloud-acquisition",
+      "ids": [
+        "7857b285f52340"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92ajRNOU9vUmRlRFJZTGhkOU5MUF92VGNZN3lPeXVrb2xuWWVlTnluZG1WdmtHV1NHRTkya011WDM4bXVFa2tRRUZVYjBKWlI2eUgzT2JraC0tU2xjVVR4Y2hWUURXd3JQdG1qVnFZSGlNbnUz?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SEA",
+        "JP"
+      ],
+      "sectors": [
+        "TMT"
+      ]
+    },
+    {
+      "headline": "China's Shanghai DZH calls off business integration with Xiangcai Securities",
+      "summary": "Shanghai DZH (Shanghai DaZhiHui) and Xiangcai Securities have agreed to terminate their planned business integration, citing changes in the external environment, a Japan M&A newswire report said.",
+      "why_it_matters": "The collapsed tie-up removes a potential consolidation of two Chinese financial-information and brokerage businesses, a reminder that disclosed restructuring plans in China's capital markets can still unwind before completion.",
+      "summary_ja": "上海大智慧（Shanghai DZH）と湘財証券は、外部環境の変化を理由に、両社間で計画されていた経営統合を中止することで協議の上合意した。",
+      "why_it_matters_ja": "この統合中止により、中国の金融情報・証券ブローカレッジ2社の経営統合案は実現に至らなかった。中国の資本市場で開示される再編計画も、完了前に頓挫し得ることを示す事例だ。",
+      "status": "new",
+      "prev": null,
+      "key": "shanghai-dzh-xiangcai-merger-terminated",
+      "ids": [
+        "90b91a17831956"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qaXhCSmVoYk1Ga3hqMWJwOUJ6U1JpZG10YnhDblNRSF9aMTduVmlZU1l0eEo5MnE4akJ3TFROUE4zOHdnR0I5NF85VGdncV9zRG5EQU1GZnN4c3BOZTY1ekpKYXJvS1hjb0dtcVhLMl8?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Big pharma's biotech acquisition spending tops $444bn as patent cliff looms, report says",
+      "summary": "Major pharmaceutical companies' spending on biotech acquisitions has surpassed $444bn, a record high, as patent expirations loom for blockbuster drugs, a Japan M&A newswire report said.",
+      "why_it_matters": "The record tally underscores how urgently large pharmaceutical companies are turning to M&A to refill drug pipelines ahead of patent cliffs, a dynamic likely to keep deal volumes elevated across the biotech sector.",
+      "summary_ja": "特許切れが迫る中、製薬大手によるバイオ企業買収額は4,440億ドル超に達し、過去最高を記録した。",
+      "why_it_matters_ja": "この過去最高の買収額は、ブロックバスター医薬品の特許切れを控え、大手製薬各社がパイプライン補充のためM&Aに一段と依存している実態を示しており、バイオ業界全体で今後も高水準の取引量が続く可能性が高いことを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "biotech-acquisition-spending-record",
+      "ids": [
+        "558dcebfd6f57b"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xdk1GcTIyV3FRcWVmeUFvYjBodEhya2NSN1J0NmNQb2djaHlxUFdjYzVUaldxeG5sbnU1dHppaWdOeEt4a2g2TWVORFFKT1h0UXdoV1pEeThnYXZSTVE2UjZaTjBPcEpnd3owRXZlZ2hUdTU3?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Healthcare"
+      ]
+    }
+  ]
+}

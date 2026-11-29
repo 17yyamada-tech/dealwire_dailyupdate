@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-11-29-0830",
+      "label": "29 Nov 2026 · 08:30 SGT",
+      "generated_at": "2026-11-29T00:35:56Z",
+      "items": 4,
+      "headlines": [
+        "ANA to acquire a mid-tier Japanese carrier in first industry consolidation move in 30 years",
+        "Itochu names Malaysian cloud firm G-AsiaPacific as $22.8m acquisition target",
+        "China's Shanghai DZH calls off business integration with Xiangcai Securities"
+      ]
+    },
+    {
       "id": "2026-11-28-1530",
       "label": "28 Nov 2026 · 15:30 SGT",
       "generated_at": "2026-11-28T07:36:22Z",
