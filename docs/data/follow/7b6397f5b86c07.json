@@ -4,19 +4,19 @@
  "link": "https://www.businesstimes.com.sg/companies-markets/us-dollar-dips-oil-eases-yen-jumps-japan-remarks",
  "source": "The Business Times",
  "published": "2026-09-27T13:31:03Z",
- "checked_at": "2026-11-30T00:49:08Z",
+ "checked_at": "2026-11-30T04:55:00Z",
  "status": {
-  "as_of": "2026-11-27",
-  "text": "USD/JPY holds near 159, below the 160 intervention line; Tokyo's Nov core CPI rose to 2.9% YoY (Nov 27), keeping swaps-implied odds of a Dec 18 BOJ hike to 1.5% at 70-80%.",
-  "text_ja": "ドル円は介入ラインの160円を下回る159円台で推移。11月27日の東京都区部コアCPIは前年比2.9%に上昇し、12月18日の日銀利上げ(1.5%)観測は7~8割となっている。",
+  "as_of": "2026-11-30",
+  "text": "BOJ Governor Ueda said Nov 30 the Dec 17-18 meeting decision will be made 'appropriately', lifting hike odds to 1.5% from 1.25%; USD/JPY holds near 159, below the 160 intervention line.",
+  "text_ja": "植田総裁は11月30日、12月17~18日の会合で「適切に」判断すると発言し、利上げ観測は1.25%から1.5%へ強まった。ドル円は介入目安160円を下回る159円台で推移。",
   "refs": [
    {
     "list": "since",
-    "url": "https://www.fxstreet.com/news/japanese-yen-softens-after-soft-tokyo-core-cpi-inflation-data-202611270027"
+    "url": "https://www.investing.com/news/economy-news/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says-5054797"
    },
    {
     "list": "since",
-    "url": "https://www.fxstreet.com/news/japanese-yen-holds-gains-as-boj-policymaker-signals-chance-of-faster-pace-rate-hikes-202611260552"
+    "url": "https://www.fxstreet.com/news/japanese-yen-softens-after-soft-tokyo-core-cpi-inflation-data-202611270027"
    }
   ]
  },
@@ -87,6 +87,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-11-30",
+   "headline": "BOJ's Ueda tells Nagoya business leaders Dec 17-18 rate call will be 'appropriate', lifting hike odds to 1.5%",
+   "summary": "Bank of Japan Governor Kazuo Ueda told business leaders in Nagoya on Nov 30 that the BOJ would judge policy 'appropriately' at every meeting including the Dec 17-18 gathering, citing firms' continued shift toward raising wages and prices and the need to stabilize underlying inflation near 2%; Reuters reported the remarks raised perceived odds of a hike to 1.5% from 1.25%, lifting the yen and 10-year JGB yields.",
+   "summary_ja": "日銀の植田和男総裁は11月30日、名古屋での講演で12月17~18日の会合を含め毎回の会合で金融政策を「適切に」判断すると述べ、企業の賃上げ・価格上昇の動きと基調的インフレを2%程度で安定させる必要性を指摘した。ロイターによると、この発言で1.25%から1.5%への利上げ観測が強まり、円と10年物国債利回りが上昇した。",
+   "source": "Reuters (via Investing.com)",
+   "url": "https://www.investing.com/news/economy-news/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says-5054797"
+  },
   {
    "date": "2026-11-27",
    "headline": "Tokyo's Nov core CPI accelerates to 2.9% YoY, just below 3% consensus, as yen edges lower",
