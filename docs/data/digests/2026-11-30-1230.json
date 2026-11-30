@@ -1,0 +1,149 @@
+{
+  "edition": "2026-11-30-1230",
+  "edition_label": "30 Nov 2026 · 12:30 SGT",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T04:37:00Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "AEM shares fall to 7-month low after US trade secrets suit names CEO",
+      "summary": "Singapore-listed AEM, its subsidiaries and its chief executive have been named in a US trade secrets complaint, the Business Times reported. The company says the claims are without merit and has maintained its FY2026 guidance, but its shares fell as much as 11.5% to a seven-month low, now down about 51% from October's intraday high of S$11.20.",
+      "why_it_matters": "A trade-secrets claim naming the chief executive directly raises the legal and reputational stakes beyond a typical corporate dispute, compounding pressure on a stock already down roughly half from its October peak.",
+      "summary_ja": "シンガポール上場のAEMとその子会社、CEOが米国で営業秘密侵害訴訟の対象となった。同社は主張に根拠がないとし2026年度の業績見通しを維持しているが、株価は一時11.5%下落して7カ月ぶりの安値となり、10月の日中高値11.20シンガポールドルから約51%下落した。",
+      "why_it_matters_ja": "CEOを直接名指しした営業秘密訴訟は、通常の企業間紛争を超えた法的・レピュテーションリスクをもたらし、10月のピークからほぼ半値まで下げた株価への圧力をさらに強める。",
+      "status": "new",
+      "prev": null,
+      "key": "aem-trade-secrets-suit",
+      "ids": [
+        "3d7b3b3796e5d9",
+        "5d84c9b72f5cda"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/aem-subsidiaries-and-ceo-named-us-trade-secrets-complaint-aem-vigorously-defend-itself"
+        },
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/aem-shares-slide-much-11-5-7-month-low-amid-trade-secrets-lawsuit"
+        }
+      ],
+      "categories": [],
+      "countries": [
+        "US",
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "ValueAct discloses 6.33% stake in Japan's Maruwa, shares jump up to 10.9%",
+      "summary": "US activist investor ValueAct Capital has disclosed a 6.33% stake in Japan's Maruwa, a Japan PE & activists newswire report said. Maruwa shares jumped as much as 10.9% intraday and have now risen for three consecutive sessions since the activist's emergence became known.",
+      "why_it_matters": "The disclosure marks a fresh entry by a prominent US activist into the Japanese market, adding Maruwa to the list of Japanese companies facing shareholder activism this year. The sharp share reaction shows investors continuing to price in corporate-governance upside whenever an activist surfaces.",
+      "summary_ja": "米アクティビストファンドのバリューアクト・キャピタルが、日本のMaruwa株を6.33%保有していることが判明した。Maruwa株は一時10.9%高となり、アクティビストの存在が明らかになって以降、3営業日続伸している。",
+      "why_it_matters_ja": "著名な米アクティビストの新規参入は、今年相次ぐ日本企業への株主アクティビズムの一例に加わる。株価の急反応は、アクティビスト出現時に投資家がガバナンス改善への期待を織り込み続けていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "valueact-maruwa-stake",
+      "ids": [
+        "2720ac75fd9c35",
+        "26c752379155f7"
+      ],
+      "links": [
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55VU5aTWNZS3FzZXRES0lsWWh1X1phaW5Kc2gwOTVvVlNXSjEzVGZzQkZudVZrUmx1bmJBYlhYS1hQMTlORjBBNUlfbFVHcFRlTmpySGk4M2tVc1ZTZWJ1S3ZMOWhPWUw4bzE5aA?oc=5"
+        },
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wYUc0TUw1ZFRIdXpsdHMxcEZWT1lQSXFmV3hsR3IyMlo1cmtkNDlJZzlvZHVEVjZfWmxNdE0wYlY3OWsxMDdDSUQ4c0Fvb0xQc0ZjQ3FvYklTRGlVYWtVcDZfLVhOdXZjalRPNkVFOGg4QTl5?oc=5"
+        }
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Sitara Capital reaches $40m first close for debut fund",
+      "summary": "Sitara Capital has secured a $40m first close for its debut fund, DealStreetAsia reported. No further details on the fund's strategy, investors or ultimate target size were disclosed.",
+      "why_it_matters": "A first close of this size for a debut vehicle signals continued investor appetite for new fund managers even as fundraising conditions across the region remain selective.",
+      "summary_ja": "Sitara Capitalが、組成中のデビューファンドで4,000万ドルのファーストクローズを達成した。ファンドの戦略や出資者、最終的な目標額など詳細は明らかにされていない。",
+      "why_it_matters_ja": "デビュー運用会社によるこの規模のファーストクローズは、資金調達環境が選別的になる中でも新興運用会社に対する投資家需要が続いていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "sitara-capital-first-close",
+      "ids": [
+        "38e4da75fc2ca1"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHSDlwWVdlSTFaYnNXZHdPSm5naHl1RXRQdkxsdHlVNkhOR3FpWDdEdDB3Rm9oQXVteFRpclhFZ2pkLWFYOV84ZUhMUHBGcEFUVlQzdkdERkh3b05kalVkVGNnMnZlYUx1eVd4SXc2X1BPNF9HSTNRQW9Kaw?oc=5"
+        }
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Chugin Capital Partners underwrites third-party share allotment for mediVR",
+      "summary": "Chugin Capital Partners has underwritten a third-party share allotment capital raise by mediVR, a Japan disclosures newswire report said. The size of the raise was not disclosed.",
+      "why_it_matters": "The deal illustrates how regional investment arms are stepping in to fund growth-stage Japanese companies via third-party allotments, a route that lets issuers raise capital without a public offering.",
+      "summary_ja": "ちゅうぎんキャピタルパートナーズが、mediVRの第三者割当増資を引き受けた。増資額は明らかにされていない。",
+      "why_it_matters_ja": "この投資は、第三者割当という公募を経ずに資金調達できる手法を通じて、地方の投資会社が成長段階にある日本企業への資金供給に関与していることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "chugin-medivr-allotment",
+      "ids": [
+        "06719b0dcde9bb"
+      ],
+      "links": [
+        {
+          "source": "Japan disclosures",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBTajdKWGZuQlBtSmNTUEVmcUhReEtwTm1CTUJ5TlJfRkp0WTh5TEx2U2VXOEN3Qy1qVHlTOFZpNmQzY3p0OTEw?oc=5"
+        }
+      ],
+      "categories": [],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "SME Support Japan to invest ¥1bn in Marble's investment fund",
+      "summary": "The Organization for Small & Medium Enterprises and Regional Innovation, Japan (SME Support Japan) will invest ¥1bn in an investment fund managed by Marble, a Japan PE & activists newswire report said.",
+      "why_it_matters": "Public-sector capital committed to a private fund manager underscores continued government support for channeling risk capital to small and mid-sized Japanese businesses.",
+      "summary_ja": "中小企業基盤整備機構（中小機構）が、Marbleが運用する投資ファンドに10億円を出資する。",
+      "why_it_matters_ja": "公的機関によるファンドへの出資は、中小規模の日本企業へのリスクマネー供給を政府が引き続き支援している姿勢を示す。",
+      "status": "new",
+      "prev": null,
+      "key": "sme-support-japan-marble-fund",
+      "ids": [
+        "dba3a0408f7750"
+      ],
+      "links": [
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9HR0VVUXRaSlM5WF91cEYwM1hPeGJYU21sVExZa3N0NHp1ZEtOTEVIREVuV0VDQmFsYzAwMjc1VUp3bTFLVXdz?oc=5"
+        }
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}
