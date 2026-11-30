@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-11-30-1530",
+      "label": "30 Nov 2026 · 15:30 SGT",
+      "generated_at": "2026-11-30T07:36:26Z",
+      "items": 8,
+      "headlines": [
+        "Clariant agrees $4.7bn deal for Ashland, adds adsorbents sale",
+        "BOE weighs Visionox buy that would make it world's No.2 AMOLED supplier",
+        "NYK to launch tender offer for NS United Kaiun from December 1"
+      ]
+    },
+    {
       "id": "2026-11-30-1230",
       "label": "30 Nov 2026 · 12:30 SGT",
       "generated_at": "2026-11-30T04:37:00Z",

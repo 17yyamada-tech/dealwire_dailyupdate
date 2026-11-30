@@ -1,0 +1,239 @@
+{
+  "edition": "2026-11-30-1530",
+  "edition_label": "30 Nov 2026 · 15:30 SGT",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T07:36:26Z",
+  "reading_minutes": 3,
+  "items": [
+    {
+      "headline": "Clariant agrees $4.7bn deal for Ashland, adds adsorbents sale",
+      "summary": "Clariant has reached an agreement to acquire Ashland for $4.7bn, moving beyond the talks with CD&R reported a week earlier. The transaction also includes a sale of Clariant's adsorbents division.",
+      "why_it_matters": "A firm price alongside an accompanying divestment shows the specialty-chemicals tie-up has moved from exploratory talks to a structured deal. The deal also signals that Clariant's specialty-chemicals ambitions are being funded in part through portfolio pruning.",
+      "summary_ja": "クラリアントはアシュランドを47億ドルで買収する契約に合意した。1週間前に報じられたCD&Rとの協議段階から前進した形だ。同取引にはクラリアントの吸着剤事業の売却も含まれる。",
+      "why_it_matters_ja": "確定した買収価格と吸着剤事業売却の同時発表は、スペシャルティケミカルの統合案が協議段階から具体的な契約段階へ進んだことを示す。この取引は、クラリアントのスペシャルティケミカル事業拡大が事業売却による資金確保にも支えられていることを示す。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-11-23-1230",
+        "index": 0
+      },
+      "key": "clariant-cdr-ashland-talks",
+      "ids": [
+        "8812b7c3f4e693"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Vcm9QVU1rbElvZHlLNGlpNF9tZnVETzQtcWUwMUpmOU1xZWprYjF0WGp2T3R1enM1RGlOeXE2QnFrU29SUTBPcElnbTJGOFYxU2g2dDFSanJUYlB5Q0dFNnQwQm1tZk50MHFhbUczS0o?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "BOE weighs Visionox buy that would make it world's No.2 AMOLED supplier",
+      "summary": "China's BOE is considering acquiring Visionox in a move that would lift its global AMOLED shipment share to 32%, making it the industry's second-largest supplier.",
+      "why_it_matters": "Further consolidation among Chinese display makers would tighten supply in a market already running hot on foldable and AI-device demand. Added scale would also strengthen BOE's negotiating position with device makers over AMOLED panel supply and pricing.",
+      "summary_ja": "中国のBOEがビジョノックス（維信諾）の買収を検討している。実現すればAMOLED出荷シェアが世界32%に達し、業界2位の供給元となる。",
+      "why_it_matters_ja": "中国パネルメーカーの統合がさらに進めば供給が一段と集中し、折りたたみ端末やAI機器向け需要で既に引き締まっている市場に影響を与える。規模拡大はまた、AMOLEDパネルの供給や価格を巡る端末メーカーとの交渉力をBOEにもたらす。",
+      "status": "new",
+      "prev": null,
+      "key": "boe-visionox-amoled",
+      "ids": [
+        "73eadb90c645bc"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BUHFVeWphWW9Sb3A4QTJrNTVpeXFnOF93WHV1Wk5FTUlGcFdILWVXMXZRcmhrYk9Kem9qdVNiQXdrV2dfajNlcHA2NmltbjVpU2RJY2ltV2taNThvU2EzaGsyZ3NOS1dC?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "NYK to launch tender offer for NS United Kaiun from December 1",
+      "summary": "Nippon Yusen (NYK) will begin a tender offer for the common stock of NS United Kaiun Kaisha starting December 1.",
+      "why_it_matters": "A tender offer between two established Japanese shipping names points to further consolidation in the country's bulk and ocean transport sector. It also underscores how Japan's major shipping lines continue to bring smaller affiliated carriers under direct ownership.",
+      "summary_ja": "日本郵船（NYK）は12月1日からＮＳユナイテッド海運の普通株式を対象とする公開買付けを開始する。",
+      "why_it_matters_ja": "日本の大手海運会社同士によるＴＯＢは、バルク・海上輸送セクターでの再編がさらに進む兆しを示す。この動きは、日本の大手海運会社が系列の中小海運会社を直接の傘下に収める流れが続いていることも示す。",
+      "status": "new",
+      "prev": null,
+      "key": "nyk-ns-united-kaiun-tob",
+      "ids": [
+        "16a519538667e7",
+        "50f31d6aee531d"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWTd4dVR3UE1HblI2LVNMWU1fN0gtVWpDRXE1Q0VjbHRSNGdVTk8xQ2EwVWpfTC1PdW9HWS1vWUxFN2dNLUFKM2lGU1U1UUdoaUlPVzAyZW1vaGUxWm5TY2lXOHluZ2l5ZlBIR0t4YlFSX2IzZDg0eTVBa2dBS0xwamJKYzAtQQ?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TWndvbmR0ZnRBb1pBRjFNX2k4eXpGM1VMcExBZkhuRFl4WWtYV1FrZjdWUjhpclo5V0cyaFR4MVg2VkJvR1UzUGpFUDVEbGRaaC1jdTdOYVFCZw?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Itochu completes move to make Malaysia's G-AsiaPacific a wholly owned unit",
+      "summary": "Itochu has concluded the process to bring Malaysian cloud firm G-AsiaPacific under full ownership, following its earlier move naming the company as a $22.8m acquisition target.",
+      "why_it_matters": "Completion gives Itochu a direct cloud-infrastructure foothold in Southeast Asia, following through on a deal flagged only last week. The quick move from naming the target to completion also shows Itochu moving decisively once a deal is struck.",
+      "summary_ja": "伊藤忠商事はマレーシアのクラウド企業G-AsiaPacificを完全子会社化する手続きを完了した。同社を2280万ドルの買収対象として指名していた動きの続報となる。",
+      "why_it_matters_ja": "完全子会社化の完了により、伊藤忠は東南アジアでクラウド基盤事業への直接の足がかりを得る。先週表明した計画を実行に移した形だ。対象指名から完全子会社化まで短期間で進んだことは、伊藤忠が合意後に迅速に実行する姿勢も示している。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-11-29-0830",
+        "index": 1
+      },
+      "key": "itochu-sea-cloud-acquisition",
+      "ids": [
+        "d2566707326cf1"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxaEdVN2NnZlRmQmlONHJ2a1AzV1dpMVktLURjbkV4ODdLakZtQWtOVVdla3ZlaVJZMXVOeGdQVmpKVFFTdVl1ak9YVzMzVlhseVlRX0QtdVRsMG02Vk1yZ0pKenFqdw?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "DeNA signs deal to take full ownership of Nagisa",
+      "summary": "DeNA has signed a share transfer agreement to acquire Nagisa Inc and make it a wholly owned subsidiary, according to a same-day regulatory disclosure.",
+      "why_it_matters": "The bolt-on adds to DeNA's recent run of acquisitions as the Japanese internet and gaming group broadens its portfolio. It also suggests DeNA continues to favour outright acquisitions over minority stakes when bringing new businesses in-house.",
+      "summary_ja": "ディー・エヌ・エーは株式会社Nagisaの株式取得及び完全子会社化に向けた株式等の譲渡契約を締結したと、同日付の適時開示で発表した。",
+      "why_it_matters_ja": "この買収は、日本のインターネット・ゲーム大手であるＤｅＮＡが事業領域を広げる最近の買収の流れに連なるものだ。この買収はまた、ＤｅＮＡが新規事業を取り込む際に少数出資ではなく完全子会社化を選好する姿勢を示す。",
+      "status": "new",
+      "prev": null,
+      "key": "dena-nagisa-acquisition",
+      "ids": [
+        "b5be0fbabb3eb9"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MMGdTa002S29EQkFHQ1NNLVdiMXNaWDk3cGZpMy1OeWxRU1owVVFXaEN3WWxZVVB5NVdnWWNmQWtHalB0MFAzdkhEZUwtYTNNWUFHM05veEJLbEhQeFZzclNBaGhISHdtRFE?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "DeNA signs basic agreement to co-found a US investment fund",
+      "summary": "DeNA has signed a basic agreement to jointly establish an investment fund in the United States, per a same-day disclosure.",
+      "why_it_matters": "A US fund vehicle would give DeNA a direct channel into American deal flow, extending its reach beyond its core Japan gaming and internet businesses. It also signals a deliberate step by a Japanese internet group to build dedicated US investment capability rather than relying solely on its home-market balance sheet.",
+      "summary_ja": "ディー・エヌ・エーは米国における投資ファンドの共同設立に向けた基本合意書を締結したと、同日付の適時開示で発表した。",
+      "why_it_matters_ja": "米国でのファンド設立は、ゲーム・インターネット事業を中核とするＤｅＮＡに米国の投資案件への直接的な接点をもたらす。この動きはまた、日本のインターネット企業が国内の資金基盤に依存せず、米国での専用の投資体制構築に踏み出したことを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "dena-us-investment-fund",
+      "ids": [
+        "ba5a6b0acf32bc"
+      ],
+      "links": [
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKUnlhTjMxMVYtUFQxOGE4dTN5dVozaGEyVnN4ZGJCV3JTU0FuU2hyTlVCaGVuRDQxSW1vc29fM0x3OGpkZ3dsS0kycTcwNUN1TjVKemdGUVdBY2lTZDgtQTlBMXJrd3dhSHc?oc=5"
+        }
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [
+        "US",
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Nitta takes full ownership of GUA, ending Gates joint venture",
+      "summary": "Nitta has made GUA a wholly owned subsidiary, unwinding its joint venture with Gates Corporation.",
+      "why_it_matters": "Dissolving the JV lets Nitta simplify ownership of the business outright, a step Japanese industrial suppliers are increasingly taking with their Western partners.",
+      "summary_ja": "ニッタはＧＵＡを完全子会社化し、Ｇａｔｅｓ社との合弁事業を解消した。",
+      "why_it_matters_ja": "合弁解消によりニッタは当該事業の保有構造を単純化できる。日本の産業資材サプライヤーが欧米パートナーとの間でこうした整理を進める動きは広がっている。",
+      "status": "new",
+      "prev": null,
+      "key": "nitta-gua-subsidiary-gates-jv-end",
+      "ids": [
+        "809150003d7a9d"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oY3RfdlpFd0dVVlItQlF4TTNJTFAyNzNINzY1VW54MG1ad1hDUXlsWjhEaGhqWW1BMkhiQnBGT3ZkaE9ud2NiRFczZXp3QQ?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "TOKYO BASE buys VCM for about ¥2.3bn in its first full-stock acquisition",
+      "summary": "TOKYO BASE has acquired 100% of VCM's shares for roughly ¥2.3bn, its first-ever full stock acquisition, bringing VCM into the group.",
+      "why_it_matters": "The deal marks TOKYO BASE's shift toward M&A-led growth after expanding mainly organically, a path other mid-cap Japanese retailers are also testing.",
+      "summary_ja": "TOKYO BASEはVCMの株式を約23億円で100%取得し、グループに参画させた。同社として初の全株式取得案件となる。",
+      "why_it_matters_ja": "これまで主に自社成長で拡大してきたTOKYO BASEがM&A主導の成長に踏み出したことを示し、他の中堅日本小売企業も同様の動きを試みている。",
+      "status": "new",
+      "prev": null,
+      "key": "tokyo-base-vcm-acquisition",
+      "ids": [
+        "d23b010acad09c"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwci10eXptMnhCY2F4N0pqUWZuZlR6djFFUG8zekh4ZldjTWZHelUtU1VmQy1YeVI0ZW5kZnlSTndTeEpfajhsLV81RzJIZVEwZWcwWVhFWGpjM3JnclYtaEhUVXZvWDhwZ1Brd18wY242SExndk5PcDZn?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}
