@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-11-30-0830",
+      "label": "30 Nov 2026 · 08:30 SGT",
+      "generated_at": "2026-11-30T00:35:10Z",
+      "items": 9,
+      "headlines": [
+        "Dai-ichi Life unit lifts Challenger bid to A$12.40 a share, wins exclusivity on ~$5.5bn offer",
+        "Kirin Holdings completes ¥218.3bn acquisition of Canadian supplement maker",
+        "ENEOS Holdings completes full takeover of road-paving group NIPPO"
+      ]
+    },
+    {
       "id": "2026-11-29-1530",
       "label": "29 Nov 2026 · 15:30 SGT",
       "generated_at": "2026-11-29T07:33:41Z",
