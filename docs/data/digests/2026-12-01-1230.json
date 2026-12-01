@@ -1,0 +1,96 @@
+{
+  "edition": "2026-12-01-1230",
+  "edition_label": "1 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T04:37:06Z",
+  "reading_minutes": 3,
+  "items": [
+    {
+      "headline": "Kobayashi Pharmaceutical shares slide as reports say take-private plan has collapsed",
+      "summary": "Shares in Kobayashi Pharmaceutical fell sharply on Tuesday after Japanese market wires reported that the company's plan to go private has stalled. The reports did not disclose the reason for the breakdown or identify a bidder.",
+      "why_it_matters": "A failed take-private would leave Kobayashi Pharmaceutical's ownership structure unresolved and disappoint shareholders who had been positioning for a buyout premium, reviving questions about the drugmaker's next move.",
+      "summary_ja": "小林製薬の株価が急落した。同社の非公開化計画が頓挫したと日本の市場関連ワイヤーが報じたことが背景にある。報道では破談の理由や買収主体は明らかにされていない。",
+      "why_it_matters_ja": "非公開化の失敗は小林製薬の資本構成を未解決のまま残し、買収プレミアムを見込んでいた株主の期待を裏切る。同社の次の動きへの疑問が再び浮上する。",
+      "status": "new",
+      "prev": null,
+      "key": "kobayashi-seiyaku-takeprivate-collapse",
+      "ids": ["2f64a9159a8708", "31f1d0b5cb97a6"],
+      "links": [
+        {"source": "Japan PE & activists", "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNzFkRy02UVVQcWRKNS1ndFNwY0hIdHpuaTNURXhMVWc5VERoSGhTTi0zeGpUUWcySXI2RkhFYnB6Y2kta2VmcXluMzZVSE1ocS15NTRIclQ4QnRIRnMyRDVDeUQzWFlTTWVwNjhKUDdwOW5LX25jeVlRZ3dkWnpGLXdMTjhQdkk?oc=5"},
+        {"source": "Japan PE & activists", "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVExhd2Z0THZWXzBIOUgtZFVEeHJRTkNSQi1zYXlZNThTQXE3RkhqNmRKMm9OdDZabFZmR3MxUzdCeWI0MTBsV0dmYV8zNHhMMXpRWXdYV2hQbWRkWkExZTFnZUhGNURwaGxZQ2k4elUtQjRXYmFqU1BfblhhOV9qdmlFZ3dJQnM?oc=5"}
+      ],
+      "categories": ["M&A", "PE"],
+      "countries": ["JP"],
+      "sectors": ["Healthcare"]
+    },
+    {
+      "headline": "Cheche Group to pay $98m for stake in solar-and-storage firm Long Way Fortune, with option to raise holding to 51%",
+      "summary": "Tencent-backed Cheche Group, a Nasdaq-listed auto-insurance technology platform, has agreed to acquire a 20% stake in residential solar-plus-storage company Long Way Fortune for about $98m, payable in warrants, with an option to raise its holding to 51%.",
+      "why_it_matters": "The deal pushes Cheche beyond its core auto-insurance technology business into clean energy, a diversification bet that broadens its revenue base but adds integration and execution risk outside its traditional expertise.",
+      "summary_ja": "テンセント系の自動車保険テック企業で、ナスダック上場のCheche Groupは、住宅用太陽光発電・蓄電事業会社Long Way Fortuneの株式20%を約9800万ドルで取得することに合意した。対価はワラントで支払われ、保有比率を51%まで引き上げる選択権も付く。",
+      "why_it_matters_ja": "この取引によりCheche Groupは、従来の自動車保険テック事業の枠を超えてクリーンエネルギー分野に進出する。収益基盤の多角化につながる一方、本業の知見が及ばない領域での統合・実行リスクも伴う。",
+      "status": "new",
+      "prev": null,
+      "key": "cheche-long-way-fortune-stake",
+      "ids": ["baa808fe974f0a", "b3ce7a28c25a5f"],
+      "links": [
+        {"source": "DealStreetAsia", "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSM2pRbVdTdDI2bzl5RHZJMnFrbjhZcWdFYjR5ZlBjUDAyaHBwM1czWXlCVjBFMll2cFRqbUtJOE1hQXduLXNDQmVxdkY3aGl3RGRLSDR1a1N0QmtEVmkxN1VKLTBRUzVDTE1PUUEtRC1sZFAzQVF1UXBR?oc=5"},
+        {"source": "PR Newswire M&A", "url": "https://www.prnewswire.com/news-releases/cheche-group-signs-definitive-agreement-to-acquire-20-interest-in-residential-solar-plus-storage-company-long-way-fortune-with-option-to-increase-stake-to-51-302950548.html"}
+      ],
+      "categories": ["M&A", "Infra"],
+      "countries": ["HK/CN", "US"],
+      "sectors": ["Other", "TMT", "Financials", "Real Estate"]
+    },
+    {
+      "headline": "Moody's turns negative on Genting Singapore as parent's debt strain weighs on rating outlook",
+      "summary": "Moody's has cut its outlook on Genting Singapore to negative, citing debt pressure at parent Genting Berhad, whose own outlook was also revised to negative. The rating agency pointed to disappointing earnings at Resorts World Sentosa (RWS) as a factor.",
+      "why_it_matters": "The downgrade signals growing balance-sheet strain across Genting's gaming empire as competition intensifies in Singapore's integrated-resort market, and could raise the cost of future refinancing for the group.",
+      "summary_ja": "Moody'sは、ジェンティン・シンガポールの格付け見通しをネガティブに変更した。背景には親会社ジェンティン・ブルハドの債務負担があり、親会社自身の見通しもネガティブに変更されている。同社はリゾート・ワールド・セントーサ(RWS)の業績不振も要因として挙げた。",
+      "why_it_matters_ja": "この見通し変更は、シンガポールの統合型リゾート市場で競争が激化する中、ジェンティン・グループ全体でバランスシートの負担が増していることを示す。今後のリファイナンスコストが上昇する可能性もある。",
+      "status": "new",
+      "prev": null,
+      "key": "genting-singapore-moodys-outlook",
+      "ids": ["5b3cf6f47b3dc7"],
+      "links": [
+        {"source": "The Business Times", "url": "https://www.businesstimes.com.sg/companies-markets/moodys-cuts-genting-singapores-outlook-negative-amid-parents-debt-woes"}
+      ],
+      "categories": ["Credit"],
+      "countries": ["SG", "SEA"],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Quadrant Private Equity to exit Australian healthcare-equipment supplier Aidacare in sale to PAG",
+      "summary": "PAG has agreed to acquire a majority stake in Australia's Aidacare from Quadrant Private Equity, according to DealStreetAsia. Terms of the transaction were not disclosed.",
+      "why_it_matters": "The deal is a sponsor-to-sponsor exit for Quadrant and extends PAG's push into Asia-Pacific healthcare-adjacent assets, at a time when mid-market exits in the region have been scarce.",
+      "summary_ja": "PAGは、オーストラリアのAidacareの過半数株式をQuadrant Private Equityから取得することで合意した。DealStreetAsiaが報じた。取引条件は明らかにされていない。",
+      "why_it_matters_ja": "この取引はQuadrantにとってスポンサー間エグジットであり、PAGがアジア太平洋地域のヘルスケア関連資産への展開を広げる動きとなる。同地域ではミッドマーケットのエグジットが乏しい状況が続いている。",
+      "status": "new",
+      "prev": null,
+      "key": "pag-aidacare-quadrant-acquisition",
+      "ids": ["4b3b0b44f9f989"],
+      "links": [
+        {"source": "DealStreetAsia", "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kYS1hMDRPaVhLM05UcVN4VmVIYWVrSjRFZHhMLUNoQkR2LUV5TkxHdFhORkw2YW5sT1VGeXdCUVJVX3NNamJ1c3lsT1RXS05paG5SRlQ0eWZKYU1OVE10ZHZocEo2cXpkRUlnVUgwdW5uZlYyZ1pUa0tn?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "PrimeMovers closes deal for Willownex's Singapore and Malaysia operations",
+      "summary": "PrimeMovers has completed the acquisition of Willownex's Singapore and Malaysia units, according to DealStreetAsia. Financial terms of the deal were not disclosed.",
+      "why_it_matters": "The completed bolt-on gives PrimeMovers a direct operating base in both Singapore and Malaysia, adding to a steady run of smaller cross-border deals among Southeast Asian strategics even as larger-ticket M&A in the region stays subdued.",
+      "summary_ja": "PrimeMoversは、Willownexのシンガポールおよびマレーシア事業の買収を完了した。DealStreetAsiaが報じた。財務条件は開示されていない。",
+      "why_it_matters_ja": "この完了したボルトオン買収により、PrimeMoversはシンガポールとマレーシア両国で直接の事業基盤を得る。東南アジアの事業会社による小規模なクロスボーダー案件が続く一方、同地域の大型M&Aは依然低調だ。",
+      "status": "new",
+      "prev": null,
+      "key": "primemovers-willownex-acquisition",
+      "ids": ["c6021e7eb1be15"],
+      "links": [
+        {"source": "DealStreetAsia", "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOXzIzM1BkcFd6OFhVc3Y1T1JVT1EwMUZGRDVnQzJ1RW9lbGRCLU1hY3dXRTZ6YWdxbjdmaTRsSVBaTV82dXhzM2NSMklRVmtRMXFoRFRpY0NpVWxrWTNYWWc1anBJRFJyUTFKcVFuRGRVaFN1b2s4eXRpMloxa3Y3MGZ2N29Cb2swUHlYYlJZS011RldDX01FdExPYmpfMkN1WmdkS3R3Y1JZQVFabkkyZ2lfUQ?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["SEA"],
+      "sectors": ["Other"]
+    }
+  ]
+}

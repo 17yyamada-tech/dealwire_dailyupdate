@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-01-1230",
+      "label": "1 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-01T04:37:06Z",
+      "items": 5,
+      "headlines": [
+        "Kobayashi Pharmaceutical shares slide as reports say take-private plan has collapsed",
+        "Cheche Group to pay $98m for stake in solar-and-storage firm Long Way Fortune, with option to raise holding to 51%",
+        "Moody's turns negative on Genting Singapore as parent's debt strain weighs on rating outlook"
+      ]
+    },
+    {
       "id": "2026-12-01-0830",
       "label": "1 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-01T00:37:53Z",
