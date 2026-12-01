@@ -4,15 +4,19 @@
  "link": "https://www.channelnewsasia.com/business/spacex-tesla-merger-talks-progress-bloomberg-news-reports-6547466",
  "source": "CNA Business",
  "published": "2026-11-12T20:42:41Z",
- "checked_at": "2026-11-30T07:49:16Z",
+ "checked_at": "2026-12-01T00:50:14Z",
  "status": {
-  "as_of": "2026-11-26",
-  "text": "Per FT (Nov 24), SpaceX and Tesla special committees began formal merger negotiations over an all-stock deal valued at about $3.5 trillion; completion is targeted before end-2026, though Tesla's China operations remain a hurdle.",
-  "text_ja": "FTは11月24日、スペースXとテスラの特別委員会が総額約3.5兆ドルの全株式交換型合併で正式交渉入りしたと報道。年内完了を目指すが、テスラの中国事業が障害となり得る。",
+  "as_of": "2026-12-01",
+  "text": "SpaceX and Tesla remain in formal merger talks over an all-stock deal worth about $3.5tn; as of Nov 30, no agreement has been announced, and WSJ sources say talks could extend into 2027.",
+  "text_ja": "スペースXとテスラは総額約3.5兆ドルの全株式交換型合併で正式協議中。11月30日時点で合意発表はなく、WSJ情報源は協議が2027年に及ぶ可能性があるとしている。",
   "refs": [
    {
     "list": "since",
     "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-directors-negotiate-potential-062339987.html"
+   },
+   {
+    "list": "since",
+    "url": "https://247wallst.com/investing/2026/11/30/elon-musks-spacex-is-nearing-a-deal-for-tesla-and-musk-says-the-vote-may-or-may-not-succeed-a-66-year-old-who-paid-2389-on-teslas-first-day-now-holds-600000-o/"
    }
   ]
  },
@@ -59,6 +63,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-11-30",
+   "headline": "WSJ sources: SpaceX-Tesla merger talks could drag into 2027; Dec 3 Tesla annual meeting ballot excludes any merger item",
+   "summary": "24/7 Wall St., citing The Wall Street Journal, reported that as of Nov 30 no final SpaceX-Tesla merger agreement had been announced and sources cautioned the talks could continue into 2027. Tesla's December 3 annual meeting ballot was limited to re-electing directors Musk, Robyn Denholm and JB Straubel, a say-on-pay vote and ratifying the auditor, and did not include any item on the proposed merger.",
+   "summary_ja": "24/7ウォール・ストリート紙がウォール・ストリート・ジャーナルの報道として伝えたところによると、11月30日時点でスペースXとテスラの合併で最終合意は発表されておらず、関係者は協議が2027年まで続く可能性があるとした。テスラの12月3日の年次株主総会の議案は、マスク氏・ロビン・デンホルム氏・JBストローベル氏の取締役再任、役員報酬に関する勧告的投票、監査人承認に限られ、合併に関する議案は含まれていなかった。",
+   "source": "24/7 Wall St. (citing The Wall Street Journal)",
+   "url": "https://247wallst.com/investing/2026/11/30/elon-musks-spacex-is-nearing-a-deal-for-tesla-and-musk-says-the-vote-may-or-may-not-succeed-a-66-year-old-who-paid-2389-on-teslas-first-day-now-holds-600000-o/"
+  },
   {
    "date": "2026-11-24",
    "headline": "FT: SpaceX and Tesla start formal merger talks via five-director teams, deal eyed at $3.5 trillion",
