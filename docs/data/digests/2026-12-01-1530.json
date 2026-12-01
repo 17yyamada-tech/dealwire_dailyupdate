@@ -1,0 +1,175 @@
+{
+  "edition": "2026-12-01-1530",
+  "edition_label": "1 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T07:36:13Z",
+  "reading_minutes": 3,
+  "items": [
+    {
+      "headline": "Thames Water lenders offer to write off 40% of £17bn debt in rescue bid",
+      "summary": "A group of lenders to Thames Water has submitted a last-ditch rescue plan for the UK utility, offering to write off 40% of its roughly £17bn debt pile. The proposal also includes injecting new funds and setting aside £1.5bn to cover future regulatory fines.",
+      "why_it_matters": "The offer tests whether creditors will accept steep losses to keep Britain's largest water utility solvent, a decision that could set the template for restructuring other distressed, highly leveraged infrastructure assets.",
+      "summary_ja": "テムズ・ウォーターの債権者グループが、同社の約170億ポンドの債務のうち40％を帳消しにする最後の救済案を提示した。新規資金の投入と、将来の罰金に備えた15億ポンドの留保も案に含まれる。",
+      "why_it_matters_ja": "債権者が大幅な損失を受け入れてでも英国最大の水道インフラ事業者を存続させるかが問われており、その結果は過剰債務を抱える他のインフラ資産の再建手法のモデルケースになり得る。",
+      "status": "new",
+      "prev": null,
+      "key": "thames-water-lenders-rescue-plan",
+      "ids": [
+        "1f8c2fd9bd712c"
+      ],
+      "links": [
+        {
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "categories": [
+        "Credit"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Orchestra PE buys Japanese copper-tube maker KMCT, a company with about ¥1tn in revenue",
+      "summary": "Private equity firm Orchestra PE has acquired KMCT, a Japanese copper-tube manufacturer with revenue of about ¥1tn. No purchase price was disclosed.",
+      "why_it_matters": "The buyout is among the larger PE deals for a Japanese industrial supplier this period, underscoring continued sponsor interest in carve-outs and successions at scale in Japan's manufacturing base.",
+      "summary_ja": "プライベートエクイティのOrchestra PEが、売上高約1兆円規模の日本の銅管メーカーKMCTを買収した。買収金額は明らかにされていない。",
+      "why_it_matters_ja": "この規模の日本の製造業サプライヤーへのPEバイアウトとしては大型であり、日本の製造業基盤におけるカーブアウトや事業承継への投資家の関心の高さを示している。",
+      "status": "new",
+      "prev": null,
+      "key": "orchestra-pe-kmct-acquisition",
+      "ids": [
+        "994fb9f6e8adff"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nX2UtTUVjaEgtMkV3S3RueU5PQTBKTEFKTldYTWtBRHdZX1BlTG4yLWxSNnM2RGU2eHRrbmFranlnQmljc1hhcEpucS1mdUl3OEtEaTREdlh3YnRhd005VmlKLWgxUEd2Yno0OE5QZkhBeTdK?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "OpenAI struggles to close $20bn fundraising round as investor doubts mount, FT reports",
+      "summary": "OpenAI is struggling to close a fundraising round targeting $20bn, as growing investor doubts weigh on the process, the Financial Times reported.",
+      "why_it_matters": "Difficulty raising at this scale for an AI bellwether would signal cooling investor appetite for mega-round AI financing, with knock-on implications for valuations across the sector.",
+      "summary_ja": "OpenAIが目標額200億ドルの資金調達ラウンドの完了に苦慮している。投資家の懸念が強まっていることが背景にあるとフィナンシャル・タイムズが報じた。",
+      "why_it_matters_ja": "AI分野の代表的企業がこの規模の調達に苦しんでいることは、メガラウンド型のAI投資に対する投資家の意欲が冷え込みつつある兆候であり、業界全体のバリュエーションにも影響し得る。",
+      "status": "new",
+      "prev": null,
+      "key": "openai-fundraise-struggle",
+      "ids": [
+        "6b78ad89560171"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/openai-struggles-close-20-billion-fundraise-investor-doubts-grow-ft-reports-6595251"
+        }
+      ],
+      "categories": [],
+      "countries": [],
+      "sectors": [
+        "AI & Semis"
+      ]
+    },
+    {
+      "headline": "AirAsia secures improved payment terms from Petronas and airport operator amid debt talks",
+      "summary": "AirAsia has obtained improved payment terms from fuel supplier Petronas and its airport operator, sources said. The airline is also said to be negotiating credit terms with vendors and aircraft lessors.",
+      "why_it_matters": "The easier terms give AirAsia more breathing room as it works through a broader debt restructuring, potentially reducing near-term liquidity pressure on one of Southeast Asia's largest low-cost carriers.",
+      "summary_ja": "AirAsiaが、燃料供給元のペトロナスおよび空港運営会社からより有利な支払い条件を取得したと関係者が明らかにした。同社は取引先や航空機リース会社とも信用供与条件を交渉中とされる。",
+      "why_it_matters_ja": "条件緩和により、広範な債務再編を進めるAirAsiaの資金繰りの余裕が増し、東南アジア最大級の格安航空会社の短期的な流動性圧力が和らぐ可能性がある。",
+      "status": "new",
+      "prev": null,
+      "key": "airasia-petronas-payment-terms",
+      "ids": [
+        "2b068c00b2e571",
+        "a57093533c8216"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/exclusive-airasia-gets-improved-payment-terms-petronas-airport-operator-sources-say-6595086"
+        },
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/asean/airasia-gets-improved-payment-terms-petronas-airport-operator-sources-say"
+        }
+      ],
+      "categories": [
+        "Infra"
+      ],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Infrastructure",
+        "Financials",
+        "Consumer"
+      ]
+    },
+    {
+      "headline": "China imposes export controls on robots and related technology",
+      "summary": "China has imposed export controls on certain robots and related technology, marking Beijing's latest move to tighten control over technology it considers strategically important.",
+      "why_it_matters": "The curbs add another layer of uncertainty for cross-border deals and supply chains in robotics and automation, a sector drawing rising strategic and PE interest amid the broader AI buildout.",
+      "summary_ja": "中国が一部のロボットおよび関連技術について輸出管理を導入した。戦略的に重要とみなす技術への統制を強化する、北京による最新の措置である。",
+      "why_it_matters_ja": "この規制強化は、AIブームを背景に戦略的投資家やPEファンドの関心が高まるロボティクス・自動化分野における、国境を越えた取引やサプライチェーンに新たな不確実性をもたらす。",
+      "status": "new",
+      "prev": null,
+      "key": "china-robot-export-controls",
+      "ids": [
+        "7bf2e058c4659f"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/global/china-imposes-export-controls-certain-robots-and-related-technology"
+        }
+      ],
+      "categories": [],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "TMT"
+      ]
+    },
+    {
+      "headline": "EU may intervene in takeovers of quantum-technology companies, senior official says",
+      "summary": "The European Union may intervene in acquisitions of quantum-technology companies within the bloc, a senior EU vice-president said, and has asked member states to screen such deals.",
+      "why_it_matters": "The warning signals tighter scrutiny ahead for strategic buyers of EU quantum-tech assets, adding a new regulatory hurdle for both sponsors and foreign acquirers eyeing the sector.",
+      "summary_ja": "EUの上級副委員長が、域内の量子技術企業の買収に対してEUが介入する可能性があると述べ、加盟国に対し同種の取引の審査を要請した。",
+      "why_it_matters_ja": "この発言は、EU域内の量子技術資産を狙う戦略的買収者への監視が今後強まることを示しており、スポンサーや海外の買収者にとって新たな規制上のハードルとなる。",
+      "status": "new",
+      "prev": null,
+      "key": "eu-quantum-tech-acquisition-screening",
+      "ids": [
+        "d2c2150fae373b"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56VVpsOF9DTVA2bml1aXZENjh3Y014VF9BVjNTWk9UQ2FpQ3N3NXNsNUg1cVVVN19XRHM3ZTB3N2lwWURMNDN0a29aLVBPVU0zV2ZlaGd6SjNTLUMxanFOTHhOSUpZNkVIdG1PMnA3b2ZmRmtzVmdYWUk0aTBUSVk?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}
