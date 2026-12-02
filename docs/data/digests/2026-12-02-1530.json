@@ -1,0 +1,131 @@
+{
+  "edition": "2026-12-02-1530",
+  "edition_label": "2 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T07:37:44Z",
+  "reading_minutes": 4,
+  "items": [
+    {
+      "headline": "Adventure completes buyouts of South Korea's Tidesquare and India's Ottila, lifting travel volume to about ¥180bn",
+      "summary": "Japanese travel wholesaler Adventure Inc. made South Korea's online travel agency Tidesquare and India's B2B travel wholesaler Ottila International wholly owned subsidiaries, according to Japanese-language reports. The deals add roughly ¥108.7bn to Adventure's existing ¥74.9bn in consolidated travel-handling volume, lifting the combined scale to about ¥180bn.",
+      "why_it_matters": "The acquisitions give a mid-sized Japanese travel wholesaler its own distribution network in South Korea's inbound market and a hotel-sourcing platform in India, a rare cross-border push as Japan's inbound tourism boom continues.",
+      "summary_ja": "日本の旅行卸会社アドベンチャーが、韓国のオンライン旅行会社タイドスクエアとインドのB2B旅行卸オッティラ・インターナショナルを完全子会社化した。日本語報道が伝えた。既存の連結旅行取扱高749億円に約1,087億円が加わり、合計の取扱規模は約1,800億円に拡大する。",
+      "why_it_matters_ja": "中堅の旅行卸会社が韓国のインバウンド販売網とインドのホテル仕入れ基盤を自社内に取り込む形となり、訪日需要の拡大を背景にした異例のクロスボーダー展開となる。",
+      "status": "new",
+      "prev": null,
+      "key": "adventure-tidesquare-ottila",
+      "ids": ["c90ed3df3cdd24", "9aa65932c70183", "6be06b96feeb92"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9XbloxQTRnOXYzdmtFVG8wUjQ4dkFIQ2N1UTZFUE5TOVYxRjFvdWhSLUVjV3VqRlRQS2o2VEJqSjRYQ1lKM3lB?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBZTnhETDZnVTRIa3ZwSDFCOGVTU2hxenhGcGozU1kxUmhiN0I1RjNOOFRhWFJySF83ejFic3dHeDVGdEwxdmEw?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2b2REMVJjYzM5NEtFRTViNGlWelh0ZnhpUEU3OElYTk5rbzZUU0ZlZUowZDdYMm5wTVVEa05PeVVTYXhqdS1FN21ib24ydzRVMFJybnZmbnRpdWNxak9lejZmTFZ0Ukls?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other", "Financials"]
+    },
+    {
+      "headline": "WuXi Biologics acquires Hangzhou Xiaoshan site, boosting bulk drug-substance capacity by about 20%",
+      "summary": "Chinese contract drug manufacturer WuXi Biologics acquired a production site in Hangzhou's Xiaoshan district, according to Japanese-language reports. The company said the addition increases its bulk drug-substance manufacturing capacity by about 20%.",
+      "why_it_matters": "The deal adds scale at one of China's largest biologics CDMOs as global demand for outsourced biologic manufacturing keeps climbing, reinforcing its position against Western rivals facing capacity constraints.",
+      "summary_ja": "中国の受託医薬品製造企業WuXi Biologicsが杭州市蕭山区の生産拠点を買収した。日本語報道が伝えた。同社は原薬(バルク原液)の生産能力が約20%増強されると説明している。",
+      "why_it_matters_ja": "中国最大級のバイオ医薬品CDMOが生産規模を拡大する動きで、受託生産需要の拡大が続く中、供給制約を抱える欧米勢に対する競争力強化につながる。",
+      "status": "new",
+      "prev": null,
+      "key": "wuxi-biologics-hangzhou-site",
+      "ids": ["b134fca940780a"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtXzZsT3E2amt1U052Yjlzci1ISEE0WGZnNHVwcEJPSWt3Y2dlbzN4WTFwVDN4enA1LW90M2JpSFl2Ym4xbTFOQUh0cHpQQzdVeDJ4aGZSOHBwSGJsU3lxaDBjSVBkbS04U1FIUjZLRTFfV2Jj?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Bohai Leasing unit Global Aircraft Leasing completes tender offer, refinances existing debt",
+      "summary": "Global Aircraft Leasing Co., Ltd, a Cayman Islands-incorporated indirect wholly owned subsidiary of Shenzhen-listed Bohai Leasing (SZSE: 000415), announced the results of a tender offer and the refinancing of its existing debt.",
+      "why_it_matters": "The refinancing lets Bohai Leasing's aircraft-leasing arm manage its debt maturities, worth watching given the Chinese leasing sector's heavy reliance on offshore dollar funding.",
+      "summary_ja": "深セン上場の渤海租賃(Bohai Leasing、証券コード000415)の間接完全子会社でケイマン籍のGlobal Aircraft Leasing Co., Ltdが、既存債務に関する公開買付け(テンダーオファー)の結果と借り換えを発表した。",
+      "why_it_matters_ja": "渤海租賃の航空機リース部門が債務の期限構成を管理する動きとなり、オフショアのドル資金への依存度が高い中国リース業界の資金調達環境を示す一例となる。",
+      "status": "new",
+      "prev": null,
+      "key": "bohai-global-aircraft-leasing-refinancing",
+      "ids": ["a024f956bb1323"],
+      "links": [
+        {"source": "PR Newswire M&A", "url": "https://www.prnewswire.com/news-releases/global-aircraft-leasing-co-ltd-announces-results-of-tender-offer-and-refinancing-of-existing-debt-302954050.html"}
+      ],
+      "categories": ["M&A", "Credit"],
+      "countries": ["HK/CN"],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Nordic Capital takes majority stake in combined BWXT Medical-Kinectrics isotope business, forming Altevum",
+      "summary": "Nordic Capital acquired a majority stake in the stable medical isotope businesses of BWXT Medical and Kinectrics, combining them into a new company called Altevum. The new entity draws on more than 70 years of nuclear medicine expertise and aims to scale isotope supply and manufacturing globally.",
+      "why_it_matters": "The deal consolidates two established nuclear-medicine isotope suppliers under a single private equity-backed platform, positioning Nordic Capital to capture growth in a tightly regulated, supply-constrained segment of healthcare.",
+      "summary_ja": "ノルディック・キャピタルが、BWXT MedicalとKinectricsの安定同位体事業を合わせた株式の過半数を取得し、新会社Altevumを設立した。新会社は核医学分野で70年以上の実績を持ち、アイソトープの供給・製造をグローバルに拡大する方針という。",
+      "why_it_matters_ja": "規制が厳しく供給が限られる核医学分野で、2社の同位体事業が単一のPEファンド傘下に統合される形となり、ノルディック・キャピタルは成長機会を取り込む体制を整える。",
+      "status": "new",
+      "prev": null,
+      "key": "nordic-capital-bwxt-kinectrics-altevum",
+      "ids": ["d391d47b93f003"],
+      "links": [
+        {"source": "PR Newswire M&A", "url": "https://www.prnewswire.com/news-releases/bwxt-medical-and-kinectrics-stable-medical-isotopes-business-come-together-as-altevum-powering-the-growth-of-nuclear-medicine-302954547.html"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Energy", "Healthcare", "Industrials"]
+    },
+    {
+      "headline": "Blackbaud to repurchase 8 million shares from Clearlake Capital for about $414m at $51.77 each",
+      "summary": "Blackbaud will buy back 8 million shares directly from Clearlake Capital at $51.77 per share, a transaction worth about $414m. Blackbaud said the repurchase will be fully funded with existing credit facilities and is highly accretive.",
+      "why_it_matters": "The buyback lets Clearlake trim its stake in the software company through a privately negotiated block trade rather than the open market, while Blackbaud uses debt capacity to shrink its share count.",
+      "summary_ja": "Blackbaudはクリアレイク・キャピタルから株式800万株を1株51.77ドルで直接買い戻すと発表した。取引額は約4億1,400万ドルで、既存のクレジットファシリティで全額資金調達し、高い増益効果があるとしている。",
+      "why_it_matters_ja": "クリアレイクは相対取引でソフトウェア企業の株式を縮小でき、Blackbaudは債務余力を活用して株式数を減らす形となる。",
+      "status": "new",
+      "prev": null,
+      "key": "blackbaud-clearlake-share-repurchase",
+      "ids": ["e1901cacb20cec"],
+      "links": [
+        {"source": "PR Newswire M&A", "url": "https://www.prnewswire.com/news-releases/blackbaud-announces-repurchase-of-8-million-shares-directly-from-clearlake-capital-at-51-77-per-share-302953516.html"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["US"],
+      "sectors": ["AI & Semis", "TMT", "Financials"]
+    },
+    {
+      "headline": "VAROPreem completes acquisition of 66,000 m³ Nigtevecht fuel terminal from Enviem",
+      "summary": "VAROPreem completed its acquisition of the Nigtevecht fuel storage and distribution terminal in the Netherlands from Enviem. With 66,000 m³ of capacity, Nigtevecht becomes VAROPreem's largest terminal, the company said.",
+      "why_it_matters": "The purchase expands VAROPreem's fuel-storage footprint in Northern Europe, part of a wider push by energy infrastructure operators to consolidate terminal capacity as trading flows shift.",
+      "summary_ja": "VAROPreemはオランダのニフテフェヒトにある燃料タンクターミナルをEnviemから買収完了したと発表した。容量は6万6,000立方メートルで、同社最大のターミナルとなる。",
+      "why_it_matters_ja": "北欧における燃料貯蔵拠点網の拡大で、取引フローの変化に対応してターミナル容量を集約するエネルギーインフラ事業者の動きの一環となる。",
+      "status": "new",
+      "prev": null,
+      "key": "varopreem-nigtevecht-terminal",
+      "ids": ["515a7c916dc655"],
+      "links": [
+        {"source": "PR Newswire M&A", "url": "https://www.prnewswire.com/news-releases/varopreem-announces-infrastructure-transaction-in-delivering-another-milestone-in-its-value-growth-strategy-302955074.html"}
+      ],
+      "categories": ["Infra", "M&A"],
+      "countries": [],
+      "sectors": ["Infrastructure"]
+    },
+    {
+      "headline": "Distribution Solutions Group completes $35-a-share take-private merger with LKCM Headwater",
+      "summary": "Distribution Solutions Group completed its go-private merger with LKCM Headwater at $35 per share, according to Japanese-language reports. The company also filed a Form 8-K with the SEC confirming completion of the transaction.",
+      "why_it_matters": "The deal takes a US industrial distributor off the public market under a private buyer, adding to this year's wave of mid-cap take-privates as sponsors hunt for value outside richly priced large caps.",
+      "summary_ja": "Distribution Solutions Group(DSG)がLKCM Headwaterとの非公開化合併を1株35ドルで完了したと、日本語報道が伝えた。同社は取引完了を示すSEC向けフォーム8-Kも提出した。",
+      "why_it_matters_ja": "米国の産業用ディストリビューターが非公開化する形となり、大型株の高いバリュエーションを避けてミッドキャップの非公開化を狙う投資ファンドの今年の流れに加わる。",
+      "status": "new",
+      "prev": null,
+      "key": "dsg-lkcm-headwater-takeprivate",
+      "ids": ["e9ea75342610fb", "d32182f7e1ebdf"],
+      "links": [
+        {"source": "Japan PE & activists", "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qUDJiRFhkeXFLMXNJbWN2NHRRaXNLSDJpTWhoSlhJSW5TdTlZMlRRZHQzLThCaTZiQmxUUGFEeHI5NG4xUkpuVEJLSndZT290cnU4ZmRncURqWDJKcFM4OGFsb1JHUlZUZWItUFlNUkU?oc=5"},
+        {"source": "SEC EDGAR 8-K", "url": "https://www.sec.gov/Archives/edgar/data/703604/000119312526483088/0001193125-26-483088-index.htm"}
+      ],
+      "categories": ["M&A", "PE"],
+      "countries": ["US"],
+      "sectors": ["Other"]
+    }
+  ]
+}

@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-02-1530",
+      "label": "2 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-02T07:37:44Z",
+      "items": 7,
+      "headlines": [
+        "Adventure completes buyouts of South Korea's Tidesquare and India's Ottila, lifting travel volume to about ¥180bn",
+        "WuXi Biologics acquires Hangzhou Xiaoshan site, boosting bulk drug-substance capacity by about 20%",
+        "Bohai Leasing unit Global Aircraft Leasing completes tender offer, refinances existing debt"
+      ]
+    },
+    {
       "id": "2026-12-02-1230",
       "label": "2 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-02T04:36:19Z",
