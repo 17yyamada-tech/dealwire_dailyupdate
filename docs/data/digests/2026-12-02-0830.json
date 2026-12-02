@@ -1,0 +1,269 @@
+{
+  "edition": "2026-12-02-0830",
+  "edition_label": "2 Dec 2026 · 08:30 SGT",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T00:36:38Z",
+  "reading_minutes": 4,
+  "items": [
+    {
+      "headline": "Tata Steel withdraws $3.4bn APL Apollo asset-sale plan, scales back stake purchase",
+      "summary": "Tata Steel has withdrawn a $3.4bn (about ¥550bn) asset-sale plan tied to its proposed takeover of APL Apollo and reduced the size of the stake it is acquiring in the Indian pipe maker. The move follows a review of the deal opened by India's securities regulator, SEBI, in late November, after Tata Steel had originally moved to take control of APL Apollo with a stake purchase and open offer valued at more than $3bn.",
+      "why_it_matters": "The retreat from the original deal size undercuts one of the larger Indian industrial takeovers flagged this year, and raises questions over how much of Tata Steel's original ambitions for APL Apollo survive regulatory scrutiny. It also underlines how SEBI's review is becoming a real constraint on deal structuring, not just a procedural step.",
+      "summary_ja": "タタ・スチールが、APLアポロの買収計画に絡む34億ドル（約5500億円）規模の資産売却案を撤回し、取得する株式の規模も縮小した。この動きは、インドの証券取引委員会（SEBI）が11月下旬に同買収案の審査を開始した後に明らかになった。タタ・スチールは当初、30億ドル超の株式取得とTOBでAPLアポロを支配下に置く計画を進めていた。",
+      "why_it_matters_ja": "当初想定していた規模からの後退は、今年インドで取り上げられた大型産業買収案の一つを縮小させるものであり、規制当局の審査を経てタタ・スチールのAPLアポロに対する当初の構想がどこまで残るのか疑問を投げかける。これはSEBIによる審査が、形式的な手続きではなく、実際の取引設計上の制約となっていることをうかがわせる。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-11-28-1530",
+        "index": 1
+      },
+      "key": "tata-steel-apl-apollo-stake",
+      "ids": [
+        "8ea657445c39b6"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vcXhKV0U3S1Z5VGVsLTduU2R3MzUyTl9WNkctRHVYNzBSaGpBdzVEanNlY085NHRwU1FyWUVIQldKdTl5V2lTazZwQmQwQmd2U2NobXJYOXVfblpMMzFZZWZaSFJvSFlaeTBPbDVDNEc4YVBX?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "EIG's MidOcean Energy acquires 13.05% economic interest in Australia's Santos",
+      "summary": "MidOcean Energy, the LNG company formed and managed by EIG, has acquired a 13.05% economic interest in Santos Limited. The deal establishes a strategic shareholding for MidOcean, expanding its long-term position in Australian LNG.",
+      "why_it_matters": "The stake deepens EIG's exposure to Australian LNG supply at a time when global gas buyers are locking in long-term offtake, and could position MidOcean as a more active strategic shareholder in Santos going forward.",
+      "summary_ja": "EIGが組成・運営するLNG企業MidOcean Energyが、オーストラリアのSantos Limitedに13.05%の経済的権益を取得した。今回の取得でMidOceanはSantosの戦略的株主としての立場を確立し、豪州LNG事業における長期的なポジションを拡大する。",
+      "why_it_matters_ja": "この株式取得により、世界のガス買い手が長期オフテイクの確保を進める中、EIGの豪州LNGへの関与が一段と深まる。また、MidOceanが今後Santosに対しより積極的な戦略株主として振る舞う可能性も出てくる。",
+      "status": "new",
+      "prev": null,
+      "key": "midocean-santos-stake",
+      "ids": [
+        "4c828ad30acea2"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/eigs-midocean-energy-acquires-strategic-shareholding-in-santos-expanding-long-term-australian-lng-position-302954604.html"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "Infra"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Energy"
+      ]
+    },
+    {
+      "headline": "Shell completes buyout of Tri Star Energy, lifting stake to 100%",
+      "summary": "Shell has completed its acquisition of the remaining stake in Tri Star Energy, raising its equity in the US convenience-retail and fuel operator from 33% to 100%. The deal adds 320 fuel and convenience sites, more than doubling Shell's company-owned retail presence in the US.",
+      "why_it_matters": "Full ownership gives Shell direct control of a larger US retail network as it builds out its downstream mobility and convenience business, a segment majors are leaning on for steadier cash flow alongside volatile upstream earnings.",
+      "summary_ja": "シェルが、米コンビニエンス・燃料事業者Tri Star Energyの残り株式の買収を完了し、出資比率を33%から100%に引き上げた。この取引により燃料・コンビニ拠点320カ所が加わり、シェルの米国における自社保有の小売拠点は2倍超に増える。",
+      "why_it_matters_ja": "完全子会社化により、シェルは米国での小売ネットワークをより直接的に統制できるようになる。石油メジャー各社は、不安定な上流事業の収益を補う安定的なキャッシュフロー源として、下流のモビリティ・コンビニ事業に力を入れている。",
+      "status": "new",
+      "prev": null,
+      "key": "shell-tri-star-energy-completion",
+      "ids": [
+        "69392c87f17207"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/shell-completes-acquisition-of-tri-star-energy-more-than-doubling-us-company-owned-convenience-retail-sites-302954271.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Energy",
+        "Consumer"
+      ]
+    },
+    {
+      "headline": "Eiffel Investment Group buys US infrastructure specialist GDEV Management",
+      "summary": "French asset manager Eiffel Investment Group has acquired New York-based sustainable-infrastructure specialist GDEV Management, which will rebrand as Eiffel North America. The combined group manages more than $10bn (€9.5bn) in AUM across credit and equity strategies in Europe and North America.",
+      "why_it_matters": "The tie-up gives Eiffel a direct US platform for energy-transition and infrastructure investing, part of a broader push by European sponsors to build cross-Atlantic scale in infrastructure credit and equity.",
+      "summary_ja": "フランスの資産運用会社Eiffel Investment Groupが、米ニューヨークのサステナブル・インフラ専門会社GDEV Managementを買収した。GDEVは今後Eiffel North Americaに改称する。統合後の運用資産（AUM）は欧州・北米にわたるクレジット・エクイティ戦略を合わせて100億ドル超（95億ユーロ）となる。",
+      "why_it_matters_ja": "この統合により、Eiffelはエネルギー転換・インフラ投資を直接手掛ける米国プラットフォームを獲得する。欧州のスポンサーがインフラ関連のクレジット・エクイティ投資で大西洋をまたぐ規模拡大を進める動きの一環である。",
+      "status": "new",
+      "prev": null,
+      "key": "eiffel-gdev-acquisition",
+      "ids": [
+        "671bbdfc9b0627"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/european-asset-manager-eiffel-investment-group-acquires-new-york-sustainable-infrastructure-specialist-gdev-management-gdev-rebrands-as-eiffel-north-america-302953152.html"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "Infra"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Financials",
+        "Energy",
+        "Infrastructure"
+      ]
+    },
+    {
+      "headline": "GIC to invest $230.4m in Japan's discount retailer Trial via preferred shares",
+      "summary": "Singapore's GIC will invest US$230.4 million in Trial, a Japanese discount food chain operator, through an affiliate. The deal involves an allotment of 100,000 preferred shares to the sovereign wealth fund's affiliate.",
+      "why_it_matters": "The investment adds to a run of Singapore capital backing Japanese retail and consumer platforms, and signals continued sponsor appetite for discount-format grocery chains even as valuations in the sector have risen.",
+      "summary_ja": "シンガポールのGICが、日本の格安食品スーパーTrialに2億3040万ドルを投資する。同社の関連会社に優先株10万株を割り当てる形の取引となる。",
+      "why_it_matters_ja": "シンガポール系資本による日本の小売・消費財プラットフォームへの投資が続いており、業界内のバリュエーションが上昇する中でも、ディスカウント業態の食品スーパーに対するスポンサーの関心の高さを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "gic-trial-investment",
+      "ids": [
+        "c51787c961418d"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/gic-invest-us230-4-million-japan-discount-food-chain-operator-trial"
+        }
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [
+        "SG",
+        "JP",
+        "SEA"
+      ],
+      "sectors": [
+        "Financials",
+        "Consumer"
+      ]
+    },
+    {
+      "headline": "Amazon aims to raise $13bn through convertible bond sale",
+      "summary": "Amazon is seeking to raise $13 billion through a sale of convertible bonds, according to a report.",
+      "why_it_matters": "A raise of this size would rank among the largest corporate convertible offerings this year, and underscores how even the best-capitalised tech companies are turning to debt markets to help fund AI-related capital spending.",
+      "summary_ja": "アマゾンが、転換社債の発行により130億ドルの資金調達を目指していると報じられた。",
+      "why_it_matters_ja": "この規模の調達が実現すれば、今年最大級の転換社債発行の一つとなる。資金力の豊富なテック企業でさえ、AI関連の資本支出を賄うために債券市場に頼っている実態を浮き立たせる。",
+      "status": "new",
+      "prev": null,
+      "key": "amazon-convertible-bond-sale",
+      "ids": [
+        "c9b77fd3da0201"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/amazon-aims-raise-13-billion-through-convertible-bonds-sale-6596446"
+        }
+      ],
+      "categories": [
+        "Credit"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Broadridge acquires investor-communications platform Proxymity",
+      "summary": "Broadridge (NYSE: BR) has acquired Proxymity, a digital investor-communications platform that connects issuers, intermediaries and investors in real time across more than 105 financial markets. Terms were not disclosed.",
+      "why_it_matters": "The deal adds real-time, cross-border proxy infrastructure to Broadridge's existing investor-communications business, consolidating a market that underpins shareholder voting and engagement globally.",
+      "summary_ja": "ブロードリッジ（NYSE: BR）が、発行会社・仲介機関・投資家をリアルタイムでつなぐデジタル投資家コミュニケーション基盤Proxymityを買収した。Proxymityは105を超える金融市場をカバーしている。取引条件は開示されていない。",
+      "why_it_matters_ja": "この買収により、ブロードリッジの既存の投資家コミュニケーション事業に、国境を越えたリアルタイムの代理投票インフラが加わる。株主の投票・エンゲージメントを支える市場の統合が進んでいることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "broadridge-proxymity-acquisition",
+      "ids": [
+        "d52429532a9fde"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/broadridge-acquires-proxymity-accelerating-global-proxy-modernization-302953505.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Harvest Partners completes majority buyout of RIA platform Parallel Advisors from Golden Gate Capital",
+      "summary": "Harvest Partners has completed the acquisition of a majority interest in Parallel Advisors, a San Francisco-based registered investment adviser, from Golden Gate Capital. Terms of the deal were not disclosed.",
+      "why_it_matters": "The sale is another PE-to-PE handoff in the fast-consolidating RIA space, where sponsors have been competing to build scaled wealth-management platforms through serial M&A.",
+      "summary_ja": "Harvest Partnersが、サンフランシスコを拠点とする登録投資顧問業者Parallel Advisorsの過半数株式を、Golden Gate Capitalから買収完了した。取引条件は開示されていない。",
+      "why_it_matters_ja": "急速に統合が進むRIA（登録投資顧問業者）業界において、PEファンド間での売却がまた一件成立した形である。スポンサー各社は連続的なM&Aを通じて規模の大きい資産管理プラットフォームの構築を競っている。",
+      "status": "new",
+      "prev": null,
+      "key": "harvest-partners-parallel-advisors",
+      "ids": [
+        "ec67c84b5dc0c3"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/harvest-partners-completes-acquisition-of-parallel-advisors-302954440.html"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "PE"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Vanguard completes acquisition of AI-driven wealth-tech platform Altruist",
+      "summary": "Vanguard has completed its acquisition of Altruist, an AI-forward wealth-management technology platform. The deal is intended to expand access to financial advice while preserving Altruist's existing operating model and advisor focus, the companies said.",
+      "why_it_matters": "The deal brings one of the giants of low-cost asset management directly into advisor-facing wealth technology, a sign that scale players are moving to own the software layer independent advisors run on.",
+      "summary_ja": "バンガードが、AI主導のウェルスマネジメント技術基盤Altruistの買収を完了した。両社によれば、この取引はAltruistの既存の運営モデルとアドバイザー重視の方針を維持しつつ、質の高い金融アドバイスへのアクセスを拡大することを狙う。",
+      "why_it_matters_ja": "低コスト資産運用の巨人であるバンガードが、アドバイザー向けのウェルステクノロジー分野に直接進出することになる。大手プレーヤーが独立系アドバイザーの基盤となるソフトウェア層そのものを取り込もうとしている表れである。",
+      "status": "new",
+      "prev": null,
+      "key": "vanguard-altruist-acquisition",
+      "ids": [
+        "32383a014e939e"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/vanguard-completes-acquisition-of-altruist-302954525.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis",
+        "TMT",
+        "Financials"
+      ]
+    }
+  ]
+}
