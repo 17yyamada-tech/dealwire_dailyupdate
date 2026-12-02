@@ -1,0 +1,296 @@
+{
+  "edition": "2026-12-02-1230",
+  "edition_label": "2 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T04:36:19Z",
+  "reading_minutes": 5,
+  "items": [
+    {
+      "headline": "Marvell Technology falls as much as 6% on dilution fears from reported $115bn Lumentum deal",
+      "summary": "Marvell Technology raised its full-year revenue guidance, but shares fell as much as 6% in after-hours trading on investor concern over shareholder dilution tied to a reported $115bn acquisition, with Japanese-language reports naming optical-components maker Lumentum as the target. The drop came even as the company's own earnings outlook improved.",
+      "why_it_matters": "The reaction shows investors weighing deal-financing dilution more heavily than Marvell's own improving fundamentals, a signal for how the market will price other large stock-funded semiconductor tie-ups as AI-driven consolidation in the sector continues.",
+      "summary_ja": "マーベル・テクノロジーは通期売上高見通しを上方修正したが、日本語報道によれば既報の1150億ドル規模の買収(光部品メーカーのルメンタムが対象とされる)に伴う株式希薄化への懸念から、時間外取引で株価は最大6%下落した。自社の業績見通し自体は改善していたにもかかわらずの下落となった。",
+      "why_it_matters_ja": "この反応は、投資家がマーベル自体の業績改善よりも買収に伴う希薄化を重視していることを示し、AI主導の半導体業界再編が続く中、株式対価型の大型買収を市場がどう評価するかを測る指標となる。",
+      "status": "new",
+      "prev": null,
+      "key": "marvell-lumentum-dilution",
+      "ids": [
+        "81875b9018bb86",
+        "d016b0ee56ef0b",
+        "033e9cb75a1c9e"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjeEFsVVFrbS1NMllqeVlJRXlMQzJnOHN4Ry1icVFPd0g5NU83elRqRDY5WWRMd3BPNTVZUmpPbWtYWnlweFdabmtUTTRTanFKMV9JMkJEVTV3V3VJV0ZlMmJRUWxrUTg4bmlGbm1tTkNVLTktd2lxOWNManZwOFE?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPclhuRVJxWlQzWkMxN3ZQbFVKcGwwYUtxS1k3c1VjcUVSVXZyTGkxV2FwOG5tMG53NG9VMHB5U25MbHJfS25fS242N0RkVHl1UFNET0Rkak90a0lvWnV3QVlMdWRDWjcyVUYwSTlhb1hHRUdOLVE5VlNpMWs4RWxOU2hnWTlWblVZektXRWY3bFhrZw?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pcnAtZmJsUmxzTkJWREJDWW1zekNZVkpyMEVVd1dRc2ZSUWRRSzhvUHVuQnFVOGpranRPeHI5VlVIdVlwOG5aYXE1TDdMRWc4enlSLXJEQXBidkEzOGd5dWlfcHpsNDhhWHhEZXpZMUVhdFFC?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Fox completes acquisition of Roku, expanding into streaming and advertising",
+      "summary": "Fox has completed its acquisition of streaming-device maker Roku, expanding its streaming and advertising business, according to Japanese-language reports. Fox said it would keep Roku's platform open to other media companies' channels and advertising, rather than restrict access to its own content.",
+      "why_it_matters": "Closing the deal gives a traditional US broadcaster its own scaled streaming distribution and ad-tech layer, while the open-platform pledge is aimed at reassuring rival programmers who depend on Roku's reach and want to avoid being squeezed out by its new owner.",
+      "summary_ja": "フォックスはRokuの買収を完了し、配信事業と広告事業を拡大した。日本語報道によれば、同社は自社コンテンツを優先して他社を排除するのではなく、他のメディア企業のチャンネルや広告についてもRokuのプラットフォームをオープンに維持するとしている。",
+      "why_it_matters_ja": "買収完了により、従来型の米テレビ局が自前で規模を持つ配信網と広告基盤を手にする一方、オープン性の表明はRokuに依存し新しい親会社に排除されることを懸念する競合プログラマーへの配慮とみられる。",
+      "status": "new",
+      "prev": null,
+      "key": "fox-roku-acquisition",
+      "ids": [
+        "6b4e3bf3a84101"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0MDByMHhYNTlvMXA0VVpGSEhmdWRGdWhpMnJ0X3lkdGh5WEdpRndYczVxaW5GQ2haZU1TaERuY2t1TTN1OUlyc1JpMDd0TlFvVXJv?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Visa completes $2.4bn acquisition of fraud-detection firm BioCatch",
+      "summary": "Visa has completed its acquisition of BioCatch, a developer of AI-based behavioural-biometrics technology for fraud detection, in a deal valued at about $2.4bn, according to Japanese-language reports. The deal closing follows antitrust and regulatory clearance processes typical for large payments-sector acquisitions.",
+      "why_it_matters": "The deal deepens Visa's push into AI-driven fraud prevention as card networks compete to control security infrastructure around digital payments, a capability increasingly seen as a differentiator as fraud attempts grow more sophisticated with generative-AI tools.",
+      "summary_ja": "ビザは、AIを用いた行動バイオメトリクス技術により不正を検知するBioCatchの買収を完了した。買収額は約24億ドルと日本語報道で伝えられている。大型決済関連買収に通例の規制当局の審査手続きを経た上での完了となった。",
+      "why_it_matters_ja": "この買収は、カードネットワーク各社がデジタル決済を巡るセキュリティ基盤の主導権を競う中、ビザがAIを用いた不正防止分野への取り組みを一段と強めることを示す。生成AIを用いた不正手口が高度化する中、この分野は差別化要因として重みを増している。",
+      "status": "new",
+      "prev": null,
+      "key": "visa-biocatch-acquisition",
+      "ids": [
+        "a379c1f088e305"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aR2U4dkozUGFjeGpGTUtwbmNIekljeENhT0hkZUlkcXY5b2FuSDJCUWh3SFZSNmplbnVmbVlHeVBaOWp1aVB0d3hXWlh0aWw2SndMaUZhcWlyaGRBU29GYVIwLWN3ekFKRFhPQU9nMmQyVWtR?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis",
+        "TMT"
+      ]
+    },
+    {
+      "headline": "Shionogi completes F2G takeover, folding in antifungal drug olorofim",
+      "summary": "Shionogi has completed its acquisition of UK biopharmaceutical developer F2G, the maker of antifungal drug olorofim, making it a wholly owned subsidiary, according to Japanese-language reports. The move finalises a transaction Shionogi had earlier agreed to pursue.",
+      "why_it_matters": "The completion follows Shionogi's agreement to buy F2G announced earlier this month and gives the Japanese drugmaker full control of a late-stage antifungal asset, as it looks abroad to offset slower growth in its home market and build out its infectious-disease pipeline.",
+      "summary_ja": "塩野義製薬は、抗真菌薬オロロフィムを開発する英F2Gの買収を完了し、完全子会社とした。日本語報道が伝えた。以前に合意していた取引の実行が完了した形となる。",
+      "why_it_matters_ja": "今回の完了は、塩野義製薬が今月発表していたF2G買収を実行段階に進めたものであり、国内事業の成長鈍化を海外展開で補い感染症領域のパイプラインを拡充する中、後期開発段階の抗真菌薬資産を完全に手中に収めることになる。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-01-0830",
+        "index": 1
+      },
+      "key": "shionogi-f2g-acquisition",
+      "ids": [
+        "fe5a82fe906a7d"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aRWMtLVRpYWtQMlNha2hBRngxNnlyWEJZVjVfRlVUMEhZM1JuYVB5V3lDdGtad1JfLVFrYnF3ZFNtcFFKRF9vakZFZ2RsTGVGbWNhaV8wNGlkNVlXZy1j?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "headline": "Nojima acquires Hitachi's home-appliance business, forms new unit Kadenova",
+      "summary": "Japanese electronics retailer Nojima has acquired Hitachi's home-appliance business, housing it in a newly formed subsidiary named Kadenova, according to Japanese-language reports. The move brings a long-established Japanese appliance brand under new ownership.",
+      "why_it_matters": "The deal hands a consumer-electronics retailer direct ownership of a major appliance brand, deepening its move from retail into manufacturing, as Hitachi continues trimming non-core consumer businesses to focus on its infrastructure and digital operations.",
+      "summary_ja": "家電量販店のノジマは日立の家電事業を買収し、新設した子会社「カデノヴァ」に移管した。日本語報道が伝えた。老舗の家電ブランドが新たな傘下に入る形となる。",
+      "why_it_matters_ja": "この買収により家電量販店が大手家電ブランドを直接傘下に収めることになり、日立がインフラ・デジタル事業に経営資源を集中するため非中核の消費者向け事業を縮小する中、ノジマは販売から製造への多角化を一段と進める。",
+      "status": "new",
+      "prev": null,
+      "key": "nojima-hitachi-kadenova",
+      "ids": [
+        "c8a221a3b19d48"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jR1B3UFRIUjFaNG5rcnBwbUExcTNOaktvNTRfcFA3RF9ZSWo0MUxMUFA3cjdWdzl3UF9RcGYwVEtfMDFSWGJLbTIwR1JCeGRQVXp4eVA0VHQ?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Wise Group adds funds for Homeplus bid, pushing total raised to W1.2tn",
+      "summary": "South Korea's Wise Group has added W300bn in working capital to its bid for Homeplus, taking total funds raised for the acquisition to about W1.2tn, according to Japanese-language reports. The additional raise follows an extended and repeatedly delayed sale process for the distressed retailer.",
+      "why_it_matters": "The fresh fundraising signals Wise Group is advancing toward a firm deal for Homeplus, after months in which the retailer's sale process has repeatedly stalled amid union opposition and uncertainty over bidders' financing.",
+      "summary_ja": "韓国のザ・ワイズ・グループは、ホームプラス買収に向けた運転資金として3000億ウォンを追加し、調達総額を約1.2兆ウォンに引き上げた。日本語報道が伝えた。経営不振に陥った同社の売却プロセスは度々延期されてきた経緯がある。",
+      "why_it_matters_ja": "追加調達は、労働組合の反対や買収資金の不透明さから度々停滞してきたホームプラスの売却について、ワイズ・グループが買収の実行に向けて前進していることを示す。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-11-29-1530",
+        "index": 0
+      },
+      "key": "homeplus-korea-sale-loi",
+      "ids": [
+        "57186b1db40543"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1SnN5Rkt4YjlhZjU5c21Da3I0ZnY1dlVFYWZYaFNzeWNFVDFOb2hxcHhwMDAyRWtZcDlpMksydGRUUk95RDM4cTdQMExVblM5c1FWS2dDTGhmX0VwTnI1Zm82QTE0c3kyeW1raEhQNkFxSnFK?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "SIA injects $942m into Air India, shares dip 3.3% on size of cash call",
+      "summary": "Singapore Airlines has made a fresh equity injection of about $942m into Air India, larger than expected, sending SIA shares down 3.3%. DBS said the size of the cash call could weigh on sentiment, though it does not expect further funding rounds from SIA into the Indian carrier.",
+      "why_it_matters": "The outsized top-up underscores how much capital Air India still needs to stabilise its operations and balance sheet, even as SIA's brokers signal this should be the last major call on the Singapore carrier's own finances to support its Indian partner.",
+      "summary_ja": "シンガポール航空はエア・インディアに約9億4200万ドルの追加出資を実施し、想定を上回る規模となったことからSIA株は3.3%下落した。DBSは、今回の規模は市場心理の重荷となり得るが、SIAによるインド事業への追加出資は今後見込みにくいとの見方を示した。",
+      "why_it_matters_ja": "想定を超える追加出資は、エア・インディアの経営とバランスシートの安定化に依然大きな資本が必要であることを浮き彫りにする一方、SIA側のアナリストはこれがインド側パートナーを支えるための最後の大型出資になるとの見方を示している。",
+      "status": "new",
+      "prev": null,
+      "key": "sia-air-india-equity-injection",
+      "ids": [
+        "b800ff4a03ba65",
+        "a8b64ec08c1796"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/sia-shares-dip-3-3-after-larger-expected-air-india-cash-call"
+        },
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/sias-larger-expected-lifeline-air-india-could-weigh-sentiment-dbs"
+        }
+      ],
+      "categories": [],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Shanghai Tunnel Engineering wins S$433.1m Singapore metro contract",
+      "summary": "Shanghai Tunnel Engineering has won a S$433.1m contract for an extension of Singapore's Thomson-East Coast Line, according to the Business Times. The company has previously worked on the TEL as well as the North East and Circle lines, giving it an established track record on the city-state's rail network.",
+      "why_it_matters": "The award extends a Chinese contractor's long-running role in Singapore's rail build-out, at a time when infrastructure spending is a rare bright spot in regional construction order books and a steady source of revenue visibility for established contractors.",
+      "summary_ja": "上海隧道工程(シャンハイ・トンネル・エンジニアリング)は、シンガポールのトムソン・イーストコースト線延伸工事で4億3310万シンガポールドルの契約を獲得した。同社はこれまでにもTELや北東線、サークル線の工事を手がけており、同国の鉄道網で実績を積んできた。",
+      "why_it_matters_ja": "この受注は、シンガポールの鉄道整備において中国系ゼネコンが長年担ってきた役割の継続を示すもので、地域の建設受注が全般に低迷する中でインフラ投資が数少ない好材料であり、実績ある業者にとって安定した収益源となっていることを浮き立たせる。",
+      "status": "new",
+      "prev": null,
+      "key": "shanghai-tunnel-sg-contract",
+      "ids": [
+        "940f8a98ca8dc9"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/transport-logistics/shanghai-tunnel-engineering-wins-s433-1-million-contract-thomson-east-coast-line-extension"
+        }
+      ],
+      "categories": [],
+      "countries": [
+        "SG",
+        "HK/CN",
+        "SEA"
+      ],
+      "sectors": [
+        "Industrials"
+      ]
+    },
+    {
+      "headline": "MongoDB beats Q3 estimates but shares fall on $164m Firebolt acquisition",
+      "summary": "MongoDB reported third-quarter results that beat Wall Street estimates, but its shares fell as investors focused on its $164m acquisition of data-warehouse company Firebolt, according to Japanese-language reports.",
+      "why_it_matters": "The sell-off on an otherwise strong quarter suggests investors are wary of database and data-platform companies spending on acquisitions to add AI and analytics capability, even when core results are solid.",
+      "summary_ja": "MongoDBは第3四半期決算でウォール街の予想を上回ったが、データウェアハウス企業Fireboltを1.64億ドルで買収したことに投資家の関心が向き、株価は下落した。日本語報道が伝えた。",
+      "why_it_matters_ja": "好調な四半期決算にもかかわらず株価が下落したことは、データベース・データ基盤企業がAIや分析機能の強化を目的に買収に資金を投じることについて、業績本体が堅調であっても投資家が慎重な見方をしていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "mongodb-firebolt-acquisition",
+      "ids": [
+        "a46f0133a5cec6"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RWEN4WUNTbDJ2SjM4ZHBuVURjcGZ6VDUzdlFaZnY0NlVzOEpNRTdFMWV5VEFPRk1uTFp2RC1MaXAtQXVZUjNEWnZvWkxmMThjTHhYRDg1anFSWG9LaEd0VnRScURtMlNXSi04aUdsMnhJcXMx?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Expedia Group moves to acquire flight-search platform Kiwi.com",
+      "summary": "Expedia Group is moving to acquire Kiwi.com, an online flight-search and booking platform, to strengthen its air-ticket sales business, according to Japanese-language reports.",
+      "why_it_matters": "Folding a dedicated flight-search platform into Expedia's portfolio points to online travel agencies competing harder on flight distribution, a segment where airlines and specialist search sites have been squeezing traditional OTA margins.",
+      "summary_ja": "エクスペディアグループは、オンライン航空券検索・予約プラットフォームのKiwi.comを買収する方向で動いており、航空券販売事業の強化を図る。日本語報道が伝えた。",
+      "why_it_matters_ja": "専業の航空券検索プラットフォームをエクスペディアの傘下に取り込む動きは、オンライン旅行代理店が航空券販売の分野で競争を強めていることを示す。この分野では航空会社や専業検索サイトが既存OTAの利益率を圧迫してきた。",
+      "status": "new",
+      "prev": null,
+      "key": "expedia-kiwi-acquisition",
+      "ids": [
+        "3442464b715386"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZSG9fYXY0ZHVScVI3WXMxSmdoUzFwWFZNRmQ2M01TMTRtUVdpZ0d5Y1NJdFpreWdMaW5OM1Ixby02VmdDY0VwNHQtdlp4bmRYQXdYZUs3Yw?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}

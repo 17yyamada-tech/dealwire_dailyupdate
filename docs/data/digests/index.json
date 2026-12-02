@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-02-1230",
+      "label": "2 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-02T04:36:19Z",
+      "items": 10,
+      "headlines": [
+        "Marvell Technology falls as much as 6% on dilution fears from reported $115bn Lumentum deal",
+        "Fox completes acquisition of Roku, expanding into streaming and advertising",
+        "Visa completes $2.4bn acquisition of fraud-detection firm BioCatch"
+      ]
+    },
+    {
       "id": "2026-12-02-0830",
       "label": "2 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-02T00:36:38Z",
