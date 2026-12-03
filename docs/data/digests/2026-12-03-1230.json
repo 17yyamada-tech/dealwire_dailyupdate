@@ -1,0 +1,239 @@
+{
+  "edition": "2026-12-03-1230",
+  "edition_label": "3 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T04:36:44Z",
+  "reading_minutes": 4,
+  "items": [
+    {
+      "headline": "Kobayashi Pharmaceutical buyout not dead: NSSK seeks new co-investor after UK fund exits",
+      "summary": "NSSK is looking for a new co-investor for its proposed buyout of Kobayashi Pharmaceutical after a UK-based fund withdrew from the consortium, people familiar with the matter said. The drugmaker is still working through the fallout from its red-yeast-rice supplement health scandal. Kobayashi shares extended gains after the report.",
+      "why_it_matters": "The report suggests earlier accounts of a 'collapsed' take-private were premature; NSSK's search for a replacement partner keeps one of Japan's highest-profile sponsor-backed buyouts alive and tests how PE firms rebuild consortiums after a reputational crisis.",
+      "summary_ja": "関係者によると、NSSKは英国系ファンドがコンソーシアムから離脱したため、小林製薬の買収提案に向けた新たな共同投資家を探している。同社は紅麹サプリメント問題の影響から依然再建途上にある。この報道を受け、小林製薬株は上げ幅を拡大した。",
+      "why_it_matters_ja": "「買収計画は頓挫した」との当初の報道は時期尚早だったことを示唆する。NSSKが新たな提携先を探す動きは、日本の注目買収案件の一つを存続させるものであり、不祥事後のコンソーシアム型買収の組成手法にも影響を与える。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-01-1230",
+        "index": 0
+      },
+      "key": "kobayashi-seiyaku-takeprivate-collapse",
+      "ids": [
+        "4837ee8a490c12",
+        "cfab08f8f28b7d"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fTXFYakVfNjlzeEtYdzlwY21OX0tDLXZ5STRQYzFteEg5OGhWNjUwbVBsTXduR0gyeXhXYVgyYUdWS0hPck5HejQzeVZYQnRlWDRjSFdlbXZCcGxoNjVJS3VmWlU4N2g0b3ozdkg3TXNibkZINVVz?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSXI1dWlmdWx6bmIwWmkxem1OeHBmX0NwSFRyaEpXSFEtc0d4TXhNNWx4U2ZFSkgzVUVjN0VJMk5xcjZaWDZUM2plMTBhV1RxanlPb2stY2JlTmc2VlJwaWtVckVmRkRDWkllTWhlVlJTN3puMFFMZ1czNXpwZldDOFl4YUp4TU0?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "headline": "TEPCO to let outside investors take majority stake in new non-nuclear holding company, Nikkei reports",
+      "summary": "Tokyo Electric Power Co plans to set up a holding company for its non-nuclear businesses and let outside investors hold a majority stake in it, Nikkei reported. The move would structurally separate TEPCO's non-nuclear operations from its nuclear business.",
+      "why_it_matters": "A majority outside stake would be a rare step toward privatizing part of Japan's largest utility, potentially freeing capital and governance from government-linked nuclear liabilities while opening the non-nuclear business to new investors.",
+      "summary_ja": "日経の報道によると、東京電力は非核事業を統括する持株会社を設立し、外部投資家にその過半数株式を持たせる計画だ。この動きは東電の非核事業を核事業から構造的に分離するものとなる。",
+      "why_it_matters_ja": "外部による過半数出資は、日本最大の電力会社の一部を民営化する珍しい一歩であり、核関連の負債や政府関与から資本と経営を切り離し、新規投資家に非核事業を開放する可能性がある。",
+      "status": "new",
+      "prev": null,
+      "key": "tepco-nonnuclear-holdco-stake",
+      "ids": [
+        "70b2d25d834d1d"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/tepco-plans-outside-majority-stake-in-non-nuclear-holding-company-nikkei-says-6601096"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Energy"
+      ]
+    },
+    {
+      "headline": "Cintas to challenge US and Canadian regulators over blocked UniFirst acquisition",
+      "summary": "Cintas said it will contest moves by the US FTC and Canadian authorities to block its proposed acquisition of UniFirst, according to a report. The dispute centers on the regulators' effort to stop the deal on competition grounds.",
+      "why_it_matters": "A contested fight with antitrust regulators in both the US and Canada raises the risk of a prolonged legal process or deal collapse, and signals how aggressively regulators are scrutinizing further consolidation in uniform and facility services.",
+      "summary_ja": "報道によれば、シンタスは米FTCおよびカナダ当局によるユニファースト買収阻止の動きに対抗する姿勢を示した。争点は、競争法上の理由で両当局が本件買収の阻止を試みている点にある。",
+      "why_it_matters_ja": "米国とカナダ両方の独禁当局との対立は、訴訟の長期化や買収破談のリスクを高める。ユニフォーム・施設サービス業界でのさらなる統合に対する規制当局の姿勢の厳しさを示す事例だ。",
+      "status": "new",
+      "prev": null,
+      "key": "cintas-unifirst-regulatory-fight",
+      "ids": [
+        "b534ab37a20cac"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Zb0VTUVRpSGJrOTZJNEtGczRBcWs0VDFtSlYxdW9lTk1XRFlPT3JULXdBR1hRVFhBQnJmcURwT0xVTG5maVNxcEx3VUJnaDJqZEpzZURNYWIxTmYtdWRraHU3TENZa0FORnhmTUQzZHc?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Alfresa to acquire Minaris Advanced Therapeutics' Japan unit, gaining CAR-T manufacturing capacity",
+      "summary": "Alfresa Holdings plans to make Minaris Advanced Therapeutics' Japan business a subsidiary, acquiring commercial manufacturing equipment for CAR-T and other cell and gene therapy products. Alfresa shares rose for a third straight session on the news.",
+      "why_it_matters": "The deal gives Japan's largest pharmaceutical wholesaler in-house commercial-scale cell-therapy manufacturing capability, a capacity Japanese biotech and hospital groups currently lack domestically for advanced CAR-T treatments.",
+      "summary_ja": "アルフレッサホールディングスは、ミナリス・アドバンスド・セラピーズの日本事業を子会社化し、CAR-T製品など細胞・遺伝子治療の商用製造設備を取得する計画だ。この発表を受け、アルフレッサ株は3営業日続伸した。",
+      "why_it_matters_ja": "この買収により、日本最大の医薬品卸であるアルフレッサは、国内で不足しているCAR-Tなど先進的な細胞治療の商用規模製造能力を自前で持つことになる。",
+      "status": "new",
+      "prev": null,
+      "key": "alfresa-minaris-cart-subsidiary",
+      "ids": [
+        "91dfcb7a4ba770",
+        "ce8f1dad847dde"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwb3piUEFST3pKb2VSMm1oem11djRYbEYxNlpHOFhoSmNOUmhfYzZIMkE4cVg2bmZnb29uRlNTYU9EbjFYb2d5cTBIbXVSVXBCYy1v?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeXBrN2xCc3YzckFRMHhkS1NLNkZ4cXZvV2ZmUVF5clI5Z3RrdkNCY0d1YXdaV1haSEhBbG1QTklGYWpVMDhOWnQ4ZElEQUNRNDUwcjd1V2RzN29PZTRMNy1pVDhqTndDX3JZeGlXMkY5WHRSYlI1UkctWVM4dE9vWEFTUy0wZDQ?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Industrials",
+        "Other"
+      ]
+    },
+    {
+      "headline": "Metaplanet completes takeover of US-listed Super League, funding deal with 2,100 bitcoin",
+      "summary": "Japan's Metaplanet completed its acquisition of US-listed Super League Enterprise, making it a subsidiary after contributing 2,100 bitcoin to fund the deal. The transaction was structured around Metaplanet's bitcoin treasury holdings rather than cash.",
+      "why_it_matters": "Using bitcoin itself as acquisition currency is an unusual structure that shows how Japan's bitcoin-treasury companies are starting to deploy crypto holdings directly into M&A rather than converting to cash first.",
+      "summary_ja": "日本のメタプラネットは、米国上場企業スーパーリーグ・エンタープライズの買収を完了し、子会社化した。買収資金はビットコイン2,100枚を拠出する形で調達された。現金ではなく、メタプラネットのビットコイン財務保有分を活用した取引構成となっている。",
+      "why_it_matters_ja": "ビットコインそのものを買収対価とする構成は珍しく、日本のビットコイン財務保有企業が現金化を経ずに暗号資産保有分を直接M&Aに投入し始めていることを示している。",
+      "status": "new",
+      "prev": null,
+      "key": "metaplanet-super-league-bitcoin",
+      "ids": [
+        "b8fee08f8798c1"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hQVBFaXhxeEx2NlhwTU5aM0hsQ1VfRVllZXowVnRQTF9nV2xzTF9BSVRxSmF5cGNsRzhkdVNoVVkzcXpOYjBqd1hTQlYwekZ1QkVPUExFZEdxZVozVDRmdEJTZEY3QQ?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "TMT"
+      ]
+    },
+    {
+      "headline": "Nidec sells electronic-components subsidiary to US investment fund to focus capital on core business",
+      "summary": "Nidec agreed to sell an electronic-components subsidiary to a US investment fund, part of a plan to concentrate capital on its core motor businesses.",
+      "why_it_matters": "The divestiture adds to a string of Japanese industrial groups trimming non-core units to sharpen focus, and tests appetite among US sponsors for mid-market Japanese manufacturing carve-outs.",
+      "summary_ja": "ニデックは電子部品子会社を米投資ファンドに売却することで合意した。中核であるモーター事業に資本を集中させる計画の一環となる。",
+      "why_it_matters_ja": "この売却は、ニデックが事業ポートフォリオを絞り込んでいることを示す一例であり、日本の製造業における非中核事業の米系スポンサーへの売却意欲を測る材料となる。",
+      "status": "new",
+      "prev": null,
+      "key": "nidec-electronics-subsidiary-sale",
+      "ids": [
+        "7cb63e9c0f93d4"
+      ],
+      "links": [
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16LTVtR29ObUVWa2JjSFIzYWQ0enZZNE92Ynl4dG5HVmxnWV9NWHRTNFQ0ZmtCT0otMW8xdzl6NlRZMS1IZ3lVZ1Exc3BjQVo1N1g4OVNSbGZxbzRNQm13dTBJLW1ZamdBU2Fqa2lVOA?oc=5"
+        }
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [],
+      "sectors": [
+        "Industrials"
+      ]
+    },
+    {
+      "headline": "Neo Group raises $225m for India-focused PE secondaries fund",
+      "summary": "Neo Group has secured $225m for a private equity secondaries fund targeting India, according to DealStreetAsia.",
+      "why_it_matters": "The raise points to deepening investor appetite for India-focused secondaries vehicles, a market that gives LPs liquidity options as traditional exit routes for India PE portfolios remain constrained.",
+      "summary_ja": "DealStreetAsiaによると、ネオ・グループはインドに特化したプライベートエクイティ・セカンダリー・ファンドのために2.25億ドルを確保した。",
+      "why_it_matters_ja": "この調達は、インド特化型セカンダリー・ビークルへの投資家の関心が強まっていることを示す。インドのPEポートフォリオにおいて従来型のイグジット手段が限られる中、LPに流動性の選択肢を提供する市場として注目される。",
+      "status": "new",
+      "prev": null,
+      "key": "neo-group-india-secondaries-fund",
+      "ids": [
+        "9cd63f9a880086"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR2dlckhtcFl6cjdlZFl3YWFpTm1JbzhHM3J1WUhzX2htLUNaOGV5S3FSNzNGNmszMkkxaUppTTFSWHptd0NicklTVy1iTlZ0emdkcnJscnhRQlY5RmtrOGQ4N2l3cHdybWZVUWR5X0tOTC01RXdmb2V6ZDdBUUE5TmxUY2ZRMDll?oc=5"
+        }
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "China's Youyan Semiconductor Materials moves to fully acquire two semiconductor material firms",
+      "summary": "China's Youyan Semiconductor Materials (Grinm) is moving to take full ownership of two semiconductor material companies, according to a report.",
+      "why_it_matters": "The consolidation is another step in China's push to integrate its domestic semiconductor material supply chain as US export controls continue.",
+      "summary_ja": "報道によると、中国の有研半導体材料（有研硅）は半導体材料2社を完全子会社化する方向で動いている。",
+      "why_it_matters_ja": "この動きは、中国が国内半導体材料サプライチェーンの統合を進めていることを示す一例であり、米国の輸出規制が続く中での自給化戦略の一端とみられる。",
+      "status": "new",
+      "prev": null,
+      "key": "youyan-semiconductor-materials-full-acquisition",
+      "ids": [
+        "499fd4c98211cd"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52NWJoZ1dKamM0YnpydV9zYzdtbnJQemFxQ1ZyNEliQ1BrdnhlSnpaN3JkRzRuS185R3NtWmpzZlJ2bW1mZlhmM19mLWhkWGZVSVl4dUVmRnFOYUduODNMQ1NwbUV0aTNN?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "AI & Semis"
+      ]
+    }
+  ]
+}
