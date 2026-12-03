@@ -1,0 +1,178 @@
+{
+  "edition": "2026-12-03-1530",
+  "edition_label": "3 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T07:37:39Z",
+  "reading_minutes": 3,
+  "items": [
+    {
+      "headline": "Thunes to acquire Januar, pairing stablecoin network with MiCA-licensed crypto infrastructure",
+      "summary": "Payments group Thunes agreed to acquire Januar, combining Januar's MiCA-regulated infrastructure and multi-billion-dollar transaction volume with Thunes' Direct Global Network. The companies said the deal is meant to improve interoperability between stablecoins and fiat currency across borders.",
+      "why_it_matters": "The acquisition shows a payments incumbent moving to own regulated stablecoin settlement rails directly rather than partner for them, a structural bet that digital-asset infrastructure will underpin cross-border payments at scale.",
+      "summary_ja": "決済会社Thunesは、MiCA規制下のインフラと数十億ドル規模の取扱高を持つJanuarを買収することで合意した。両社は、ステーブルコインとフィアット通貨間のクロスボーダーでの相互運用性を高めることが狙いだとしている。",
+      "why_it_matters_ja": "決済大手が提携にとどまらず、規制対応済みのステーブルコイン決済基盤そのものを買収で取り込む動きであり、デジタル資産インフラが今後のクロスボーダー決済の基盤になるという構造的な賭けを示している。",
+      "status": "new",
+      "prev": null,
+      "key": "thunes-januar-acquisition",
+      "ids": [
+        "e72ddc43502b4f"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/thunes-to-acquire-januar-in-landmark-move-to-redefine-global-payments-interoperability-across-digital-asset-and-fiat-infrastructure-302955672.html"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "Infra"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Financials",
+        "Infrastructure"
+      ]
+    },
+    {
+      "headline": "Acuity completes $675m purchase of May River Capital's Parameter",
+      "summary": "Acuity (NYSE: AYI) completed its acquisition of Parameter, a portfolio company of private equity firm May River Capital, for a purchase price of $675 million. Acuity is an industrial technology company with businesses spanning lighting and other segments.",
+      "why_it_matters": "The sale gives May River Capital a clean exit at a disclosed price in a market where sponsor-to-strategic sales have been harder to price, and adds scale to Acuity's industrial technology portfolio.",
+      "summary_ja": "Acuity（NYSE: AYI）は、プライベートエクイティ企業May River Capitalの投資先であるParameterを6億7500万ドルで買収完了した。Acuityは照明などの事業を展開する産業テクノロジー企業である。",
+      "why_it_matters_ja": "スポンサーから事業会社への売却の価格付けが難しくなっている市場環境の中、May River Capitalは開示された価格でのクリーンなエグジットを実現した。Acuityにとっても産業テクノロジー事業の規模拡大につながる。",
+      "status": "new",
+      "prev": null,
+      "key": "mayriver-parameter-acuity-sale",
+      "ids": [
+        "e50c82003158b8"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/may-river-capital-completes-sale-of-parameter-to-acuity-302952779.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "TMT",
+        "Industrials"
+      ]
+    },
+    {
+      "headline": "Gemspring's Airswift agrees to acquire workforce-solutions rival NES Fircroft",
+      "summary": "Airswift, a workforce solutions provider owned by middle-market private equity firm Gemspring Capital, agreed to acquire NES Fircroft and combine the two businesses. No financial terms were disclosed.",
+      "why_it_matters": "Combining two global workforce-solutions providers under one sponsor-backed platform points to continued consolidation in staffing services as PE firms build scale ahead of eventual exits.",
+      "summary_ja": "ミッドマーケット型プライベートエクイティのGemspring Capitalが所有する人材サービス会社Airswiftは、同業のNES Fircroftを買収し両社を統合することで合意した。財務条件は開示されていない。",
+      "why_it_matters_ja": "グローバルな人材ソリューション会社2社を一つのスポンサー傘下に統合する動きは、PEファンドがイグジットを見据えて規模を拡大する中、人材サービス業界での統合が続いていることを示している。",
+      "status": "new",
+      "prev": null,
+      "key": "gemspring-airswift-nesfircroft-acquisition",
+      "ids": [
+        "7a8e1b884357ef"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift-302954812.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "TELUS agrees to sell Health's retirement and benefits unit to Birch Hill",
+      "summary": "TELUS agreed to sell TELUS Health's Retirement and Benefits Solutions business to private equity firm Birch Hill. TELUS said the deal supports its strategy of concentrating on its core telecom and digital-infrastructure business, while giving Birch Hill a platform for growth in retirement and benefits administration.",
+      "why_it_matters": "The divestiture is another telecom operator trimming an adjacent business to refocus capital on core connectivity and infrastructure, while handing a sponsor a ready-made platform in benefits administration.",
+      "summary_ja": "TELUSは、TELUS Healthの退職・福利厚生ソリューション事業をプライベートエクイティのBirch Hillに売却することで合意した。TELUSは通信・デジタルインフラという中核事業への集中戦略を支えるものだとし、Birch Hillには退職・福利厚生管理事業で成長するための基盤を提供するとしている。",
+      "why_it_matters_ja": "通信事業者が中核の接続・インフラ事業に資本を再集中させるため周辺事業を切り出す動きの一例であり、スポンサー側には福利厚生管理分野で即戦力となる事業基盤をもたらす。",
+      "status": "new",
+      "prev": null,
+      "key": "telus-health-birchhill-sale",
+      "ids": [
+        "0b4d007fbd1a14"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/telus-announces-agreement-to-sell-telus-healths-retirement-and-benefits-solutions-business-to-birch-hill-302955284.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "TMT",
+        "Infrastructure"
+      ]
+    },
+    {
+      "headline": "MMG weighs selling stake in Brazilian nickel mine to clear EU hurdle for Anglo American deal",
+      "summary": "MMG is considering selling an equity stake in a Brazilian nickel mine in order to secure European Union approval for its acquisition of Anglo American assets, according to a report.",
+      "why_it_matters": "A forced divestiture signals EU antitrust scrutiny is shaping deal structure for Hong Kong-listed miner MMG, a reminder that regulatory remedies can determine what a buyer actually ends up owning.",
+      "summary_ja": "報道によると、MMGはアングロ・アメリカン資産の買収についてEUの承認を得るため、ブラジルのニッケル鉱山の株式売却を検討している。",
+      "why_it_matters_ja": "強制的な資産売却は、香港上場の鉱山会社MMGの買収案件にEUの独占禁止審査が影響を及ぼしていることを示しており、規制上の措置が買収者の最終的な取得資産を左右し得ることを改めて示す事例だ。",
+      "status": "new",
+      "prev": null,
+      "key": "mmg-anglo-american-nickel-divestment",
+      "ids": [
+        "2f9fdb5bc29c9a"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/exclusive-mmg-eyes-sale-equity-stake-in-brazilian-nickel-mine-get-eu-approval-anglo-american-deal-6599321"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Materials"
+      ]
+    },
+    {
+      "headline": "Sembcorp joint venture breaks ground on $480m Vietnam hyperscale data centre",
+      "summary": "A Sembcorp joint venture broke ground on a $480 million hyperscale data centre in Ho Chi Minh City, Vietnam. The initial 60 MW facility is set to begin operations in the first half of 2029.",
+      "why_it_matters": "The project adds another large-scale commitment to Southeast Asia's data-centre buildout, a sector drawing heavy infrastructure capital as cloud and AI demand pushes further into emerging Asian markets.",
+      "summary_ja": "セムコープのジョイントベンチャーは、ベトナム・ホーチミン市で4億8000万ドル規模の大型データセンターの着工を発表した。当初60MW規模の施設は2029年上半期の稼働開始を予定している。",
+      "why_it_matters_ja": "この事業は東南アジアのデータセンター開発における大型投資の一つであり、クラウドおよびAI需要の高まりを背景に、インフラ資本がアジアの新興市場へさらに流入していることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "sembcorp-vietnam-datacentre",
+      "ids": [
+        "b085e6da3aa312"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/asean/sembcorp-joint-venture-breaks-ground-us480-million-hyperscale-data-centre-vietnam"
+        }
+      ],
+      "categories": [
+        "Infra"
+      ],
+      "countries": [
+        "SEA",
+        "SG"
+      ],
+      "sectors": [
+        "TMT"
+      ]
+    }
+  ]
+}

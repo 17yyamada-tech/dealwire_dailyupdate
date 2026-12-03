@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-03-1530",
+      "label": "3 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-03T07:37:39Z",
+      "items": 6,
+      "headlines": [
+        "Thunes to acquire Januar, pairing stablecoin network with MiCA-licensed crypto infrastructure",
+        "Acuity completes $675m purchase of May River Capital's Parameter",
+        "Gemspring's Airswift agrees to acquire workforce-solutions rival NES Fircroft"
+      ]
+    },
+    {
       "id": "2026-12-03-1230",
       "label": "3 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-03T04:36:44Z",
