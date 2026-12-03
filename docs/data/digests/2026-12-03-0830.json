@@ -1,0 +1,285 @@
+{
+  "edition": "2026-12-03-0830",
+  "edition_label": "3 Dec 2026 · 08:30 SGT",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T00:36:21Z",
+  "reading_minutes": 4,
+  "items": [
+    {
+      "headline": "AES completes take-private by GIP-EQT consortium, appoints Ricardo Manuel Falú as CEO",
+      "summary": "AES Corporation has completed its acquisition by a consortium led by Global Infrastructure Partners and EQT, becoming a private company. The power-generation and utility group named Ricardo Manuel Falú as President and Chief Executive Officer as it begins operating under private ownership.",
+      "why_it_matters": "The close caps one of the largest infrastructure take-privates of the cycle and hands GIP and EQT direct control of a US power generator positioned for rising electricity demand; a leadership change at closing signals the new owners intend to run the asset differently.",
+      "summary_ja": "AESコーポレーションは、Global Infrastructure PartnersとEQTが主導するコンソーシアムによる買収を完了し、非公開企業となった。同社は非公開化後の体制としてRicardo Manuel Falú氏を社長兼CEOに任命した。",
+      "why_it_matters_ja": "大型インフラ案件の非公開化が完了したことで、GIPとEQTは電力需要拡大を見込む米国の発電事業者を直接支配する立場を得た。クローズと同時の経営陣交代は、新株主が資産の運営方針を変える意図を持つことを示している。",
+      "status": "new",
+      "prev": null,
+      "key": "aes-gip-eqt-takeprivate",
+      "ids": [
+        "89155e04aa8af0"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/aes-announces-completion-of-acquisition-by-a-consortium-led-by-global-infrastructure-partners-and-eqt-302955551.html"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "PE",
+        "Infra"
+      ],
+      "countries": [],
+      "sectors": [
+        "Infrastructure"
+      ]
+    },
+    {
+      "headline": "Merck KGaA completes $11.3bn acquisition of Bio-Techne, adding spatial biology and diagnostics tools",
+      "summary": "Merck KGaA, Darmstadt, Germany, has completed its $11.3 billion acquisition of Bio-Techne, combining the two companies' life-science portfolios. The deal adds technologies in spatial biology, multi-omics, proteomics and precision diagnostics to Merck KGaA's life-science business.",
+      "why_it_matters": "The deal is one of the largest life-science tools transactions this year and strengthens Merck KGaA's position across discovery, development and manufacturing workflows that biopharma customers increasingly want bundled together.",
+      "summary_ja": "独メルクKGaAは、バイオテクネの買収(総額113億ドル)を完了し、両社のライフサイエンス事業を統合した。空間生物学、マルチオミクス、プロテオミクス、精密診断の技術を自社のライフサイエンス事業に取り込む。",
+      "why_it_matters_ja": "ライフサイエンス向けツール分野では今年最大級の取引であり、創薬・開発・製造の各工程を一括して求めるバイオ医薬品顧客に対し、メルクKGaAの提供力を強化するものだ。",
+      "status": "new",
+      "prev": null,
+      "key": "merck-kgaa-biotechne",
+      "ids": [
+        "455cc6eaaeb5d8"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/merck-kgaa-darmstadt-germany-completes-us-11-3-billion-acquisition-of-bio-techne-302955673.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Industrials"
+      ]
+    },
+    {
+      "headline": "Yellow Wood Partners completes $1bn buyout of Nestlé's wellness brands, rebrands unit 71 Wellness",
+      "summary": "Private equity firm Yellow Wood Partners has completed its $1.0 billion acquisition of Nestlé's Holistic Health Platform, a group of vitamin, mineral and supplement brands including Nature's Bounty, the industry's #2 brand. The acquired business has been renamed 71 Wellness under a new corporate identity.",
+      "why_it_matters": "The carve-out gives Yellow Wood a scaled, branded platform in the consumer supplements category and shows a large strategic continuing to shed non-core wellness assets to private equity buyers.",
+      "summary_ja": "プライベートエクイティのイエロー・ウッド・パートナーズは、ネスレの「ホリスティック・ヘルス・プラットフォーム」の買収(総額10億ドル)を完了した。対象にはビタミン・ミネラル・サプリメント(VMS)業界で第2位のブランドであるネイチャーズ・バウンティが含まれる。買収事業は新社名「71 Wellness」に改称された。",
+      "why_it_matters_ja": "このカーブアウトにより、イエロー・ウッドは消費者向けサプリメント分野でブランド力のあるプラットフォームを手に入れた。大手事業会社がノンコアのウェルネス資産をプライベートエクイティに売却する流れが続いていることも示している。",
+      "status": "new",
+      "prev": null,
+      "key": "yellow-wood-nestle-wellness",
+      "ids": [
+        "587f22590a80d1"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/yellow-wood-partners-completes-acquisition-of-nestles-holistic-health-platform-302954677.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Consumer"
+      ]
+    },
+    {
+      "headline": "Cognizant acquires long-term-care insurance administrator illumifin, covering 2.5m policies",
+      "summary": "Cognizant has acquired illumifin, a dedicated U.S. third-party administrator for long-term care insurance that also provides multi-line insurance technology and administration services, with about 2.5 million policies under management. The deal extends Cognizant's AI Builder strategy into agentic operations for long-term care and insurance administration.",
+      "why_it_matters": "Buying a scaled administrator gives Cognizant a ready base of policies to apply agentic AI to, a faster route into insurance back-office automation revenue than building the capability organically.",
+      "summary_ja": "コグニザントは、米国の介護保険(ロングタームケア保険)に特化したサードパーティ・アドミニストレーターであるillumifinを買収した。illumifinはマルチラインの保険テクノロジー・管理サービスも提供し、管理対象契約数は約250万件に上る。本件により、コグニザントのAIビルダー戦略は介護保険・保険管理領域のエージェント型業務へと拡張される。",
+      "why_it_matters_ja": "規模のある保険管理会社を取り込むことで、コグニザントはエージェント型AIを適用できる契約基盤を即座に獲得する。保険バックオフィスの自動化で収益を得る手段として、自前開発より早いルートとなる。",
+      "status": "new",
+      "prev": null,
+      "key": "cognizant-illumifin",
+      "ids": [
+        "4baff6d154f42b"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/cognizant-acquires-illumifin-extending-its-ai-builder-strategy-into-agentic-operations-for-long-term-care-and-insurance-administration-302954828.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "AI & Semis",
+        "TMT",
+        "Financials"
+      ]
+    },
+    {
+      "headline": "Arixa Capital acquires Boomerang Capital's real-estate lending business",
+      "summary": "Arixa Capital has acquired the real estate lending business of Boomerang Capital Partners, including Boomerang Finance, a private real estate credit fund focused on small-balance bridge and fix-and-flip loans.",
+      "why_it_matters": "The deal consolidates a niche of the private real estate credit market, where small-balance bridge lenders have faced funding pressure, giving Arixa a larger loan book in that segment.",
+      "summary_ja": "アリクサ・キャピタルは、ブーメラン・キャピタル・パートナーズの不動産融資事業を買収した。対象にはブーメラン・ファイナンスが含まれ、同社は小口のブリッジローンおよびフィックス・アンド・フリップ(改装転売)向け融資に特化したプライベート不動産クレジットファンドである。",
+      "why_it_matters_ja": "この買収は、資金調達環境が厳しくなっている小口ブリッジ融資というプライベート不動産クレジット市場のニッチ領域を集約する動きであり、アリクサはこのセグメントでより大きなローンポートフォリオを得ることになる。",
+      "status": "new",
+      "prev": null,
+      "key": "arixa-boomerang-finance",
+      "ids": [
+        "b84c3662bd137a"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/arixa-capital-acquires-boomerang-finance-302955782.html"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "Credit"
+      ],
+      "countries": [],
+      "sectors": [
+        "Financials",
+        "Real Estate"
+      ]
+    },
+    {
+      "headline": "Dai Nippon Printing takes payment-card maker AUSTRIACARD in-house for about ¥62.2bn",
+      "summary": "Dai Nippon Printing has made AUSTRIACARD, a payment card manufacturer, a consolidated subsidiary in a deal worth a total of about ¥62.2 billion.",
+      "why_it_matters": "The acquisition deepens DNP's push into payment and identity card manufacturing, an area where consolidation among card makers has been picking up globally.",
+      "summary_ja": "大日本印刷は、決済カード製造のAUSTRIACARDを連結子会社化した。取得額は総額約622億円。",
+      "why_it_matters_ja": "本件は、大日本印刷による決済・ID用カード製造分野への取り組みを強化するものであり、カードメーカー同士の統合が世界的に進む流れの一環である。",
+      "status": "new",
+      "prev": null,
+      "key": "dnp-austriacard",
+      "ids": [
+        "213a7679df4e12"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ncExPSjlnX2hKMUJJRnNUMzgyNE5LLXFMRHJYbVU3T3NuR3NXTldOY3hrdEZCWEtjTVZtMWI1UjI4TDNrM1R4V0MzNm51LXoteGNZ?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Industrials"
+      ]
+    },
+    {
+      "headline": "Yanmar buys major salmon-farming equipment maker for ¥100bn, targets wider rollout of Nordic technology",
+      "summary": "Yanmar has acquired a major salmon-farming equipment maker for ¥100 billion, a deal aimed at expanding deployment of the target's Nordic aquaculture technology.",
+      "why_it_matters": "The purchase pushes Yanmar, a diesel-engine and machinery group, further into aquaculture technology, a sector attracting strategic buyers as fish farming scales up to meet protein demand.",
+      "summary_ja": "ヤンマーは、サーモン養殖設備の大手メーカーを1000億円で買収した。買収先が持つ北欧の養殖技術の展開拡大を狙う取引である。",
+      "why_it_matters_ja": "この買収により、ディーゼルエンジン・機械メーカーであるヤンマーは養殖技術分野への進出をさらに進める。タンパク質需要の高まりを受けて養殖業が拡大する中、同分野は戦略的買い手の関心を集めている。",
+      "status": "new",
+      "prev": null,
+      "key": "yanmar-salmon-farming-nordic",
+      "ids": [
+        "66c4808922c29e"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wclRqRWQzRl9aZ1dPZ1dYcFB2QXdXVl9tZnRWbkRCRXBpTzFMMjZoVFUwVG5hSU41VkxnZXUyOEVsUlNBMngwV0RlSXMzZlh4LThjcHVBUk14WXotaDZrdnlpbndQYl9aaGh4RA?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Kobelco Construction Machinery agrees ¥110bn CNH acquisition, in a second attempt with the same partner",
+      "summary": "Kobelco Construction Machinery has agreed to acquire a CNH business for about ¥110 billion. The deal marks a second attempt at a tie-up with the same partner, after an earlier deal between the two had fallen through.",
+      "why_it_matters": "A repeat approach to the same target after a prior split signals strategic logic that outlasted the earlier breakdown, though it also raises questions about execution risk given the companies' history.",
+      "summary_ja": "神戸製鋼所系のコベルコ建機は、CNHの事業を総額約1100億円で買収することに合意した。両社は過去に一度破談となっており、本件は同じ相手との再挑戦となる。",
+      "why_it_matters_ja": "一度決裂した相手への再アプローチは、以前の破談を乗り越えるだけの戦略的な合理性があることを示す一方、両社の経緯を踏まえると実行リスクへの疑問も残る。",
+      "status": "new",
+      "prev": null,
+      "key": "kobelco-cnh-construction",
+      "ids": [
+        "0481c8cdcdc877"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9UUmN2UTRTUmx4QlVFOEFkMXE0TUxtNWthcno0aE1kd2d5MHJiUjcyNnRFeU4yZmdvdWlMQ2p5bGJXbk9Nb3FMaFJOc3M?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Geo Energy Resources signs infrastructure-usage deal worth about $330m for Indonesian coal logistics",
+      "summary": "Geo Energy Resources has signed an infrastructure-usage agreement likely worth about US$330 million, under which a third-party user will be able to use its integrated hauling road and jetty facility to deliver coal over a seven-year period.",
+      "why_it_matters": "Monetising spare capacity on logistics infrastructure gives Geo Energy a multi-year revenue stream independent of its own coal output, a model other Indonesian miners with similar hard infrastructure may look to replicate.",
+      "summary_ja": "Geo Energy Resourcesは、総額約3.3億米ドル規模とみられるインフラ利用契約を締結した。これにより、第三者ユーザーは同社の統合輸送道路およびジェティ施設を7年間にわたり石炭輸送に利用できるようになる。",
+      "why_it_matters_ja": "物流インフラの余剰キャパシティを収益化することで、Geo Energyは自社の石炭生産量に依存しない複数年にわたる収益源を得る。同様の重インフラを持つインドネシアの他の鉱山会社も同じ手法を検討する可能性がある。",
+      "status": "new",
+      "prev": null,
+      "key": "geo-energy-infra-usage",
+      "ids": [
+        "4ebe31d5a6ac7b"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/transport-logistics/geo-energy-resources-inks-infrastructure-usage-deal-likely-worth-us330-million"
+        }
+      ],
+      "categories": [
+        "Infra"
+      ],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Energy",
+        "Infrastructure"
+      ]
+    },
+    {
+      "headline": "China's Xinlicheng buys Chongqing eldercare operator Zirui Kangyang for RMB250m",
+      "summary": "China's Xinlicheng has acquired Chongqing eldercare operator Zirui Kangyang for RMB250 million, a deal described as addressing a same-industry-competition issue.",
+      "why_it_matters": "The deal is part of a broader pattern in China of listed groups absorbing related eldercare or healthcare assets to resolve overlapping-business conflicts ahead of regulatory or governance scrutiny.",
+      "summary_ja": "中国の新里程は、重慶の介護事業者「祉瑞康養」をRMB2.5億元で買収した。本件は同業競争問題の解決を目的とした取引とされている。",
+      "why_it_matters_ja": "この買収は、上場グループが関連する介護・ヘルスケア資産を取り込み、同業競争という利益相反構造を解消する中国での一連の動きの一環であり、規制・ガバナンス上の精査を見据えた対応とみられる。",
+      "status": "new",
+      "prev": null,
+      "key": "xinlicheng-chongqing-eldercare",
+      "ids": [
+        "6b64e92d463cbf"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96WkREaDVzX3I0MHJUbEJaMnZfVGQ3WXhBcEtNQWRIbVJINTJfemFzY0FFRzcxTXdsV01HRl95NGNyVDIyNXRRTE1NMGdabU5Tczd5LVpBdHV5MmpYWVZFTEdjd3FqSHBaT1NRdy1MSjB1V1I1?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}
