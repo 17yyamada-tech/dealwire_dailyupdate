@@ -1,0 +1,112 @@
+{
+  "edition": "2026-12-04-1530",
+  "edition_label": "4 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T07:35:00Z",
+  "reading_minutes": 5,
+  "items": [
+    {
+      "headline": "Integral raises Kadoya Seiyu tender offer again, to ¥3,210 a share",
+      "summary": "Private equity firm Integral has raised its tender offer for Kadoya Seiyu to ¥3,210 per share, up from the ¥2,893 price it set earlier this week to top a rival bid. Kadoya Seiyu shares rebounded on the news after a three-day decline.",
+      "why_it_matters": "The repeated price increases underline how contested control of the sesame-oil maker has become, and point to a costlier resolution for whichever sponsor ultimately prevails.",
+      "summary_ja": "PEファンドのインテグラルがかどや製油に対するTOB価格を再度引き上げ、1株3,210円とした。今週設定した2,893円から上乗せした価格で、株価は3日ぶりに反発した。",
+      "why_it_matters_ja": "価格の度重なる引き上げは、同社の経営権を巡る争いの激しさを示しており、最終的にどちらのスポンサーが勝つにせよ、買収コストは一段と膨らむ公算が大きい。",
+      "status": "update",
+      "prev": {"edition": "2026-12-04-0830", "index": 9},
+      "key": "kadoya-seiyu-tob-bidding-war",
+      "ids": ["4e0f39fa924647", "30ffb97212a16d"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zb2Rrb2dyWWFjeVUzc2l1V0dZQ3V6ekRlcGVkNmJtQk1saURFcHRKYnZtNG9HZDFvaTZiZUxtYWpkWHF5bFV4Tw?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZZ3ZRaWFFT2VqeHlnSlJEREdzWTBEeExiSVpJZF9mb3NUX2tiZ29ralZxWXR5MVFmaTN6R3hFaTEtZFlwVTgxMUVtU2tyeTl5X09qTm95Yw?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["JP"],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "AirTrunk plans $20bn investment in new Japan data centres",
+      "summary": "Data-centre operator AirTrunk is planning a $20bn investment in new facilities in Japan, according to DealStreetAsia. The move would rank among the largest data-centre investment programmes announced for the Japanese market.",
+      "why_it_matters": "The scale of the commitment signals continued hyperscale demand for AI-ready capacity in Japan and raises the bar for rival infrastructure investors competing for sites and power access.",
+      "summary_ja": "データセンター運営会社のAirTrunkが、日本国内での新設データセンターに200億ドルを投資する計画を立てているとDealStreetAsiaが報じた。実現すれば、日本市場向けのデータセンター投資としては最大級の規模となる。",
+      "why_it_matters_ja": "この投資規模は、日本におけるAI対応データセンター需要の高まりを裏付けるとともに、用地や電力確保を競う他のインフラ投資家にとってハードルを一段と引き上げるものだ。",
+      "status": "new",
+      "prev": null,
+      "key": "airtrunk-japan-data-centres",
+      "ids": ["a57a4198fcd2be"],
+      "links": [
+        {"source": "DealStreetAsia", "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CbC1jV0NuYkpGMk1TRTdOeVVfLTdTZVlkVWQzck16b1ZXaG5fbVpQR21FWGJ2SE4tZTlGSmJMOXd4alFrdmZEY3VmTkxtNWk5cko1SjVCMUFkMjRVWTJya3lleXZRby1KbDgzcUxWYjhVMFVfQ2RwdTFpM0RLdw?oc=5"}
+      ],
+      "categories": ["Infra"],
+      "countries": ["JP"],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Yanmar completes acquisition of Norway's AKVA group",
+      "summary": "Yanmar has completed its acquisition of AKVA group, the Nordic aquaculture-solutions provider it agreed this week to buy for about ¥100bn. The deal gives Yanmar a platform to expand its salmon-farming equipment business.",
+      "why_it_matters": "Closing so soon after signing suggests the deal cleared regulatory conditions without delay, and sets up Yanmar's next step: rolling the platform out beyond its Nordic base.",
+      "summary_ja": "ヤンマーが、今週約1,000億円で買収合意していた北欧の養殖ソリューション企業AKVA groupの買収を完了した。これにより、養殖設備事業を拡大する基盤を得た。",
+      "why_it_matters_ja": "合意から完了までの期間が短いことは、規制上の条件がスムーズに満たされたことを示唆しており、ヤンマーの次の課題は北欧拠点を越えた事業展開となる。",
+      "status": "update",
+      "prev": {"edition": "2026-12-03-0830", "index": 6},
+      "key": "yanmar-salmon-farming-nordic",
+      "ids": ["4fd248ebc9d0ea"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WdHVEV1d4dnc0WEFyNUFxOGJDM2YybmVyUVI3MmMzTFlScFpyQnd2Zm4tUnlFRi1uZ19iVmM5dVNzT2RZSVNldFRMZlgwck9jX3d6dXV2WVlLZw?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Washington State pension fund weighs up to $350m for KKR's third Asia infra fund",
+      "summary": "The Washington State Investment Board is considering committing up to $350m to KKR's third Asia infrastructure fund, according to DealStreetAsia. The commitment would be one of the larger single allocations reported for the vehicle.",
+      "why_it_matters": "A sizeable US pension commitment would be a vote of confidence in KKR's Asia infrastructure strategy and could help anchor the fund's broader fundraising with other limited partners.",
+      "summary_ja": "米ワシントン州投資委員会（WSIB）が、KKRの第3号アジア・インフラファンドに最大3.5億ドルを出資することを検討しているとDealStreetAsiaが報じた。実現すれば、同ファンドに対する大口出資のひとつとなる。",
+      "why_it_matters_ja": "米国の大手公的年金による大口出資は、KKRのアジア・インフラ戦略に対する信任投票となり、他の投資家を巻き込んだファンド全体の資金調達を後押しする可能性がある。",
+      "status": "new",
+      "prev": null,
+      "key": "wsib-kkr-asia-infra-fund",
+      "ids": ["401cf2b27cc3a5"],
+      "links": [
+        {"source": "DealStreetAsia", "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOelkxbDZfT0ZxZTdsbm5UZkU1TDExYmgtanZsMDZXTnFacHE0bGYwVHR3a2g4bXp3eU9uMTlhQnM0QkthSjd0SGFuMGFEaW1hUzJrYTg1RkFvbExfMjQxdlVqemRkeVpvTXlRdkJIem4yM2lWd2dqMGkyalNLLS1mREtNSmRoUQ?oc=5"}
+      ],
+      "categories": ["PE"],
+      "countries": ["US"],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "TaylorMade owner signs ₩3.8tn sale agreement, F&F right of first refusal still unresolved",
+      "summary": "TaylorMade's owner has signed a definitive agreement to sell the golf equipment maker for ₩3.8tn (about $2.6bn), according to a report. Apparel group F&F's right of first refusal remains the final variable that could still change the outcome.",
+      "why_it_matters": "A right of first refusal held by an existing commercial partner leaves deal certainty unresolved even after signing, and the size of the transaction makes it one of the largest consumer-brand sales out of Korea this year.",
+      "summary_ja": "TaylorMadeの保有会社が、同社を3.8兆ウォン（約26億ドル）で売却する本契約を締結したと報じられた。アパレル大手F&Fが持つ優先買取権が、依然として取引の行方を左右する最終変数として残っている。",
+      "why_it_matters_ja": "既存の事業パートナーが優先買取権を握っていることは、契約締結後もなお取引の確実性に不透明さを残しており、取引規模の大きさから韓国発の消費財ブランド売却としては今年最大級の案件となる。",
+      "status": "new",
+      "prev": null,
+      "key": "taylormade-korea-sale-ff-rofr",
+      "ids": ["d5e40857879209"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45VWQyYWZ5a2pQSldnM0pRNHlOMW41YW9jY1ZZMEtpNkxXWG5KSkpLOFhWQ2FJOWNFY24tVDFrWWg5VldqcHZSLXlJQkdzeTZ3WmxqWGZ6blVUNHRfNVk0ZWxHSFhhM0hWMEpyTVhDRWxuYXVX?oc=5"}
+      ],
+      "categories": [],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Cantor-backed BGC alerts Singapore police over trader's profit at Saudi Aramco unit's expense",
+      "summary": "Cantor-backed brokerage BGC has alerted Singapore police over unusual trades by a Singapore-based trader, who allegedly profited at least $50m at the expense of a Saudi Aramco unit, according to the Business Times.",
+      "why_it_matters": "A police referral over a nine-figure trading loss at a state-linked counterparty raises surveillance and counterparty-risk questions for Singapore's commodities and derivatives trading hubs.",
+      "summary_ja": "Cantor系列のBGCが、シンガポール在住のトレーダーによる不自然な取引についてシンガポール警察に通報したとThe Business Timesが報じた。同トレーダーは、サウジ・アラムコ系企業を相手に少なくとも5,000万ドルの利益を得たとされる。",
+      "why_it_matters_ja": "国有系企業を相手にした9桁規模の取引損失が警察通報に至ったことは、シンガポールのコモディティ・デリバティブ取引拠点における監視体制と取引相手リスクに関する疑問を投げかける。",
+      "status": "new",
+      "prev": null,
+      "key": "bgc-singapore-trader-aramco-probe",
+      "ids": ["371ff25d23ca4d"],
+      "links": [
+        {"source": "The Business Times", "url": "https://www.businesstimes.com.sg/companies-markets/cantor-backed-bgc-alerts-police-over-unusual-trades-singapore-based-trader"}
+      ],
+      "categories": [],
+      "countries": ["SG", "SEA"],
+      "sectors": ["Other"]
+    }
+  ]
+}

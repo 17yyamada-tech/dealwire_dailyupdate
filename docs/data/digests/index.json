@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-04-1530",
+      "label": "4 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-04T07:35:00Z",
+      "items": 6,
+      "headlines": [
+        "Integral raises Kadoya Seiyu tender offer again, to ¥3,210 a share",
+        "AirTrunk plans $20bn investment in new Japan data centres",
+        "Yanmar completes acquisition of Norway's AKVA group"
+      ]
+    },
+    {
       "id": "2026-12-04-1230",
       "label": "4 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-04T04:45:00Z",
