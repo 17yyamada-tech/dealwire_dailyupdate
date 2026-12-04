@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-04-0830",
+      "label": "4 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-04T00:39:12Z",
+      "items": 10,
+      "headlines": [
+        "Apollo and CPP Investments agree C$14bn take-private of Canada's Capital Power",
+        "US lawmaker alleges Nvidia agreed to limit tech transfers to win Beijing's approval of $7bn Mellanox deal",
+        "Hershey to acquire protein-bar maker BUILT Brands for $2.8bn, with up to $400m in earnouts"
+      ]
+    },
+    {
       "id": "2026-12-03-1530",
       "label": "3 Dec 2026 · 15:30 SGT",
       "generated_at": "2026-12-03T07:37:39Z",
