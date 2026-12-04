@@ -1,0 +1,197 @@
+{
+  "edition": "2026-12-04-1230",
+  "edition_label": "4 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T04:45:00Z",
+  "reading_minutes": 4,
+  "items": [
+    {
+      "headline": "Senate Democrats urge DOJ to review DoorDash's Instacart acquisition as potentially unlawful",
+      "summary": "Four Democratic US senators have written to the Department of Justice arguing that DoorDash's acquisition of Instacart may violate antitrust law, according to wire reports. The reports do not disclose further detail on the specific action requested of the department.",
+      "why_it_matters": "The intervention adds political pressure on antitrust enforcers to revisit a deal that has already closed, and could complicate DoorDash's integration plans if the DOJ opens a fresh review of consolidation in the delivery sector.",
+      "summary_ja": "米民主党上院議員4人が司法省に書簡を送り、ドアダッシュによるインスタカート買収が反トラスト法に違反する可能性があると主張したと報じられている。書簡で司法省に求めた具体的な対応内容は明らかになっていない。",
+      "why_it_matters_ja": "この介入は、既に完了した買収案件への審査強化を当局に求める政治的圧力を強めるものであり、司法省が宅配業界の統合を再調査すればドアダッシュの統合計画を複雑にする可能性がある。",
+      "status": "new",
+      "prev": null,
+      "key": "doordash-instacart-antitrust-letter",
+      "ids": [
+        "707d7460cf407a",
+        "bd8ed3cbca2814"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCZDd3Q1dIWG9mcnJpQjlxS3c4RmVidUM5SURPLWFjNWV6TjNPWlJPR1pyVE9kQU9YOGRIZjNQODJvbm1UdkdYY1FsTzNlSExrV0RzSDR3d1hxZ01SRl9ZUldtaGxyaThfVV9WYmJzR0JnelFX?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaTZ4T3J5WHJGYUJYeFdkeHJGTThfS1piejN2VktTMkVqTXBheEdXWlVTNUc3UE9lRG5xZThGRXJCenlOWENiQXdGZnZlT3JUUWpjQVZGV3dqMlFmbEdiSGVlYXV5SW5peDBtOEhGZ3NHUzVOOTE3Tnlhc2VxZ1hrd3NGeHdvV3dXRVE?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Renesas moves to acquire Sharp's Kameyama No. 2 plant for AI chip output, shares extend rally to seventh day",
+      "summary": "Renesas Electronics is reported to be moving to acquire Sharp's Kameyama No. 2 factory, the liquid-crystal plant once branded the \"Kameyama model,\" and convert it into a production site for AI-related semiconductors, according to Japanese media. Neither company has confirmed a transaction value, but Renesas shares have risen for a seventh straight session on the reports.",
+      "why_it_matters": "Repurposing one of Sharp's flagship display plants for AI-chip output would be a rare conversion of Japan's legacy electronics manufacturing base into AI infrastructure, and the share reaction shows the market already pricing in a deal before any formal confirmation.",
+      "summary_ja": "日本の報道によると、ルネサスエレクトロニクスはシャープの亀山第2工場(かつて「亀山モデル」と呼ばれた液晶パネル工場)を買収し、AI関連半導体の生産拠点に転換する方向で動いている。両社とも買収額は確認していないが、報道を受けてルネサス株は7営業日続伸した。",
+      "why_it_matters_ja": "シャープの主力液晶工場をAI向け半導体生産に転用する動きは、日本の既存電子機器生産基盤をAI向けインフラとして再活用する稀有な事例であり、正式な確認前から株価が反応している点は市場がすでに買収を織り込んでいることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "renesas-sharp-kameyama-plant",
+      "ids": [
+        "c41c584964dc3b",
+        "a103a3236a97c1",
+        "891f99768f46a4"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZYkVLUk9hZHpwdW9kSmhpa0luQ25MWEsxOVBiS0FLTnFzSmhQNW9kODZmQk1vdWJDUmtRUzYteDJ0Qm1lTXF2NnBnS0lGRDh2NFhZR3l0ZFlkeklDc2c?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DakpVcEtaTVFtOVJNVGtDcTROM2piaGFmdHE0ejJzYVJTcVBVMlgyRnplaUdGODRsdTloSzFvMEdGVHhsUFE0YnlNbw?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1JXb0VCTnZiX2VVVW5ZbFBfUndBcmtUMnJvbGZyRTdBaHZ4dXpkMVRvU3JmU1FaX2dmanRQTVJjdmJad1RwNWlUdmJNSXFmN3hwT2RTTmlrRGd0WXhuUndaMWNJbHoyUWxrTmI5YlJZbkl4QlJpOE5odVJsLU1IdkhWRmpwTjQ?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other",
+        "AI & Semis",
+        "TMT"
+      ]
+    },
+    {
+      "headline": "Indonesia's BTN confirms Rp7.47tn purchase of loan assets from SMBC",
+      "summary": "Bank Tabungan Negara (BTN) has confirmed its acquisition of a loan-asset portfolio from Sumitomo Mitsui Banking Corporation for a total of Rp7.47tn, according to Japanese media reports.",
+      "why_it_matters": "The transfer lets SMBC recycle Indonesian loan exposure while handing BTN a ready-made asset book, reflecting continued portfolio management by Japanese megabanks across Southeast Asian credit markets.",
+      "summary_ja": "インドネシアのバンク・タブンガン・ヌガラ(BTN)は、三井住友銀行(SMBC)からの貸出資産ポートフォリオの買収を確定したと、日本の報道が伝えた。買収総額は7.47兆ルピアとされる。",
+      "why_it_matters_ja": "この資産譲渡により、SMBCは東南アジアでのインドネシア向け融資エクスポージャーを入れ替える手段を得る一方、BTNは既存の貸出資産を一括で獲得することになり、日本のメガバンクによる東南アジア信用市場での資産管理が続いていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "btn-smbc-loan-asset-purchase",
+      "ids": [
+        "58cafaa24a8d39"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVWVHeEp6djJyQUxCU2VsazBQcHY4ay1zVTZIV0ZjWW1kNEZBbW1nSGx4MUVCclRVR3BNNGE4elQ2R1VJb2hhNTN0MmJ0dEFsalZFNU4tOTlBN1ZHaGVXcU1kQVozRUM0SVIteEZVVzdKblVwbkIxUG1zU0hodDBnb2F1Z2FRS3RLMTM0M08teEpuWklvWXVZQXY2eVE5VVh4Ukd2RThB?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Haircare group I-ne to delist via MBO as tender offer opens, founder Onishi to stay on as CEO",
+      "summary": "I-ne, maker of the Botanist haircare brand, is proceeding with a management buyout to take itself private, with the tender offer now open, according to Japanese media. President Onishi is reported to be staying on to run the company after delisting.",
+      "why_it_matters": "The MBO adds to a run of Japanese consumer-brand owners leaving public markets to restructure away from quarterly scrutiny, a pattern already seen elsewhere in the beauty and personal-care sector this year.",
+      "summary_ja": "「ボタニスト」を展開するI-neは、MBOによる非公開化を進めており、株式公開買い付け(TOB)が開始されたと日本の報道が伝えた。大西社長は非公開化後も経営を続けると報じられている。",
+      "why_it_matters_ja": "このMBOは、四半期ごとの市場の目から離れて事業再編を図るため上場をやめる日本の消費者ブランド企業の流れに続くもので、美容・パーソナルケア分野で今年すでに見られた動きと同様の傾向である。",
+      "status": "new",
+      "prev": null,
+      "key": "ine-botanist-mbo-delisting",
+      "ids": [
+        "0c5c52281b45ff",
+        "1e7af25c0811aa"
+      ],
+      "links": [
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LSTNTdE5OdWdYV2ladkQ5VlZJem9Gb1BaMTRUMUhodjByTWNId3lrNjBIeElDMGo4VGNrYWRIekVYY2xlWEp5QnZnMTJ5bmhVak1Ed2laZzJnNDBQZGN6RFZxUktyQ1hnWWZuaVoyQU5jZ25JeGI4Ti1WY0F6TTQ?oc=5"
+        },
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OdzJ1a25zcVp1NWxLV0tsc2NJRl9HMi1GSFhvSnJJSHc2WG1RcHhhNVdXYzR3RWRObEZOWnJ2b251MzVIcUN5SUdjR3JvWVl2WjlQVXhldw?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "PE"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Avatar Capital Partners buys 1,300-unit Japan multifamily portfolio with Mizuho and Tokyu Land backing",
+      "summary": "Avatar Capital Partners has acquired a 24-property, roughly 1,300-unit multifamily portfolio across Tokyo and Osaka from a major Japanese property developer, with financing backed by Mizuho Bank and a partnership with Tokyu Land Capital Management, the firm said. Deal value was not disclosed.",
+      "why_it_matters": "The purchase underscores continued institutional appetite for Japanese residential real estate as a stable-income asset class, with domestic bank and developer capital co-investing alongside a pan-Asian living-sector platform.",
+      "summary_ja": "アバター・キャピタル・パートナーズ(ACP)は、東京・大阪にまたがる24物件・約1,300戸の賃貸住宅ポートフォリオを日本の大手不動産デベロッパーから取得したと発表した。みずほ銀行および東急不動産キャピタルマネジメントとの提携による資金調達で、取得額は開示されていない。",
+      "why_it_matters_ja": "この取得は、アジア横断の住宅セクター投資プラットフォームが日本の銀行・デベロッパー資本と共同投資する中、安定収益資産としての日本の住宅不動産への機関投資家の需要が続いていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "avatar-capital-japan-multifamily",
+      "ids": [
+        "cdddfc2337232a"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/avatar-capital-partners-acquires-1-300-unit-japan-multifamily-portfolio-backed-by-mizuho-bank-and-tokyu-land-capital-management-partnership-302957045.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Financials",
+        "Real Estate"
+      ]
+    },
+    {
+      "headline": "Wilmar's Kuok Khoon Hong lifts stake to about 14.39% after China court setback",
+      "summary": "Wilmar International chief executive Kuok Khoon Hong has increased his indirect stake in the group to about 14.39%, following a setback in a China court case, according to a Business Times report.",
+      "why_it_matters": "The purchase signals the controlling shareholder's confidence in Wilmar despite legal headwinds in China, a market that has weighed on sentiment toward the group's mainland operations.",
+      "summary_ja": "ウィルマー・インターナショナルの郭孔豊CEOは、中国での訴訟で不利な判断が出たことを受けて、同社への間接保有比率を約14.39%まで引き上げたと、ビジネス・タイムズが報じた。",
+      "why_it_matters_ja": "この買い増しは、中国事業への逆風にもかかわらず支配株主がウィルマーに自信を持っていることを示す一方、同社の中国本土事業に対する市場の見方には同国での法的なリスクが影響してきたことを示している。",
+      "status": "new",
+      "prev": null,
+      "key": "wilmar-kuok-stake-increase",
+      "ids": [
+        "ce6d1304c64a22"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/wilmar-ceo-kuok-khoon-hong-raises-stake-company-after-china-court-setback"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}

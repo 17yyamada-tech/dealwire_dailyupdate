@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-04-1230",
+      "label": "4 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-04T04:45:00Z",
+      "items": 6,
+      "headlines": [
+        "Senate Democrats urge DOJ to review DoorDash's Instacart acquisition as potentially unlawful",
+        "Renesas moves to acquire Sharp's Kameyama No. 2 plant for AI chip output, shares extend rally to seventh day",
+        "Indonesia's BTN confirms Rp7.47tn purchase of loan assets from SMBC"
+      ]
+    },
+    {
       "id": "2026-12-04-0830",
       "label": "4 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-04T00:39:12Z",
