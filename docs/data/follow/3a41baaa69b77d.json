@@ -4,19 +4,19 @@
  "link": "https://www.channelnewsasia.com/business/spacex-tesla-merger-talks-progress-bloomberg-news-reports-6547466",
  "source": "CNA Business",
  "published": "2026-11-12T20:42:41Z",
- "checked_at": "2026-12-05T04:47:59Z",
+ "checked_at": "2026-12-05T08:30:00Z",
  "status": {
-  "as_of": "2026-12-01",
-  "text": "SpaceX and Tesla remain in formal merger talks over an all-stock deal worth about $3.5tn; as of Nov 30, no agreement has been announced, and WSJ sources say talks could extend into 2027.",
-  "text_ja": "スペースXとテスラは総額約3.5兆ドルの全株式交換型合併で正式協議中。11月30日時点で合意発表はなく、WSJ情報源は協議が2027年に及ぶ可能性があるとしている。",
+  "as_of": "2026-12-05",
+  "text": "Talks continue: CNBC reports (Dec 3) both sides aim to announce an all-stock merger by Christmas, but Tesla chair Denholm told the AGM no agreement is reached and none is guaranteed.",
+  "text_ja": "CNBCは12月3日、両社がクリスマスまでに全株式交換型合併の発表を目指し交渉中と報道。同日の株主総会でテスラのデンホルム会長は合意未到達で保証もないと述べた。",
   "refs": [
    {
     "list": "since",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-directors-negotiate-potential-062339987.html"
+    "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
    },
    {
     "list": "since",
-    "url": "https://247wallst.com/investing/2026/11/30/elon-musks-spacex-is-nearing-a-deal-for-tesla-and-musk-says-the-vote-may-or-may-not-succeed-a-66-year-old-who-paid-2389-on-teslas-first-day-now-holds-600000-o/"
+    "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
    }
   ]
  },
@@ -63,6 +63,22 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-03",
+   "headline": "CNBC: SpaceX and Tesla aim to announce merger agreement by Christmas amid 'heated negotiations'",
+   "summary": "CNBC reported on Dec 3, 2026, citing sources, that SpaceX and Tesla are in heated negotiations and aiming to announce a merger agreement by Christmas; terms and a share-exchange ratio have not been finalized.",
+   "summary_ja": "CNBCは2026年12月3日、関係者の話として、スペースXとテスラが合併合意をクリスマスまでに発表することを目指し、激しい交渉を続けていると報じた。条件や株式交換比率はまだ決まっていない。",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+  },
+  {
+   "date": "2026-12-03",
+   "headline": "Tesla chair Denholm tells annual meeting no SpaceX merger agreement reached, outcome not guaranteed",
+   "summary": "At Tesla's Dec 3, 2026 annual meeting, board chair Robyn Denholm said Tesla and SpaceX \"have not yet reached an agreement, and we cannot guarantee that we will,\" tempering market speculation about an imminent deal.",
+   "summary_ja": "テスラのロビン・デンホルム会長は2026年12月3日の年次株主総会で、スペースXとの合併について「まだ合意に至っておらず、合意できる保証もない」と述べ、早期合意への市場の期待をけん制した。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+  },
   {
    "date": "2026-11-30",
    "headline": "WSJ sources: SpaceX-Tesla merger talks could drag into 2027; Dec 3 Tesla annual meeting ballot excludes any merger item",

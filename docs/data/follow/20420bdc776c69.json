@@ -4,19 +4,19 @@
  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JZDlDUWpwT05LWEFXSGNEc3dZVkhXN3FWUG1UeVQtcVNYRnlic0R1U091Q3pVcWR3OEttZ0xLbTRiNjN6Q0xFU2tva1hZdmNlSkhwNmczVElKc0w5S1NQeXhZRGxoNFZTRk13aXZuUEVHdmNI?oc=5",
  "source": "Japan M&A",
  "published": "2026-09-26T18:20:14Z",
- "checked_at": "2026-12-05T04:47:59Z",
+ "checked_at": "2026-12-05T07:50:29Z",
  "status": {
-  "as_of": "2026-10-29",
-  "text": "No bidder named: an unconfirmed West-Coast tech buyer (Meta mentioned) rumor resurfaced Oct 20. PayPal beat Q3 estimates Oct 27, raised EPS guidance to ~$5.60; CEO Lores favors the turnaround plan over a sale.",
-  "text_ja": "西海岸テック企業による買収検討の未確認情報(メタも言及)が10月20日再燃。27日の決算は予想超えで通期EPS見通しを5.60ドルに上方修正。ロレスCEOは売却より現行計画を優先。",
+  "as_of": "2026-12-05",
+  "text": "No bidder confirmed: PayPal's Nov 20 leadership overhaul (new CFO, two unit heads) led Clear Street on Nov 23 to call a near-term sale 'substantially' less likely, while maintaining a Hold rating and $62 target.",
+  "text_ja": "ペイパルは11月20日に新CFOなど幹部人事を発表。クリアストリートは23日、これにより近中期の売却可能性が大幅に下がったと指摘し、ホールド評価と目標株価62ドルを維持した。",
   "refs": [
    {
     "list": "since",
-    "url": "https://www.benzinga.com/news/26/10/62618558/paypal-holdings-q3-2026-earnings-call-transcript"
+    "url": "https://stocktwits.com/news-articles/markets/equity/pay-pal-sale-why-this-analyst-sees-a-lower-likelihood/cNbYMJjR9Sj"
    },
    {
     "list": "since",
-    "url": "https://seekingalpha.com/news/4647161-paypal-gains-on-report-of-renewed-takeover-interest"
+    "url": "https://www.benzinga.com/news/26/10/62618558/paypal-holdings-q3-2026-earnings-call-transcript"
    }
   ]
  },
@@ -87,6 +87,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-11-23",
+   "headline": "Clear Street analyst says PayPal's Nov 20 leadership overhaul 'substantially' lowers odds of a near-term sale",
+   "summary": "Clear Street said on Nov 23, 2026 that PayPal's Nov 20 appointment of four senior executives, including Xero CFO Claire Bramley as incoming CFO, adds execution risk and substantially reduces the probability PayPal sells itself in the near-to-medium term; the firm kept a Hold rating and $62 price target.",
+   "summary_ja": "クリアストリートは2026年11月23日、ペイパルが11月20日に発表したゼロのクレア・ブラムリー氏の次期CFO起用を含む幹部4人の人事により、実行リスクが増し近中期の売却可能性が大幅に下がったと指摘した。同社はホールド評価と目標株価62ドルを維持した。",
+   "source": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/pay-pal-sale-why-this-analyst-sees-a-lower-likelihood/cNbYMJjR9Sj"
+  },
   {
    "date": "2026-10-27",
    "headline": "PayPal raises FY2026 adjusted EPS guidance to about $5.60 after Q3 beat; CEO Lores says board will weigh any takeover approach 'objectively' but favors current turnaround plan",
