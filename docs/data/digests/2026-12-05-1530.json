@@ -1,0 +1,117 @@
+{
+  "edition": "2026-12-05-1530",
+  "edition_label": "5 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T07:40:00Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "MatHolding agrees to buy 70% of irrigation group Netafim from Orbia, co-investor Hatzerim to raise stake to 30%",
+      "summary": "Barcelona-based industrial group MatHolding has signed a definitive agreement with Orbia Advance Corporation to acquire a 70% stake in Netafim, the precision-irrigation company. Existing shareholder Hatzerim will raise its stake in Netafim from 20% to 30% as part of the transaction.",
+      "why_it_matters": "The deal hands majority control of one of the world's largest precision-irrigation makers to a new industrial owner, a sizeable ownership change in global agri-infrastructure.",
+      "summary_ja": "バルセロナを拠点とする産業グループのマットホールディングは、オルビア・アドバンス・コーポレーションとの間で、精密灌漑会社ネタフィムの株式70%を取得する最終契約を締結した。この取引を通じて、既存株主のハツェリムはネタフィムへの出資比率を20%から30%に引き上げる。",
+      "why_it_matters_ja": "今回の取引により、世界最大級の精密灌漑メーカーの経営権が新たな産業系オーナーの手に移る。世界の農業インフラ分野における大きな所有構造の変化である。",
+      "status": "new",
+      "prev": null,
+      "key": "matholding-orbia-netafim",
+      "ids": [
+        "845abda84b9e9d"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/matholding-signs-agreement-with-orbia-to-acquire-netafim-the-global-precision-irrigation-leader-302958155.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Industrials"
+      ]
+    },
+    {
+      "headline": "BYD enters exclusive talks to buy a French car plant to boost European production",
+      "summary": "China's BYD has entered exclusive negotiations to acquire a car factory in France, according to Japanese-language reports, as part of an effort to strengthen its production base in Europe. No financial terms were disclosed.",
+      "why_it_matters": "A French manufacturing foothold would let BYD build vehicles for the EU market locally, a step that could help it manage the bloc's tariffs on Chinese-made electric vehicles.",
+      "summary_ja": "中国のBYDは、欧州での生産体制強化に向けて、フランスの自動車工場の買収に向けた独占交渉に入ったと日本語報道が伝えた。金額などの取引条件は明らかにされていない。",
+      "why_it_matters_ja": "フランスに生産拠点を得ることで、BYDはEU市場向けの車両を現地生産できるようになる。EUが中国製EVに課す関税への対応策となり得る一手である。",
+      "status": "new",
+      "prev": null,
+      "key": "byd-france-plant-talks",
+      "ids": [
+        "2e0f7980d720d9"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3WnBGQUg5aW1GdmlSUVBMSVhRNU4yVlJDNE5YWnpuN1dxemVMa2Yyd0tIZTh2QlFBUlVtd3ZWUFhZU19GWVZjRTNIODVIQlR3SWfSAVRBVV95cUxQdUoyMFRsakZtTVpvMUt3SHRrVTFQdVA4aVRJa0hiQ1lpclROU2tLeUFiMVhqWmJ4ME5OUklKd0R5VjNQY2RZOTBwZ3pTVEFlM3Y1YlQ?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Industrials"
+      ]
+    },
+    {
+      "headline": "AEA Investors completes combination of Numotion with Hanger in complex-rehab mobility sector",
+      "summary": "AEA Investors' middle-market private equity team has completed the combination of Numotion, a provider of Complex Rehabilitation Technology mobility solutions in the US and Canada, with Hanger, Inc. Financial terms of the transaction were not disclosed.",
+      "why_it_matters": "The combination consolidates two significant providers of complex-rehab mobility equipment under one PE-backed platform, a niche healthcare-services segment with steady underlying demand.",
+      "summary_ja": "AEAインベスターズのミッドマーケット・プライベートエクイティ部門は、米国・カナダで複雑リハビリテーション技術(CRT)によるモビリティ製品を手がけるニューモーションと、ハンガー社との統合を完了したと発表した。取引の金額などの条件は開示されていない。",
+      "why_it_matters_ja": "この統合により、複雑リハビリ向けモビリティ機器の有力2社がPE主導の単一プラットフォームに集約される。需要が底堅いニッチなヘルスケアサービス分野での動きである。",
+      "status": "new",
+      "prev": null,
+      "key": "aea-numotion-hanger-combination",
+      "ids": [
+        "741d8b37e911ac"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/aea-completes-combination-of-numotion-with-hanger-inc-302958034.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "TMT"
+      ]
+    },
+    {
+      "headline": "Munters acquires chiller-plant optimization software maker Exergenics",
+      "summary": "Munters has acquired Exergenics, a provider of chiller-plant optimization software, according to Japanese-language reports. Financial terms of the deal were not disclosed.",
+      "why_it_matters": "The acquisition adds software-driven efficiency tools to Munters' offering at a time when operators of data-centre and industrial cooling systems are under pressure to cut energy use.",
+      "summary_ja": "マンターズは、チラー(冷却設備)最適化ソフトウェアを提供するエクサジェニクスを買収したと日本語報道が伝えた。取引の金額など条件は明らかにされていない。",
+      "why_it_matters_ja": "データセンターや産業用冷却設備の運用者が省エネ対応を迫られる中、マンターズはソフトウェア主導の効率化ツールを自社の提供範囲に加える。",
+      "status": "new",
+      "prev": null,
+      "key": "munters-exergenics-acquisition",
+      "ids": [
+        "7694b740d70010"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOGV1X2tGdXdJbWUxZklmQ25pbVVPcU5nVnQxdnkwTmpkRFMwU1libEFYSjdrWXRiZWxDSngyejFWNE14SGt5Q3RSSUUxTjVVTFQzOFI4d1RpOXF3ZFU0MVN0eTh6bmt3RjlRRlFTOXU1bTBBRUcyd2oydXZHU2o5S0dfdTU0UUxCODJFZ0IxRjlyc3dO?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "TMT"
+      ]
+    }
+  ]
+}

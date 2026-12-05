@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-05-1530",
+      "label": "5 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-05T07:40:00Z",
+      "items": 4,
+      "headlines": [
+        "MatHolding agrees to buy 70% of irrigation group Netafim from Orbia, co-investor Hatzerim to raise stake to 30%",
+        "BYD enters exclusive talks to buy a French car plant to boost European production",
+        "AEA Investors completes combination of Numotion with Hanger in complex-rehab mobility sector"
+      ]
+    },
+    {
       "id": "2026-12-05-1230",
       "label": "5 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-05T04:35:56Z",
