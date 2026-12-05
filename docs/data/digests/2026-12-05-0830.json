@@ -1,0 +1,328 @@
+{
+  "edition": "2026-12-05-0830",
+  "edition_label": "5 Dec 2026 · 08:30 SGT",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T00:35:52Z",
+  "reading_minutes": 5,
+  "items": [
+    {
+      "headline": "Renesas confirms ¥70bn deal to buy Sharp's Kameyama No. 2 plant for AI-chip output",
+      "summary": "Renesas Electronics moved to acquire Sharp's Kameyama No. 2 plant for about ¥70bn, Japanese media reported, confirming a transaction value that remained undisclosed when the deal first surfaced earlier the same day. The chipmaker plans to convert the former liquid-crystal-display plant into a production site for AI-related semiconductors. The plant had previously been slated for sale to Taiwan's Hon Hai (Foxconn) under a deal announced last year that collapsed before closing. Renesas shares extended a rally that had begun even before today's price was disclosed.",
+      "why_it_matters": "The confirmed price turns a share-price rally that began on unconfirmed reports into a concrete bet on Japan repurposing legacy display-manufacturing capacity for AI-chip output, after an earlier attempt to sell the same plant to a foreign buyer fell apart.",
+      "summary_ja": "日本の報道によると、ルネサスエレクトロニクスはシャープの亀山第2工場を約700億円で買収する方向で動いている。取引が報じられた当日の時点では買収額は未確定だったが、今回確定した。同社は旧液晶パネル工場をAI関連半導体の生産拠点に転換する計画だ。同工場は昨年発表された台湾・鴻海(フォクスコン)への売却が成立前に頓挫していた経緯がある。価格判明前から続いていたルネサス株の上昇はさらに続いている。",
+      "why_it_matters_ja": "買収額の確定により、未確定情報を受けて始まった株価上昇は、日本の既存液晶生産基盤をAI向け半導体生産拠点に転用するという具体的な動きへの賭けとなった。同工場は一度、海外企業への売却が頓挫した経緯もある。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-04-1230",
+        "index": 1
+      },
+      "key": "renesas-sharp-kameyama-plant",
+      "ids": [
+        "3d25c35b23cf13",
+        "5d30cc5d1fb78e",
+        "37a5e696fbd5ec",
+        "283f25a434d2e1"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MNDBDMTFLTFg2bUFINkVadHI0RFdvelhLU0FCRlotc3BVVGthWk11cDh2X1o0RkpnTnMyOUJURlBXakRJV3pFeHZ4QjNpbnNhRE1qbVF2RERWQQ?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mRW9JUzRLT1k1a3g0LXZmUmxwX1lFRTN1OE9vcGJyS1Q3Wm9zbnR2OERPZkVuYVVid2RiaG90X3Y0SVRMOFJsVGpjNkxaRGVkQXdyNGpjU2ZEaFR5Q2c?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sbEk1XzRyNElCY0ZxdzFoY0IwbGZ2Y2JGLXhZblZJRklKaHRmMFNUZ05PSUJydkZFMUNONE1pRFU4bENZN0JoRm40V2ZYMkdZenV1OUlDZGh4c092aTR2NjU1MFhrcmc?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHN2wzOXZQRFVPNmdlbC03eVBmb0tCX085MnA2OWxGZU16SXN4Wm5lU2FZUDlkZ3dNeFRfNjI1OVYtSGRLbFRlSHJDSFBmMFNjVUZjR2dKLXRDSVpBcVpqZWQ4VUE?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other",
+        "AI & Semis",
+        "TMT"
+      ]
+    },
+    {
+      "headline": "Marvell's $115bn Lumentum deal carries $3.2bn reverse break fee if regulators block it",
+      "summary": "Marvell Technology's reported $115bn acquisition of Lumentum includes a $3.2bn reverse termination fee payable if the deal collapses on regulatory grounds, according to Japanese-language reports. The disclosure follows investor concern earlier this week over shareholder dilution tied to the deal.",
+      "why_it_matters": "A breakup fee of this size signals both sides see meaningful antitrust risk in combining two major optics suppliers, and gives Lumentum shareholders a defined downside if the Broadcom-rivalling deal is blocked.",
+      "summary_ja": "日本語報道によると、マーベル・テクノロジーが発表したとされる1150億ドルでのルメンタム買収には、規制上の理由で破談した場合に支払われる32億ドルの解除料(リバース・ターミネーション・フィー)が含まれている。この開示は、今週明らかになった株式希薄化への投資家の懸念を受けたものだ。",
+      "why_it_matters_ja": "この規模の解除料は、両社が光学部品大手同士の統合に相当な独禁法上のリスクを認識していることを示し、ブロードコムと競合するこの買収が規制で阻止された場合のルメンタム株主の下振れリスクを明確にする。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-02-1230",
+        "index": 0
+      },
+      "key": "marvell-lumentum-dilution",
+      "ids": [
+        "fd8723e4c09d86"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11QVU5ejdUa01oZWY2N1p3amxlOFpMakhiY0I0MzlMMEQxTEdfQThBTWFYczBsbTViLVVtaS1MZ0psUE5Hd1VFdEpUTGdZMzV5V2o3bElVSllNaUV5d3l4azdzNNIBaEFVX3lxTE1faUhJZXdYSWE1ZFRkQVdFazI3ejZMbm9kWFZGRk14cVdxNEZyVFZCRmREb1UtcEhaNzNoOG91LWdqVWd3c2xfOFM2TXJqYV9iOWRtM2hJcnRLMktPTlRmek5PajlsU3Nx?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis",
+        "Public / Macro"
+      ]
+    },
+    {
+      "headline": "Samsung's talks to buy data-centre cooling maker Modine reach final stage at ~$15bn, stock surges 65%",
+      "summary": "Samsung Electronics' talks to acquire US data-centre cooling specialist Modine Manufacturing have reportedly reached a final stage, with the deal valued at about $15bn, according to Japanese-language reports. Modine's stock, trading under the ticker MOD, surged as much as 65% in after-hours trading on the news.",
+      "why_it_matters": "A final-stage report with a concrete price turns weeks of speculation into an imminent deal, and the scale of the after-hours move shows the market had materially underpriced the odds of a transaction until now.",
+      "summary_ja": "日本語報道によると、サムスン電子による米データセンター冷却大手モディーン・マニュファクチャリングの買収交渉は最終段階に入り、取引額は約150億ドルとされる。ティッカー「MOD」で取引されるモディーン株は、この報道を受けて時間外取引で一時65%急騰した。",
+      "why_it_matters_ja": "最終段階入りと具体的な価格の報道は、これまでの憶測を目前の取引に変えるものであり、時間外取引での急騰ぶりは市場がこれまで取引成立の可能性を大きく過小評価していたことを示している。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-11-14-0830",
+        "index": 1
+      },
+      "key": "samsung-modine-cooling-talks",
+      "ids": [
+        "8ec45ff08e337f",
+        "7438a632b0f3f9"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZbjJRdDk5OWluUzZnY1pNSDZPeHZqYzZrMTlKQVdzYS1MOVBHNXZyel92Z0J5MWRfNVdhSzhuV250Slp3X1dBTW56cFl4RkdtZmlFME9zQ2ZIRWZwRXhBNkZuZlRKbGZZNFFDMWViOWtJZFdX?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wZ1NLc0NhQkhsYVFhbVRJcVVoWDdFb3pFYk56VEkxLTZ0eVlhbDJuQlhLTWdZQzM1U3F3akE3MDhrVEZYU2ZCdWF1ZDVfclpucEtvNG1ENmhBX3lsU0lKYXN2X2JqVVB2QnBMWjk4UXI4bEpCWERZ?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "StarHub-M1 merger would command 53% of Singapore's home broadband market, a third of mobile",
+      "summary": "The merged StarHub-M1 entity would command 53% of Singapore's home broadband market and about a third of the mobile market, according to the Business Times. The telcos have pledged to hold budget-plan pricing for a year post-merger, half the period proposed in the failed Simba-M1 deal.",
+      "why_it_matters": "These market-share figures are the clearest gauge yet of the competitive concentration regulators must weigh, and the shorter pricing pledge versus the failed Simba bid suggests the companies are offering a lighter remedy to get this one approved.",
+      "summary_ja": "ビジネス・タイムズによると、統合後のスターハブとM1は、シンガポールの固定ブロードバンド市場で53%、モバイル市場で約3分の1のシェアを握ることになる。両社は統合後1年間、現行の格安プランの価格を維持すると約束しており、これは不成立に終わったシンバ・M1案で提示された期間の半分にとどまる。",
+      "why_it_matters_ja": "このシェアの数字は、規制当局が審査すべき市場集中度を示す最も明確な指標であり、不成立だったシンバ案より短い価格維持期間は、両社が承認を得るためにより軽い救済策を提示していることを示唆する。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-11-24-0830",
+        "index": 1
+      },
+      "key": "starhub-m1-merger",
+      "ids": [
+        "af4db51fb5288e"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/starhub-m1-merger-command-53-singapores-home-broadband-market-third-mobile-market"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Public / Macro"
+      ]
+    },
+    {
+      "headline": "Global investors plan $16.5bn in new Batam data centres, Danantara says",
+      "summary": "Global investors are planning to invest $16.5bn in new data centres in Batam, Indonesia, according to Indonesian sovereign fund Danantara, as reported by DealStreetAsia.",
+      "why_it_matters": "A commitment of this size would make Batam one of Southeast Asia's largest data-centre hubs, underscoring how Indonesia is positioning itself to capture AI-driven infrastructure capital that has concentrated in Singapore and Johor.",
+      "summary_ja": "ディールストリートアジアの報道によると、インドネシアの政府系ファンド、ダナンタラは、海外投資家がバタム島の新規データセンターに165億ドルを投資する計画があると明らかにした。",
+      "why_it_matters_ja": "この規模の投資計画が実現すれば、バタムは東南アジア最大級のデータセンター拠点の一つとなる。シンガポールやジョホールに集中してきたAI主導のインフラ資金を、インドネシアが取り込もうとしていることを示す動きだ。",
+      "status": "new",
+      "prev": null,
+      "key": "danantara-batam-datacentres",
+      "ids": [
+        "b04781277670eb"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS2tfcVdYVFQtQnJwSEwydFhHNXprbkt3MERLa25jdFBMUDcxbW1HYmRwZFFSclBPN0k4bVppQzRwSHdNbUw5eTJLTGw0bWxIWmIwdHRWYjNQNHREY3FLUC1JUnJYZGhlYXFGa01qOTZUdlFQb0Nxd0wydHp5Z0ZwMEVaUkxvSWsycGdLTkR3?oc=5"
+        }
+      ],
+      "categories": [
+        "Infra"
+      ],
+      "countries": [],
+      "sectors": [
+        "TMT"
+      ]
+    },
+    {
+      "headline": "Alimentation Couche-Tard enters exclusive talks to buy Cumberland Farms for $8bn",
+      "summary": "Alimentation Couche-Tard, the parent of Circle K, has entered exclusive negotiations to acquire US convenience-store and gas-station chain Cumberland Farms for about $8bn, according to Japanese-language reports. The talks progressed within hours from an initial report that negotiations had begun to confirmation of exclusive status and the $8bn price tag, the reports said.",
+      "why_it_matters": "An $8bn deal would be one of Couche-Tard's largest acquisitions and would materially deepen its footprint in the US fuel and convenience-retail market the Circle K parent has been expanding into for years.",
+      "summary_ja": "日本語報道によると、サークルKの親会社であるアリマンタシオン・クシュタールは、米コンビニ・ガソリンスタンドチェーンのカンバーランド・ファームズを約80億ドルで買収する独占交渉に入った。報道によれば、交渉開始の報から独占交渉入りと80億ドルという価格の確認までは数時間しかかかっていない。",
+      "why_it_matters_ja": "80億ドル規模の買収が成立すれば、クシュタールにとって過去最大級の買収の一つとなり、同社が長年拡大を続けてきた米国の燃料・コンビニ小売市場での存在感をさらに強めることになる。",
+      "status": "new",
+      "prev": null,
+      "key": "couchetard-cumberland-farms-talks",
+      "ids": [
+        "3ede59fb90ce0d",
+        "34b9e139026b26"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zWmhUaEgyNzBRNlRha2JrQ19JQldDQVREcUp1Z0tyOU5uT1FoVzdZSlVFVXBaUWdQMnQ3dXRzeW1KeC0tRXplVUVwaGg3UXN3c1R0X1I3UDlza29QcUs5eHNiMVdKRnpuLXg4ank4UHpuRmhJ?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yVWVxR3VuZlBQa0pwWExsdWQ5SmRiV0pENWlTZHpMaE56c3JNQ0R1amZVWmQ0bXZCVU1rLTNMVUdab1MtbFRuSk1VN3pIbmZUbjRrSjRBSlVhVFhVOUpLQ0V1anhfWEFRVzU0WVp0X1Q?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Kadoya Seiyu board keeps backing Integral's TOB as rival's ¥3,200 bid stays conditional",
+      "summary": "Kadoya Seiyu's board has maintained its support for Integral's ¥3,210-a-share tender offer, Japanese media reported, as a rival camp's competing ¥3,200 proposal remains conditional on obtaining shareholder agreement that has not yet been secured. Integral has raised its price several times over the past month in a bidding war that has also drawn in Kikkoman, Advantage Partners and J-Oil Mills at various points.",
+      "why_it_matters": "With Integral's price only narrowly ahead of the rival bid, the board's renewed backing and the rival camp's unmet shareholder condition are what keep tilting the months-long contest toward Integral.",
+      "summary_ja": "日本の報道によると、かどや製油の取締役会はインテグラルによる1株3,210円のTOBへの支持を維持した。対抗陣営が提示する3,200円の案は、株主の合意取得が条件となっているが、その合意はまだ得られていない。インテグラルはこの1カ月で価格を複数回引き上げており、争奪戦にはこれまでキッコーマン、アドバンテッジパートナーズ、J-オイルミルズなども局面ごとに名前が挙がっている。",
+      "why_it_matters_ja": "インテグラルの提示価格が対抗案をわずかに上回るに過ぎない中、取締役会による支持の継続と対抗案の株主合意条件が未達であることが、数カ月続くTOB争奪戦をインテグラル側に有利に傾け続けている要因だ。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-04-1530",
+        "index": 0
+      },
+      "key": "kadoya-seiyu-tob-bidding-war",
+      "ids": [
+        "cc592d0e5aadf2"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRXEwaDhSTzFUSkRqNWF1ZFl2SFQzalFaeS1mOWZZalg5YWxxRHNlWHF1dFlZS0UxS2ZLdkVma1BkN0RUdGN5TkhLVk13akdLaTVZeUtpb0syVHh1ckhFTzJYR0RYNlE1TmcwaDNLOHBTNGc5VTE3bTBPSVBud0taV2I0OHM3aURobHpESklrRHJDYkVrS1Z2WDB5Q2RmZTFUVi0xQ1hjWXh2a0o5U3Jn?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "China's OmniVision Group to buy laser-chip maker LaserChip Opto for RMB8.4bn",
+      "summary": "OmniVision Group, the Chinese chipmaker, has agreed to acquire laser-chip maker LaserChip Opto for RMB8.4bn, according to Japanese-language reports. The reports noted a wave of after-hours M&A and buyback disclosures from Shanghai- and Shenzhen-listed companies around the same time.",
+      "why_it_matters": "The deal adds laser-chip capability to a major Chinese chipmaker and comes amid a broader burst of Chinese listed-company dealmaking disclosed outside normal trading hours.",
+      "summary_ja": "日本語報道によると、中国の半導体メーカー、豪威集団(オムニビジョン・グループ)は、レーザーチップメーカーの鐳芯光電を84億元で買収することに合意した。同時期に、上海・深圳上場企業による夜間のM&Aおよび自社株買い開示が相次いでいることも報じられている。",
+      "why_it_matters_ja": "この買収により、中国の大手半導体メーカーがレーザーチップの技術力を取り込むことになる。同時に、中国の上場企業による通常取引時間外でのディール開示が相次いでいるという、より広い動きの一端でもある。",
+      "status": "new",
+      "prev": null,
+      "key": "omnivision-laserchip-acquisition",
+      "ids": [
+        "d5adc9f5e3d91a"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IUEFSaEZHaVp4dElPUFo2ODdfd1NnNW44UmcxbWtvWmw3YTczRUs2dnRHRkJBVWFpbVNWRWNmME04emExRk1qd2hGMHZONEMxZ3h0UC1jWk44dWdoRHJDampqREtnNV80RzNMVVZfdXRaend2?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "HK/CN",
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Kachitas' tender offer for Tobu Jyuhan succeeds, squeeze-out to follow",
+      "summary": "Kachitas' tender offer for Tobu Jyuhan has succeeded, Japanese media reported, and Kachitas filed a tender offer report confirming the result. The company is now proceeding with a squeeze-out to take full ownership of the target.",
+      "why_it_matters": "A successful tender followed by a squeeze-out confirms Kachitas will fully absorb Tobu Jyuhan rather than leave minority shareholders outstanding, closing out the deal cleanly.",
+      "summary_ja": "日本の報道によると、カチタスによる東武住販へのTOBが成立した。カチタスはTOBの結果を記載した公開買付報告書を提出しており、同社は完全子会社化に向けたスクイーズアウトの手続きに進む。",
+      "why_it_matters_ja": "TOB成立とそれに続くスクイーズアウトの実施により、カチタスは少数株主を残さずに東武住販を完全に取り込むことが確定し、取引は明確な形で完了する。",
+      "status": "new",
+      "prev": null,
+      "key": "kachitas-tobu-jyuhan-tob",
+      "ids": [
+        "4f291fa744b3cb",
+        "a7ce784b1d4687"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSklrSlMtT0R0bWZWaGlGSi1uY2d3RFZYZi1XaERlOHEzQ0QxXzlfdUxVaXhWbEotZGNNODFocVZJeFlrbTJLRzBRR0V4OVJ4eXBzWkE2amxmd2hObmQ2Y3BWbnF1Z0Nwcy15S19GcUVGYUI4ZXJEY0U1cnRoMWk1S2J5U0libjhBMnFpM2xPdjc?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ySUI2SDFSWVFVNUl1T0hwbWVtTlBEUkFIeFdPUEhLV09yTjVzbEdwOHdoWEF1MXVqalZjSkwwVnJhc25DNWsxdEVsMWRFUHVaU0drUzVaS0RJX0twM1g4RGRzYnpNakZGckNkbA?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Financials",
+        "Other"
+      ]
+    },
+    {
+      "headline": "Archer Aviation to cut 20% of staff two days after completing Boeing business acquisition",
+      "summary": "Archer Aviation plans to cut 20% of its workforce just two days after completing its acquisition of a Boeing business, according to Japanese-language reports. The company expects the move to generate up to $190m in cost savings.",
+      "why_it_matters": "Cutting a fifth of the workforce this soon after closing suggests Archer is prioritising near-term cost discipline over the integration benefits it cited when agreeing to the Boeing deal.",
+      "summary_ja": "日本語報道によると、アーチャー・アビエーションはボーイングの事業買収を完了してわずか2日後に、従業員の20%を削減する計画だ。同社はこの措置により最大1億9000万ドルのコスト削減効果を見込んでいる。",
+      "why_it_matters_ja": "買収完了からこれほど早い時点での従業員の5分の1に及ぶ削減は、ボーイング事業買収で見込んでいた統合効果よりも、目先のコスト規律をアーチャーが優先していることを示唆する。",
+      "status": "new",
+      "prev": null,
+      "key": "archer-aviation-boeing-layoffs",
+      "ids": [
+        "93e25cc523910d"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VUjFHcU4wM196QjZ5VUgyaXlqMHVBTGNQOEZfOHlFLTZtSmhMdDJlYlpGQjNra2x2YktaRTRaaTZjN2d2b2tfUFY1VjdTTUJhSndmSWdvQjE5YmVqT3I1cm9kWUNDLV9mRXgyR0dhbHVlbWt6?oc=5"
+        }
+      ],
+      "categories": [],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}

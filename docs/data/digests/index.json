@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-05-0830",
+      "label": "5 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-05T00:35:52Z",
+      "items": 10,
+      "headlines": [
+        "Renesas confirms ¥70bn deal to buy Sharp's Kameyama No. 2 plant for AI-chip output",
+        "Marvell's $115bn Lumentum deal carries $3.2bn reverse break fee if regulators block it",
+        "Samsung's talks to buy data-centre cooling maker Modine reach final stage at ~$15bn, stock surges 65%"
+      ]
+    },
+    {
       "id": "2026-12-04-1530",
       "label": "4 Dec 2026 · 15:30 SGT",
       "generated_at": "2026-12-04T07:35:00Z",
