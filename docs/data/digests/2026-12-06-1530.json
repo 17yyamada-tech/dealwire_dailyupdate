@@ -1,0 +1,111 @@
+{
+  "edition": "2026-12-06-1530",
+  "edition_label": "6 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:38:23Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "SpaceX agrees to buy an AI startup for about ¥9tn in its first large deal since listing",
+      "summary": "SpaceX has agreed to acquire an artificial-intelligence startup in a deal valued at about ¥9tn, Japanese-language reports said. The acquisition is described as SpaceX's first large deal since the company listed its shares.",
+      "why_it_matters": "A deal of this size shows SpaceX is now prepared to use its public listing currency for large-scale M&A, putting AI capability on the same scale as its core rocket and satellite businesses.",
+      "summary_ja": "スペースXは、AIスタートアップを約9兆円規模で買収することに合意したと日本語報道が伝えた。この買収は、同社が株式を上場して以降初めての大型案件とされる。",
+      "why_it_matters_ja": "この規模の買収は、スペースXが上場という手段を大型M&Aに活用する意思を持ち始めたことを示す。AI獲得をロケットや衛星事業と同等の規模で進めようとする動きである。",
+      "status": "new",
+      "prev": null,
+      "key": "spacex-ai-startup-acquisition",
+      "ids": ["45efb6d308fa17"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPQ1VFTVNnUHZ1WE5mbjQ3UlRJTVdRTko5RDk5N0Y3RVRnREdObDctcjhSVDFjRWtFVGxVRXVJUm9kc29oa3lLN1hOQm5zWUI1bWhvV0Y1MWVOVGttNjBmYTN6YTNSVFNCbXVKdHIycXFoZDlsVGtQNlVMb04?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "ANA Holdings moves to acquire a mid-tier domestic carrier as weak demand drives consolidation",
+      "summary": "ANA Holdings is moving to acquire a mid-tier Japanese domestic carrier, Japanese-language reports said, as weaker domestic flight demand pushes the industry toward consolidation. Commentators framed the move as a turning point three decades after Japan deregulated its airline industry.",
+      "why_it_matters": "Consolidation among Japan's smaller carriers signals that standalone regional airlines are struggling to sustain themselves on domestic traffic alone, and that ANA sees scale as the more durable answer.",
+      "summary_ja": "ANAホールディングスは、国内線需要の低迷を背景に、中堅の国内航空会社を買収する方向で動いていると日本語報道が伝えた。航空自由化から30年を経て、業界再編の転換点だとの見方も示されている。",
+      "why_it_matters_ja": "中堅航空会社の再編は、国内線のみでは単独で事業を維持しにくくなっていることを示す。ANAが規模の確保をより持続可能な解と見ていることを示す動きである。",
+      "status": "new",
+      "prev": null,
+      "key": "ana-regional-carrier-acquisition",
+      "ids": ["10c87105fc0717"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwb3JpdkY4cUExQjN6aVpkN0VwUHhqZ3QzSTJoUWFEOVBMa2ZPNl9Va2JDUWllaF9EQTBIbVJ0X2tWV1lXbWY2ZzJKY1VJQQ?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Japan's ruling party weighs changes to mandatory tender-offer rules on fears of further share-price falls",
+      "summary": "Japan's ruling party is considering revisions to the country's mandatory tender-offer system, Japanese-language reports said, amid concern that the current rules could let target-company share prices fall further.",
+      "why_it_matters": "A change to the mandatory tender-offer rules would affect how every go-private and freeze-out deal in Japan is priced, and points to rising political pressure on how controlling shareholders set buyout terms.",
+      "summary_ja": "日本の与党は、義務的公開買付制度の見直しを検討していると報じられた。現行制度のままでは対象会社の株価がさらに下落しかねないとの懸念が背景にある。",
+      "why_it_matters_ja": "義務的公開買付制度の見直しは、日本国内のすべての非公開化・スクイーズアウト案件の価格設定に影響しうる。支配株主による買収条件の決め方への政治的圧力が強まっていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "jp-mandatory-tender-offer-review",
+      "ids": ["7c1b93372ef91d"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hQVdkMVVLTkhGazN6Z09La1dtM2ZudTZWRnlCQUtpVDA2T3ViQklubXp1YS1Sa05JdEREM2ZSY3VpYThhQnZneF9XbWJ1UXNtQndZ?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "TOMS shoe brand acquired by a joint venture between Iconix and AEG",
+      "summary": "Footwear brand TOMS has been acquired by a joint venture between brand manager Iconix and entertainment group AEG, Japanese-language reports said. Financial terms were not disclosed.",
+      "why_it_matters": "Pairing a brand-licensing specialist with an entertainment and venue operator points to a strategy of using live events and sponsorship reach to revive a consumer brand rather than relying on retail alone.",
+      "summary_ja": "シューズブランドのTOMSは、ブランド管理会社アイコニックスとエンターテインメント企業AEGの合弁会社によって買収されたと報じられた。買収金額は開示されていない。",
+      "why_it_matters_ja": "ブランドライセンス専門企業とエンターテインメント・会場運営企業の組み合わせは、小売だけに頼らず、ライブイベントやスポンサーシップの力を使って消費財ブランドを再生させる狙いを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "toms-iconix-aeg-acquisition",
+      "ids": ["99f72ef4c62374"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KTUdmcVptaEFLV0RkMmxMeWNxWjlDLXBtdGlIVTU0LTI0bXRqbWg3TG42LThRNEM2NWpSdkNDTTZ3dnduOXM4bnM5amM4eENDMjlqYzBSemcwQmFINk5yZS1yQUN5MGlhRlMzdWotZ1A4M3lWN3h0bk5TUnBHQQ?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "China's Huarui Precision buys Minghe Dato for Rmb720m, ending a four-day trading halt",
+      "summary": "China's Huarui Precision has agreed to acquire Minghe Dato for about Rmb720m, Chinese-language reports said. The deal brings in Minghe Dato's PCB drill-bit business, and Huarui's shares are set to resume trading after a four-day halt.",
+      "why_it_matters": "The deal adds PCB drill-bit capacity to Huarui's precision-tooling business, a niche but necessary input for China's electronics supply chain as it works to localise more of its component manufacturing.",
+      "summary_ja": "中国の華鋭精密は、明和達通を約7.2億元で買収することに合意したと報じられた。この買収によりPCBドリルビット事業を取り込む形となり、華鋭精密の株式は4日間の売買停止を経て取引を再開する見通しである。",
+      "why_it_matters_ja": "この買収は、華鋭精密の精密工具事業にPCBドリルビットの生産能力を加えるものである。中国が電子部品のサプライチェーンの自国生産化を進めるなかで、ニッチだが欠かせない分野への布石となる。",
+      "status": "new",
+      "prev": null,
+      "key": "huarui-minghe-dato-acquisition",
+      "ids": ["87a67b7c7b75bc"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IUExBNU9mRnlZcFRhanB1TkRMVjlrMHYwQ3NGVjhmR2ZXZUtjUzFPWF96YTZwVlVkTmJMaVdWd2VQc1p4cl84eHpuMVVyZ2x2c2lfQUktRlhNSEoxR01BRExOTjZ4LV9ILTlYbER6QzlWbDdf?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["HK/CN"],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Centroid PE pushes ahead with a bid for a Jack Nicklaus-designed golf course",
+      "summary": "Japanese private equity firm Centroid PE is advancing plans to acquire a golf course designed by Jack Nicklaus, Japanese-language reports said. Financial terms were not disclosed.",
+      "why_it_matters": "Golf-course ownership has become a recognisable niche for Japanese PE sponsors looking for stable, asset-backed cash flows, and a branded design adds resale and membership appeal beyond a generic course.",
+      "summary_ja": "日本の未公開株投資会社セントロイドPEは、ジャック・ニクラウス設計のゴルフ場の買収計画を進めていると報じられた。買収金額は開示されていない。",
+      "why_it_matters_ja": "ゴルフ場の保有は、安定した資産裏付けのキャッシュフローを求める日本のPEスポンサーにとってなじみのある投資分野になっている。著名設計者によるコースは、一般的なコースにはない再販や会員権での訴求力を持つ。",
+      "status": "new",
+      "prev": null,
+      "key": "centroid-pe-nicklaus-golf-club",
+      "ids": ["713c7e98d2291d"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYOGktT2RCT1NHVDN2UkVzdlJWeERBWUdtbmFMY2RkNUJXWmI3b1FEaGVHWldIeEMwR1MtQ1J3S3FYdTZUZTRzUkEyUkFmWlE?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"]
+    }
+  ]
+}

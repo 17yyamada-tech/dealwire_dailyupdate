@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-06-1530",
+      "label": "6 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-06T07:38:23Z",
+      "items": 6,
+      "headlines": [
+        "SpaceX agrees to buy an AI startup for about ¥9tn in its first large deal since listing",
+        "ANA Holdings moves to acquire a mid-tier domestic carrier as weak demand drives consolidation",
+        "Japan's ruling party weighs changes to mandatory tender-offer rules on fears of further share-price falls"
+      ]
+    },
+    {
       "id": "2026-12-06-1230",
       "label": "6 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-06T04:35:11Z",
