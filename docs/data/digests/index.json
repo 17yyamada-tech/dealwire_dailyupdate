@@ -1,6 +1,16 @@
 {
   "editions": [
     {
+      "id": "2026-12-06-0830",
+      "label": "6 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-06T00:35:22Z",
+      "items": 2,
+      "headlines": [
+        "Analog Devices to buy AI-focused chipmaker Alif Semiconductor for $1.35bn",
+        "Japan government approves MBK Partners' acquisition of Artemira, economic-security review criteria still unclear"
+      ]
+    },
+    {
       "id": "2026-12-05-1530",
       "label": "5 Dec 2026 · 15:30 SGT",
       "generated_at": "2026-12-05T07:40:00Z",

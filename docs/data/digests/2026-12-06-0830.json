@@ -1,0 +1,64 @@
+{
+  "edition": "2026-12-06-0830",
+  "edition_label": "6 Dec 2026 · 08:30 SGT",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T00:35:22Z",
+  "reading_minutes": 1,
+  "items": [
+    {
+      "headline": "Analog Devices to buy AI-focused chipmaker Alif Semiconductor for $1.35bn",
+      "summary": "Analog Devices has agreed to acquire Alif Semiconductor, a maker of AI-oriented semiconductor products, for $1.35bn, according to Japanese-language reports. Financial terms beyond the headline price were not disclosed.",
+      "why_it_matters": "The deal adds AI-focused chip technology to Analog Devices' portfolio at a moment when established semiconductor players are moving to acquire AI-capable designs rather than build them in-house.",
+      "summary_ja": "アナログ・デバイセズは、AI向け半導体製品を手がけるAlif Semiconductorを13.5億ドルで買収することで合意したと日本語報道が伝えた。価格以外の取引条件は明らかにされていない。",
+      "why_it_matters_ja": "大手半導体メーカーが自社開発ではなくAI対応チップ技術の買収に動く中、今回の買収はアナログ・デバイセズのポートフォリオにAI関連技術を加えるものである。",
+      "status": "new",
+      "prev": null,
+      "key": "analog-devices-alif-semiconductor",
+      "ids": [
+        "05a1991de6a4c1"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdTdjaVV0UVJlUDFmcll5VVZyNkhjLVNCQ05ScUE3cEktRzRLT0Rwbk9vTDFacVdjTzZXQkdFR3lIVUt5TU85X09GdFRzekppU0hYNnpTZW5DMi1hLXY5RzdWWlNtRmhjVTFlQWVuMUFablRzVzlIQnROUFZIc3U5c2dvNGlweUVrYUR0ZDZ0S1YxUUY5QVlRajUwYjA4ZHNRS3p2cjRMM0VuQQ?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis",
+        "TMT"
+      ]
+    },
+    {
+      "headline": "Japan government approves MBK Partners' acquisition of Artemira, economic-security review criteria still unclear",
+      "summary": "Japan's government has approved private equity firm MBK Partners' acquisition of Artemira, according to Japanese-language reports. The criteria used in the economic security review of the deal remain unclear.",
+      "why_it_matters": "The approval clears a regulatory hurdle for a sponsor-backed buyout, but the lack of clarity on the review standards leaves foreign and Asian private equity firms uncertain how future acquisitions of Japanese targets will be screened.",
+      "summary_ja": "日本政府は、プライベートエクイティ(PE)のMBKパートナーズによるアルテミラ買収を承認したと日本語報道が伝えた。この買収に対する経済安全保障審査の基準は依然明らかになっていない。",
+      "why_it_matters_ja": "スポンサー主導の買収案件が規制上の関門を通過した一方、審査基準が不透明なままであることは、日本企業の買収を目指す海外・アジア系PEファンドにとって、今後どのような基準で審査されるか見通しにくい状況を残す。",
+      "status": "new",
+      "prev": null,
+      "key": "mbk-artemira-approval",
+      "ids": [
+        "9cb0712cf88333"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LZzZBV3ozQ3B3bUctU2d1SlNMaG1Lb21vbUZHbXNYempqM2pDbGZybDhaWC1KY0Y3NzBUMkhJOV9GbXdPbXljZWZnRlJ6Q1ZrWHZKY3pqVUcwOTdz?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Public / Macro"
+      ]
+    }
+  ]
+}
