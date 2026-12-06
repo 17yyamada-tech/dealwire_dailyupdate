@@ -1,0 +1,124 @@
+{
+  "edition": "2026-12-06-1230",
+  "edition_label": "6 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T04:35:11Z",
+  "reading_minutes": 1,
+  "items": [
+    {
+      "headline": "I-ne's go-private tender offer priced at ¥2,248 a share, an 11% discount to its last close",
+      "summary": "Botanist haircare maker I-ne has set the price for its management buyout tender offer at ¥2,248 per share, about 11.15% below its November 19 closing price, Japanese media reported. The company's shareholder loyalty-point benefit will be honoured through the June 30 record date and then discontinued.",
+      "why_it_matters": "A tender offer priced below the pre-announcement close is unusual in Japan and suggests minority holders have little leverage to push for a higher price before the MBO completes.",
+      "summary_ja": "ヘアケアブランドBOTANISTを展開するI-neは、経営陣によるMBOのTOB価格を1株2,248円に設定したと日本メディアが報じた。これは11月19日の終値より11.15%低い水準である。株主優待は6月30日基準日分を最後に終了する。",
+      "why_it_matters_ja": "公表前の終値を下回る価格でのTOBは日本では珍しく、少数株主がMBO完了前に価格引き上げを求める交渉力をほとんど持たないことを示す。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-04-1230",
+        "index": 3
+      },
+      "key": "ine-botanist-mbo-delisting",
+      "ids": [
+        "861696c08f4bc4"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SNi1xOEpIb2NBeHdHQmhmZWlHOHZIUEpyM3R4cHhJUGx2NGpMQjJvcDdWTUVEWjViNnRqdTVyZmFheEt5N3hVanBvWFc?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Skylark to acquire Fukuoka ramen chain ShinShin for ¥12bn",
+      "summary": "Restaurant group Skylark has agreed to acquire ShinShin, a Fukuoka-based ramen brand, for about ¥12bn, Japanese-language reports said. ShinShin reportedly plans to expand to 300 outlets within five years, including its first entry into the Kanto region.",
+      "why_it_matters": "The deal gives Skylark, Japan's largest restaurant chain operator, a foothold in a fast-growing regional ramen brand as it looks to diversify beyond its core family-restaurant format.",
+      "summary_ja": "外食大手すかいらくは、福岡を拠点とするラーァンブランドShinShinを約120億円で買収することで合意したと報じられた。ShinShinは5年で300店舗体制への拡大を計画していり、関東への初出店も含まれるとされる。",
+      "why_it_matters_ja": "この買収により、国内最大の外食チェーン運営会社であるすかいらくは、急成長する地方発のラーァンブランドに足場を得る。ファミリーレストラン主体の事業からの多角化を進める動きである。",
+      "status": "new",
+      "prev": null,
+      "key": "skylark-shinshin-acquisition",
+      "ids": [
+        "f59e4af212bc56",
+        "2e7fa59c14ebcc"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMUThVNGkwM0h4cVhLbkhWREE1emtBVDhTRXR3ZnhLQkRtb0NjLXk4Tm1tdWNKV3A5VDdNR3ZWRWFtTmRVNXI3TkdFN2FpbkZkOE1UNA?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9GR3RQTldSWkxTYVZ0OGhSTlF0WVhVRDdxZmNMNVdNc2U2dl9TVlJzNlJBcUlRMUlBOTZlZk9LbjRBbVk5c2ZpLVFSUGJVYlZK?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other",
+        "Consumer"
+      ]
+    },
+    {
+      "headline": "Bumble founder to get $5.7m severance as Ithaca Holdings' buyout of the dating app completes",
+      "summary": "The acquisition of dating app Bumble by investment firm Ithaca Holdings has completed, Japanese-language reports said. Bumble's founder will receive a $5.7m severance payment, and about $72.6m of her shares will convert into equity in the new, privately held parent.",
+      "why_it_matters": "The close takes Bumble out of public markets under Ithaca's control, confirming that this year's dating-app buyout talk has moved into completed deals.",
+      "summary_ja": "出会い系アプマBumbleに対する投資会社イサカ・ホールディングスによる買収が完了したと報じられた。Bumble创業者は570万ドルの退職金を受け取り、同氏が保有する株式のうち約7,260万ドル相当は非公開化後の新会社の株式に転換される。",
+      "why_it_matters_ja": "買収完了によりBumbleはイサカの傘2下で非公開企業となる。出会い系アプリをめぐる買収の動きが交渉段階から完了段階に進んだことを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "bumble-ithaca-close",
+      "ids": [
+        "5eb62718569070"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZZ2lNd3BEY1YyX2FRM0gxajBaeDcyemRZZW1vczNrcENPMkZHNGlDRkwtVWJsWFZFOTBObkpIVGI1NlItLWFMdmVzYjNFVnhyWVFqbkxTaDhadmgtMkhNTDFhcTB5aElJY0VrZGdIeU82VlFS?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Google acquires data assets of a bankrupt Japanese airline for ¥1.5bn",
+      "summary": "Google has acquired the data assets of a bankrupt Japanese airline for about ¥1.5bn, Japanese media reported.",
+      "why_it_matters": "The purchase shows large technology platforms are willing to pay for data assets stranded in corporate bankruptcies, even from distressed carriers with little else of value left to sell.",
+      "summary_ja": "グーグルは経営破綻した日本の航空会社のデータ資産を約15億円で買収したと日本メディアが報じた。",
+      "why_it_matters_ja": "大手テック企業が、破綻企業に残るデータ資産に対価を支払う意思を示すものであり、他に価値ある資産がほとんど残っていない破綻航空会社であっても対象になり得ることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "google-bankrupt-airline-data",
+      "ids": [
+        "8e59de87ecffdb"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oczd0SFlFTHl4ZzBnOUNFellILWpJMldMNHA1c1hhbHdBeXBkckVNQ0p6TmFuRTgtckxzR1RNTGwyOTlabGVZTEtVMW02X1pmSlZIX0NIdDZzRFAtc3NsckR2WlB6WkdGWkZCMzJOamhNZlJLRzQ2aGd3c3FqdTA?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}
