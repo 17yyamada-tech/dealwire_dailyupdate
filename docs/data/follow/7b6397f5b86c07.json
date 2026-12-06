@@ -4,12 +4,16 @@
  "link": "https://www.businesstimes.com.sg/companies-markets/us-dollar-dips-oil-eases-yen-jumps-japan-remarks",
  "source": "The Business Times",
  "published": "2026-09-27T13:31:03Z",
- "checked_at": "2026-12-06T04:48:38Z",
+ "checked_at": "2026-12-06T07:49:47Z",
  "status": {
   "as_of": "2026-12-06",
-  "text": "USD/JPY hit a four-month high of 160.99 on Dec 2; Katayama warned of 'bold action' on Dec 3, as swaps still imply ~93% odds of a Dec 17-18 BOJ hike to 1.5%.",
-  "text_ja": "ドル円は12月2日に4カ月ぶり高値160.99円。片山財務相は12月3日「断固たる対応」を警告。日銀の12月17~18日利上げ(1.5%)確率はなお約93%。",
+  "text": "Yen under pressure: USD/JPY hit a fresh high of 161.48 on Dec 4 as Katayama warned of possible renewed intervention; swaps still imply ~93% odds of a Dec 17-18 BOJ hike to 1.5%.",
+  "text_ja": "ドル円は12月4日に161.48円の新高値をつけた。片山財務相は再介入の可能性を警告。日銀の12月17~18日会合での利上げ(1.5%)確率はなお約93%。",
   "refs": [
+   {
+    "list": "since",
+    "url": "https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04"
+   },
    {
     "list": "since",
     "url": "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html"
@@ -87,6 +91,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-04",
+   "headline": "USD/JPY hits fresh high of 161.48 as Katayama warns Japan may intervene again, US pledges support",
+   "summary": "USD/JPY climbed back above 160 for the third time in 2026 and touched a fresh high of 161.48 during the week of December 4, after Japan spent roughly $97 billion on yen-buying intervention over the summer; Finance Minister Katayama warned Tokyo could step in again, and the US said it is ready to back Japan's efforts.",
+   "summary_ja": "ドル円は2026年に入り3度目の160円超えとなり、12月4日の週に過去最高の161.48円まで上昇した。日本は夏場に総額約970億ドルの円買い介入を実施しており、片山財務相は再び介入する可能性があると警告。米国もこうした東京の対応を支持する姿勢を示した。",
+   "source": "BabyPips",
+   "url": "https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04"
+  },
   {
    "date": "2026-12-03",
    "headline": "US Treasury's Bessent and Japan's Katayama hold call on yen; Katayama vows 'bold action' against rapid moves",
