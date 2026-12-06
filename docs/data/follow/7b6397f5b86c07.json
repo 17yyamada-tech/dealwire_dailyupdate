@@ -4,19 +4,19 @@
  "link": "https://www.businesstimes.com.sg/companies-markets/us-dollar-dips-oil-eases-yen-jumps-japan-remarks",
  "source": "The Business Times",
  "published": "2026-09-27T13:31:03Z",
- "checked_at": "2026-12-05T07:50:06Z",
+ "checked_at": "2026-12-06T00:52:30Z",
  "status": {
-  "as_of": "2026-12-03",
-  "text": "Hike bets firm further: Dec 1 reports say swaps imply about 93% odds the BOJ raises its rate to 1.5% from 1.25% at the Dec 17-18 meeting; USD/JPY holds near 159-160.",
-  "text_ja": "12月1日の報道で、スワップ市場は日銀が12月17~18日に政策金利を1.25%から1.5%へ上げる確率を約93%と見込む。ドル円は159~160円。",
+  "as_of": "2026-12-06",
+  "text": "USD/JPY hit a four-month high of 160.99 on Dec 2; Katayama warned of 'bold action' on Dec 3, as swaps still imply ~93% odds of a Dec 17-18 BOJ hike to 1.5%.",
+  "text_ja": "ドル円は12月2日に4カ月ぶり高値160.99円。片山財務相は12月3日「断固たる対応」を警告。日銀の12月17~18日利上げ(1.5%)確率はなお約93%。",
   "refs": [
    {
     "list": "since",
-    "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/"
+    "url": "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html"
    },
    {
     "list": "since",
-    "url": "https://www.investing.com/news/economy-news/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says-5054797"
+    "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/"
    }
   ]
  },
@@ -87,6 +87,22 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-03",
+   "headline": "US Treasury's Bessent and Japan's Katayama hold call on yen; Katayama vows 'bold action' against rapid moves",
+   "summary": "US Treasury Secretary Bessent and Japan's Finance Minister Katayama held a virtual call on Dec 3, 2026 to discuss the yen outlook; Katayama said Japan would take 'bold action' against rapid, one-sided FX moves, and USD/JPY briefly dipped from 160.72 to 160.51 before reversing.",
+   "summary_ja": "米財務長官ベッセント氏と日本の片山財務相は2026年12月3日、円相場の見通しについて電話会談を行った。片山氏は急激で一方的な為替変動には断固たる対応を取ると述べ、ドル円は一時160.72円から160.51円まで下げたが反発した。",
+   "source": "Japan Ministry of Finance (via FXStreet)",
+   "url": "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html"
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "USD/JPY breaks above 160 to four-month high of 160.99 despite Japanese verbal intervention",
+   "summary": "USD/JPY broke above the 160.00 level to a four-month high of 160.99 on Dec 2, 2026, as a widening US-Japan policy rate differential offset hawkish BOJ rhetoric and verbal-intervention warnings from Japan's finance ministry.",
+   "summary_ja": "ドル円は2026年12月2日、160円の節目を突破し4カ月ぶりの高値160.99円まで上昇した。日本の財務省による口先介入にもかかわらず、米日の政策金利差拡大が日銀のハト派的ではない発言を打ち消した。",
+   "source": "MarketPulse",
+   "url": "https://marketpulse.com/markets/usdjpy-bullish-breakout-widening-us-japan-rate-differential-overshadows-hawkish-boj"
+  },
   {
    "date": "2026-12-01",
    "headline": "Bloomberg: swaps imply about 93% odds BOJ hikes to 1.5% at Dec 17-18 meeting",

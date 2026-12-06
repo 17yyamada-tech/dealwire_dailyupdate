@@ -4,15 +4,15 @@
  "link": "https://www.channelnewsasia.com/business/spacex-tesla-merger-talks-progress-bloomberg-news-reports-6547466",
  "source": "CNA Business",
  "published": "2026-11-12T20:42:41Z",
- "checked_at": "2026-12-05T08:30:00Z",
+ "checked_at": "2026-12-06T00:52:30Z",
  "status": {
-  "as_of": "2026-12-05",
-  "text": "Talks continue: CNBC reports (Dec 3) both sides aim to announce an all-stock merger by Christmas, but Tesla chair Denholm told the AGM no agreement is reached and none is guaranteed.",
-  "text_ja": "CNBCは12月3日、両社がクリスマスまでに全株式交換型合併の発表を目指し交渉中と報道。同日の株主総会でテスラのデンホルム会長は合意未到達で保証もないと述べた。",
+  "as_of": "2026-12-06",
+  "text": "Unresolved: both sides still aim to announce an all-stock merger by Christmas, but no deal is signed; SpaceX and Tesla shares fell on Dec 4 after Denholm said no agreement exists.",
+  "text_ja": "交渉継続、未合意。両社はクリスマスまでに全株式交換型合併の発表を目指すが契約未締結。12月4日、デンホルム会長の発言を受けスペースXとテスラの株価が下落。",
   "refs": [
    {
     "list": "since",
-    "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+    "url": "https://www.techtimes.com/articles/332227/20261204/tesla-spacex-merger-not-yet-finalized-board-chair-says-elon-musk-backs-idea.htm"
    },
    {
     "list": "since",
@@ -63,6 +63,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-04",
+   "headline": "SpaceX shares fall below $135 IPO price, Tesla drops 2-3% after Denholm says no merger deal reached",
+   "summary": "SpaceX shares fell about 5% on Dec 4, 2026, dropping below their $135 IPO price, and Tesla shares fell about 2-3%, after Tesla chair Robyn Denholm told the Dec 3 annual meeting that no SpaceX-Tesla merger agreement had been reached.",
+   "summary_ja": "テスラのロビン・デンホルム会長が12月3日の株主総会で合併合意に未到達と述べたことを受け、スペースX株は12月4日に約5%下落し135ドルのIPO価格を割り込んだ。テスラ株も約2~3%下落した。",
+   "source": "Tech Times",
+   "url": "https://www.techtimes.com/articles/332227/20261204/tesla-spacex-merger-not-yet-finalized-board-chair-says-elon-musk-backs-idea.htm"
+  },
   {
    "date": "2026-12-03",
    "headline": "CNBC: SpaceX and Tesla aim to announce merger agreement by Christmas amid 'heated negotiations'",

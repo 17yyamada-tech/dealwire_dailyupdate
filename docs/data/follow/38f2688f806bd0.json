@@ -4,12 +4,16 @@
  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HQWozdFU2NHdnUjV0dm9xS1NqeEZWelRXQ0YwcXMtUEF6Sm1BTDBtRDZwUGowdnlCSGtKOTBVYXVKN253aF9naGNZWU1QZ05lUHdRVGR3aUZjcl9NdnZFVEZIcDdONlVIR25NejZoN3o4T2FDNC1V0gF8QVVfeXFMTktFcXBZNlRPNUxGWjYyRkVTMGNBcTlYVjc3LTlvZHA2b2dwaHV2QnVrZFdUdk1TM0VEdGo1Qy1xaHNqa3hFWEpUMkR3eV9DREZWMzFZZW9hTWFxVEJDR014M0tBbW5LamJBMmw4VGtqV3NtYVBVY3k0WHFSTA?oc=5",
  "source": "Japan M&A",
  "published": "2026-09-25T20:21:58Z",
- "checked_at": "2026-12-05T08:05:00Z",
+ "checked_at": "2026-12-06T00:52:30Z",
  "status": {
-  "as_of": "2026-10-29",
-  "text": "In talks, unresolved: Kobayashi received a ¥500bn+ non-binding take-private proposal from CVC and NSSK in September. Top shareholder Oasis Management now wants an open, competitive bidding process, not one favoring the family's preferred bidder.",
-  "text_ja": "小林製薬は9月、CVCとNSSKから5000億円超の非拘束的非公開化提案を受けた。筆頭株主オアシスは創業家が好む相手優先ではなく競争的な公開入札を求めている。",
+  "as_of": "2026-12-06",
+  "text": "Unsettled: CVC has withdrawn from its ¥500bn+ take-private bid for Kobayashi (Dec 3); partner NSSK is seeking a new co-investor, as top shareholder Oasis continues pushing for open, competitive bidding.",
+  "text_ja": "CVCは12月3日、5000億円超の小林製薬非公開化案から撤退。NSSKは新たな提携先を探す。筆頭株主オアシスは依然、競争的な公開入札を求める。",
   "refs": [
+   {
+    "list": "since",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/cvc-said-to-exit-kobayashi-buyout-plan-nssk-seeks-partner"
+   },
    {
     "list": "since",
     "url": "https://www.bloomberg.com/news/articles/2026-10-15/oasis-urges-competition-in-bids-for-scandal-tainted-kobayashi"
@@ -59,6 +63,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-03",
+   "headline": "CVC Capital exits Kobayashi Pharmaceutical take-private bid; NSSK searches for new partner",
+   "summary": "Bloomberg reported on December 3, 2026, citing people familiar with the matter, that CVC Capital Partners withdrew from its proposed joint take-private buyout of Kobayashi Pharmaceutical, while NSSK has not abandoned the plan and is looking for a new partner to proceed with the deal.",
+   "summary_ja": "ブルームバーグは2026年12月3日、関係者の話として、CVCキャピタル・パートナーズが小林製薬の非公開化(共同買収)提案から撤退したと報じた。NSSKは計画を断念しておらず、新たな提携先を探しているという。",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/cvc-said-to-exit-kobayashi-buyout-plan-nssk-seeks-partner"
+  },
   {
    "date": "2026-10-15",
    "headline": "Oasis Management publicly calls for competitive bidding process in Kobayashi take-private",
