@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-07-1530",
+      "label": "7 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-07T07:35:00Z",
+      "items": 7,
+      "headlines": [
+        "IOI Properties in due diligence to buy Frasers' 50% stake in Frasers Tower for about S$1bn",
+        "HealthKois closes first tranche of third healthcare VC fund at $80m",
+        "Yujin Investment Securities says TOB still undecided, stresses shareholder protection after pricing criticism"
+      ]
+    },
+    {
       "id": "2026-12-07-1230",
       "label": "7 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-07T04:35:00Z",

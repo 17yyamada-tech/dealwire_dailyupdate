@@ -1,0 +1,133 @@
+{
+  "edition": "2026-12-07-1530",
+  "edition_label": "7 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T07:35:00Z",
+  "reading_minutes": 3,
+  "items": [
+    {
+      "headline": "IOI Properties in due diligence to buy Frasers' 50% stake in Frasers Tower for about S$1bn",
+      "summary": "Malaysian developer IOI Properties is in due diligence to buy Frasers Property's 50% stake in the Frasers Tower office building in Singapore, according to sources cited by The Business Times. The price could come to about S$3,100 per square foot of net lettable area, or roughly S$1bn for the half stake.",
+      "why_it_matters": "A roughly S$1bn office deal would be one of Singapore's larger real-estate transactions this year and signals continued investor appetite for prime Singapore office assets even as rates stay elevated.",
+      "summary_ja": "マレーシアの不動産開発会社IOIプロパティーズが、シンガポールのオフィスビル、フレイザーズ・タワーに対するフレイザーズ・プロパティーの50%株式の買収に向けデューデリジェンスを進めていると、関係者の話としてビジネス・タイムズが報じた。価格は賃貸可能面積1平方フィート当たり約3,100シンガポールドル、半分の株式で約10億シンガポールドルとなる可能性がある。",
+      "why_it_matters_ja": "約10億シンガポールドル規模のオフィス取引が成立すれば今年のシンガポール不動産取引として大型のひとつとなり、金利が高止まりする中でも優良オフィス資産への投資需要が続いていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "ioi-properties-frasers-tower-stake",
+      "ids": ["d794fc26cf4355", "14b923d80374ba"],
+      "links": [
+        {"source": "The Business Times", "url": "https://www.businesstimes.com.sg/property/ioi-properties-due-diligence-buy-frasers-50-stake-frasers-tower-sources"},
+        {"source": "The Business Times", "url": "https://www.businesstimes.com.sg/property/ioi-properties-due-diligence-buy-50-stake-frasers-tower-s1-billion-sources"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["SG", "SEA"],
+      "sectors": ["Real Estate", "Infrastructure"]
+    },
+    {
+      "headline": "HealthKois closes first tranche of third healthcare VC fund at $80m",
+      "summary": "India-focused venture firm HealthKois has made the first close of its third healthcare-focused venture-capital fund at $80m, DealStreetAsia reported.",
+      "why_it_matters": "A fresh healthcare VC vehicle reaching $80m at first close shows investors still backing specialist India healthcare strategies even as broader VC fundraising stays slow.",
+      "summary_ja": "インド拠点のベンチャーキャピタル、ヘルスコイスが、3号目となるヘルスケア特化型VCファンドの1次クローズを8,000万ドルで実施したと、ディールストリート・アジアが報じた。",
+      "why_it_matters_ja": "新たなヘルスケア特化型VCファンドが1次クローズで8,000万ドルを集めたことは、VC全体の資金調達が低迷する中でも、インドのヘルスケア特化戦略への投資家の支持が続いていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "healthkois-healthcare-vc-fund",
+      "ids": ["d77e8fdcbdbc07"],
+      "links": [
+        {"source": "DealStreetAsia", "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOejN6dFQyczVQcnBFczhfejJwSzlNMTYtWnpIYnhpUTNTOGthbm1YVk1iUHN2NXlTY3Bid3NkVUR2ZC1vTWpldXE2V0lFZTdjaTdBN0xQMUswVXVGUE9qWGdnVW1uY2doREpTaTZXWDFxS1cyZURXQjhtWk5RZWNjQlZsaDdOdw?oc=5"}
+      ],
+      "categories": ["PE"],
+      "countries": [],
+      "sectors": ["Healthcare"]
+    },
+    {
+      "headline": "Yujin Investment Securities says TOB still undecided, stresses shareholder protection after pricing criticism",
+      "summary": "Yujin Investment Securities said a tender offer for Daol Investment Securities remains undecided and stressed it would protect general shareholders, according to Japanese-language reports, responding after South Korea's Capital Markets Grand Transformation Committee publicly criticized the pricing gap in its planned buyout of Daol.",
+      "why_it_matters": "Yujin's public reassurance shows regulatory pressure over minority-shareholder treatment is already shaping how the acquirer talks about deal structure, even before terms are finalized.",
+      "summary_ja": "ユジン投資証券は、ダオル投資証券に対する公開買付け（TOB）の実施はまだ未定であるとし、一般株主の保護を重視する方針を強調したと日本語報道で伝えられた。韓国の資本市場大転換委員会がダオル買収の価格差を公然と批判した後の対応である。",
+      "why_it_matters_ja": "ユジンが公に説明を強めたことは、少数株主の扱いを巡る規制当局の圧力が、買収条件が固まる前の段階から買い手側の説明の仕方に影響を及ぼしていることを示す。",
+      "status": "update",
+      "prev": {"edition": "2026-12-07-1230", "index": 2},
+      "key": "yujin-daol-securities-pricing",
+      "ids": ["5d35a24ffe962c"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRW8yYXlsMVdjYjJJblhoUVRZSEJ1RF9JaFZfVlBjV2JtUUNJY094WGpFenVyQ0IwVzY1Y1NvcWJfNWkwb0JHdkxBT2Jmd3ZPTlFuNXJQOEFkSjRYOHdSQks1ZHg3TVA0ODN4bzIzLVQxenhUaEx0dEVpbG1VeHMtSNIBlAFBVV95cUxQeUk4Y0o2Tnp1Nm9jcU9xa01GZU1JcVhCZVlyQmJFNVF4UjRIeldUcEpTS2Q5LXRtZ2ttTTJydEJLM0p3OURkTkhPSDE0b1k3RERvZE9yX1BtS251NWpKWUxvU1U1b3BJOTVST0h2QjhMRUZmR2xDbi1CZWRjdmRXXzg3M3RvUGVXWTQ2SW0tYzFHX09y?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Financials"]
+    },
+    {
+      "headline": "Plaza Holdings to make Hayate a wholly owned subsidiary via simplified share exchange, trading resumes",
+      "summary": "Plaza Holdings (TSE: 7502) said it will make Hayate Co., Ltd. a wholly owned subsidiary through a simplified share exchange, according to Japanese-language reports. Trading in Plaza Holdings shares was halted and then resumed from 11:16 local time following the announcement.",
+      "why_it_matters": "A share-for-share structure rather than a cash deal lets Plaza fold Hayate in without new funding, a common route for small-cap Japanese roll-ups.",
+      "summary_ja": "プラザホールディングス（東証7502）は、簡易株式交換により株式会社ハヤテを完全子会社化すると発表したと日本語報道で伝えられた。この発表を受け、プラザ株は売買が一時停止された後、現地時間11時16分より再開された。",
+      "why_it_matters_ja": "現金ではなく株式交換による手法を選んだことで、プラザは新たな資金調達なしにハヤテを取り込むことができる。日本の中小型株によるロールアップでよく見られる手法である。",
+      "status": "new",
+      "prev": null,
+      "key": "plaza-hd-hayate-subsidiary",
+      "ids": ["52c42b39a85d3b", "b7d79e4b866e85", "62ee1807246d60", "c9149bd864ef5c"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3M21kUlRTNHpPeWphNmo2WFNob1FZSGZTcGxleFNqY2VqTm9tNTJneWh2Z2FMSGgwSVhqZUFZMGpndG5Kc05pZ3hqdGRnOUZYRGo0VWZvUDdLM0JNaHBrMy1YRHRDdGZQZ3c?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0WWtPeF9vb1Bzbmg2TzdqbzliSEVVaGl2VXRLUnRORHIwUXFrR1JHLXlzYm9fS0RlQXdpRmxtd0VaYzlQNmJKZ1VRam9yOWdXMFh2bzZhNHVITmYzbTdGYTRFX1o3MUd1VS1qbFpZaHY?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1U3JMQnpWY0dzOXhuZHNWamt6dy1Mb0xMYnFZa3h6ZW1FMDBfVmZKdXNwYUxWQnNlZGV2ZlViR3Rpa3hONFdLd0tOVmdYY0FGVDZlYQ?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ3J3dEg0b2ZXTmVnZDFGbjVDM0xpWFpnRHJMTmZsaUp3U0UzVjRMUU15RWJTclRJcGlpd2RJdm9BU2VBWEJCdDZSenhCMUV3LXpyR0VobGFvSlYyOERXUV9PbjZ4d2hZTUVwUW5JZ3VIU3lYM0lsdWRjT05JYWhJa01ZamVYdUE?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["JP"],
+      "sectors": ["Other", "TMT"]
+    },
+    {
+      "headline": "Yokogawa Electric acquires production-scheduling software developer",
+      "summary": "Yokogawa Electric has acquired a developer of production-scheduling software, according to Japanese-language reports, aiming to broaden the technology's rollout across a wide range of industries. The target and financial terms were not disclosed.",
+      "why_it_matters": "The bolt-on adds planning software to Yokogawa's industrial-automation portfolio, part of a broader push by Japanese controls makers to bundle software with hardware.",
+      "summary_ja": "横河電機は生産スケジューラーを開発する企業を買収したと日本語報道で伝えられた。幅広い業種への展開強化が目的で、買収先企業名や金額は開示されていない。",
+      "why_it_matters_ja": "このボルトオン買収により横河電機の産業オートメーション事業に計画ソフトウェアが加わる。日本の制御機器メーカーがハードウェアにソフトウェアを組み合わせる動きの一端である。",
+      "status": "new",
+      "prev": null,
+      "key": "yokogawa-production-scheduler-acquisition",
+      "ids": ["572b02d132f252"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxOOW9tZ3NUUTJXYU9yOFJtM19tdk1JNWNGS3FXZDNiTDlmLVloNU91TXZnVmVjNVNmTDdJSG9KSnFBdURKbnBPYnF5Q0dPYUJyNWVsU1d1cklCdl9rczhxQjBOQ1c2dEYtdjVRQlNSU0xKNWpFT2FfRFNFblJpck1EWUhpam5xNE1MTU4zdVlMQlM0Y0VSaklLZU94cVc3VGgtcVdPV25MOTdvVXJ3SHp6SDJrSWtSYVktOGRqRnktZ0dmczlJdnJvdU9NOGRlelR0eldRQ2tOWWd0bTI4WWlHN3Riemxzb1h1eldjV2FXUVJBWUUtOV9DSUx6OHRlZ1BRTUlfbXBtSTQ0MTJFcW4tYm5uQmxzam16TXhYbDVkb05OekhmQ2VlY0gzRWZTNkFVTWhxSjlGZ0FUSVQ5eTVKVjZkYkN4b3VGckl3dUstYnViWjV4MzBLRlE5eEJTUXU4QUNIWG5pWlh1RDJ6NXpkalYyS0FBMnFHZ1Y4SkpZaVJZU1RkNTFNbHJNVk5aRmZNUS0xZ2pjazEtMkhTb2dGSzRLMy16YXFfN2VFemloaUMtY0lDWExjNUZ1OExTWHV2NnlaczBUVTRvd3pSNDZ5MTNrMy11NFgzWGE5aVM3M3JIVXNOLUppODMzVXZYSVp4ZlkzMmlFUGZrRW4yWFRJQXlDUGd2aUxWNzdodVd5aFk4NThKRjNKRzc0aEc4WWVPaURXSkNENVdTM0Q0WVRhMEdyLXNnRDZVX0ZpVUlqX2ZfVVRE?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "BRAND PORT and XICO merge under XICO name after raising ¥1.1bn",
+      "summary": "Japanese firms BRAND PORT and XICO have combined under the unified name XICO, according to Japanese-language reports, after raising about ¥1.1bn in the round, taking cumulative fundraising to ¥1.3bn.",
+      "why_it_matters": "Pairing a merger with a fresh capital raise shows smaller Japanese growth companies combining consolidation and fundraising rather than choosing one or the other.",
+      "summary_ja": "日本のBRAND PORTとXICOが経営統合し、社名を「XICO」に統一したと日本語報道で伝えられた。今回の調達額は約11億円で、累計調達額は13億円に達した。",
+      "why_it_matters_ja": "経営統合と資金調達を同時に行ったことは、日本の成長企業が統合と資金確保のどちらか一方を選ぶのではなく、両方を組み合わせる動きを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "brandport-xico-merger",
+      "ids": ["62ef7cb1b54702"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tcEJDX29lN25rc0N1RVB6X2ZqWU9hRng0ZnFsclhLRHB4SjVlODZpc054d2pvSk1lX2hEOVg2eTBVY3RQbk9LdURmZnpEcVU5VWhtNEpVU3c4ZWVoUl9VLVBxMWdLV3R5M3c?oc=5"}
+      ],
+      "categories": ["M&A", "Infra"],
+      "countries": [],
+      "sectors": ["Consumer", "Infrastructure"]
+    },
+    {
+      "headline": "Izumi Logistics takes Choei Transport as a wholly owned subsidiary to build out Kansai network",
+      "summary": "Izumi Logistics has made trucking firm Choei Transport a wholly owned subsidiary, according to Japanese-language reports, aiming to link up logistics networks across the Kansai region. Financial terms were not disclosed.",
+      "why_it_matters": "The deal is part of a wave of small logistics roll-ups in Japan as operators consolidate regional trucking networks to cut costs amid a driver shortage.",
+      "summary_ja": "イズミ物流は運送会社の長栄運送店を完全子会社化したと日本語報道で伝えられた。関西地域の物流ネットワーク連携の強化が目的で、金額などの条件は開示されていない。",
+      "why_it_matters_ja": "この買収は、ドライバー不足を背景に運送事業者が地域の物流網を統合して効率化を図る、日本における小規模な物流ロールアップの流れの一つである。",
+      "status": "new",
+      "prev": null,
+      "key": "izumi-logistics-choei-subsidiary",
+      "ids": ["5d84080d3d6102", "aebe34deb9182a"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82WS1Wc2F6c0IyS19RYmlnMFQzeGphZmY4aUREWFZHQ3dvUGF1Tzc2clZjbG9EaDFFckJzOFRvQnZEd19Hc3VxV3hVRmZwWDdmZUJGQXRna3Y2eDFPMTJV?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUUdNczNJaXFMVU5xMFpQeDRscFBFVU13cjEyOW40Vnk5RnUyVWs1a25TWkFBTVRSNFpSXzRHcFNHcGFhSUR1Q2FFak9oclJva09VUEJ4WGdhWWljR3EwbHpuZzBTYV9QeG1hQlg3Y2phZ2ZFcGpOUWpWQnRzdjlHQnJibzc0WW5JSTRxeEplOA?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["TMT", "Industrials"]
+    }
+  ]
+}
