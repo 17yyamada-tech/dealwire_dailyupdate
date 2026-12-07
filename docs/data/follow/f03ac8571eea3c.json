@@ -4,19 +4,19 @@
  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tXzM0a0JmZHp6NWIwR202UTJHUl9jVnRXMTFsd2JtNWxwMXlxdllaQU5yZkd4NFpPXzNYYktRam5xbFJMbkU3dHBMY3JpM3NQdWx6dmthMHMwUzFqX0VoZlphd3Jad3dTRDdPRQ?oc=5",
  "source": "Japan M&A",
  "published": "2026-11-09T13:24:04Z",
- "checked_at": "2026-12-06T07:47:38Z",
+ "checked_at": "2026-12-07T00:47:10Z",
  "status": {
-  "as_of": "2026-12-04",
-  "text": "Two-way contest continues: on Dec 3 Integral raised its TOB to ¥2,893/share (up to ¥3,210 with major-shareholder cooperation), edging past Advantage Partners' ¥3,200 cap; the founding family backs Integral, Mitsui backs the rival bid.",
-  "text_ja": "2陣営の攻防続く。インテグラルは12月3日TOBを2,893円(大株主協力時3,210円)に上げ、アドバンテッジの3,200円を上回る。創業家はインテグラル支持、三井は対抗案支持。",
+  "as_of": "2026-12-07",
+  "text": "Two-way contest continues: Kadoya's top two shareholders, Mitsubishi (26.9%) and Mitsui (21.9%), now both back Advantage Partners' rival bid (reported Dec 4), while Integral's TOB, raised to ¥2,893/share, runs to Dec 15.",
+  "text_ja": "かどや製油の大株主、三菱商事(26.9%)と三井物産(21.9%)が12月4日、アドバンテッジ案支持で一致。インテグラルは2,893円に上げたTOBを12月15日まで継続中。",
   "refs": [
    {
     "list": "since",
-    "url": "https://www.nikkei.com/article/DGXZQOUC014TG0R01C26A2000000/"
+    "url": "https://web.matrixnews.in/news/7bfmdipxz3ie4/mitsubishi-backs-aps-competing-bid-for-kadoya-sesame-mills"
    },
    {
     "list": "since",
-    "url": "https://www.media-ir.com/news/?p=189629"
+    "url": "https://www.nikkei.com/article/DGXZQOUC014TG0R01C26A2000000/"
    }
   ]
  },
@@ -55,6 +55,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-04",
+   "headline": "Mitsubishi Corp, Kadoya's top shareholder with 26.9%, said to back Advantage Partners' rival bid, joining Mitsui",
+   "summary": "Nikkei reported on Dec 4 that Mitsubishi Corp, Kadoya Seiyu's largest shareholder with roughly 26.9%, will support Advantage Partners' competing takeover proposal, joining second-largest shareholder Mitsui & Co., which had already backed the rival bid.",
+   "summary_ja": "日本経済新聞は12月4日、かどや製油の筆頭株主である三菱商事(出資比率約26.9%)がアドバンテッジパートナーズの対抗TOB案を支持すると報じた。既に対抗案支持を示していた第2位株主の三井物産に続く動きとなる。",
+   "source": "Matrix News (citing Nikkei)",
+   "url": "https://web.matrixnews.in/news/7bfmdipxz3ie4/mitsubishi-backs-aps-competing-bid-for-kadoya-sesame-mills"
+  },
   {
    "date": "2026-12-03",
    "headline": "Integral raises Kadoya tender offer to ¥2,893/share, up to ¥3,210 with shareholder cooperation, topping Advantage Partners' ¥3,200 cap; founding family and Mitsui split",

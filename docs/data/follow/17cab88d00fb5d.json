@@ -4,15 +4,15 @@
  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Lc3RjdmdYb3pWWG9zN1ljaWU2ZE00alZ3QmpOaG1aekJBcXpBM3Fja0d1a1JjY2hWSmlmemlXbVI0azR3dURvQUx6NGtZbVZhMkpDSnJ2cTA2NUdMLUR4NU9ha181YXllZkJnb0xZV0JndFVGWWV4T19lOHphWTQ?oc=5",
  "source": "Japan M&A",
  "published": "2026-09-27T10:00:23Z",
- "checked_at": "2026-12-06T07:48:15Z",
+ "checked_at": "2026-12-07T00:47:10Z",
  "status": {
-  "as_of": "2026-11-25",
-  "text": "Agreed, pending close: Payward is buying Lithuania's Saldo Bank (Oct 14) and Tribe Capital (~$2.6bn AUM, Nov 18); on Nov 24 its Krak unit unveiled two US credit cards with up to 4% bitcoin cashback.",
-  "text_ja": "Paywardはサルドバンク買収(10月合意)とトライブ・キャピタル買収(11月18日合意)を27年中に完了予定。11月24日、傘下Krakが最大4%還元のカード2種を発表。",
+  "as_of": "2026-12-07",
+  "text": "Expanding into banking via multiple pending deals: Payward won conditional OCC approval (Dec 4) to charter a digital-asset trust bank, while its Saldo Bank and Tribe Capital acquisitions remain unclosed, expected in 2027.",
+  "text_ja": "Paywardは複数の銀行関連買収を進行中。12月4日に米OCCから信託銀行設立の条件付き認可を取得。サルドバンクとトライブ・キャピタルの買収は未完了で2027年中の完了を見込む。",
   "refs": [
    {
     "list": "since",
-    "url": "https://primexbt.com/news/kraken-owner-payward-agrees-to-buy-ceo-arjun-sethis-venture-firm-tribe-capital/"
+    "url": "https://blog.kraken.com/product/kraken-prime/kraken-prime-to-add-federally-chartered-custody-through-payward-national-trust-company"
    },
    {
     "list": "since",
@@ -20,7 +20,7 @@
    },
    {
     "list": "since",
-    "url": "https://www.theblock.co/news/business/2026-11-24-kraken-krak-early-2027-launch-us-credit-cards-bitcoin-cashback-usdc-collateral-445498"
+    "url": "https://primexbt.com/news/kraken-owner-payward-agrees-to-buy-ceo-arjun-sethis-venture-firm-tribe-capital/"
    }
   ]
  },
@@ -67,6 +67,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-04",
+   "headline": "Payward wins conditional OCC approval to charter Payward National Trust Company for digital-asset custody",
+   "summary": "Kraken parent Payward announced on December 4, 2026 that it received conditional approval from the US Office of the Comptroller of the Currency to charter Payward National Trust Company (PNTC), a federally regulated bank for digital-asset custody; the approval is conditional, PNTC is not yet operational, and Payward said it will confirm timing once remaining OCC requirements are met.",
+   "summary_ja": "クラーケン親会社Paywardは2026年12月4日、米通貨監督庁(OCC)からデジタル資産カストディ専門の信託銀行Payward National Trust Company(PNTC)の設立について条件付き認可を得たと発表した。認可は条件付きでPNTCはまだ稼働しておらず、残る要件を満たした後に開始時期を示すとした。",
+   "source": "Payward (press release)",
+   "url": "https://blog.kraken.com/product/kraken-prime/kraken-prime-to-add-federally-chartered-custody-through-payward-national-trust-company"
+  },
   {
    "date": "2026-11-24",
    "headline": "Payward's Krak unit opens US waitlist for two bitcoin-cashback credit cards, including a USDC-secured card, targeting early 2027 launch",
