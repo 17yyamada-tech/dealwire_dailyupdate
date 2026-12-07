@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-07-1230",
+      "label": "7 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-07T04:35:00Z",
+      "items": 6,
+      "headlines": [
+        "Warburg Pincus withdraws $1.5bn buyout proposal for Australia's Ingenia Communities, ending contest with AVID",
+        "OmniVision Group's roughly $1.3bn acquisition faces regulatory review, shares fall",
+        "South Korean watchdog publicly criticizes Yujin Investment Securities' Daol Investment Securities buyout over pricing gap"
+      ]
+    },
+    {
       "id": "2026-12-07-0830",
       "label": "7 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-07T00:36:24Z",
