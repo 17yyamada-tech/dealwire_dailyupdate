@@ -1,0 +1,128 @@
+{
+  "edition": "2026-12-07-0830",
+  "edition_label": "7 Dec 2026 · 08:30 SGT",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T00:36:24Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "Authentic Brands Group enters exclusive talks to acquire denim label True Religion",
+      "summary": "Authentic Brands Group is in exclusive negotiations to acquire apparel brand True Religion, reports said. Financial terms were not disclosed.",
+      "why_it_matters": "The approach extends ABG's run of consumer-brand acquisitions this year, adding another household denim name to a licensing portfolio it has been building through deals such as O'Neill.",
+      "summary_ja": "オーセンティック・ブランズ・グループは、アパレルブランドのトゥルー・リリジョンの買収に向けて独占交渉を進めていると報じられた。買収金額は開示されていない。",
+      "why_it_matters_ja": "この交渉は、今年同社が続けてきた消費財ブランド買収の延長線上にある。オニールなどの買収で築いてきたライセンスポートフォリオに、知名度のあるデニムブランドを新たに加える動きである。",
+      "status": "new",
+      "prev": null,
+      "key": "abg-true-religion-acquisition",
+      "ids": ["b1428c668cf187"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMilgVBVV95cUxOUzJSdkRyUWhVUktRdm9neFh2NUdPZmpFeTByb3pNQXFkXzNhU3dwWjBXNkFpUHRlN1NlMG11NVBSTllBbU45TmJIazN2dmNrTVNNTmE5NHhETE1VbWdwSzIyQlZtcE8tZllQa0FHeTNVemd4NjlndkN3NEVTaWltTjdfcUtCMTFaVEJ4UnlPaWQzZGR2UldVM1h1aXJlRm5uTWhyR1N4MzFGaUxZUThINW9LWnJ4TFQ4X3ZOVTNIckRzX3B2LTFFd0dheG5HLWhpQktMV093dUNuU1UzdGJJdWxJemt0UDNCVjJ2cmZFbGt5UnRXOExTMVpSbFM0RW51ektFU1hHVzZCblVpSzQtblQ4OXZyT1hrUDRpOVpTRjJhQmhQdHlSaTcyaUJMdVF0ajZhMFQ2eDJ6ZVhqUlBXR0FpanpYbHVqa0hMWnp1WDN1V0ZRaGE4ckhFRWVzTUQzVlZqMUp5cWIwUTM0RzZoWFowbDdFZnJZbjl3aklUaWZoTzZ2dzh0LW5zRXBtSHoweDJUWkVmMnZXb3FkbXBXdlo0a3g1TFcxaDV1UU5PWEZmb2lOanh6LUxhR01pRFU2UmNkZjJORFFuazB4SS1NZWVGMkVodnRQWFFONjN6eVk5Q3o5ZUZyM0FZTHVOMGducl9UTnZMS29pOUNwR3hDdjRQMlBiWDFOcWxaSzdYSnpIbnk0Vnh1dDdqck93RDdubmstMTU0VkpvYXVRdWZ3VmJKMWlfWUpyVS1nUkc2dDRENDgwYWVzeDk0WnctMUNtWExjVHE5Q3pBSVRPLWE2X2hLbnhXeHB2TkVTNTBJbWdBeWhmeVNxX28ycHY5WVdGNnZPeHpoSEsxX19OSVlQZWRqZTJNdw?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Adani Ports wins approval to buy shipping terminal near Mumbai, plans ₹20bn upgrade",
+      "summary": "Adani Ports has won approval to buy a shipping terminal near Mumbai. The company plans to invest ₹20bn to transform the Karanja facility into a modern, high-capacity port.",
+      "why_it_matters": "The approval adds another node to Adani's expanding ports network around India's largest commercial hub, reinforcing its position as the country's dominant private port operator as container volumes grow.",
+      "summary_ja": "アダニ・ポーツは、ムンバイ近郊の海運ターミナルの買収について承認を得た。同社はカランジャの施設に200億ルピーを投じ、近代的で高容量の港湾施設へ改修する計画である。",
+      "why_it_matters_ja": "この承認により、インド最大の商業拠点であるムンバイ周辺でアダニの港湾網がさらに拡大する。コンテナ取扱量の増加を背景に、同社のインド最大手民間港湾運営会社としての地位を一段と固める動きである。",
+      "status": "new",
+      "prev": null,
+      "key": "adani-ports-karanja-terminal",
+      "ids": ["ee3fb3b71903e5"],
+      "links": [
+        {"source": "The Business Times", "url": "https://www.businesstimes.com.sg/companies-markets/adani-ports-wins-approval-buy-shipping-terminal-near-mumbai"}
+      ],
+      "categories": ["M&A", "Infra"],
+      "countries": ["SG", "SEA"],
+      "sectors": ["Industrials", "Infrastructure"]
+    },
+    {
+      "headline": "Indonesia's Danantara development arm seeks investors for $3bn of projects",
+      "summary": "The development arm of Indonesian sovereign fund Danantara is seeking investors for a slate of projects worth $3bn, DealStreetAsia reported. The report did not specify which projects or sectors are involved.",
+      "why_it_matters": "A widening search for outside capital shows Indonesia's sovereign fund looking to bring in co-investors on state-linked development projects beyond the data-centre push it has flagged previously, a model other regional funds are watching.",
+      "summary_ja": "インドネシアの政府系ファンド、ダナンタラの開発部門が、総額30億ドル規模のプロジェクトに向けて投資家を募っていると、ディールストリート・アジアが報じた。対象となる具体的なプロジェクトや分野は明らかにされていない。",
+      "why_it_matters_ja": "外部資本の募集範囲が広がっていることは、ダナンタラが従来示してきたデータセンター分野への投資にとどまらず、国家関連の開発事業全般で共同投資家を取り込もうとしていることを示す。地域の他の政府系ファンドも注視する動きである。",
+      "status": "new",
+      "prev": null,
+      "key": "danantara-dev-arm-investors",
+      "ids": ["b202b4c87deb8f"],
+      "links": [
+        {"source": "DealStreetAsia", "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSWpjXzJlcnRDU1NHNnVtd0pEZFpQVEVrN2Z4VG00Tk1taElGcTBJXzRsWFRDVmJyNlpwLWdHcmNJS1pWaWJyVkgwMEE1OTdIdjRKMmpaLUhFRkMxb0R5dGJLRFVxcktBUXVnSlR6emE4TlpOOXdNd0Z0OWQ1ektGWUxMWHFWRlNhYjFxbjNWUVRBSF9JWEY2MA?oc=5"}
+      ],
+      "categories": [],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Hemisphere Media to acquire digital studio Mitu, combining to reach 100 million Latino viewers",
+      "summary": "Hemisphere Media has agreed to acquire digital media studio Mitu, reports said. The combined business is described as reaching an audience of 100 million Latino viewers.",
+      "why_it_matters": "Pairing a linear Spanish-language broadcaster with a digital-native studio gives Hemisphere a larger aggregated reach among US Latino audiences, a demographic advertisers are increasingly prioritising.",
+      "summary_ja": "ヒューズ・メディアはデジタルメディアスタジオのミトゥを買収することで合意したと報じられた。両社の統合により、ラテン系視聴者1億人規模のリーチを持つとされる。",
+      "why_it_matters_ja": "リニア放送のスペイン語メディアとデジタルネイティブのスタジオを組み合わせることで、ヒューズ・メディアは米国のラテン系視聴者に対するリーチを拡大できる。広告主がこの層への訴求を一段と重視するなかでの動きである。",
+      "status": "new",
+      "prev": null,
+      "key": "hemisphere-media-mitu-acquisition",
+      "ids": ["cdbdf42b731306"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HSHZ0RjdRV0c5d2Zsek0yTTR3bW5IT1hKdUQydUI5NHl5LW5NVkRlYXJEcWRURWFTbUxCdkVfSEZGU19ldUVVTEx3Zm5PU1B1YWdIRDhR?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["TMT"]
+    },
+    {
+      "headline": "China's Kuaiyi Elevator to buy Jiangmu Zhihui for Rmb468m, entering optical-inspection equipment",
+      "summary": "Chinese elevator maker Kuaiyi Elevator has agreed to acquire Jiangmu Zhihui for about Rmb468m, reports said. The deal marks Kuaiyi's entry into the optical-communications inspection equipment field.",
+      "why_it_matters": "An elevator manufacturer diversifying into optical-component testing points to established Chinese industrial makers looking outside their core business lines as domestic elevator demand growth slows.",
+      "summary_ja": "中国のエレベーターメーカー、快意電梯は江木智慧を約4.68億元で買収することに合意したと報じられた。この買収により、同社は光通信検査機器分野に新規参入する。",
+      "why_it_matters_ja": "エレベーターメーカーが光通信部品の検査分野に多角化する動きは、国内のエレベーター需要の成長が鈍化するなか、中国の既存工業メーカーが本業以外の分野に目を向けていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "kuaiyi-elevator-jiangmu-zhihui",
+      "ids": ["117a055aa9591c"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEYm5xZFloZ0RjVmFmQXNLbFJRWlhTd0FYVXRwa3JfSDlhVWgzRl9jNEtYeVhNRkVjQ2xkTUdRU3JrMFhtdGVyQ3V4T1gyS1VmNFlIX2ZLam1UYlBhYmJMaHE5V0M3R2RRdDNhbndURGpzb2h6?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["TMT"]
+    },
+    {
+      "headline": "Japan's Chori makes chemical trading house Shoko Tsusho a subsidiary",
+      "summary": "Japanese trading company Chori has made chemical trading house Shoko Tsusho a subsidiary, reports said. Financial terms were not disclosed.",
+      "why_it_matters": "The deal consolidates two mid-sized Japanese trading houses in the chemicals-distribution channel, a sector under pressure to add scale as commodity-trading margins compress.",
+      "summary_ja": "日本の商社である蝶理は、化学品商社の昭光通商を子会社化したと報じられた。買収金額は開示されていない。",
+      "why_it_matters_ja": "この買収は、化学品流通の分野で日本の中堅商社2社を統合するものである。コモディティ取引のマージン圧縮が進むなか、規模拡大への圧力が強まっている業界での動きである。",
+      "status": "new",
+      "prev": null,
+      "key": "chori-shoko-tsusho-subsidiary",
+      "ids": ["fa7af69fe9bd65"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uVnlObVRvblY2ajRkUG1XeG1Wd2czNXVwQ0w2YW9jc3RRbGkyaEQxZmR1c3RDSGY4MzdBUDdoaWtFal81bUdfVDhMQXZybjhVbUhV?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Industrials", "Materials"]
+    },
+    {
+      "headline": "South Korea's Redis Partners buys semiconductor-equipment maker TST for about ¥2.4bn",
+      "summary": "Emerging private-equity firm Redis Partners has acquired South Korean semiconductor-equipment maker TST for about ¥2.4bn, reports said.",
+      "why_it_matters": "A newly formed sponsor taking on a small chip-tool maker shows private-equity appetite for semiconductor supply-chain assets continuing even at the smaller end of the Korean equipment sector.",
+      "summary_ja": "新興プライベートエクイティのレディス・パートナーズは、韓国の半導体装置メーカーTSTを約24億円で買収したと報じられた。",
+      "why_it_matters_ja": "新興スポンサーが小規模な半導体装置メーカーを買収したことは、韓国の装置メーカーの中でも規模の小さい領域において、半導体サプライチェーン資産へのプライベートエクイティの投資意欲が続いていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "redis-partners-tst-acquisition",
+      "ids": ["004b6de9a0f25d"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wYWc5Q3lDSnUzVTlCemQ0ckZybHJ4VF82M1NNN3BweXJsTWZQRWM5bEV1alpHcVVfUHhyOWNsY1VRX3JvV21YbFliNTNkWEwycXhGV0xhWmROQnVjYmZvQWVKVDF1a19ZNnR1d2RDTmNxNTFE?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["AI & Semis"]
+    }
+  ]
+}
