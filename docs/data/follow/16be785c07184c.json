@@ -4,19 +4,19 @@
  "link": "https://www.channelnewsasia.com/business/goldman-apollo-seek-buyers-40-billion-spacex-ai-chip-deal-bloomberg-news-reports-6525526",
  "source": "CNA Business",
  "published": "2026-11-04T21:54:23Z",
- "checked_at": "2026-12-07T04:48:03Z",
+ "checked_at": "2026-12-07T07:48:46Z",
  "status": {
-  "as_of": "2026-11-22",
-  "text": "SpaceX's ~$40bn Nvidia chip financing priced Nov 19-20: the $32bn bond tranche via Saturn Funding Trust cleared at yields above 8% (largest tranche 8.259%), and SPCX shares fell about 6.6% in response.",
-  "text_ja": "スペースXの約400億ドル融資で、320億ドルの債券が利回り8%超(最大8.259%)で発行、SPCX株は約6.6%下落した。",
+  "as_of": "2026-12-07",
+  "text": "SpaceX's Nvidia-chip financing priced Nov 20 at $44bn (upsized, oversubscribed) via Apollo-Goldman notes, after an initial $32bn bond tranche cleared above 8% yield on Nov 19-20; SPCX shares fell about 6.6%.",
+  "text_ja": "スペースXのGPU融資は11月20日、アポロ・ゴールドマン主導で440億ドル(増額・需要超過)に価格決定。先行の320億ドル債券部分は利回り8%超、SPCX株は約6.6%下落した。",
   "refs": [
    {
     "list": "since",
-    "url": "https://www.theedgesingapore.com/news/bonds-and-treasuries/spacex-sold-us32-bil-ai-chip-debt-yields-topping-8--bloomberg"
+    "url": "https://apollo.com/insights-news/pressreleases/2026/11/apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing-3407671"
    },
    {
     "list": "since",
-    "url": "https://finance.yahoo.com/technology/ai/articles/spacex-lenders-seek-safeguards-against-031830082.html"
+    "url": "https://www.theedgesingapore.com/news/bonds-and-treasuries/spacex-sold-us32-bil-ai-chip-debt-yields-topping-8--bloomberg"
    }
   ]
  },
@@ -47,6 +47,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-11-20",
+   "headline": "Apollo and Goldman Sachs price upsized, oversubscribed $44bn SpaceX GPU financing; BlackRock, GSAM, KKR anchor",
+   "summary": "Apollo Global Management and Goldman Sachs announced the pricing of approximately $44 billion of senior and subordinated notes to fund SpaceX's Nvidia GPU purchases, saying the offering was oversubscribed and increased in size after investor demand, with accounts advised by BlackRock, Goldman Sachs Asset Management and KKR providing anchor commitments.",
+   "summary_ja": "アポロ・グローバル・マネジメントとゴールドマン・サックスは、スペースXのエヌビディア製GPU購入資金として約440億ドルのシニア債・劣後債の価格決定を発表した。投資家需要を受けて規模を増額し需要超過となったとし、ブラックロック、ゴールドマン・サックス・アセット・マネジメント、KKRが運用する口座がアンカー投資家として参加したとした。",
+   "source": "Apollo Global Management (press release)",
+   "url": "https://apollo.com/insights-news/pressreleases/2026/11/apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing-3407671"
+  },
   {
    "date": "2026-11-20",
    "headline": "SpaceX prices $32bn Nvidia chip bonds at yields topping 8%, largest tranche 8.259%; shares fall 6.57% premarket",
