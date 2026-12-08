@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-08-1230",
+      "label": "8 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-08T04:34:30Z",
+      "items": 6,
+      "headlines": [
+        "IHH to lift Fortis Healthcare stake to about 35% in $453m India hospital consolidation deal",
+        "Northern Star rejects Gold Fields' roughly A$39bn takeover approach, cites fair value",
+        "Mattel shares jump over 6% on buyout speculation involving Authentic Brands Group"
+      ]
+    },
+    {
       "id": "2026-12-08-0830",
       "label": "8 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-08T00:35:18Z",

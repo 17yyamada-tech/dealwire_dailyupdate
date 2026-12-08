@@ -1,0 +1,174 @@
+{
+  "edition": "2026-12-08-1230",
+  "edition_label": "8 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T04:34:30Z",
+  "reading_minutes": 5,
+  "items": [
+    {
+      "headline": "IHH to lift Fortis Healthcare stake to about 35% in $453m India hospital consolidation deal",
+      "summary": "IHH Healthcare has agreed to consolidate India hospital assets under Fortis Healthcare in a deal valued at about $453m, according to The Business Times. The transaction is expected to raise IHH's stake in Fortis, an Indian public healthcare provider, from around 31.2% to 35.4%.",
+      "why_it_matters": "The move tightens IHH's control of its Indian hospital platform through a stake increase rather than a full buyout, a structure regional healthcare groups increasingly favour to manage regulatory and capital constraints.",
+      "summary_ja": "IHHヘルスケアは、インドの病院事業をフォーティス・ヘルスケア傘下に統合する取引に合意した。取引額は約4.53億ドル。これによりIHHのフォーティス株保有比率は約31.2%から35.4%に上昇する見込みだと、The Business Timesが報じた。",
+      "why_it_matters_ja": "完全買収ではなく出資比率の引き上げという形でインドの病院プラットフォームへの支配を強める手法であり、規制や資本面の制約を抱えるアジアのヘルスケアグループがこうした手法を選ぶ傾向が強まっている。",
+      "status": "new",
+      "prev": null,
+      "key": "ihh-fortis-india-consolidation",
+      "ids": [
+        "81ac0a8908d898"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/ihh-consolidate-india-hospitals-under-fortis-us453-million-deal"
+        }
+      ],
+      "categories": [],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "headline": "Northern Star rejects Gold Fields' roughly A$39bn takeover approach, cites fair value",
+      "summary": "Northern Star Resources has rejected a takeover proposal from Gold Fields valued at roughly A$39bn, according to Japanese-language wire reports. Northern Star's board said the proposal did not reach fair value for shareholders.",
+      "why_it_matters": "A rejection at this scale signals Northern Star's board sees more upside in staying independent, and puts pressure on Gold Fields to decide whether to raise its offer or walk away from one of the largest gold-sector consolidation attempts this year.",
+      "summary_ja": "ノーザン・スターは、ゴールド・フィールズからの約390億豪ドル規模の買収提案を拒否した。ノーザン・スター取締役会は、この提案は株主にとって適正な価値に達していないとの見解を示したと、日本語の通信社報道が伝えた。",
+      "why_it_matters_ja": "この規模の拒否は、ノーザン・スター取締役会が独立を維持する方が株主価値にかなうと判断していることを示す。ゴールド・フィールズは、今年最大級とされる金鉱業界の統合案件において、提示価格を引き上げるか撤退するかの判断を迫られる。",
+      "status": "new",
+      "prev": null,
+      "key": "northern-star-gold-fields-rejection",
+      "ids": [
+        "97df39a4dcabb6",
+        "3c872f10d98b19"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81bzY3eGVZZ0d6TzBFZHFrcmcyekNPeW8ta3RObkdrRW0zUjZVTVpvMVk2X0ZVZzJTZ0h4Y3hVQUVjamtvWnhnVC03VXo2ZW4tUDN0dVRvejg4ckJVVmxVREJOcUdqdGozQ1ZtSWU2M3o?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Zdy1wZnJJbmN4YTBqME52cFRRNEM3dzlZdDRlNVRqU3k3XzNOV2lJc2dZYmRkZGdUTUVZOHY3ZXZTUlFOZlpwR01LUDkyenpMYjhCWEtrb1U1bm5naU1FOTRvZmNxaTdONlhpcHpDa1FsT1Zo?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Mattel shares jump over 6% on buyout speculation involving Authentic Brands Group",
+      "summary": "Mattel shares surged more than 6% after reports speculated that brand-management firm Authentic Brands Group (ABG) could pursue a buyout of the toy maker, according to Japanese-language wire reports citing Investing.com.",
+      "why_it_matters": "A speculative buyout approach from a brand-management firm for a listed toy major would be an unusually large move for ABG's playbook, and the share reaction shows the market is treating the speculation as credible even before any formal offer.",
+      "summary_ja": "マテル株は、ブランド管理大手オーセンティック・ブランズ・グループ（ABG）による買収観測を受けて6%超急騰した。Investing.comを引用する日本語の通信社報道が伝えた。",
+      "why_it_matters_ja": "上場する大手玩具企業への買収観測は、ABGの通常の買収規模からすると異例の大きさであり、正式な提案が出ていない段階でも市場がこの観測を信頼できるものとして受け止めていることを株価の反応が示している。",
+      "status": "new",
+      "prev": null,
+      "key": "mattel-abg-buyout-speculation",
+      "ids": [
+        "91977eacabfd0d"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03Znl6VTdzTUhtc1Z5VGhhN3ctcHFTWTNNRGRrS2Z3NHQ3VHM0RHlwcFlBSFZxbVlqUGc2NTd4TWxwMmdkYzltZno0akUtQzhNaVhleXdLQU9zQ0ZDS1hpREt5RFFrVFppY19JZzFFWlI?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "State-backed funds and energy firms line up as suitors for Shell's Malaysia asset",
+      "summary": "State-backed funds and energy companies are among the parties circling an asset Shell is selling in Malaysia, according to DealStreetAsia.",
+      "why_it_matters": "Sovereign and strategic buyers both testing interest in the same Shell asset points to competitive tension in the sale process, and continued consolidation of energy and upstream infrastructure assets across Southeast Asia.",
+      "summary_ja": "シェルがマレーシアで売却する資産について、国営系ファンドやエネルギー会社が買い手候補として名を連ねていると、DealStreetAsiaが報じた。",
+      "why_it_matters_ja": "同一資産に政府系ファンドと戦略的買い手の双方が関心を示していることは、売却プロセスでの競争が激しくなっていることを示し、東南アジアのエネルギー・上流インフラ資産の統合が続いていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "shell-malaysia-asset-sale-suitors",
+      "ids": [
+        "d51c7d46c7fe55"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhdnpNM1FEUFhqSThTM0l6Nk1tcTF1SXltTi01NnM5UlNlOHUydHlOdWprcFRLclRzbWxfWE56MlpQb0tzVXFtX09ub0Y4WTNWOG5oSDNCdWpCd2lCb091Y0ppdk5NZ1RTMUduNlRQY25HbGFmdnozeFVncw?oc=5"
+        }
+      ],
+      "categories": [],
+      "countries": [
+        "SEA"
+      ],
+      "sectors": [
+        "Energy"
+      ]
+    },
+    {
+      "headline": "Asia private credit fund flags Indonesia creditor risk after $680m dispute",
+      "summary": "An Asia-focused private credit fund has flagged creditor-protection risks in Indonesia following a dispute involving about $680m, according to DealStreetAsia.",
+      "why_it_matters": "A lender publicly raising creditor risk in Indonesia could make other private credit funds more cautious about new Indonesian exposure, at a time when Asia private credit has been expanding quickly across the region.",
+      "summary_ja": "アジアに特化したプライベートクレジットファンドが、インドネシアで約6.8億ドル規模の紛争を受けて債権者リスクを指摘したと、DealStreetAsiaが報じた。",
+      "why_it_matters_ja": "特定の貸し手が公にインドネシアの債権者リスクを指摘したことで、急速に拡大しているアジアのプライベートクレジット市場において、他のファンドがインドネシアへの新規投融資に慎重になる可能性がある。",
+      "status": "new",
+      "prev": null,
+      "key": "asia-private-credit-indonesia-dispute",
+      "ids": [
+        "777d0edbf4b0f5"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMnF5YVRUZDdndGh5SWxfSER3MUk1aV9YblZKV0dWcnZmX2hweGJDbW9XazNjZk5hWm1WX3RBNjlRdjdDTXhHRVVrRVRnVVZsOUswV21Kb1NieTlKcHBkWVJtdlIxOFdsVzhUS3FiTHpPTWdJcFZ3TnZVVDA3QVFvMjUtNmxQNmVxTEhmU2JLWHBfdw?oc=5"
+        }
+      ],
+      "categories": [],
+      "countries": [
+        "SEA"
+      ],
+      "sectors": [
+        "Financials"
+      ]
+    },
+    {
+      "headline": "Two corporate shareholders emerge as obstacle to Integral's Kadoya Seiyu tender offer",
+      "summary": "Kadoya Seiyu shares fell for the first time in three sessions after reports that two corporate shareholders have become an obstacle to realising Integral's tender offer for the company, according to Japanese-language wire reports.",
+      "why_it_matters": "Identifying specific shareholders standing in the way shows the bidding war between Integral and the Mitsubishi- and Mitsui-backed rival camp is now a question of who controls enough stock to decide the outcome, not just who offers the highest price.",
+      "summary_ja": "かどや製油株は3営業日ぶりに反落した。法人株主2社がインテグラルによるTOB提案の実現にとって障害になっているとの報道を受けたもので、日本語の通信社報道が伝えた。",
+      "why_it_matters_ja": "特定の株主が障害として浮上したことは、インテグラルと三菱商事・三井物産が支援する対抗陣営との争いが、単に買付価格の高さだけでなく、結果を左右する株式を誰が握っているかという問題になっていることを示す。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-08-0830",
+        "index": 9
+      },
+      "key": "kadoya-seiyu-tob-bidding-war",
+      "ids": [
+        "eb5aeaac21ce6e"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8zOVhxekUxYlRGcEpjMWYyNXY2TDNLRXZjckd0ZG9xZXA5SkNZR19SZ2dSQnlWVnVUdkExdHp6VlUwSXNScnc?oc=5"
+        }
+      ],
+      "categories": [],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}
