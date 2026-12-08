@@ -4,19 +4,15 @@
  "link": "https://www.channelnewsasia.com/business/spacex-tesla-merger-talks-progress-bloomberg-news-reports-6547466",
  "source": "CNA Business",
  "published": "2026-11-12T20:42:41Z",
- "checked_at": "2026-12-07T07:48:54Z",
+ "checked_at": "2026-12-08T00:50:28Z",
  "status": {
-  "as_of": "2026-12-06",
-  "text": "Unresolved: both sides still aim to announce an all-stock merger by Christmas, but no deal is signed; SpaceX and Tesla shares fell on Dec 4 after Denholm said no agreement exists.",
-  "text_ja": "交渉継続、未合意。両社はクリスマスまでに全株式交換型合併の発表を目指すが契約未締結。12月4日、デンホルム会長の発言を受けスペースXとテスラの株価が下落。",
+  "as_of": "2026-12-08",
+  "text": "Collapsed: Tesla disclosed Dec 7 that it and SpaceX terminated merger talks after their special committees failed to agree on valuation; Tesla's special committee was dissolved and shares fell about 10.4%.",
+  "text_ja": "破談：テスラは12月7日、スペースXとの経営統合協議をバリュエーション等で合意できず終了したと開示。特別委員会は解散、同日株価は約10.4%下落した。",
   "refs": [
    {
     "list": "since",
-    "url": "https://www.techtimes.com/articles/332227/20261204/tesla-spacex-merger-not-yet-finalized-board-chair-says-elon-musk-backs-idea.htm"
-   },
-   {
-    "list": "since",
-    "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+    "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm"
    }
   ]
  },
@@ -63,6 +59,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-07",
+   "headline": "Tesla and SpaceX terminate merger talks after special committees fail to agree on valuation terms",
+   "summary": "Tesla disclosed in a Dec 7, 2026 SEC Form 8-K that it and SpaceX have terminated discussions on a potential business combination after the companies' special committees could not agree on terms, including valuation; Tesla's special committee was dissolved and its advisers' engagements ended. Tesla shares fell about 10.4% in regular trading that day.",
+   "summary_ja": "テスラは2026年12月7日付のSEC提出書類(8-K)で、スペースXとの経営統合協議を終了したと開示した。両社の特別委員会はバリュエーション等の条件で合意できず、テスラ側の特別委員会は解散、助言者との契約も終了した。同日、テスラ株は約10.4%下落した。",
+   "source": "Tesla Inc. (SEC Form 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm"
+  },
   {
    "date": "2026-12-04",
    "headline": "SpaceX shares fall below $135 IPO price, Tesla drops 2-3% after Denholm says no merger deal reached",
