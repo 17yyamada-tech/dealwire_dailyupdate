@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-08-1530",
+      "label": "8 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-08T07:35:54Z",
+      "items": 4,
+      "headlines": [
+        "Marubeni to acquire US haircare brand Kitsch for over ¥100bn, eyes Japan-US-Korea expansion",
+        "China's Meichen Technology to sell landscaping unit for 1 yuan, write off 553m yuan of debt",
+        "Zojirushi shares rise after move to fully absorb commercial pizza-oven maker Next"
+      ]
+    },
+    {
       "id": "2026-12-08-1230",
       "label": "8 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-08T04:34:30Z",

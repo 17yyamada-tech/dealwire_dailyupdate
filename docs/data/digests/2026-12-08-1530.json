@@ -1,0 +1,123 @@
+{
+  "edition": "2026-12-08-1530",
+  "edition_label": "8 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T07:35:54Z",
+  "reading_minutes": 3,
+  "items": [
+    {
+      "headline": "Marubeni to acquire US haircare brand Kitsch for over ¥100bn, eyes Japan-US-Korea expansion",
+      "summary": "Marubeni has agreed to buy Kitsch, a US haircare and styling-tools brand with annual sales of more than $500m, in a deal reported at over ¥100bn, according to Japanese-language reports. The Japanese trading house plans to use the brand to expand its beauty business across Japan, the US and South Korea.",
+      "why_it_matters": "The purchase gives Marubeni a sizeable, branded consumer business outside its traditional commodities and infrastructure trading, extending the push by Japan's sogo shosha to diversify into consumer and lifestyle brands.",
+      "summary_ja": "丸紅は、米ヘアケア・スタイリングツールブランドのKitschを買収することで合意した。Kitschの年商は5億ドル超。日本語報道によると、買収額は1000億円超と報じられている。丸紅はこのブランドを使い、日本・米国・韓国で美容事業を拡大する計画。",
+      "why_it_matters_ja": "今回の買収により、丸紅は従来の資源・インフラ分野の商権に加え、規模のあるブランド消費財事業を手に入れる。日本の総合商社が消費財・生活関連ブランドへの多角化を進める流れをさらに進めるものだ。",
+      "status": "new",
+      "prev": null,
+      "key": "marubeni-kitsch-haircare",
+      "ids": [
+        "cbabe7f4def92a",
+        "6065e4a8de0cdc"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OYW5ET1Y1UHhSY1VQTlFCWFdKa1l1bHBGTE9SYmdEQ3NyUkNwWTVOaFRrT3RXVjRhUURNbmZWdFVQRmRadUNNYTZYaTdhQmc2SnF5MmtJTjlWMnBhMVZnZXlkQ1VBX3dRbG9SX05RT0Q4VVpM?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0ZFMzaEtWOXllaTJyQnpKZ0FKbzVDVHdPaU8wMnJfRUExMmNGclk0WXBrNUdpamZjcVh4WFdpTEMyTVpBSkZ3VlQ2OWMzTlFPZDdj?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "China's Meichen Technology to sell landscaping unit for 1 yuan, write off 553m yuan of debt",
+      "summary": "Meichen Technology plans to sell Saishi Yuanlin, a landscaping subsidiary it bought for 600m yuan, for a nominal 1 yuan, according to the Japan M&A feed. The company will also forgive about 553m yuan of debt owed by the unit as part of the disposal.",
+      "why_it_matters": "The near-total write-down signals the subsidiary had become a significant drag on Meichen's balance sheet, underlining how quickly acquired assets can turn into credit losses in China's weaker property- and construction-linked sectors.",
+      "summary_ja": "美晨科技は、6億元で買収した造園子会社の賽石園林を、名目上1元で売却する計画。日本のM&Aフィードの報道によると、売却にあわせて同子会社が負う約5.53億元の債務も免除する。",
+      "why_it_matters_ja": "ほぼ全額の評価損計上は、この子会社が美晨科技のバランスシートの重荷になっていたことを示しており、中国の不動産・建設関連セクターが弱含む中で買収資産が急速に信用損失化しうることを浮き彫りにする。",
+      "status": "new",
+      "prev": null,
+      "key": "meichen-saishi-yuanlin-divestment",
+      "ids": [
+        "81ff4fe11c2ea5"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PalJ4U05EZnhIWG13VGZFWUQyZ0JfSnpYdHUyLXhRN0gtSTN4Qzk5Y0g0MU5sc1JrYXJXWjhIVG44QmZnSlpKZEdVdDJCVFRuSFhuREVNZjBGaDBnX0NEQkd0XzdIRmwxeFdIUzMyWXg0NEFw?oc=5"
+        }
+      ],
+      "categories": [
+        "Credit",
+        "M&A"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Zojirushi shares rise after move to fully absorb commercial pizza-oven maker Next",
+      "summary": "Zojirushi's stock rebounded after the Japanese appliance maker said it would make Next, a manufacturer of commercial pizza ovens, a wholly owned subsidiary, according to the Japan M&A feed. No transaction value was disclosed.",
+      "why_it_matters": "The deal pushes the household-appliance maker further into foodservice equipment, a category removed from its core consumer-kitchenware business and less exposed to Japan's soft domestic consumer spending.",
+      "summary_ja": "象印の株価は、業務用ピザオーブンを製造するネクストを完全子会社化すると発表したことを受けて反発した。日本のM&Aフィードの報道によれば、買収額は公表されていない。",
+      "why_it_matters_ja": "この買収により、家電メーカーである象印は、中核の家庭用キッチン用品事業とは異なり、国内消費の軟調さの影響を受けにくい外食・業務用機器分野への展開をさらに進める。",
+      "status": "new",
+      "prev": null,
+      "key": "zojirushi-next-pizza-ovens",
+      "ids": [
+        "7b2a6ec1f8d301"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9peFJ6b3dwQ2dnYy1SM1lpX0VabVBCbUF4WEpNMnAyUVplM3QtTDZlRWJEelVOYkhjMDA0b3p0N2FpUEloNVE?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Industrials"
+      ]
+    },
+    {
+      "headline": "Shin-Nihon Hotels buys Futsukaichi Onsen ryokan Taikanso to target inbound and business travellers",
+      "summary": "Shin-Nihon Hotels has acquired Taikanso, a ryokan in the Futsukaichi Onsen hot-spring town, and plans to renovate the property and rebuild its brand, according to the Japan M&A feed. The operator is targeting inbound tourists as well as business travellers.",
+      "why_it_matters": "The deal adds to a wave of ryokan acquisitions by hotel operators betting on sustained inbound tourism demand, repositioning ageing hot-spring properties for higher-paying foreign and corporate guests.",
+      "summary_ja": "新日本ホテルズは、二日市温泉の旅館「大観荘」を買収した。日本のM&Aフィードの報道によると、改装のうえブランドを再構築し、訪日客やビジネス客の開拓を目指すという。",
+      "why_it_matters_ja": "今回の買収は、訪日需要の持続を見込んだホテル運営会社による旅館買収の流れに加わるもので、老朽化した温泉旅館を、より高い客単価が見込める訪日客や法人客向けに再生させる動きだ。",
+      "status": "new",
+      "prev": null,
+      "key": "shin-nihon-hotels-taikanso-ryokan",
+      "ids": [
+        "a509cbc7c73a36"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OSlZ6Mi1NRmEwSjJRSUV5QlZLN0VsOTR6UmVZcndzWG14RUJlMzBVX0wzbmJ4clNsa0hMaGt4M1pTRGNaa1prREZlSlJ1MHNhNXRZMjhR?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}
