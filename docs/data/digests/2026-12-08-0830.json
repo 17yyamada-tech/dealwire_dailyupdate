@@ -1,0 +1,332 @@
+{
+  "edition": "2026-12-08-0830",
+  "edition_label": "8 Dec 2026 · 08:30 SGT",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T00:35:18Z",
+  "reading_minutes": 5,
+  "items": [
+    {
+      "headline": "Tesla and SpaceX call off merger talks after failing to agree on valuation",
+      "summary": "Tesla and SpaceX have ended talks on a merger of Elon Musk's two companies after the sides could not agree on valuation terms, according to wire reports. The dispute centred on the premium Tesla shareholders would receive, and Tesla shares fell as much as 8% in US trading on the news.",
+      "why_it_matters": "A deal would have ranked among the largest corporate mergers in history and tightened Musk's control across both companies; its collapse ends that integration bet for now, though some investors think a revived attempt cannot be ruled out.",
+      "summary_ja": "テスラとスペースXは、イーロン・マスク氏が率いる両社の経営統合に向けた協議を、企業価値の評価で折り合えず打ち切った。対立の核心はテスラ株主が受け取るプレミアムの水準で、この発表を受け米国市場でテスラ株は一時8%下落した。",
+      "why_it_matters_ja": "実現すれば企業合併史上最大級の案件となり、マスク氏による両社支配をさらに強めるはずだったが、今回の決裂によりその統合シナリオはいったん消えた。一部の投資家は再交渉の可能性も排除していない。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-04-0830",
+        "index": 3
+      },
+      "key": "tesla-spacex-merger-talks",
+      "ids": [
+        "ac36c1ca488e5c",
+        "9eb058d12f2183",
+        "e066f9b6972093"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/tesla-spacex-merger-talks-unravel-days-over-premium-tesla-shareholders"
+        },
+        {
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZUZrZ0FJUHRnZl9mZm93WkRUS2c4MXNmdVZSV192b3czYVZ0cEdZNEVQcUZlQ0xQM3B0R2hXb0RXRGxBTTZ5QTBvRldVTjYzc2dtQmFKcmJTWGlqV2VhMGgxdTQ3VDBKTkxHZ0dQS3YwNk9LS0hVLXVvVXBHbWZnY2JacmpNN3M?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SG",
+        "SEA",
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Verizon to buy Fidium Fiber for $6.5bn and Array's C-band spectrum for $1.5bn",
+      "summary": "Verizon has agreed to acquire fibre-optic broadband operator Fidium for $6.5bn, extending its fibre network to 39 states and adding about 2m additional passings, according to wire and Japanese-language reports. Separately, Verizon agreed to buy all of Array Digital Infrastructure's C-band spectrum licences for $1.5bn.",
+      "why_it_matters": "Together the deals give Verizon both the fibre footprint and the wireless spectrum to compete harder against cable and fixed-wireless rivals, and signal telecom operators are still willing to spend heavily on US network infrastructure.",
+      "summary_ja": "ベライゾンは光ファイバー事業者フィディウムを65億ドルで買収することで合意し、光ファイバー網を39州に拡大、カバー世帯数を約200万件追加する計画だと、通信社および日本語報道が伝えた。これとは別に、ベライゾンはアレイ・デジタル・インフラストラクチャーが保有するCバンド周波数帯すべてを15億ドルで取得することにも合意した。",
+      "why_it_matters_ja": "2つの取引によりベライゾンはケーブルや固定無線の競合に対抗する光ファイバー網と無線周波数帯の両方を手にする。米国の通信事業者が依然としてネットワーク基盤に大規模投資を続ける意欲があることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "verizon-fidium-array-spectrum",
+      "ids": [
+        "76f566ffdb9e5a",
+        "20739c732cc7ee",
+        "f996912f1430c4"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/verizon-acquire-fiber-optic-broadband-operator-fidium-in-65-billion-deal-6617951"
+        },
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/array-announces-sale-of-c-band-spectrum-to-verizon-for-1-5-billion-302958818.html"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01TEU5Y2lwRWJoWkd4b0I2Q3czWFhhYzZCdWdQRTlZeWxaTVdQM2p0azdwZWMtN09COHg0NDhnV01qVURlazlvaGNUOTdneERRdTk4U1ZhZHY5T2VUVUxOTG15SlpTbDF1VDNlM2V5blVFMlpK?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "Infra"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Infrastructure",
+        "Other"
+      ]
+    },
+    {
+      "headline": "Aquarian abandons $4.1bn Brighthouse Financial buyout after missing financing deadline",
+      "summary": "Aquarian Holdings has walked away from its roughly $4.1bn agreement to acquire Brighthouse Financial after missing a deadline to secure financing, according to Japanese-language reports and a Brighthouse SEC filing terminating the agreement. Brighthouse shares fell sharply on the news.",
+      "why_it_matters": "A buyer missing its own financing deadline on a multibillion-dollar insurance buyout is a rare, visible failure that will make other sellers and lenders more cautious about similar leveraged acquisitions of insurers.",
+      "summary_ja": "アクエリアン・ホールディングスは、資金調達の期限を逃したため、ブライトハウス・ファイナンシャルを約41億ドルで買収する契約から撤退したと日本語報道およびブライトハウスのSEC提出資料（契約解消）が伝えた。この発表を受けブライトハウス株は大きく下落した。",
+      "why_it_matters_ja": "数十億ドル規模の保険会社買収において買い手自身が設定した資金調達期限を守れなかった事例は珍しく、目に見える失敗であり、他の売り手や貸し手が同種のレバレッジド買収への姿勢を慎重にする材料となる。",
+      "status": "new",
+      "prev": null,
+      "key": "brighthouse-aquarian-deal-collapse",
+      "ids": [
+        "61005822719e45",
+        "c837a34736e534",
+        "19ce581cfd1801"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tUm1kaWRsZmJNWkZGNVpEbzZkam8zN0NhWnBfcXNDY1owQzZpdWRDc1ZhRzRTN29vbjZoWG50UTZtT09nNmh2ckMxZ0w4UEJrWVBxMWxVRXFUSk41b3ZZdF9FWU03bGg0eGFtbXplQmNtUnkz?oc=5"
+        },
+        {
+          "source": "SEC EDGAR 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1685040/000162828026077530/0001628280-26-077530-index.htm"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUk9saEZrUjBRSUFWZGdjbzI3Z2hVNHh4c3h6TUpYYUlhQ2ZJQ0hfQW1HdWZrSl9jT0NBMTJVOWxwSTlmSXo5YUtCdlpOaW9tS2w0UEtfejBTcnVPWm1sUS13Q0tJaGJVM1ZNaDJFMGRxWDFSUEx3blBkMDB1SmxNZlhnYmgyWk0?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "TPG in talks to buy ParetoHealth for about $6.5bn, Bloomberg reports",
+      "summary": "Private equity firm TPG is in talks to acquire ParetoHealth for about $6.5bn, Bloomberg reported, according to Japanese-language wires.",
+      "why_it_matters": "A deal at that size would be one of the larger sponsor-led healthcare transactions reported this week, a sign of continued private equity interest in healthcare platforms even though terms are not yet final.",
+      "summary_ja": "プライベートエクイティ企業のTPGが、ParetoHealthを約65億ドルで買収する交渉を進めていると、ブルームバーグの報道を引く日本語報道が伝えた。",
+      "why_it_matters_ja": "この規模の案件が実現すれば今週報じられたスポンサー主導のヘルスケア取引の中でも大型のひとつとなり、条件はまだ確定していないものの、プライベートエクイティのヘルスケア分野への関心が続いていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "tpg-paretohealth-buyout-talks",
+      "ids": [
+        "ef497ac2e37fed"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mWjZJZkJLLTFSSy1OcHBUZC00aDM5d212NkNvTzhvNGZqSmhiSzloejl2RGFIby1UeFBJaUVSYk0zbE1aYjNmeW1WemZpOThmVnlLZmcyNTdOQ3NoQWFYQ21WZmxuWERGcEhHSm0xU2p1WF83TWxR?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "PE"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Dana shareholders approve merger of mobility business with Eaton's mobility unit",
+      "summary": "Dana Incorporated said its shareholders overwhelmingly voted at a special meeting to adopt the previously announced merger agreement combining Dana with Eaton Corporation's mobility business, according to a company statement.",
+      "why_it_matters": "Shareholder approval clears one of the last hurdles before an industrial supplier combination can close, consolidating scale in vehicle drivetrain and mobility components as auto suppliers look for cost synergies amid slower vehicle demand.",
+      "summary_ja": "ダナ・インコーポレーテッドは、臨時株主総会において株主が圧倒的多数で、同社とイートン・コーポレーションのモビリティ事業を統合する既発表の合併契約を承認したと発表した。",
+      "why_it_matters_ja": "株主承認により、産業用サプライヤー同士の統合がクローズに向けた主要な関門の一つを通過した。自動車需要の鈍化を背景にコスト面の相乗効果を求める自動車部品大手同士が、車両駆動系・モビリティ部品分野での規模拡大を進める動きである。",
+      "status": "new",
+      "prev": null,
+      "key": "dana-eaton-mobility-merger-vote",
+      "ids": [
+        "b3443fbf0f9977"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/dana-stockholders-approve-combination-with-eatons-mobility-business-302959570.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "New York Times to buy film-review platform Letterboxd for $330m in cash",
+      "summary": "The New York Times has agreed to acquire film-review site Letterboxd for $330m (about ¥53bn) in an all-cash deal, according to Japanese-language reports, as part of a push to diversify beyond news. The company said the deal would be immediately accretive to its adjusted operating profit.",
+      "why_it_matters": "Buying a niche social platform with a loyal film-fan audience fits the Times's strategy of adding subscription products beyond news, and the accretive framing suggests the business is already profitable rather than a pure growth bet.",
+      "summary_ja": "ニューヨーク・タイムズは、映画レビュープラットフォームのLetterboxdを3.3億ドル（約530億円）の全額現金取引で買収することに合意したと日本語報道が伝えた。報道によれば、ニュース事業以外への多角化の一環だという。同社はこの買収が調整後営業利益に即時寄与すると説明した。",
+      "why_it_matters_ja": "映画好きの熱心な利用者を持つニッチなSNSを取り込むことは、ニュース以外のサブスクリプション事業を積み重ねるニューヨーク・タイムズの戦略に合致し、即時寄与という説明は単なる成長期待ではなく既に収益性のある事業であることを示唆する。",
+      "status": "new",
+      "prev": null,
+      "key": "nyt-letterboxd-acquisition",
+      "ids": [
+        "c203aa76aac71f",
+        "d48faaef8f27b5"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxanVVRUxkUkZlNkRUQmk4X0RyRHpjZk5zUU1ySl9FazhlT0xGTm9GbWhoT18zYnlhWlVHakF2UEtTQkMyOHhneWZnaERETTRTdzdsUmJCMVZJSldOQ1FwVFJBNk9mdjdPckxyaEsxbmF2MEM0?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU094eFlZendiSHU3LVAxWE9TT0NhSkpIeVVqckFkQy03UnJkODhHVEcya3VPWWYwcV9IMk5zOWRKYi1kck5jSW94TEpzZkl3NzN5SmFCQjVnLWRsSkRnWmt5YUVzM21KTjYwWkxCeUhobjlLbUp6OURKVWNER0JuUTZEQkRjOXdKTzJFSFYwbzlVb09QeUd1NHZLWHRCR0ZuaXFHOU4zd0R4WG5XVkFaYVJFZw?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Equifax completes acquisition of Mexican credit bureau Circulo de Credito",
+      "summary": "Equifax has completed its acquisition of Circulo de Credito, which it describes as the fastest-growing credit bureau in Mexico, expanding its presence into Latin America's second-largest economy, according to a company statement. Equifax said the deal is its 17th completed bolt-on acquisition in a continuing strategy of accretive, strategic purchases.",
+      "why_it_matters": "Buying a leading local credit bureau gives Equifax direct access to Mexican consumer credit data rather than a licensing or partnership arrangement, a template it has used repeatedly to expand its international credit-data footprint.",
+      "summary_ja": "エキファックスは、メキシコで最も急成長している信用情報機関と位置付けるシルクロ・デ・クレディトの買収を完了し、ラテンアメリカ第2位の経済大国への事業展開を拡大したと発表した。エキファックスによれば、この買収は同社にとって17件目のボルトオン買収であり、継続的な戦略的かつ即時収益寄与型の買収の一環だという。",
+      "why_it_matters_ja": "有力な現地信用情報機関を買収することで、エキファックスはライセンス供与や提携ではなく、メキシコの消費者信用データへの直接アクセスを得る。これは同社が国際的な信用データ事業の拡大に繰り返し用いてきた手法である。",
+      "status": "new",
+      "prev": null,
+      "key": "equifax-circulo-de-credito-acquisition",
+      "ids": [
+        "95c6925039bc03"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/equifax-completes-acquisition-of-circulo-de-credito-302959544.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Financials",
+        "Public / Macro"
+      ]
+    },
+    {
+      "headline": "AIMCo and Ardian to buy a combined stake in Germany's EWE energy utility",
+      "summary": "Canadian pension manager AIMCo has agreed to acquire a 6% indirect stake in German integrated energy utility EWE alongside an Ardian-managed vehicle, according to a company statement. Ardian first invested in EWE in 2020, since when the utility has kept investing in its energy networks and growing in renewables, telecoms and electromobility.",
+      "why_it_matters": "A large institutional investor adding to an existing infrastructure holding, rather than a new entrant buying in, points to continued appetite for stable European utility cash flows even as some infra funds pull back from riskier energy-transition bets.",
+      "summary_ja": "カナダの年金運用機関AIMCoは、Ardianが運用する投資ビークルと共に、ドイツの統合エネルギー事業者EWEの株式を間接的に6%取得することで合意したと、同社の発表が伝えた。Ardianは2020年にEWEへ出資しており、その後もEWEはエネルギー網への投資や再生可能エネルギー、通信、電気モビリティ事業の拡大を続けている。",
+      "why_it_matters_ja": "新規の投資家が参入するのではなく、既存の大口機関投資家が出資を積み重ねる形となっており、一部のインフラファンドがリスクの高いエネルギー転換関連の投資から手を引く中でも、欧州の安定したユーティリティ収益への需要が続いていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "aimco-ardian-ewe-stake",
+      "ids": [
+        "a18d526abd2ed5"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/aimco-and-ardian-partner-to-invest-in-ewe-one-of-germany-s-leading-integrated-energy-utilities-820767613.html"
+        }
+      ],
+      "categories": [
+        "PE",
+        "Infra",
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Energy"
+      ]
+    },
+    {
+      "headline": "Ovintiv to buy CSV Midstream Solutions for $1.2bn in cash",
+      "summary": "Ovintiv has agreed to acquire CSV Midstream Solutions in an all-cash transaction valued at about $1.2bn (C$1.7bn), according to a company statement. The deal includes ownership interests in five natural-gas processing facilities and one compression facility.",
+      "why_it_matters": "Buying midstream processing capacity alongside its own drilling inventory lets Ovintiv capture more margin on gas it already produces, a common move by US producers to reduce reliance on third-party gatherers.",
+      "summary_ja": "オヴィンティブは、CSVミッドストリーム・ソリューションズを約12億ドル（17億カナダドル）の全額現金で買収することに合意したと、同社の発表が伝えた。取引には天然ガス処理施設5カ所と圧縮施設1カ所の権益が含まれる。",
+      "why_it_matters_ja": "自社の採掘資産に加えてミッドストリームの処理能力を取り込むことで、オヴィンティブは自社が生産する天然ガスからより多くの利益を確保できるようになる。米国の生産会社が第三者の集ガス事業者への依存を減らすためによく採る手法である。",
+      "status": "new",
+      "prev": null,
+      "key": "ovintiv-csv-midstream-acquisition",
+      "ids": [
+        "c1068782ddad7a"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/ovintiv-announces-agreement-to-acquire-csv-midstream-solutions-corp-302959047.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Energy"
+      ]
+    },
+    {
+      "headline": "Mitsubishi Corp joins Mitsui in backing rival bid for Kadoya Seiyu, intensifying TOB fight",
+      "summary": "Mitsubishi Corp has thrown its support behind the rival camp's counter-proposal for Kadoya Seiyu, joining Mitsui & Co., according to Japanese-language reports, intensifying the bidding war with Integral's tender offer for the company. Integral's holding vehicle had already raised its own offer twice this week to top the rival camp's floor price.",
+      "why_it_matters": "Two of Japan's largest trading houses now backing the same side turns what began as a mid-cap buyout fight into a test of how far Integral is willing to raise its bid against blue-chip-backed opposition.",
+      "summary_ja": "三菱商事が三井物産に続き、かどや製油のTOBを巡る対抗陣営の提案を支持したと日本語報道が伝えた。インテグラルの買収ビークルは対抗陣営の下限価格を上回るよう今週すでに2度にわたり買付価格を引き上げている。",
+      "why_it_matters_ja": "日本を代表する総合商社2社が同じ陣営を支持したことで、中堅企業の買収争いだったものが、インテグラルが有力企業の支援を受けた対抗勢力に対してどこまで価格を引き上げられるかを試す構図に変わった。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-05-0830",
+        "index": 6
+      },
+      "key": "kadoya-seiyu-tob-bidding-war",
+      "ids": [
+        "35f1f55f7c8052"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NOVZDeXB3cFhaenpRa0FtZG52SUpUM0hnVDV5OHVKaEstVU1VQ3hpNWhNQ3AzY0V4MHpJdzRaNnhHYURHUktVdWh1V0I3UnBvc0l3VmcxNnZwdV9PZFVtU0V5VG9BalFPQzhDWmtseUZKeFJ4Rjdv?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}

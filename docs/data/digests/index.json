@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-08-0830",
+      "label": "8 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-08T00:35:18Z",
+      "items": 10,
+      "headlines": [
+        "Tesla and SpaceX call off merger talks after failing to agree on valuation",
+        "Verizon to buy Fidium Fiber for $6.5bn and Array's C-band spectrum for $1.5bn",
+        "Aquarian abandons $4.1bn Brighthouse Financial buyout after missing financing deadline"
+      ]
+    },
+    {
       "id": "2026-12-07-1530",
       "label": "7 Dec 2026 · 15:30 SGT",
       "generated_at": "2026-12-07T07:35:00Z",
