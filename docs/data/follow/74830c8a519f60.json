@@ -4,15 +4,15 @@
  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlYmEyNFJpamQ1WXZaRmhwMl90ZXNVZ093MkFyRk5tdTR6U2ZYblN0aUVlV3RGZzBQSE5vNF9UYjdBTENlbnRWUFVSUGMtM3NEdGhpTUNyWmd2bzFxbU95SGVtUGxCSDdjZlhQVUNNNDFkQ1JfdVdLZHdFVlNCeFk?oc=5",
  "source": "Japan M&A",
  "published": "2026-09-27T05:00:00Z",
- "checked_at": "2026-12-08T04:48:42Z",
+ "checked_at": "2026-12-08T07:49:51Z",
  "status": {
-  "as_of": "2026-11-08",
-  "text": "In exclusive talks: NYT Company is reportedly negotiating to buy Letterboxd for about $330m, edging out A24; unsigned as of Nov 5, deal could still collapse. Founders expected to stay; site to remain standalone.",
-  "text_ja": "NYT社がLetterboxd買収で独占交渉入り。額は約3.3億ドル、A24は外れた形。11月5日時点で未締結、破談の可能性も残る。創業者は経営継続、独立運営維持の見通し。",
+  "as_of": "2026-12-08",
+  "text": "Agreed: Tiny signed a definitive deal Dec 7 to sell Letterboxd to the New York Times Company for $330m cash, ending the auction; Buchanan and von Randow stay on, running it as a standalone product.",
+  "text_ja": "Tinyは12月7日、Letterboxdを3.3億ドルの現金でNYT社に売却する契約を締結。入札合戦は終結し、ブキャナン氏ら創業者が経営を続け独立運営を維持する。",
   "refs": [
    {
     "list": "since",
-    "url": "https://deadline.com/2026/11/new-york-times-company-exclusive-talks-letterboxd-1237215118/"
+    "url": "https://investors.tiny.com/news/news-details/2026/Tiny-Announces-Agreement-to-Sell-Letterboxd-to-The-New-York-Times-for-C471-Million/default.aspx"
    }
   ]
  },
@@ -59,6 +59,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-07",
+   "headline": "Tiny agrees to sell Letterboxd to New York Times Company for $330 million in cash",
+   "summary": "Tiny announced on Dec 7, 2026 a definitive agreement to sell Letterboxd to The New York Times Company for $330 million in cash (C$471 million), ending a sale process that had also drawn interest from A24, Sony, Netflix and others; Letterboxd will keep operating as a standalone product from Auckland under co-founders Matthew Buchanan and Karl von Randow, with Buchanan reporting to New York Times Company executive Joy Robins.",
+   "summary_ja": "Tinyは2026年12月7日、Letterboxdをニューヨーク・タイムズ社に3億3000万ドル(4億7100万カナダドル)の現金で売却する最終契約を発表した。A24やソニー、Netflixなども関心を示した売却プロセスが終結した。Letterboxdは共同創業者のマシュー・ブキャナン氏とカール・フォン・ランドー氏のもとオークランドで独立運営を継続し、ブキャナン氏はニューヨーク・タイムズ社幹部のジョイ・ロビンズ氏に報告する。",
+   "source": "Tiny (company release)",
+   "url": "https://investors.tiny.com/news/news-details/2026/Tiny-Announces-Agreement-to-Sell-Letterboxd-to-The-New-York-Times-for-C471-Million/default.aspx"
+  },
   {
    "date": "2026-11-05",
    "headline": "New York Times Company enters exclusive talks to buy Letterboxd for about $330 million",

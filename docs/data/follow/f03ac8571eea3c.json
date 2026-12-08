@@ -4,19 +4,19 @@
  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tXzM0a0JmZHp6NWIwR202UTJHUl9jVnRXMTFsd2JtNWxwMXlxdllaQU5yZkd4NFpPXzNYYktRam5xbFJMbkU3dHBMY3JpM3NQdWx6dmthMHMwUzFqX0VoZlphd3Jad3dTRDdPRQ?oc=5",
  "source": "Japan M&A",
  "published": "2026-11-09T13:24:04Z",
- "checked_at": "2026-12-08T04:48:42Z",
+ "checked_at": "2026-12-08T11:40:00Z",
  "status": {
-  "as_of": "2026-12-07",
-  "text": "Two-way contest continues: Kadoya's top two shareholders, Mitsubishi (26.9%) and Mitsui (21.9%), now both back Advantage Partners' rival bid (reported Dec 4), while Integral's TOB, raised to ¥2,893/share, runs to Dec 15.",
-  "text_ja": "かどや製油の大株主、三菱商事(26.9%)と三井物産(21.9%)が12月4日、アドバンテッジ案支持で一致。インテグラルは2,893円に上げたTOBを12月15日まで継続中。",
+  "as_of": "2026-12-08",
+  "text": "Two-way contest: Mitsubishi (26.4%) and Mitsui (21.5%) signed Dec 4 pacts not to tender outside Company C's (Advantage Partners) bid, which would price at ¥3,101-3,200/share versus Integral's ¥2,893-3,210 TOB, running to Dec 15.",
+  "text_ja": "三菱商事(26.4%)と三井物産(21.5%)は12月4日、C社と不応募契約。C社提示3,101~3,200円、インテグラル2,893~3,210円で12月15日まで継続。",
   "refs": [
    {
     "list": "since",
-    "url": "https://web.matrixnews.in/news/7bfmdipxz3ie4/mitsubishi-backs-aps-competing-bid-for-kadoya-sesame-mills"
+    "url": "https://minkabu.jp/news/4680273"
    },
    {
     "list": "since",
-    "url": "https://www.nikkei.com/article/DGXZQOUC014TG0R01C26A2000000/"
+    "url": "https://web.matrixnews.in/news/7bfmdipxz3ie4/mitsubishi-backs-aps-competing-bid-for-kadoya-sesame-mills"
    }
   ]
  },
@@ -55,6 +55,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-07",
+   "headline": "Kadoya discloses Mitsubishi, Mitsui signed Dec 4 non-tender pacts locking them to rival bidder's offer",
+   "summary": "Kadoya Seiyu disclosed on Dec 7 that top shareholders Mitsubishi Corp (about 26.4%) and Mitsui & Co. (about 21.5%) signed agreements on Dec 4 not to tender into any offer other than rival bidder 'Company C' (reported to be Advantage Partners); under the pacts, Company C's price would be ¥3,101/share if only the two corporate shareholders agree, or ¥3,200/share with unanimous major-shareholder agreement, versus Integral's TOB price of ¥2,893/share rising to ¥3,210/share under similar conditions. Kadoya shares fell about 0.8% to ¥3,225 on Dec 8 after touching ¥3,200 intraday.",
+   "summary_ja": "かどや製油は12月7日、大株主の三菱商事(約26.4%)と三井物産(約21.5%)が12月4日付でC社(アドバンテッジパートナーズとされる)以外の買付けには応募しない契約を結んだと開示した。契約では、法人株主2社のみが合意した場合のC社提示額は1株3,101円、大株主全員が合意すれば3,200円となり、インテグラルのTOB価格2,893円(同条件で3,210円)と比較される。かどや製油株は12月8日、一時3,200円まで下落後、前日比0.8%安の3,225円で推移した。",
+   "source": "Minkabu",
+   "url": "https://minkabu.jp/news/4680273"
+  },
   {
    "date": "2026-12-04",
    "headline": "Mitsubishi Corp, Kadoya's top shareholder with 26.9%, said to back Advantage Partners' rival bid, joining Mitsui",
