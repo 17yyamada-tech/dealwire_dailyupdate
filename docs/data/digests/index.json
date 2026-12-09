@@ -1,2371 +1,2382 @@
 {
-  "editions": [
-    {
-      "id": "2026-12-08-1530",
-      "label": "8 Dec 2026 · 15:30 SGT",
-      "generated_at": "2026-12-08T07:35:54Z",
-      "items": 4,
-      "headlines": [
-        "Marubeni to acquire US haircare brand Kitsch for over ¥100bn, eyes Japan-US-Korea expansion",
-        "China's Meichen Technology to sell landscaping unit for 1 yuan, write off 553m yuan of debt",
-        "Zojirushi shares rise after move to fully absorb commercial pizza-oven maker Next"
-      ]
-    },
-    {
-      "id": "2026-12-08-1230",
-      "label": "8 Dec 2026 · 12:30 SGT",
-      "generated_at": "2026-12-08T04:34:30Z",
-      "items": 6,
-      "headlines": [
-        "IHH to lift Fortis Healthcare stake to about 35% in $453m India hospital consolidation deal",
-        "Northern Star rejects Gold Fields' roughly A$39bn takeover approach, cites fair value",
-        "Mattel shares jump over 6% on buyout speculation involving Authentic Brands Group"
-      ]
-    },
-    {
-      "id": "2026-12-08-0830",
-      "label": "8 Dec 2026 · 08:30 SGT",
-      "generated_at": "2026-12-08T00:35:18Z",
-      "items": 10,
-      "headlines": [
-        "Tesla and SpaceX call off merger talks after failing to agree on valuation",
-        "Verizon to buy Fidium Fiber for $6.5bn and Array's C-band spectrum for $1.5bn",
-        "Aquarian abandons $4.1bn Brighthouse Financial buyout after missing financing deadline"
-      ]
-    },
-    {
-      "id": "2026-12-07-1530",
-      "label": "7 Dec 2026 · 15:30 SGT",
-      "generated_at": "2026-12-07T07:35:00Z",
-      "items": 7,
-      "headlines": [
-        "IOI Properties in due diligence to buy Frasers' 50% stake in Frasers Tower for about S$1bn",
-        "HealthKois closes first tranche of third healthcare VC fund at $80m",
-        "Yujin Investment Securities says TOB still undecided, stresses shareholder protection after pricing criticism"
-      ]
-    },
-    {
-      "id": "2026-12-07-1230",
-      "label": "7 Dec 2026 · 12:30 SGT",
-      "generated_at": "2026-12-07T04:35:00Z",
-      "items": 6,
-      "headlines": [
-        "Warburg Pincus withdraws $1.5bn buyout proposal for Australia's Ingenia Communities, ending contest with AVID",
-        "OmniVision Group's roughly $1.3bn acquisition faces regulatory review, shares fall",
-        "South Korean watchdog publicly criticizes Yujin Investment Securities' Daol Investment Securities buyout over pricing gap"
-      ]
-    },
-    {
-      "id": "2026-12-07-0830",
-      "label": "7 Dec 2026 · 08:30 SGT",
-      "generated_at": "2026-12-07T00:36:24Z",
-      "items": 7,
-      "headlines": [
-        "Authentic Brands Group enters exclusive talks to acquire denim label True Religion",
-        "Adani Ports wins approval to buy shipping terminal near Mumbai, plans ₹20bn upgrade",
-        "Indonesia's Danantara development arm seeks investors for $3bn of projects"
-      ]
-    },
-    {
-      "id": "2026-12-06-1530",
-      "label": "6 Dec 2026 · 15:30 SGT",
-      "generated_at": "2026-12-06T07:38:23Z",
-      "items": 6,
-      "headlines": [
-        "SpaceX agrees to buy an AI startup for about ¥9tn in its first large deal since listing",
-        "ANA Holdings moves to acquire a mid-tier domestic carrier as weak demand drives consolidation",
-        "Japan's ruling party weighs changes to mandatory tender-offer rules on fears of further share-price falls"
-      ]
-    },
-    {
-      "id": "2026-12-06-1230",
-      "label": "6 Dec 2026 · 12:30 SGT",
-      "generated_at": "2026-12-06T04:35:11Z",
-      "items": 4,
-      "headlines": [
-        "I-ne's go-private tender offer priced at ¥2,248 a share, an 11% discount to its last close",
-        "Skylark to acquire Fukuoka ramen chain ShinShin for ¥12bn",
-        "Bumble founder to get $5.7m severance as Ithaca Holdings' buyout of the dating app completes"
-      ]
-    },
-    {
-      "id": "2026-12-06-0830",
-      "label": "6 Dec 2026 · 08:30 SGT",
-      "generated_at": "2026-12-06T00:35:22Z",
-      "items": 2,
-      "headlines": [
-        "Analog Devices to buy AI-focused chipmaker Alif Semiconductor for $1.35bn",
-        "Japan government approves MBK Partners' acquisition of Artemira, economic-security review criteria still unclear"
-      ]
-    },
-    {
-      "id": "2026-12-05-1530",
-      "label": "5 Dec 2026 · 15:30 SGT",
-      "generated_at": "2026-12-05T07:40:00Z",
-      "items": 4,
-      "headlines": [
-        "MatHolding agrees to buy 70% of irrigation group Netafim from Orbia, co-investor Hatzerim to raise stake to 30%",
-        "BYD enters exclusive talks to buy a French car plant to boost European production",
-        "AEA Investors completes combination of Numotion with Hanger in complex-rehab mobility sector"
-      ]
-    },
-    {
-      "id": "2026-12-05-1230",
-      "label": "5 Dec 2026 · 12:30 SGT",
-      "generated_at": "2026-12-05T04:35:56Z",
-      "items": 3,
-      "headlines": [
-        "Samsung agrees $15bn all-cash deal for Modine, its largest-ever outbound acquisition",
-        "Valtes Holdings takes web development and consulting firm Lifebook as a subsidiary",
-        "Yamae Group Holdings takes used-condominium dealer Efstage as a subsidiary"
-      ]
-    },
-    {
-      "id": "2026-12-05-0830",
-      "label": "5 Dec 2026 · 08:30 SGT",
-      "generated_at": "2026-12-05T00:35:52Z",
-      "items": 10,
-      "headlines": [
-        "Renesas confirms ¥70bn deal to buy Sharp's Kameyama No. 2 plant for AI-chip output",
-        "Marvell's $115bn Lumentum deal carries $3.2bn reverse break fee if regulators block it",
-        "Samsung's talks to buy data-centre cooling maker Modine reach final stage at ~$15bn, stock surges 65%"
-      ]
-    },
-    {
-      "id": "2026-12-04-1530",
-      "label": "4 Dec 2026 · 15:30 SGT",
-      "generated_at": "2026-12-04T07:35:00Z",
-      "items": 6,
-      "headlines": [
-        "Integral raises Kadoya Seiyu tender offer again, to ¥3,210 a share",
-        "AirTrunk plans $20bn investment in new Japan data centres",
-        "Yanmar completes acquisition of Norway's AKVA group"
-      ]
-    },
-    {
-      "id": "2026-12-04-1230",
-      "label": "4 Dec 2026 · 12:30 SGT",
-      "generated_at": "2026-12-04T04:45:00Z",
-      "items": 6,
-      "headlines": [
-        "Senate Democrats urge DOJ to review DoorDash's Instacart acquisition as potentially unlawful",
-        "Renesas moves to acquire Sharp's Kameyama No. 2 plant for AI chip output, shares extend rally to seventh day",
-        "Indonesia's BTN confirms Rp7.47tn purchase of loan assets from SMBC"
-      ]
-    },
-    {
-      "id": "2026-12-04-0830",
-      "label": "4 Dec 2026 · 08:30 SGT",
-      "generated_at": "2026-12-04T00:39:12Z",
-      "items": 10,
-      "headlines": [
-        "Apollo and CPP Investments agree C$14bn take-private of Canada's Capital Power",
-        "US lawmaker alleges Nvidia agreed to limit tech transfers to win Beijing's approval of $7bn Mellanox deal",
-        "Hershey to acquire protein-bar maker BUILT Brands for $2.8bn, with up to $400m in earnouts"
-      ]
-    },
-    {
-      "id": "2026-12-03-1530",
-      "label": "3 Dec 2026 · 15:30 SGT",
-      "generated_at": "2026-12-03T07:37:39Z",
-      "items": 6,
-      "headlines": [
-        "Thunes to acquire Januar, pairing stablecoin network with MiCA-licensed crypto infrastructure",
-        "Acuity completes $675m purchase of May River Capital's Parameter",
-        "Gemspring's Airswift agrees to acquire workforce-solutions rival NES Fircroft"
-      ]
-    },
-    {
-      "id": "2026-12-03-1230",
-      "label": "3 Dec 2026 · 12:30 SGT",
-      "generated_at": "2026-12-03T04:36:44Z",
-      "items": 8,
-      "headlines": [
-        "Kobayashi Pharmaceutical buyout not dead: NSSK seeks new co-investor after UK fund exits",
-        "TEPCO to let outside investors take majority stake in new non-nuclear holding company, Nikkei reports",
-        "Cintas to challenge US and Canadian regulators over blocked UniFirst acquisition"
-      ]
-    },
-    {
-      "id": "2026-12-03-0830",
-      "label": "3 Dec 2026 · 08:30 SGT",
-      "generated_at": "2026-12-03T00:36:21Z",
-      "items": 10,
-      "headlines": [
-        "AES completes take-private by GIP-EQT consortium, appoints Ricardo Manuel Falú as CEO",
-        "Merck KGaA completes $11.3bn acquisition of Bio-Techne, adding spatial biology and diagnostics tools",
-        "Yellow Wood Partners completes $1bn buyout of Nestlé's wellness brands, rebrands unit 71 Wellness"
-      ]
-    },
-    {
-      "id": "2026-12-02-1530",
-      "label": "2 Dec 2026 · 15:30 SGT",
-      "generated_at": "2026-12-02T07:37:44Z",
-      "items": 7,
-      "headlines": [
-        "Adventure completes buyouts of South Korea's Tidesquare and India's Ottila, lifting travel volume to about ¥180bn",
-        "WuXi Biologics acquires Hangzhou Xiaoshan site, boosting bulk drug-substance capacity by about 20%",
-        "Bohai Leasing unit Global Aircraft Leasing completes tender offer, refinances existing debt"
-      ]
-    },
-    {
-      "id": "2026-12-02-1230",
-      "label": "2 Dec 2026 · 12:30 SGT",
-      "generated_at": "2026-12-02T04:36:19Z",
-      "items": 10,
-      "headlines": [
-        "Marvell Technology falls as much as 6% on dilution fears from reported $115bn Lumentum deal",
-        "Fox completes acquisition of Roku, expanding into streaming and advertising",
-        "Visa completes $2.4bn acquisition of fraud-detection firm BioCatch"
-      ]
-    },
-    {
-      "id": "2026-12-02-0830",
-      "label": "2 Dec 2026 · 08:30 SGT",
-      "generated_at": "2026-12-02T00:36:38Z",
-      "items": 9,
-      "headlines": [
-        "Tata Steel withdraws $3.4bn APL Apollo asset-sale plan, scales back stake purchase",
-        "EIG's MidOcean Energy acquires 13.05% economic interest in Australia's Santos",
-        "Shell completes buyout of Tri Star Energy, lifting stake to 100%"
-      ]
-    },
-    {
-      "id": "2026-12-01-1530",
-      "label": "1 Dec 2026 · 15:30 SGT",
-      "generated_at": "2026-12-01T07:36:13Z",
-      "items": 6,
-      "headlines": [
-        "Thames Water lenders offer to write off 40% of £17bn debt in rescue bid",
-        "Orchestra PE buys Japanese copper-tube maker KMCT, a company with about ¥1tn in revenue",
-        "OpenAI struggles to close $20bn fundraising round as investor doubts mount, FT reports"
-      ]
-    },
-    {
-      "id": "2026-12-01-1230",
-      "label": "1 Dec 2026 · 12:30 SGT",
-      "generated_at": "2026-12-01T04:37:06Z",
-      "items": 5,
-      "headlines": [
-        "Kobayashi Pharmaceutical shares slide as reports say take-private plan has collapsed",
-        "Cheche Group to pay $98m for stake in solar-and-storage firm Long Way Fortune, with option to raise holding to 51%",
-        "Moody's turns negative on Genting Singapore as parent's debt strain weighs on rating outlook"
-      ]
-    },
-    {
-      "id": "2026-12-01-0830",
-      "label": "1 Dec 2026 · 08:30 SGT",
-      "generated_at": "2026-12-01T00:37:53Z",
-      "items": 10,
-      "headlines": [
-        "KKR to take Japan's CoCo Ichibanya private in ¥1.3bn deal, House Foods exits for ¥71bn",
-        "Shionogi to acquire UK biopharma F2G for ¥127.5bn",
-        "Nippon Life launches ¥22bn TOB for Data Horizon, DeNA won't tender"
-      ]
-    },
-    {
-      "id": "2026-11-30-1530",
-      "label": "30 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-30T07:36:26Z",
-      "items": 8,
-      "headlines": [
-        "Clariant agrees $4.7bn deal for Ashland, adds adsorbents sale",
-        "BOE weighs Visionox buy that would make it world's No.2 AMOLED supplier",
-        "NYK to launch tender offer for NS United Kaiun from December 1"
-      ]
-    },
-    {
-      "id": "2026-11-30-1230",
-      "label": "30 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-30T04:37:00Z",
-      "items": 5,
-      "headlines": [
-        "AEM shares fall to 7-month low after US trade secrets suit names CEO",
-        "ValueAct discloses 6.33% stake in Japan's Maruwa, shares jump up to 10.9%",
-        "Sitara Capital reaches $40m first close for debut fund"
-      ]
-    },
-    {
-      "id": "2026-11-30-0830",
-      "label": "30 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-30T00:35:10Z",
-      "items": 9,
-      "headlines": [
-        "Dai-ichi Life unit lifts Challenger bid to A$12.40 a share, wins exclusivity on ~$5.5bn offer",
-        "Kirin Holdings completes ¥218.3bn acquisition of Canadian supplement maker",
-        "ENEOS Holdings completes full takeover of road-paving group NIPPO"
-      ]
-    },
-    {
-      "id": "2026-11-29-1530",
-      "label": "29 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-29T07:33:41Z",
-      "items": 3,
-      "headlines": [
-        "Homeplus staff exodus tops 2,261 in three months as Korea retailer's sale talks stall",
-        "Mitsubishi Corp lifts dividend to forecast ¥125 a share, flags up to ¥1tn buyback",
-        "Singapore's Peter Kwee ruling puts family trust structures under legal scrutiny"
-      ]
-    },
-    {
-      "id": "2026-11-29-0830",
-      "label": "29 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-29T00:35:56Z",
-      "items": 4,
-      "headlines": [
-        "ANA to acquire a mid-tier Japanese carrier in first industry consolidation move in 30 years",
-        "Itochu names Malaysian cloud firm G-AsiaPacific as $22.8m acquisition target",
-        "China's Shanghai DZH calls off business integration with Xiangcai Securities"
-      ]
-    },
-    {
-      "id": "2026-11-28-1530",
-      "label": "28 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-28T07:36:22Z",
-      "items": 7,
-      "headlines": [
-        "Banks agree to pay over $400m to settle US bond price-fixing class action",
-        "India's SEBI opens review of Tata Steel's over $3bn APL Apollo takeover",
-        "Peak Credit Union agrees all-cash deal to acquire Southwest Heritage Bank"
-      ]
-    },
-    {
-      "id": "2026-11-28-1230",
-      "label": "28 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-28T04:36:00Z",
-      "items": 3,
-      "headlines": [
-        "First Citizens Bank agrees to buy United Fidelity Bank, fsb in whole-bank deal",
-        "China's Zhongnan Culture buys Jiangyin Tianli for 4.3bn yuan, entering gas sector",
-        "Japan's Gijutsu Shokei Kiko (Technology Succession Organization) buys crusher and pump maker Karui"
-      ]
-    },
-    {
-      "id": "2026-11-28-0830",
-      "label": "28 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-28T00:35:43Z",
-      "items": 8,
-      "headlines": [
-        "Uber lifts Delivery Hero stake to 87%, advancing $14.8bn buyout",
-        "MDA Space completes acquisition of satellite maker Blue Canyon Technologies",
-        "Verizon in talks to buy fiber operator Fidium for $6bn, report says"
-      ]
-    },
-    {
-      "id": "2026-11-27-1530",
-      "label": "27 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-27T07:32:00Z",
-      "items": 6,
-      "headlines": [
-        "KKR again delays TOB for Japan's Taiyo Holdings as domestic and overseas approvals drag",
-        "EQT Healthcare Growth to take majority stake in UK-based specialty pharma group Kelso Pharma",
-        "JPMorgan, BlackRock and Endowus emerge as frontrunners for mandate to manage S$700bn of Singapore's CPF savings"
-      ]
-    },
-    {
-      "id": "2026-11-27-1230",
-      "label": "27 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-27T04:35:00Z",
-      "items": 3,
-      "headlines": [
-        "Japan Tobacco and Altria now reported weighing joint Imperial Brands bid as JT shares surge as much as 17%",
-        "Kadoya Seiyu tender deadline extended to Dec 15 as third bidder J-Oil Mills reported to withdraw",
-        "EQT receives bids for minority stake in Singapore's HMI Medical"
-      ]
-    },
-    {
-      "id": "2026-11-27-0830",
-      "label": "27 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-27T00:35:00Z",
-      "items": 9,
-      "headlines": [
-        "Altria explores all-cash bid for Imperial Brands as Japan Tobacco weighs rival move",
-        "UniCredit clears final hurdle for Commerzbank takeover, moves to oust chairman",
-        "KKR withdraws counter-bid for Sankei Real Estate, leaving ex-Murakami group as lead bidder"
-      ]
-    },
-    {
-      "id": "2026-11-26-1530",
-      "label": "26 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-26T07:35:34Z",
-      "items": 5,
-      "headlines": [
-        "Mizuho completes Avendus purchase, takes over 60% stake for more than ¥55bn",
-        "Vanke again seeks delay on 1.2bn yuan bond repayment as distress deepens",
-        "South Korea's Homeplus confirms sale LOIs received as union drops opposition"
-      ]
-    },
-    {
-      "id": "2026-11-26-1230",
-      "label": "26 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-26T04:35:27Z",
-      "items": 6,
-      "headlines": [
-        "Unnamed billionaire's US-backed consortium signs deal for Lukoil International's energy assets",
-        "Banks lead $4.5bn sale of CoreWeave's Meta-linked loan next week",
-        "Mizuho to acquire stake in India's Avendus for over ¥55bn"
-      ]
-    },
-    {
-      "id": "2026-11-26-0830",
-      "label": "26 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-26T00:40:56Z",
-      "items": 10,
-      "headlines": [
-        "Targa Resources reported in talks to acquire Kinetik Holdings as shares surge",
-        "LS Power completes acquisition of 4.4 GW of gas generation assets from Constellation",
-        "Walmart-backed PhonePe restarts IPO process, eyeing valuation of up to $15bn"
-      ]
-    },
-    {
-      "id": "2026-11-25-1530",
-      "label": "25 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-25T07:37:42Z",
-      "items": 4,
-      "headlines": [
-        "NSK and NTN target full integration, including production, by 2032 with ¥50bn-¥60bn in synergies",
-        "Cognizant in talks to acquire parts of S&P Global's Capital IQ operations, sources say",
-        "US activist fund Sapphire Terra calls Sanyo Shokai's dividend cut a 'mistake,' demands increase to ¥40"
-      ]
-    },
-    {
-      "id": "2026-11-25-1230",
-      "label": "25 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-25T04:35:00Z",
-      "items": 6,
-      "headlines": [
-        "BlackRock-led consortium said to be weighing lower bid for Stack Infrastructure's Asia unit",
-        "Starbucks engages banks to explore sale of its Japan business, Bloomberg reports",
-        "Netflix buys Radford Studio Center for $380m, its first full ownership of a major LA lot"
-      ]
-    },
-    {
-      "id": "2026-11-25-0830",
-      "label": "25 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-25T00:41:35Z",
-      "items": 10,
-      "headlines": [
-        "NSK and NTN sign definitive agreement for merger into joint holding company",
-        "Cerberus Capital Management agrees to acquire Airbus's US space systems business",
-        "CF Industries agrees to acquire Mosaic's Faustina ammonia plant in Louisiana"
-      ]
-    },
-    {
-      "id": "2026-11-24-1530",
-      "label": "24 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-24T07:37:31Z",
-      "items": 5,
-      "headlines": [
-        "Sanofi agrees to acquire Insmed for about $41bn in cash, confirming earlier takeover report",
-        "Mitsui Chemicals moves to acquire JSR for about ¥1.8tn",
-        "SpaceX and Tesla reportedly tap five directors to lead merger talks"
-      ]
-    },
-    {
-      "id": "2026-11-24-1230",
-      "label": "24 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-24T04:37:00Z",
-      "items": 6,
-      "headlines": [
-        "Progress Software completes acquisition of Domo, pairing AI data preparation with execution tools",
-        "POSCO completes ₩740bn acquisition of US shale gas field, securing North American production base",
-        "Reliance Worldwide shares jump 12% as top holder Australian Super backs Brookfield's A$2.53bn bid"
-      ]
-    },
-    {
-      "id": "2026-11-24-0830",
-      "label": "24 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-24T00:39:00Z",
-      "items": 10,
-      "headlines": [
-        "CrowdStrike agrees $44bn all-stock takeover of Zscaler, the largest-ever cybersecurity deal",
-        "StarHub and M1 confirm S$1.1 billion merger, StarHub to also acquire Circles.Life Singapore",
-        "Texas Pacific Land to buy EagleRock Land for $3bn in all-stock deal"
-      ]
-    },
-    {
-      "id": "2026-11-23-1530",
-      "label": "23 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-23T07:35:00Z",
-      "items": 4,
-      "headlines": [
-        "Brookfield reported to acquire PGP Glass from Blackstone",
-        "Partners Group reported to acquire New Zealand's StraitNZ",
-        "Seino Holdings to acquire a Mitsubishi Electric logistics unit"
-      ]
-    },
-    {
-      "id": "2026-11-23-1230",
-      "label": "23 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-23T04:35:00Z",
-      "items": 7,
-      "headlines": [
-        "Clariant and CD&R said to be in talks to acquire Ashland",
-        "SoftBank Group targets 2026 completion of ABB robotics acquisition, weighs options if China blocks it",
-        "Tata Steel moves to take control of APL Apollo with $1.67bn stake buy and open offer"
-      ]
-    },
-    {
-      "id": "2026-11-23-0830",
-      "label": "23 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-23T00:40:00Z",
-      "items": 8,
-      "headlines": [
-        "Wacom MBO tender offer priced at ¥1,030 a share",
-        "SK Hynix denies any knowledge of Son's reported $1tn buyout approach",
-        "Amazon moves to acquire Israeli AI startup Decart for about $7.5bn"
-      ]
-    },
-    {
-      "id": "2026-11-22-0830",
-      "label": "22 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-22T00:40:00Z",
-      "items": 4,
-      "headlines": [
-        "MBK raises Wacom buyout to ¥136.6bn as Samsung commits to reinvest",
-        "Reports put CrowdStrike's Zscaler approach at $32bn valuation",
-        "Satellite imaging group ICEYE proposes ~€2bn buyout of rocket maker Avio"
-      ]
-    },
-    {
-      "id": "2026-11-21-1530",
-      "label": "21 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-21T07:40:00Z",
-      "items": 5,
-      "headlines": [
-        "Advent-FedEx-PPF consortium completes €7.8bn buyout of InPost",
-        "Nvidia in talks to buy AI startup Inception for more than $500m",
-        "Watami founder Miki Watanabe launches MBO to take restaurant chain private"
-      ]
-    },
-    {
-      "id": "2026-11-21-1230",
-      "label": "21 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-21T04:35:00Z",
-      "items": 5,
-      "headlines": [
-        "SoftBank confirms Son once explored $1tn SK Hynix buyout, not actively pursuing it now",
-        "LINE Yahoo makes formal takeover proposal for Tabelog as bidding contest heats up",
-        "Databricks in early talks to raise funding at $225bn valuation, WSJ reports"
-      ]
-    },
-    {
-      "id": "2026-11-21-0830",
-      "label": "21 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-21T00:33:31Z",
-      "items": 10,
-      "headlines": [
-        "CrowdStrike in talks to acquire AI-security partner Zscaler in what could be cybersecurity's largest-ever deal",
-        "GTCR explores roughly $50bn takeover of Global Payments, shares jump over 10%",
-        "Apollo and Goldman lead $44bn debt financing for SpaceX's GPU purchases"
-      ]
-    },
-    {
-      "id": "2026-11-20-1530",
-      "label": "20 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-20T07:35:39Z",
-      "items": 4,
-      "headlines": [
-        "Jianye New Life Services' control in flux as 20% debt-to-equity swap completes, 33% in options could force full offer",
-        "Singapore's DayOne pauses US IPO plans amid data-centre valuation concerns",
-        "Sompo approves ¥68bn buyback even as interim net profit falls about 40%"
-      ]
-    },
-    {
-      "id": "2026-11-20-1230",
-      "label": "20 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-20T04:36:19Z",
-      "items": 4,
-      "headlines": [
-        "NextEra's $66.8bn Dominion takeover clears US antitrust review",
-        "Kraken parent Payward reaches final agreement to acquire Tribe Capital",
-        "EQT agrees to buy Australian auction marketplace Pickles from Apax"
-      ]
-    },
-    {
-      "id": "2026-11-20-0830",
-      "label": "20 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-20T00:38:12Z",
-      "items": 10,
-      "headlines": [
-        "Anthropic's Nasdaq debut peaks near $2tn as Wall Street sells off",
-        "Intuit sells Mailchimp to Bending Spoons for $3.68bn, a third of 2021 price",
-        "TPG and Corpay agree ~$6bn take-private of Bill Holdings"
-      ]
-    },
-    {
-      "id": "2026-11-19-1530",
-      "label": "19 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-19T07:41:46Z",
-      "items": 9,
-      "headlines": [
-        "Anthropic valued at up to $1.5tn as shares begin trading",
-        "Logisteed's Neovia acquisition priced at about ¥150bn",
-        "Adicon abandons $204m bid for Crown Bioscience"
-      ]
-    },
-    {
-      "id": "2026-11-19-1230",
-      "label": "19 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-19T04:37:04Z",
-      "items": 6,
-      "headlines": [
-        "Bid for Sankei Building could reach up to ¥1.2tn as Fuji Media weighs sale",
-        "Dai-ichi Life's revised ¥700bn Challenger bid rejected again",
-        "KeyHolder's board accepts HYBE's ¥1,200-a-share tender offer"
-      ]
-    },
-    {
-      "id": "2026-11-19-0830",
-      "label": "19 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-19T00:31:45Z",
-      "items": 8,
-      "headlines": [
-        "Anthropic completes record US$81.3bn IPO, pricing shares at $83",
-        "Palo Alto Networks to acquire Applied Compute for $4.5bn in enterprise AI security push",
-        "UniCredit, German government agree on key terms for Commerzbank takeover"
-      ]
-    },
-    {
-      "id": "2026-11-18-1530",
-      "label": "18 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-18T07:35:00Z",
-      "items": 9,
-      "headlines": [
-        "Workday announces deal to acquire AI semantic-layer startup Honeydew",
-        "Japan's Logisteed moves to acquire US 3PL provider Neovia",
-        "Konoike Transport takes full control of NS Holdings, adding plant-maintenance firm Nissin Kiko"
-      ]
-    },
-    {
-      "id": "2026-11-18-1230",
-      "label": "18 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-18T04:34:59Z",
-      "items": 7,
-      "headlines": [
-        "Orix agrees to buy Recruit's Studysapuri online-learning business for ¥60bn",
-        "AMPERA and Berto agree business combination valuing AMPERA at about $900m",
-        "Banks pause $480m chip-related loan tied to ByteDance after new US licensing rule"
-      ]
-    },
-    {
-      "id": "2026-11-18-0830",
-      "label": "18 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-18T00:36:49Z",
-      "items": 10,
-      "headlines": [
-        "AES gets final FERC approval for take-private by GIP-EQT consortium, closing set for Dec 2",
-        "TPG nears take-private of Bill Holdings as talks reach final stage",
-        "AppLovin among bidders exploring Criteo takeover, Reuters reports"
-      ]
-    },
-    {
-      "id": "2026-11-17-1530",
-      "label": "17 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-17T07:35:00Z",
-      "items": 10,
-      "headlines": [
-        "KKR wins preferred negotiating rights for Ichibanya, operator of CoCo Ichibanya curry chain",
-        "Chevron nears $5bn deal for stake in Beacon Offshore Energy",
-        "ElevenLabs' first Japan acquisition, Kotoba Technologies, priced at about ¥15.9bn"
-      ]
-    },
-    {
-      "id": "2026-11-17-1230",
-      "label": "17 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-17T04:36:16Z",
-      "items": 6,
-      "headlines": [
-        "UniCredit's Commerzbank takeover clears European Commission and US Federal Reserve approval",
-        "J&J agrees to buy ophthalmic drugmaker Ollin for $3.33bn, above earlier $2.2bn report",
-        "US DOJ opens antitrust review of DoorDash's $17bn Instacart acquisition"
-      ]
-    },
-    {
-      "id": "2026-11-17-0830",
-      "label": "17 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-17T00:40:00Z",
-      "items": 10,
-      "headlines": [
-        "Quebecor proposes $31bn takeover of Telus at 60% premium, stock jumps 29%",
-        "EU clears UniCredit's takeover of Commerzbank unconditionally",
-        "Aon completes $17bn acquisition of USI, forming its US middle-market insurance platform"
-      ]
-    },
-    {
-      "id": "2026-11-16-1530",
-      "label": "16 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-16T07:39:59Z",
-      "items": 8,
-      "headlines": [
-        "Sun Pharma seeks $4bn syndicated loan to refinance Organon acquisition",
-        "J&J reportedly in talks to buy ophthalmic-drug developer Ollin for about $3.4bn",
-        "Stripe completes OpenRouter acquisition to sharpen AI usage cost and revenue optimisation"
-      ]
-    },
-    {
-      "id": "2026-11-16-1230",
-      "label": "16 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-16T04:38:42Z",
-      "items": 7,
-      "headlines": [
-        "China's DCP Capital lines up roughly $2bn deal for meat producer Jinluo",
-        "IDP Education rejects Blackstone's A$833.7m buyout proposal for a third time",
-        "Warburg Pincus agrees to buy 38.51% stake in India's Pricol Autotech"
-      ]
-    },
-    {
-      "id": "2026-11-16-0830",
-      "label": "16 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-16T00:33:00Z",
-      "items": 8,
-      "headlines": [
-        "New World Development formally proposes $3.2bn rights issue",
-        "Diamondback Energy nears roughly $5bn deal for Double Eagle V in the Permian Basin",
-        "Samsung Biologics' public offering draws record 11.4tn-won in subscription deposits"
-      ]
-    },
-    {
-      "id": "2026-11-15-1230",
-      "label": "15 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-15T04:36:38Z",
-      "items": 2,
-      "headlines": [
-        "Nvidia approaches Arm's Rene Haas for CEO race as Musk warns of lost deals without Huang",
-        "ServiceNow to cut jobs in US, UK and India while booking $211m to retain acquired talent"
-      ]
-    },
-    {
-      "id": "2026-11-15-0830",
-      "label": "15 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-15T00:34:46Z",
-      "items": 2,
-      "headlines": [
-        "Japan's Chuo Group to draw M&A attention as four units in rehabilitation ready stakeholder briefings",
-        "Advanta agreed in August to acquire Egypt's Misr Hytech from Helios Investment Partners"
-      ]
-    },
-    {
-      "id": "2026-11-14-1230",
-      "label": "14 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-14T04:35:00Z",
-      "items": 4,
-      "headlines": [
-        "Bain Capital closes third Asia special situations fund at $1.81bn",
-        "Birch Hill Equity Partners acquires US lawn-care company TruGreen",
-        "Ex-Murakami fund affiliate takes 3% stake in Chugoku Electric Power, becomes utility's No.2 activist holder"
-      ]
-    },
-    {
-      "id": "2026-11-14-0830",
-      "label": "14 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-14T00:35:00Z",
-      "items": 9,
-      "headlines": [
-        "Watami launches ¥32bn MBO tender offer at ¥1,284 a share, founder Watanabe's holding company to take it private",
-        "Modine shares jump 29% after-hours on report Samsung is in talks to buy the data-centre cooling maker",
-        "Yamaha to buy UK stage-visuals specialist Disguise Technologies for ¥46.1bn, taking stake from Carlyle"
-      ]
-    },
-    {
-      "id": "2026-11-13-1230",
-      "label": "13 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-13T04:37:34Z",
-      "items": 7,
-      "headlines": [
-        "ByteDance plans share buyback that would value TikTok owner at $400bn",
-        "New World Development weighs rights issue of up to $3.2bn, Bloomberg reports",
-        "JD.com completes €1.3bn Ceconomy acquisition after EU's conditional approval, taking 59.8% stake"
-      ]
-    },
-    {
-      "id": "2026-11-13-0830",
-      "label": "13 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-13T00:35:00Z",
-      "items": 8,
-      "headlines": [
-        "Asahi Kasei Homes launches ¥129bn tender offer for general contractor Morigumi at ¥564 a share",
-        "Watami founder Watanabe to take restaurant chain private in MBO, repositioning as a comprehensive dining operator",
-        "Skylark puts ¥12bn price tag on Shin-Shin ramen deal, targets 300 stores at home and abroad"
-      ]
-    },
-    {
-      "id": "2026-11-12-1530",
-      "label": "12 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-12T07:39:00Z",
-      "items": 4,
-      "headlines": [
-        "Nvidia board said to favour CFO Kress, data-centre chief Buck as successors to Huang",
-        "Mitsubishi Warehouse to buy Hankyu Hanshin Express for ¥120bn, becoming Japan's No. 4 logistics group",
-        "Alphabet sets initial price guidance for Hong Kong, Singapore dollar bond sales"
-      ]
-    },
-    {
-      "id": "2026-11-12-1230",
-      "label": "12 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-12T04:31:00Z",
-      "items": 8,
-      "headlines": [
-        "Nvidia board meets on Huang's future as company works with outside firm to find CEO candidates",
-        "Alibaba's AI chip unit T-Head files for Hong Kong IPO",
-        "Skylark Holdings buys Hakata ramen chain Shin-Shin to build out its budget dining line-up"
-      ]
-    },
-    {
-      "id": "2026-11-12-0830",
-      "label": "12 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-12T00:31:00Z",
-      "items": 9,
-      "headlines": [
-        "Nvidia board said to be preparing to replace CEO Jensen Huang after report of relationship with subordinate executive",
-        "EQT matches rival bid, raising Kakaku.com tender offer to ¥3,700 a share and extending deadline to Nov 26",
-        "Orix launches tender offer at ¥1,490 a share to take system-monitoring firm IBC fully private"
-      ]
-    },
-    {
-      "id": "2026-11-11-1530",
-      "label": "11 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-11T07:35:00Z",
-      "items": 5,
-      "headlines": [
-        "Kobelco Construction Machinery weighs ¥110bn ($730m) purchase of a UK business",
-        "Western Union terminates deal to acquire money-transfer rival Intermex",
-        "Cathay Pacific orders 14 Airbus jets worth $5.1bn, mixing widebody and narrowbody types"
-      ]
-    },
-    {
-      "id": "2026-11-11-1230",
-      "label": "11 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-11T04:35:40Z",
-      "items": 7,
-      "headlines": [
-        "Hokuriku Denki Kogyo's board backs Bain Capital's ¥32.8bn tender offer, clearing path to go private",
-        "European logistics developer CTP agrees $500m acquisition in Vietnam to expand in Asia",
-        "CDL Hospitality Trusts raises about S$148.5m via preferential offering to fund Moxy Singapore hotel buy"
-      ]
-    },
-    {
-      "id": "2026-11-11-0830",
-      "label": "11 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-11T00:38:47Z",
-      "items": 8,
-      "headlines": [
-        "Bain Capital launches ¥32.8bn tender offer for Hokuriku Denki Kogyo at ¥4,180 a share",
-        "Anthropic's draft IPO prospectus points to a $64.4bn raise, shares to price at $70-$78",
-        "OpenAI acquires AI travel agent Odessia, Expedia and Booking shares fall"
-      ]
-    },
-    {
-      "id": "2026-11-10-1530",
-      "label": "10 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-10T07:35:16Z",
-      "items": 7,
-      "headlines": [
-        "Resona Holdings signs capital alliance with M&A Capital Partners, buys shares in tender-like market purchase",
-        "SoftBank Group posts $7bn quarterly net loss on hit from US data-centre investments",
-        "Morita Holdings buys German fire-engine maker for about ¥11.5bn to expand overseas"
-      ]
-    },
-    {
-      "id": "2026-11-10-1230",
-      "label": "10 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-10T04:35:00Z",
-      "items": 10,
-      "headlines": [
-        "Anthropic eyes up to $69.3bn IPO after filing details were briefly sent to banks, then retracted",
-        "EU set to unconditionally approve UniCredit's bid for Commerzbank, decision due by Nov 16",
-        "Market skepticism grows over Marvell's Lumentum deal, with completion odds seen near 50%"
-      ]
-    },
-    {
-      "id": "2026-11-10-0830",
-      "label": "10 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-10T00:31:00Z",
-      "items": 10,
-      "headlines": [
-        "argenx shares jump as it agrees to buy Un-Natural Products for about $1.15bn, including $550m upfront, betting on oral peptide drugs",
-        "LS Power to buy 4.9GW of NRG Energy gas-fired power plants across three US grid regions",
-        "Royal Bank of Canada agrees to acquire Australian asset manager Yarra Capital Management"
-      ]
-    },
-    {
-      "id": "2026-11-09-1530",
-      "label": "9 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-09T07:37:23Z",
-      "items": 5,
-      "headlines": [
-        "Strathcona Resources agrees to acquire Greenfire Resources for about $2bn, consolidating Canadian oil sands",
-        "Kobe Steel subsidiary to acquire CNH Industrial's construction-machinery business",
-        "JX Metals and crystal-materials maker Oxide sign capital and business alliance"
-      ]
-    },
-    {
-      "id": "2026-11-09-1230",
-      "label": "9 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-09T04:35:08Z",
-      "items": 6,
-      "headlines": [
-        "Mitsui Chemicals formally announces ¥1.84tn ($11.6bn) JSR buyout, backed by DBJ bridge loan",
-        "China's Huaxin to buy Brazil's No. 2 cement producer, investing ¥260bn in South America push",
-        "Japan's newmo raises ¥20.8bn Series B led by KDDI for taxi and autonomous-driving business"
-      ]
-    },
-    {
-      "id": "2026-11-09-0830",
-      "label": "9 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-09T00:35:14Z",
-      "items": 10,
-      "headlines": [
-        "ANA Holdings to take full ownership of AirDo-Solaseed holding company, citing domestic-route losses",
-        "Hobe sets ¥1,140-a-share tender price for management buyout",
-        "Shobunsha sets ¥752-a-share MBO price, with president's own holding company as bidder"
-      ]
-    },
-    {
-      "id": "2026-11-08-1230",
-      "label": "8 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-08T04:37:46Z",
-      "items": 3,
-      "headlines": [
-        "Berkshire Hathaway buys back record $9.6bn of stock in first full quarter under CEO Greg Abel",
-        "BabyCalendar takes Orange Page private as wholly owned subsidiary, buying out JR East's stake",
-        "Schroders taps Knight Frank, Savills to sell Singapore's Wisteria Mall for about S$220m"
-      ]
-    },
-    {
-      "id": "2026-11-08-0830",
-      "label": "8 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-08T00:36:18Z",
-      "items": 6,
-      "headlines": [
-        "SoftBank and ABB weigh splitting off China unit to salvage $5.4bn robotics deal",
-        "Aave Labs buys fixed-rate protocol Avon, pushing network deposits above $33bn",
-        "Shobunsha Holdings to go private via management buyout"
-      ]
-    },
-    {
-      "id": "2026-11-07-1530",
-      "label": "7 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-07T07:37:03Z",
-      "items": 7,
-      "headlines": [
-        "Alphabet takes $548m stake in Qualcomm to deepen AI data-centre partnership",
-        "Mitsui Chemicals set to formally announce ¥1.3tn JSR acquisition as soon as next week",
-        "Canadian billionaire agrees to buy UK drugstore chain Boots for £6.7bn"
-      ]
-    },
-    {
-      "id": "2026-11-07-1230",
-      "label": "7 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-07T04:33:45Z",
-      "items": 2,
-      "headlines": [
-        "Intel discloses terms of Classiq acquisition: $1.9bn plus up to $350m earn-out",
-        "Kokuyo to take full control of Thien Long shareholder TLAT, subsidiary from January 2027"
-      ]
-    },
-    {
-      "id": "2026-11-07-0830",
-      "label": "7 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-07T00:35:23Z",
-      "items": 10,
-      "headlines": [
-        "Fox completes $22bn Roku acquisition, delisting streaming platform from Nasdaq",
-        "OpenAI closes funding round, raising $11bn at $1.25 trillion valuation",
-        "American Water and Essential Utilities win Illinois approval for merger"
-      ]
-    },
-    {
-      "id": "2026-11-06-1530",
-      "label": "6 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-06T07:35:39Z",
-      "items": 3,
-      "headlines": [
-        "PE fund formally declares intent to take Sankei Real Estate Investment Corp private",
-        "IFC weighs $300m debt investment in India's Hexa Climate renewable energy projects",
-        "China Investment Corp and PGIM put 50% stake in Singapore's Nex mall up for sale at about S$1.2bn"
-      ]
-    },
-    {
-      "id": "2026-11-06-1230",
-      "label": "6 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-06T04:35:43Z",
-      "items": 10,
-      "headlines": [
-        "Adani buys Dutch liquid-storage major for ¥210bn (~$1.4bn), pushing further into Europe",
-        "Oasis raises Nidec stake to 9%, pushes scandal-hit motor maker to weigh going private",
-        "China formally notifies SoftBank of prohibition on $5.4bn ABB robotics deal"
-      ]
-    },
-    {
-      "id": "2026-11-06-0830",
-      "label": "6 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-06T00:36:00Z",
-      "items": 10,
-      "headlines": [
-        "Wendy's board rejects Trian's $1.4bn, $7.35-a-share buyout bid, adopts poison pill",
-        "Shield AI to buy radar maker Echodyne for $5.3bn, raises $2.5bn at $28.8bn valuation",
-        "Dropbox to buy Tigris Data for ¥53bn in its largest-ever acquisition, targeting AI-agent storage"
-      ]
-    },
-    {
-      "id": "2026-11-05-1530",
-      "label": "5 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-05T07:36:00Z",
-      "items": 5,
-      "headlines": [
-        "Toyota raises buyback ceiling to ¥1.3tn, launches first-ever tender-offer buyback worth ¥300bn",
-        "Rival PE fund raises counter-bid by over 5% in fight to take Sankei Building-linked REIT private",
-        "onsemi lifts 2030 AI-datacentre revenue target above $3bn after Ferric acquisition, cites 175% sales growth"
-      ]
-    },
-    {
-      "id": "2026-11-05-1230",
-      "label": "5 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-05T04:40:00Z",
-      "items": 6,
-      "headlines": [
-        "China blocks SoftBank's $5.4bn bid for ABB's robotics division, FT reports",
-        "Meta acquires AI coding startup Conductor to build out agentic development tools",
-        "Guidewire acquires AI underwriting platform hyperexponential"
-      ]
-    },
-    {
-      "id": "2026-11-05-0830",
-      "label": "5 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-05T00:35:00Z",
-      "items": 8,
-      "headlines": [
-        "Goldman Sachs and Apollo seek buyers for $40bn SpaceX AI-chip financing deal",
-        "AstraZeneca offers about $10bn for Rhythm Pharmaceuticals, shares jump 28%",
-        "Samsung transfers 10.16% TCL CSOT stake from its display unit, deepening tie-up"
-      ]
-    },
-    {
-      "id": "2026-11-04-1530",
-      "label": "4 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-04T07:37:59Z",
-      "items": 6,
-      "headlines": [
-        "Mitsui Chemicals confirms JSR review is real as Tokyo exchange flags unclear information",
-        "Oracle scraps $7bn chip-leasing deal with Tencent after US pressure, FT reports",
-        "AMD takes $1bn charge tied to OpenAI, Meta chip agreements"
-      ]
-    },
-    {
-      "id": "2026-11-04-1230",
-      "label": "4 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-04T04:36:57Z",
-      "items": 7,
-      "headlines": [
-        "Japan's state fund JIC to sell JSR to Mitsui Chemicals for over ¥1.3tn in one of chemicals' largest reshuffles",
-        "Lonza's US manufacturing network reaches nine sites after fresh CDMO-site purchase",
-        "Leopalace21 tender offer succeeds, clearing way for delisting under Hikari Tsushin unit"
-      ]
-    },
-    {
-      "id": "2026-11-04-0830",
-      "label": "4 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-04T00:36:08Z",
-      "items": 10,
-      "headlines": [
-        "CVR Energy to buy two Marathon Petroleum refineries for $4.2bn, launches $750m equity raise",
-        "JD.com wins conditional EU approval for $2.5bn Ceconomy acquisition",
-        "Shell to sell $1.5bn stake in Australian LNG plant to Adnoc's XRG"
-      ]
-    },
-    {
-      "id": "2026-11-03-1530",
-      "label": "3 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-03T07:34:56Z",
-      "items": 7,
-      "headlines": [
-        "ACG Metals to acquire Blue Moon Norway and its Nussir copper mine for $220m in stock",
-        "Windward acquires maritime-surveillance startup Azimut.ai to track vessels that go dark",
-        "Lonza agrees to acquire five US manufacturing sites from Merck & Co"
-      ]
-    },
-    {
-      "id": "2026-11-03-1230",
-      "label": "3 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-03T04:35:57Z",
-      "items": 7,
-      "headlines": [
-        "Oracle to raise $20bn in bonds and stock sales to fund AI expansion",
-        "Salesforce agrees to acquire voice-AI startup Cresta",
-        "Fox's roughly $22bn Roku buyout nears US antitrust clearance under DOJ consent decree"
-      ]
-    },
-    {
-      "id": "2026-11-03-0830",
-      "label": "3 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-03T00:36:26Z",
-      "items": 10,
-      "headlines": [
-        "Marvell signs $115bn all-stock deal to buy Lumentum, setting up direct fight with Broadcom in optics",
-        "Kimberly-Clark closes roughly $49bn Kenvue acquisition, folding in Tylenol",
-        "SpaceX in talks to buy EchoStar's Boost Mobile or lease its network, Washington Post reports"
-      ]
-    },
-    {
-      "id": "2026-11-02-1530",
-      "label": "2 Nov 2026 · 15:30 SGT",
-      "generated_at": "2026-11-02T07:38:42Z",
-      "items": 6,
-      "headlines": [
-        "Anthropic to sell $3.5bn of shares to Japan investors ahead of IPO",
-        "Singapore's STT GDC seeks $2.4bn loan to fund data-centre assets",
-        "TotalEnergies to buy 30% stake in two Malaysian offshore gas fields"
-      ]
-    },
-    {
-      "id": "2026-11-02-1230",
-      "label": "2 Nov 2026 · 12:30 SGT",
-      "generated_at": "2026-11-02T04:37:00Z",
-      "items": 5,
-      "headlines": [
-        "Lockheed Martin closes $3.45bn purchase of Ultra Maritime",
-        "Leopalace21 tender offer succeeds, clearing path to delisting",
-        "Peltz's Trian renews $1.4bn Wendy's take-private push as China expansion plan clouds"
-      ]
-    },
-    {
-      "id": "2026-11-02-0830",
-      "label": "2 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-02T00:40:00Z",
-      "items": 8,
-      "headlines": [
-        "Accenture sets ¥8,500-a-share tender offer price for Japan's Global Security Expert, teeing up delisting",
-        "Czech billionaire's €30bn Ray-Ban holding-company bid rejected by half-siblings",
-        "Mitsubishi Warehouse to acquire Hankyu Hanshin Express for ¥121.3bn"
-      ]
-    },
-    {
-      "id": "2026-11-01-0830",
-      "label": "1 Nov 2026 · 08:30 SGT",
-      "generated_at": "2026-11-01T00:34:00Z",
-      "items": 2,
-      "headlines": [
-        "OpenAI cuts new funding round target by $10bn as investors face Friday deadline",
-        "Binance says it has covered 90% of $6.3bn hack losses as FBI blames North Korea's TraderTraitor"
-      ]
-    },
-    {
-      "id": "2026-10-31-1530",
-      "label": "31 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-31T07:36:00Z",
-      "items": 4,
-      "headlines": [
-        "Reports raise Thrive's ADT buyout price tag to $15.3bn, tie deal to OpenAI-backed holding vehicle",
-        "Hong Kong telecom operator agrees to halt US operations following FCC pressure",
-        "Cross Marketing Group takes website-development firm Chotto as a subsidiary"
-      ]
-    },
-    {
-      "id": "2026-10-31-1230",
-      "label": "31 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-31T04:35:00Z",
-      "items": 4,
-      "headlines": [
-        "Mirae Asset to take full control of Japan's Sanko Securities via a US subsidiary",
-        "Nireco to take semiconductor wafer-inspection equipment maker YGK as a subsidiary",
-        "Hanwha wins 360bn-won US Navy medium landing ship order two years after Philly Shipyard buy"
-      ]
-    },
-    {
-      "id": "2026-10-31-0830",
-      "label": "31 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-31T00:40:00Z",
-      "items": 10,
-      "headlines": [
-        "CD&R and GTCR weigh roughly $40bn take-private of Global Payments, shares jump 12%",
-        "Accenture to take Japan's Global Security Expert private via tender offer",
-        "Salesforce's Rune Technologies buyout priced at $375m in cash and stock"
-      ]
-    },
-    {
-      "id": "2026-10-30-1530",
-      "label": "30 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-30T07:36:53Z",
-      "items": 5,
-      "headlines": [
-        "China's Orient Securities clears final approval for RMB25.1bn purchase of Shanghai Securities",
-        "Daiwa Securities Group affiliate buys Akasaka Prince Hotel office tower for about ¥300bn",
-        "South Korea's F&F starts due diligence on $2.85bn TaylorMade buyout"
-      ]
-    },
-    {
-      "id": "2026-10-30-1230",
-      "label": "30 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-30T04:35:14Z",
-      "items": 10,
-      "headlines": [
-        "Binance halts withdrawals after suspected hack hits $6.3bn, vows to cover all losses",
-        "PAG to acquire 51% of China Evergrande's property unit for HK$4.03bn, triggering mandatory offer",
-        "Czech billionaire proposes €30bn buyout of Ray-Ban family's holding company"
-      ]
-    },
-    {
-      "id": "2026-10-30-0830",
-      "label": "30 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-30T00:36:49Z",
-      "items": 10,
-      "headlines": [
-        "DoorDash agrees to buy Instacart for $17bn, confirming deal flagged days earlier",
-        "Thrive Capital agrees to buy ADT for $7.6bn, sending shares up 34%",
-        "Salesforce agrees to buy defence-tech firm Rune, pushing into military software"
-      ]
-    },
-    {
-      "id": "2026-10-29-1530",
-      "label": "29 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-29T07:37:55Z",
-      "items": 6,
-      "headlines": [
-        "Shiga Bank and Ikeda Senshu HD reach basic agreement to merge, targeting April 2028",
-        "ANA agrees to take AirDo and Solaseed Air's parent as a wholly owned subsidiary by April 2027",
-        "Anthropic names its one-employee biotech buy as Mithril, applying Claude to rare-disease drug research"
-      ]
-    },
-    {
-      "id": "2026-10-29-1230",
-      "label": "29 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-29T04:39:10Z",
-      "items": 4,
-      "headlines": [
-        "NOK and Eagle Industry to merge into roughly ¥1tn auto-parts group, but shares stay soft on synergy doubts",
-        "Shiga Bank, Ikeda Senshu HD to formally announce Kansai bank merger plan on Oct 29",
-        "SIA agrees to buy up to 4,800 tonnes of sustainable aviation fuel from Aether's Singapore plant"
-      ]
-    },
-    {
-      "id": "2026-10-29-0830",
-      "label": "29 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-29T00:38:06Z",
-      "items": 10,
-      "headlines": [
-        "Trian-led group proposes to take Wendy's private for $1.4bn, at $7.35 a share",
-        "GE Vernova to acquire major transmission-equipment maker Trench for $9bn",
-        "Marvell reported in final talks to acquire optical-component maker Lumentum in large AI deal"
-      ]
-    },
-    {
-      "id": "2026-10-28-1530",
-      "label": "28 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-28T07:36:24Z",
-      "items": 8,
-      "headlines": [
-        "TPG nears $5bn deal to acquire UK data-centre operator Ark",
-        "Macquarie Asset Management to buy Gabia and KINX at over 10% premium to first tender offer",
-        "Fox's acquisition of Roku clears shareholder vote; platform neutrality remains open issue"
-      ]
-    },
-    {
-      "id": "2026-10-28-1230",
-      "label": "28 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-28T04:35:17Z",
-      "items": 10,
-      "headlines": [
-        "OpenAI in talks to purchase Google-designed AI chips, report says",
-        "onsemi in talks to acquire chip startup Felix for about $1bn",
-        "A. O. Smith sells 81% of its China business to CPE, keeps 19% stake and brand license"
-      ]
-    },
-    {
-      "id": "2026-10-28-0830",
-      "label": "28 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-28T00:37:05Z",
-      "items": 10,
-      "headlines": [
-        "US regulator approves Amazon Leo's $11.5bn acquisition of Globalstar",
-        "FTC moves to block Cintas's $5.5bn acquisition of UniFirst",
-        "Ares Capital agrees to acquire MidCap Financial for about $2.6bn"
-      ]
-    },
-    {
-      "id": "2026-10-27-1530",
-      "label": "27 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-27T07:37:50Z",
-      "items": 6,
-      "headlines": [
-        "Nvidia to invest $3bn in Meta, deepening AI partnership on Muse agent",
-        "Perfect completes founder-led take-private of YouCam Makeup operator, four years after listing",
-        "Truelink Capital agrees to acquire Johnson Controls' global intrusion products business"
-      ]
-    },
-    {
-      "id": "2026-10-27-1230",
-      "label": "27 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-27T04:36:53Z",
-      "items": 6,
-      "headlines": [
-        "Anthropic to raise $63bn in bank and Blackstone financing to fund AI-chip purchases",
-        "Universal Music Group in talks on a potential take-private, approached by a major US investment firm",
-        "ENEOS completes $758m acquisition of US chemicals maker TPC Holdings"
-      ]
-    },
-    {
-      "id": "2026-10-27-0830",
-      "label": "27 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-27T00:43:03Z",
-      "items": 10,
-      "headlines": [
-        "EQT agrees all-stock merger with Range Resources in deal valued above $50bn",
-        "DoorDash nears roughly $17bn deal to acquire Instacart, agreement possible within days",
-        "Surgery Partners agrees to go private in Bon Secours-linked deal worth about $5.7bn"
-      ]
-    },
-    {
-      "id": "2026-10-26-1530",
-      "label": "26 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-26T07:40:32Z",
-      "items": 7,
-      "headlines": [
-        "LINE Yahoo, Bain raise Kakaku.com tender offer price to ¥3,700 a share",
-        "Ikuyo launches ¥3,000-a-share tender offer for Muraki, to keep it listed",
-        "TPG-backed One Aged Care acquires Active Global"
-      ]
-    },
-    {
-      "id": "2026-10-26-1230",
-      "label": "26 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-26T04:36:50Z",
-      "items": 6,
-      "headlines": [
-        "Galderma to acquire ZO Skin Health for $1.5bn",
-        "EU clears Kimberly-Clark's $40bn Kenvue takeover on condition it sells three feminine-hygiene brands",
-        "Shiga Bank, Ikeda Senshu HD said to be in final-stage talks on Kansai bank merger"
-      ]
-    },
-    {
-      "id": "2026-10-26-0830",
-      "label": "26 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-26T00:36:56Z",
-      "items": 8,
-      "headlines": [
-        "Bon Secours to acquire Bain Capital-backed Surgery for $6bn, FT reports",
-        "SpaceX raises $40bn in debt to fund GPU buildout, Musk says",
-        "Tokyo Gas to take full ownership of Indonesia's AGPIU, expanding into LNG infrastructure"
-      ]
-    },
-    {
-      "id": "2026-10-25-1230",
-      "label": "25 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-25T04:34:37Z",
-      "items": 2,
-      "headlines": [
-        "Fireblocks to cut about 7% of staff as Visa acquisition speculation resurfaces",
-        "South Africa's IDC nears $610m deal for ArcelorMittal's distressed unit"
-      ]
-    },
-    {
-      "id": "2026-10-25-0830",
-      "label": "25 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-25T00:34:45Z",
-      "items": 6,
-      "headlines": [
-        "RedotPay acquires Japan's BTCBOX in bid to secure a crypto licence",
-        "Frasers Group acquires Hugo Boss as part of new luxury group plan",
-        "Stout acquires Flightline to bring AI due-diligence work in-house"
-      ]
-    },
-    {
-      "id": "2026-10-24-1530",
-      "label": "24 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-24T07:34:35Z",
-      "items": 3,
-      "headlines": [
-        "Instacart in talks with DoorDash and Uber over a potential sale",
-        "Shein agrees to pay $100m to settle US FTC probe, EU investigation continues",
-        "Indonesia cuts piped gas exports to Singapore by about 8% from Oct 24"
-      ]
-    },
-    {
-      "id": "2026-10-24-0830",
-      "label": "24 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-24T00:40:54Z",
-      "items": 10,
-      "headlines": [
-        "Shiga Bank, Ikeda Senshu HD coordinate merger to create Kansai's largest regional bank group, assets top ¥14tn",
-        "ENEOS to take NIPPO fully in-house, reversing re-listing plan for road-paving unit",
-        "Shanghai International offers $1.2bn for 51% stake in Haitong UniTrust"
-      ]
-    },
-    {
-      "id": "2026-10-23-1530",
-      "label": "23 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-23T07:35:00Z",
-      "items": 6,
-      "headlines": [
-        "Standard Chartered signs final agreement to acquire Zodia Custody, to fold in its custody business",
-        "Musk invests about ¥157bn in Skydance to help address debt from its Warner acquisition",
-        "Itochu to acquire Hitachi Construction Machinery's Taiwan sales unit, Nikkei reports"
-      ]
-    },
-    {
-      "id": "2026-10-23-1230",
-      "label": "23 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-23T04:37:00Z",
-      "items": 6,
-      "headlines": [
-        "OpenAI's valuation marked down to $1.25 trillion from $1.4 trillion ahead of funding close",
-        "SK Group's data-centre unit in talks to finance $350bn AI buildout, 15GW planned in South Korea by 2030",
-        "Nippon Steel to invest ¥470bn in US Steel hot-rolling upgrade, largest project under acquisition pledge"
-      ]
-    },
-    {
-      "id": "2026-10-23-0830",
-      "label": "23 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-23T00:35:00Z",
-      "items": 10,
-      "headlines": [
-        "EQT's Qiagen buyout now valued at €10.8bn, structured to limit dissenting shareholders",
-        "LSEG agrees $3.54bn cash deal for credit-data provider Octus, completion targeted for H1 2027",
-        "Hillhouse-linked Singapore fund launches ¥2,020-a-share tender for Japan's Circlace, to delist it"
-      ]
-    },
-    {
-      "id": "2026-10-22-1530",
-      "label": "22 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-22T07:33:00Z",
-      "items": 5,
-      "headlines": [
-        "EQT agrees to acquire Qiagen for €9.6bn, confirming earlier buyout talks",
-        "Axel Springer proposes acquiring TikTok's European operations, FT reports",
-        "China's Midea completes acquisition of Italian diagnostic-imaging maker Esaote"
-      ]
-    },
-    {
-      "id": "2026-10-22-1230",
-      "label": "22 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-22T04:35:00Z",
-      "items": 10,
-      "headlines": [
-        "CIMB denies plan to take Indonesia's CIMB Niaga private",
-        "DeepSeek raises $15bn in challenge to leading US AI labs",
-        "Legendary makes buyout proposal for Lionsgate Studios"
-      ]
-    },
-    {
-      "id": "2026-10-22-0830",
-      "label": "22 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-22T00:38:33Z",
-      "items": 10,
-      "headlines": [
-        "Cencora agrees to acquire American Oncology Network for $2.4bn",
-        "Taiwan blocks Grab's $600m foodpanda Taiwan acquisition for a second time",
-        "Labcorp-OPKO BioReference asset sale priced at $722m or more"
-      ]
-    },
-    {
-      "id": "2026-10-21-1530",
-      "label": "21 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-21T07:37:05Z",
-      "items": 5,
-      "headlines": [
-        "Fortrea completes acquisition of early-stage clinical services unit from Worldwide Clinical Trials",
-        "DayOne weighs delaying or shrinking US IPO after data-centre stock rout",
-        "OrbiMed secures over $1bn for sixth Asia healthcare fund"
-      ]
-    },
-    {
-      "id": "2026-10-21-1230",
-      "label": "21 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-21T04:39:31Z",
-      "items": 5,
-      "headlines": [
-        "Progress Software completes acquisition of Domo's AI and data-platform business",
-        "CVC Capital Partners in talks to acquire a stake in Thai soy milk maker Tofusan",
-        "Nvidia in talks to raise its investment in AI cloud firm Firmus after its IPO flop"
-      ]
-    },
-    {
-      "id": "2026-10-21-0830",
-      "label": "21 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-21T00:39:53Z",
-      "items": 10,
-      "headlines": [
-        "Musk says Tesla and SpaceX have formed special committees to explore a merger",
-        "Salesforce to acquire Braze for $5.66bn in all-cash deal at $47.50 a share",
-        "CBRE to acquire London-based network infrastructure firm Onnec for up to $1bn, WSJ reports"
-      ]
-    },
-    {
-      "id": "2026-10-20-1530",
-      "label": "20 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-20T07:33:00Z",
-      "items": 4,
-      "headlines": [
-        "EU accuses KKR of misleading regulators in Telecom Italia network deal, weighs fine",
-        "GCash parent Mynt raises ~$967m in Southeast Asia's top 2026 IPO, shares rise in debut",
-        "Seoul data-centre infrastructure firm Elice plunges 33% in debut after raising Won201bn IPO"
-      ]
-    },
-    {
-      "id": "2026-10-20-1230",
-      "label": "20 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-20T04:35:00Z",
-      "items": 10,
-      "headlines": [
-        "Kimberly-Clark lines up $4.9bn bond sale to help fund $40bn Kenvue takeover",
-        "Maximus agrees to acquire Agile Defense for $660m",
-        "China's Neolix raises nearly $400m in Series E for robovan delivery business"
-      ]
-    },
-    {
-      "id": "2026-10-20-0830",
-      "label": "20 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-20T00:41:02Z",
-      "items": 10,
-      "headlines": [
-        "Silgan, American Industrial Partners to buy Trivium Packaging for $3.4bn",
-        "Tradeweb to acquire bond-trading platform Trumid for $1.97bn; shares fall 11%",
-        "Merck KGaA to acquire Silence Therapeutics for $1.3bn to build siRNA pipeline"
-      ]
-    },
-    {
-      "id": "2026-10-19-1230",
-      "label": "19 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-19T04:39:06Z",
-      "items": 6,
-      "headlines": [
-        "Fairfax revives India bank privatisation with $5.6bn bid for IDBI",
-        "SG Fleet agrees to buy Australia's FleetPartners for A$1.13bn, sending both shares to highs",
-        "IFC weighs $400m loan to Malaysia's Affin Bank as Thailand's Muangthai Capital secures $60m from FinDev Canada"
-      ]
-    },
-    {
-      "id": "2026-10-19-0830",
-      "label": "19 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-19T00:36:10Z",
-      "items": 10,
-      "headlines": [
-        "EQT agrees to acquire Australia's Cleanaway in $6.5bn deal",
-        "Daiichi Life unit tables A$7.94bn takeover bid for Australia's Challenger, valued at about ¥700bn",
-        "Accenture looks to sell Chinese operations for up to $1.5bn, FT reports"
-      ]
-    },
-    {
-      "id": "2026-10-18-1530",
-      "label": "18 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-18T07:38:17Z",
-      "items": 4,
-      "headlines": [
-        "CCC Intelligent Solutions agrees to $6.1bn take-private buyout by GTCR and Elliott",
-        "AI-debt jitters spread beyond CoreWeave to Oracle and SoftBank as data-centre delays mount",
-        "Doubts over AI infrastructure financing cool rally in Asia's 'picks-and-shovels' stocks"
-      ]
-    },
-    {
-      "id": "2026-10-17-1530",
-      "label": "17 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-17T07:40:45Z",
-      "items": 4,
-      "headlines": [
-        "Proofpoint lines up $1.25bn in financing for $6.3bn Varonis takeover",
-        "Parkview Health agrees to acquire shared-services provider Ovation Healthcare",
-        "Allstate's Arity unit signs definitive agreement to acquire mobility-data firm INRIX"
-      ]
-    },
-    {
-      "id": "2026-10-17-1230",
-      "label": "17 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-17T04:37:00Z",
-      "items": 4,
-      "headlines": [
-        "Anthropic offers Blackstone double-digit yield in AI chip-financing deal",
-        "Panzani and Cerealis to merge into European food group with €1bn in combined revenue",
-        "Klook Technology withdraws US listing filing, had applied for IPO last November"
-      ]
-    },
-    {
-      "id": "2026-10-17-0830",
-      "label": "17 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-17T00:35:00Z",
-      "items": 9,
-      "headlines": [
-        "SoftBank Group weighs Allied Universal buyout at up to $30bn including debt",
-        "AkzoNobel and Axalta offer EU remedies to clear $25bn tie-up",
-        "CoreWeave bonds and shares head for steep weekly losses as AI debt concerns mount"
-      ]
-    },
-    {
-      "id": "2026-10-16-1530",
-      "label": "16 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-16T07:40:00Z",
-      "items": 9,
-      "headlines": [
-        "South Korea's NongHyup to channel Won2.6 trillion to MBK Partners over 10 years amid Korea Zinc, Homeplus funding dispute",
-        "CJ Group teams with Daou Kiwoom for JoongAng Ilbo takeover bid ahead of Oct 19 final round",
-        "AIIB commits $100m to TPG Rise Climate's emerging markets fund"
-      ]
-    },
-    {
-      "id": "2026-10-16-1230",
-      "label": "16 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-16T04:40:00Z",
-      "items": 6,
-      "headlines": [
-        "MSCI proposes downgrading Indonesia to standalone status; Jakarta shares drop as much as 11%",
-        "JPMorgan and Goldman raise yield on Volta AI loan to clear investor demand",
-        "Investors pare back Anthropic IPO valuation expectations as revenue growth slows"
-      ]
-    },
-    {
-      "id": "2026-10-16-0830",
-      "label": "16 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-16T00:42:53Z",
-      "items": 10,
-      "headlines": [
-        "Thoma Bravo's Proofpoint to acquire Varonis Systems for $6.3bn in cash",
-        "Penske Automotive to go private in deal with Penske Corp and Mitsui at $212 a share",
-        "Richemont and Signet in talks to join consortium bidding for De Beers"
-      ]
-    },
-    {
-      "id": "2026-10-15-1530",
-      "label": "15 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-15T07:37:22Z",
-      "items": 5,
-      "headlines": [
-        "EQT to acquire Stockbridge, a US real estate manager with $16.5bn in fee-paying AUM",
-        "Oasis, Kobayashi Pharmaceutical's top shareholder, demands a competitive process for go-private",
-        "Kikkoman emerges as bidder in unusual contest for sesame-oil maker Kadoya"
-      ]
-    },
-    {
-      "id": "2026-10-15-1230",
-      "label": "15 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-15T04:36:25Z",
-      "items": 4,
-      "headlines": [
-        "ByteDance nears chip-supply deal with MediaTek for AI data centres, Bloomberg reports",
-        "Nippon Seiki completes buyout of remaining Toyo Denso shares, making it wholly owned",
-        "Polygon completes acquisition of CoinMe, gaining money-transmission compliance across 48 US states"
-      ]
-    },
-    {
-      "id": "2026-10-15-0830",
-      "label": "15 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-15T00:37:55Z",
-      "items": 10,
-      "headlines": [
-        "Clear Channel Outdoor completes buyout by Abu Dhabi's Mubadala Capital",
-        "3C merges with Datalec to form US$400m-plus liquid-cooling and data-centre services group",
-        "Aurora Cannabis rejects Curaleaf's revised hostile takeover bid"
-      ]
-    },
-    {
-      "id": "2026-10-14-1530",
-      "label": "14 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-14T07:32:12Z",
-      "items": 6,
-      "headlines": [
-        "Singapore's Princeton Digital Group seeks up to US$1.2bn loan for Johor data centre",
-        "Japan's World and TSI Holdings agree to merge under new holding company Infinity United",
-        "Singapore's Nanyang Biologics eyes Nasdaq listing at US$1.5bn valuation"
-      ]
-    },
-    {
-      "id": "2026-10-14-1230",
-      "label": "14 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-14T04:39:00Z",
-      "items": 8,
-      "headlines": [
-        "LSEG in talks to acquire financial-data provider Octus for about $3.5bn",
-        "SK Group chairman Chey sells SK Corp stake to Dell-family office fund for $406mn",
-        "Kachitas launches ¥2,000-a-share tender offer for Tobu Jyuhan, aiming to delist it"
-      ]
-    },
-    {
-      "id": "2026-10-14-0830",
-      "label": "14 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-14T00:40:00Z",
-      "items": 8,
-      "headlines": [
-        "Kimberly-Clark wins conditional EU approval for $40bn Kenvue takeover, advances note exchange",
-        "AT&T agrees to sell AT&T Mexico to Grupo Televisa and Fintech Holdings",
-        "Bumble agrees to $1.3bn take-private deal with Ithaca Holdings at $6.05 a share"
-      ]
-    },
-    {
-      "id": "2026-10-13-1530",
-      "label": "13 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-13T07:41:00Z",
-      "items": 4,
-      "headlines": [
-        "Visa cleared to run domestic clearing network in China after years-long wait, tapping US$144tn payments market",
-        "Character.AI files for bankruptcy, sells some assets to Disney for $20mn",
-        "Freshworks signs final agreement to acquire Torii, folding AI spend-management tool into Freshservice"
-      ]
-    },
-    {
-      "id": "2026-10-13-1230",
-      "label": "13 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-13T04:36:26Z",
-      "items": 7,
-      "headlines": [
-        "NTT Data in final talks to build Anthropic's first data centre in Japan",
-        "Starbucks denies plan to acquire Chipotle after FT report, shares fall 3.8%",
-        "Tencent markets dollar and dim sum bonds in four tranches, advancing $5bn AI-funding plan"
-      ]
-    },
-    {
-      "id": "2026-10-13-0830",
-      "label": "13 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-13T00:36:55Z",
-      "items": 10,
-      "headlines": [
-        "Omron to acquire US industrial-PC maker OnLogic and parent Interlogic for ¥104.6bn",
-        "IonQ to acquire cybersecurity firm Elisity for up to $1.3bn in all-stock deal",
-        "Bumble in advanced talks to go private at $1bn valuation, shares jump"
-      ]
-    },
-    {
-      "id": "2026-10-12-1530",
-      "label": "12 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-12T07:37:48Z",
-      "items": 6,
-      "headlines": [
-        "SpaceX's spectrum deal with Grain Management for Starlink Mobile valued at about $8bn",
-        "1MDB settles US$1.1bn Deutsche Bank lawsuit over alleged fund siphoning",
-        "Moonshot AI executives negotiate shareholder settlement ahead of Hong Kong IPO"
-      ]
-    },
-    {
-      "id": "2026-10-12-1230",
-      "label": "12 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-12T04:36:36Z",
-      "items": 5,
-      "headlines": [
-        "Kim Dong-sun launches KRW128.5bn tender offer for Hanwha M&S to secure control, shares surge",
-        "Samsung SDS buys domestic air-cargo carrier Woojung Air to build out logistics arm",
-        "Gunma Bank and Daishi Hokuetsu Financial Group to merge management next April"
-      ]
-    },
-    {
-      "id": "2026-10-12-0830",
-      "label": "12 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-12T00:38:15Z",
-      "items": 8,
-      "headlines": [
-        "Nvidia has already put $800m into Reflection AI, now valued at $25bn, as buyout talks continue",
-        "Amazon discussing roughly $7bn deal to acquire AI startup Decart, WSJ reports",
-        "Masan Group to invest more than VND10 trillion in acquisition deal tied to consumer unit MCH"
-      ]
-    },
-    {
-      "id": "2026-10-11-0830",
-      "label": "11 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-11T00:36:13Z",
-      "items": 4,
-      "headlines": [
-        "China's Focus Media wins conditional approval for RMB8.3bn buyout of elevator-ad rival Xinchao Media",
-        "Nvidia in talks to acquire or boost stake in AI startup Reflection AI, FT reports",
-        "Cloudflare acquires Deno to strengthen Workers programming model"
-      ]
-    },
-    {
-      "id": "2026-10-10-1530",
-      "label": "10 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-10T07:41:13Z",
-      "items": 7,
-      "headlines": [
-        "Evernorth completes XRP-treasury SPAC merger with Armada II, lists on Nasdaq October 12",
-        "Midea completes controlling-stake acquisition of Italian medical-imaging maker Esaote",
-        "Alimentation Couche-Tard signs deal to buy Irving Oil retail assets in Québec and Ontario"
-      ]
-    },
-    {
-      "id": "2026-10-10-1230",
-      "label": "10 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-10T04:36:35Z",
-      "items": 3,
-      "headlines": [
-        "Investment fund's tender offer for Sapporo medical-records developer CEHD succeeds, delisting set for January 2027",
-        "Sequoia-backed chip startup Nuvacore in talks to raise funding at about $2.5bn valuation",
-        "Biren Technology relaunches HK$4bn share placement, stock drops nearly 12%"
-      ]
-    },
-    {
-      "id": "2026-10-10-0830",
-      "label": "10 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-10T00:39:31Z",
-      "items": 10,
-      "headlines": [
-        "KKR affiliate delays Taiyo Holdings tender offer to late November",
-        "Toho Holdings abandons plan to acquire PHC Holdings",
-        "GTCR and Elliott in advanced talks to acquire CCC Intelligent Solutions, Bloomberg reports"
-      ]
-    },
-    {
-      "id": "2026-10-09-1530",
-      "label": "9 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-09T07:35:51Z",
-      "items": 6,
-      "headlines": [
-        "PAG in exclusive talks to acquire majority stake in China Evergrande subsidiary",
-        "SoftBank seeks up to $100bn from Gulf investors to fund AI push, FT reports",
-        "Nuveen secures $698.6m first close of Australian real estate debt fund with Temasek as investor"
-      ]
-    },
-    {
-      "id": "2026-10-09-1230",
-      "label": "9 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-09T04:36:52Z",
-      "items": 6,
-      "headlines": [
-        "Nippon Express Holdings completes acquisition of Canada's Metro Supply Chain Group",
-        "Vietnam wins its first investment-grade sovereign credit rating",
-        "Sekisui Jushi acquires traffic-safety business Hi-Q in South Korea and Vietnam"
-      ]
-    },
-    {
-      "id": "2026-10-09-0830",
-      "label": "9 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-09T00:39:26Z",
-      "items": 9,
-      "headlines": [
-        "Starbucks weighed buyout of Chipotle at about ¥6.5 trillion market value, FT reports",
-        "SpaceX agrees to buy Grain Management's nationwide 800MHz spectrum for Starlink Mobile",
-        "Viatris to acquire Pacira BioSciences for $1.65bn, expanding non-opioid pain portfolio"
-      ]
-    },
-    {
-      "id": "2026-10-08-1530",
-      "label": "8 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-08T07:37:35Z",
-      "items": 5,
-      "headlines": [
-        "OUE Reit confirms IOI Properties, CapitaLand in exclusive talks for One Raffles Place",
-        "Taxi startup newmo signs deal for Hokkaido's Ebetsu Hire, launches Sapporo service",
-        "Stripe agrees to acquire Parafin"
-      ]
-    },
-    {
-      "id": "2026-10-08-1230",
-      "label": "8 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-08T04:36:15Z",
-      "items": 5,
-      "headlines": [
-        "Ellison family's stake in Paramount Skydance's Warner Bros Discovery deal disclosed at about ¥2.7 trillion",
-        "SK Hynix's Solidigm picks Goldman Sachs, Morgan Stanley for ~$10bn 2027 US IPO",
-        "Crypto platforms Orca and Loopscale merge to form Formation, target AI-era capital markets"
-      ]
-    },
-    {
-      "id": "2026-10-08-0830",
-      "label": "8 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-08T00:40:00Z",
-      "items": 10,
-      "headlines": [
-        "Activist investor Oasis urges Nidec to start going-private review",
-        "Hikari Tsushin launches ¥267.6 billion tender offer for Leopalace21, success in doubt",
-        "ANTA Sports completes purchase of 29.06% Puma stake, becomes top shareholder"
-      ]
-    },
-    {
-      "id": "2026-10-07-1530",
-      "label": "7 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-07T07:36:00Z",
-      "items": 6,
-      "headlines": [
-        "AirTrunk commits $1bn to new Japan data centre campus",
-        "Teijin Frontier and Asahi Kasei Advance combine to form TA Frontier",
-        "Dai-ichi Life passes on Prudential's Latin America business for now"
-      ]
-    },
-    {
-      "id": "2026-10-07-1230",
-      "label": "7 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-07T04:36:00Z",
-      "items": 6,
-      "headlines": [
-        "Brookfield denies cutting Soilbuild out of Mapletree-linked property bid",
-        "Harbor Health acquires 27 Village Medical clinics in Houston",
-        "Cainz to acquire building-materials wholesaler Sonitech outright"
-      ]
-    },
-    {
-      "id": "2026-10-07-0830",
-      "label": "7 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-07T00:35:00Z",
-      "items": 10,
-      "headlines": [
-        "Paramount Skydance completes $110bn Warner Bros Discovery merger, forms Hollywood giant",
-        "SpaceX seeks to raise $40bn to fund Nvidia chip purchases, FT reports",
-        "Bain Capital, GIC weigh IPO or sale of Japan's WHI at about $3.2bn valuation"
-      ]
-    },
-    {
-      "id": "2026-10-06-1530",
-      "label": "6 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-06T07:43:16Z",
-      "items": 10,
-      "headlines": [
-        "DeepSeek raising at least $12bn in Tencent-backed round ahead of market debut",
-        "NextEra's $67bn Dominion Energy deal hits political pushback in Virginia",
-        "Informa agrees to buy Clarion Events for £2.24bn, weighs Taylor & Francis split"
-      ]
-    },
-    {
-      "id": "2026-10-06-1230",
-      "label": "6 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-06T04:35:48Z",
-      "items": 6,
-      "headlines": [
-        "Moonshot AI weighs Hong Kong IPO in early 2027 after valuation hits $50 billion",
-        "KKR agrees to buy fund administrator Gen II Fund Services for $5.1 billion",
-        "DayOne Data Centers could seek up to $5 billion in US IPO at $20 billion valuation"
-      ]
-    },
-    {
-      "id": "2026-10-06-0830",
-      "label": "6 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-06T00:36:19Z",
-      "items": 10,
-      "headlines": [
-        "C.H. Robinson agrees to acquire rival freight broker RXO, shares jump",
-        "Mitsubishi Electric weighs ¥880bn bid for German elevator maker's Europe business",
-        "OpenAI's $30bn funding round draws UAE funds and BlackRock as investors"
-      ]
-    },
-    {
-      "id": "2026-10-05-1530",
-      "label": "5 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-05T07:32:56Z",
-      "items": 4,
-      "headlines": [
-        "Schneider Electric confirms $22.6bn deal to buy PTC, up from reported $20bn",
-        "BT agrees near-£400m rescue takeover of TalkTalk, pending regulatory approval",
-        "Shionogi to buy US biopharma IntraBio for ¥315.5bn to bolster neurological drug pipeline"
-      ]
-    },
-    {
-      "id": "2026-10-05-1230",
-      "label": "5 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-05T04:38:37Z",
-      "items": 5,
-      "headlines": [
-        "Schneider Electric nears $20bn deal to buy US software maker PTC",
-        "Firmus to allocate half its IPO shares to existing investors, letting Nvidia and Blackstone raise stakes",
-        "BASE backs SBI's tender offer, signs capital alliance with SBI Holdings"
-      ]
-    },
-    {
-      "id": "2026-10-05-0830",
-      "label": "5 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-05T00:36:27Z",
-      "items": 7,
-      "headlines": [
-        "Intesa Sanpaolo threatens to pull Monte dei Paschi offer as top shareholder Delfin tenders full 17.6% stake",
-        "Collapsed NGK Spark Plug-Denso deal was worth ¥180 billion, reports say",
-        "SBS Holdings to acquire India business of China's SF Group"
-      ]
-    },
-    {
-      "id": "2026-10-04-1530",
-      "label": "4 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-04T07:34:53Z",
-      "items": 4,
-      "headlines": [
-        "Hong Kong share sales hit record US$47.5 billion in Q3 as AI deal frenzy drives Asia-Pacific issuance past US$120 billion",
-        "Yagi Tsusho to acquire all shares of Sojitz Fashion, making it a wholly owned subsidiary",
-        "Thakral weighs lifestyle unit spinoff listing and India expansion after 18% H1 revenue growth"
-      ]
-    },
-    {
-      "id": "2026-10-04-0830",
-      "label": "4 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-04T00:33:50Z",
-      "items": 7,
-      "headlines": [
-        "Broadcom lines up $60 billion debt package to fund AI chips for Anthropic",
-        "Paramount Skydance's Warner Bros Discovery acquisition to close October 6, company renamed 'Skydance'",
-        "Intesa Sanpaolo sweetens Monte dei Paschi takeover bid with extra €800 million in cash"
-      ]
-    },
-    {
-      "id": "2026-10-03-1230",
-      "label": "3 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-03T04:38:01Z",
-      "items": 4,
-      "headlines": [
-        "Iwate, Akita and Aomori Michinoku banks to form new joint holding company, keep April 2028 integration target",
-        "SK Group chairman Chey to sell $700 million stake in SK Corp after divorce ruling",
-        "Nippon Seiki to acquire Toyo Denso for ¥49.9 billion, making it a wholly owned subsidiary"
-      ]
-    },
-    {
-      "id": "2026-10-03-0830",
-      "label": "3 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-03T00:39:00Z",
-      "items": 9,
-      "headlines": [
-        "Paramount Skydance confirms combined company will be renamed simply 'Skydance' as Warner Bros Discovery deal nears close",
-        "Bain Capital explores investment in Hong Kong developer New World Development",
-        "Infroneia Holdings to raise up to ¥147.2 billion to repay debt from Water ing and other acquisitions"
-      ]
-    },
-    {
-      "id": "2026-10-02-1530",
-      "label": "2 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-02T07:40:57Z",
-      "items": 5,
-      "headlines": [
-        "ProCrea, Iwate Bank and Akita Bank confirm merger talks, target April 2028 integration",
-        "GCash parent Mynt prices $845 million IPO on Philippine Stock Exchange",
-        "Evernorth's XRP treasury vehicle raises over $1 billion as shareholders approve SPAC merger with Armada II"
-      ]
-    },
-    {
-      "id": "2026-10-02-1230",
-      "label": "2 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-02T04:53:46Z",
-      "items": 8,
-      "headlines": [
-        "Anthropic said to target IPO before Thanksgiving at $1.8 trillion-$2 trillion valuation",
-        "Mattel shares jump 18% on report of $6bn-plus takeover approach from Authentic Brands Group",
-        "Crystal Jade holding companies in Singapore and Hong Kong placed under receivership"
-      ]
-    },
-    {
-      "id": "2026-10-02-0830",
-      "label": "2 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-02T00:35:50Z",
-      "items": 10,
-      "headlines": [
-        "ProCrea, Iwate Bank and Akita Bank weigh merger that would create Japan's largest regional banking group with ¥13 trillion in assets",
-        "Nuveen completes acquisition of Schroders, creating $2.6 trillion asset and wealth manager",
-        "ON Semiconductor revises Synaptics acquisition to roughly ¥901 billion all-cash deal"
-      ]
-    },
-    {
-      "id": "2026-10-01-1530",
-      "label": "1 Oct 2026 · 15:30 SGT",
-      "generated_at": "2026-10-01T07:36:01Z",
-      "items": 10,
-      "headlines": [
-        "Paramount Skydance's $110 billion Warner Bros Discovery deal gets antitrust approval, on track to close October 6",
-        "PHC Holdings confirms Toho's buyout proposal, shares hit near four-year high",
-        "Suncorp denies takeover talks with Tokio Marine, shares drop"
-      ]
-    },
-    {
-      "id": "2026-10-01-1230",
-      "label": "1 Oct 2026 · 12:30 SGT",
-      "generated_at": "2026-10-01T04:38:03Z",
-      "items": 7,
-      "headlines": [
-        "Toho Holdings submits non-binding proposal to acquire PHC Holdings",
-        "Paramount Skydance secures $52 billion in financing for Warner Bros Discovery deal",
-        "Kadoya Seiyu shares jump as J-Oil and others weigh rival moves to its go-private deal"
-      ]
-    },
-    {
-      "id": "2026-10-01-0830",
-      "label": "1 Oct 2026 · 08:30 SGT",
-      "generated_at": "2026-10-01T00:35:25Z",
-      "items": 10,
-      "headlines": [
-        "Hikari Tsushin signals ¥267.6 billion tender offer intent for Leopalace21",
-        "Toho Holdings in talks to acquire PHC Holdings for more than ¥200 billion",
-        "Polaris Capital moves to acquire tutoring group Try for about ¥140 billion"
-      ]
-    },
-    {
-      "id": "2026-09-30-1530",
-      "label": "30 Sep 2026 · 15:30 SGT",
-      "generated_at": "2026-09-30T07:36:34Z",
-      "items": 5,
-      "headlines": [
-        "Mitsubishi Kakoki, Tsukishima Holdings to merge under new holding company by April 2027",
-        "OPmobility to buy Hyundai Mobis' lighting unit for $443 million",
-        "KV Asia exits Indonesia's Victoria Care after five-year investment"
-      ]
-    },
-    {
-      "id": "2026-09-30-1230",
-      "label": "30 Sep 2026 · 12:30 SGT",
-      "generated_at": "2026-09-30T04:40:00Z",
-      "items": 10,
-      "headlines": [
-        "Nidec weighs selling electronic-components unit Nidec Components to Carlyle for about ¥100 billion",
-        "KKR exits Japan and Korea tank-storage businesses after five years, sells Korean unit CTK to Bain Capital",
-        "Evonik rejects BASF's €10.3 billion takeover offer"
-      ]
-    },
-    {
-      "id": "2026-09-30-0830",
-      "label": "30 Sep 2026 · 08:30 SGT",
-      "generated_at": "2026-09-30T00:35:23Z",
-      "items": 10,
-      "headlines": [
-        "OpenAI in talks for $30 billion funding round at $1.4 trillion valuation",
-        "PPIH's Don Quijote to acquire Toys 'R' Us Japan operations for about ¥10 billion",
-        "BASF offers €10.3 billion to acquire Evonik"
-      ]
-    },
-    {
-      "id": "2026-09-29-1530",
-      "label": "29 Sep 2026 · 15:30 SGT",
-      "generated_at": "2026-09-29T07:37:07Z",
-      "items": 8,
-      "headlines": [
-        "Kanadevia and Nippon Steel Engineering end merger integration talks",
-        "UniCredit could complete Commerzbank takeover as early as January, FT reports",
-        "Tokio Marine reportedly narrows acquisition focus to Australia's Suncorp"
-      ]
-    },
-    {
-      "id": "2026-09-29-1230",
-      "label": "29 Sep 2026 · 12:30 SGT",
-      "generated_at": "2026-09-29T04:36:10Z",
-      "items": 7,
-      "headlines": [
-        "Nvidia approves additional ¥23 trillion buyback, described as largest in market history",
-        "Samsung and affiliates to invest $1 billion in KKR-backed Helix Digital AI infrastructure buildout",
-        "Megaport signs US$687 million of AI infrastructure deals, lifts FY2027 earnings forecast"
-      ]
-    },
-    {
-      "id": "2026-09-29-0830",
-      "label": "29 Sep 2026 · 08:30 SGT",
-      "generated_at": "2026-09-29T00:38:34Z",
-      "items": 10,
-      "headlines": [
-        "AMD to acquire Fei-Fei Li's 'physical AI' startup World Labs for $8.2 billion",
-        "SBS Holdings to acquire Mitsubishi Chemical's logistics unit for ¥19.35 billion",
-        "TechnoPro's TX1 launches ¥2,200-a-share tender offer for Project Holdings, which agrees to go private"
-      ]
-    },
-    {
-      "id": "2026-09-28-1530",
-      "label": "28 Sep 2026 · 15:30 SGT",
-      "generated_at": "2026-09-28T07:37:44Z",
-      "items": 6,
-      "headlines": [
-        "Paramount to raise $7.5bn more debt to fund Warner Bros deal",
-        "Geely to take 30% of Nio Power, valuing unit at 16 billion yuan",
-        "Temasek buys 9% stake in Italy's FSI, commits capital to future funds"
-      ]
-    },
-    {
-      "id": "2026-09-28-1230",
-      "label": "28 Sep 2026 · 12:30 SGT",
-      "generated_at": "2026-09-28T04:35:44Z",
-      "items": 7,
-      "headlines": [
-        "City Developments to invest S$5 billion, target S$6 billion of divestments in strategy reset; shares fall 6%",
-        "Warburg Pincus raises takeover offer for Ingenia Communities to A$2.14 billion",
-        "City Index Fifth launches ¥125,000-per-unit tender offer for Sankei Real Estate, aiming to delist J-REIT"
-      ]
-    },
-    {
-      "id": "2026-09-28-0830",
-      "label": "28 Sep 2026 · 08:30 SGT",
-      "generated_at": "2026-09-28T00:36:30Z",
-      "items": 7,
-      "headlines": [
-        "Nippon Sheet Glass to delist from Tokyo Stock Exchange Prime market as it joins Apollo Global Management",
-        "Nubank in talks to acquire Monzo for up to $13 billion, reports say",
-        "At least eight foreign banks have signalled UBS merger interest, Swiss newspaper reports"
-      ]
-    },
-    {
-      "id": "2026-09-27-1530",
-      "label": "27 Sep 2026 · 15:30 SGT",
-      "generated_at": "2026-09-27T07:34:11Z",
-      "items": 2,
-      "headlines": [
-        "Stripe acquires AI model-routing startup OpenRouter",
-        "A24 and Sony emerge as bidders for Japanese movie-review platform"
-      ]
-    },
-    {
-      "id": "2026-09-27-0830",
-      "label": "27 Sep 2026 · 08:30 SGT",
-      "generated_at": "2026-09-27T00:34:18Z",
-      "items": 5,
-      "headlines": [
-        "Rocket Lab's $8b Iridium acquisition hinges on Neutron rocket's maiden flight",
-        "BASF explores multi-billion-euro takeover of Evonik",
-        "PayPal jumps 5% on all-stock takeover report, Meta buyout proposal also surfaces"
-      ]
-    },
-    {
-      "id": "2026-09-26-1530",
-      "label": "26 Sep 2026 · 15:30 SGT",
-      "generated_at": "2026-09-26T07:34:08Z",
-      "items": 3,
-      "headlines": [
-        "Kadoya Seiyu, Japan's top sesame oil maker, backs tender offer from investment fund",
-        "KYCOM Holdings acquires software developer Union Joho Kikaku as subsidiary",
-        "Valtes Holdings acquires IT staffing firm Optim as subsidiary"
-      ]
-    },
-    {
-      "id": "2026-09-26-1230",
-      "label": "26 Sep 2026 · 12:30 SGT",
-      "generated_at": "2026-09-26T04:33:16Z",
-      "items": 2,
-      "headlines": [
-        "Sabre Financial Borrower reports early tender results for cash tender offer and consent solicitation",
-        "Sunwest Bank acquires failed Nano Banc in FDIC-assisted transaction"
-      ]
-    },
-    {
-      "id": "2026-09-26-0830",
-      "label": "26 Sep 2026 · 08:30 SGT",
-      "generated_at": "2026-09-26T00:35:20Z",
-      "items": 7,
-      "headlines": [
-        "SK Hynix weighs listing for Solidigm at valuation of up to $150 billion",
-        "Rexel agrees to acquire US specialty wire and cable distributor GCG",
-        "Inpex to acquire JERA's stake in Ichthys LNG project via pre-emptive rights"
-      ]
-    },
-    {
-      "id": "2026-09-25-1530",
-      "label": "25 Sep 2026 · 15:30 SGT",
-      "generated_at": "2026-09-25T07:31:44Z",
-      "items": 4,
-      "headlines": [
-        "Judge casts doubt on Radiant World's claimed US$1b in receivables as KPMG named restructuring executive",
-        "SMBC in talks to raise stake in Vietnam's VPBank, sources say",
-        "Goldman Sachs named lead buyer for GSR Ventures's US$350m fund"
-      ]
-    },
-    {
-      "id": "2026-09-25-1230",
-      "label": "25 Sep 2026 · 12:30 SGT",
-      "generated_at": "2026-09-25T04:33:21Z",
-      "items": 2,
-      "headlines": [
-        "Far East Orchard buys London site for US$79.3m student housing project",
-        "Addvalue shareholders approve spinoff of unit for separate Nasdaq listing"
-      ]
-    },
-    {
-      "id": "2026-09-25-0830",
-      "label": "25 Sep 2026 · 08:30 SGT",
-      "generated_at": "2026-09-25T00:35:00Z",
-      "items": 9,
-      "headlines": [
-        "Akamai signs US$11.6bn cloud deal with Anthropic, grants warrant for up to 5% stake",
-        "BlackRock, IFM close in on $25bn Stack data center deal, Bloomberg reports",
-        "SoftBank prices US$11.1bn bond, the largest high-yield corporate sale on record"
-      ]
-    },
-    {
-      "id": "2026-09-24-1530",
-      "label": "24 Sep 2026 · 15:30 SGT",
-      "generated_at": "2026-09-24T07:33:34Z",
-      "items": 6,
-      "headlines": [
-        "Thai private equity firm Lakeshore Capital closes third fund above target at $305m",
-        "ESR acquires full ownership of Singapore-headquartered Aquila Clean Energy",
-        "IFC likely to invest $70m as cornerstone investor in GCash's IPO"
-      ]
-    },
-    {
-      "id": "2026-09-24-1230",
-      "label": "24 Sep 2026 · 12:30 SGT",
-      "generated_at": "2026-09-24T04:35:35Z",
-      "items": 4,
-      "headlines": [
-        "US's Elmet Group agrees to buy 5% of Masan High-Tech Materials, valuing it at $2.5bn",
-        "Aurora Cannabis challenges Curaleaf's takeover circular at Alberta securities regulator",
-        "Blackstone's Copeland completes purchase of May River-backed Dickson"
-      ]
-    },
-    {
-      "id": "2026-09-24-0830",
-      "label": "24 Sep 2026 · 08:30 SGT",
-      "generated_at": "2026-09-24T00:38:52Z",
-      "items": 10,
-      "headlines": [
-        "Hellman & Friedman explores sale of Applied Systems at up to $10bn",
-        "StarHub, Keppel confirm advanced talks over M1 deal",
-        "People Incorporated withdraws bid to take MGM Resorts private"
-      ]
-    },
-    {
-      "id": "2026-09-23-1530",
-      "label": "23 Sep 2026 · 15:30 SGT",
-      "generated_at": "2026-09-23T07:33:23Z",
-      "items": 3,
-      "headlines": [
-        "Huspy invests $86m in Italy, acquires Integra Finance to enter market",
-        "Incredible Holdings files for judicial management after CAD/MAS probe disclosure",
-        "EQT opens Abu Dhabi office to launch dedicated Middle East platform"
-      ]
-    },
-    {
-      "id": "2026-09-23-1230",
-      "label": "23 Sep 2026 · 12:30 SGT",
-      "generated_at": "2026-09-23T04:33:54Z",
-      "items": 4,
-      "headlines": [
-        "Apollo again limits withdrawals from private credit fund as 14.7% of investors seek to exit",
-        "Alibaba to build data centres in Europe and Middle East, escalating cloud rivalry with AWS, Google",
-        "Australian healthtech Heidi raises $100m in Series C round"
-      ]
-    },
-    {
-      "id": "2026-09-23-0830",
-      "label": "23 Sep 2026 · 08:30 SGT",
-      "generated_at": "2026-09-23T00:32:59Z",
-      "items": 7,
-      "headlines": [
-        "Blackstone and EQT complete $6.6bn purchase of Platinum Equity's Urbaser",
-        "Persistent's tender offer for Nagarro succeeds with 83.25% acceptance",
-        "AI infrastructure firm Accelevation targets $5.4bn valuation in US IPO"
-      ]
-    },
-    {
-      "id": "2026-09-22-1530",
-      "label": "22 Sep 2026 · 15:30 SGT",
-      "generated_at": "2026-09-22T07:31:00Z",
-      "items": 4,
-      "headlines": [
-        "Philippines taps India's GMR Group for $11 billion Manila airport project",
-        "MAS financial stability review flags AI-pullback and global-shock risks, says Singapore well-buffered",
-        "PhonePe secures initial UAE central bank approval for payment licence"
-      ]
-    },
-    {
-      "id": "2026-09-22-1230",
-      "label": "22 Sep 2026 · 12:30 SGT",
-      "generated_at": "2026-09-22T04:33:16Z",
-      "items": 6,
-      "headlines": [
-        "Singapore's BDx breaks ground on 640MW AI data centre in Indonesia, backed by $320m loan",
-        "Korean wealth fund weighs sale of more than $1 billion of PE stakes, report says",
-        "Australian regulator warns private credit sector of more enforcement after Bathla's A$3.4bn collapse"
-      ]
-    },
-    {
-      "id": "2026-09-22-0830",
-      "label": "22 Sep 2026 · 08:30 SGT",
-      "generated_at": "2026-09-22T00:40:00Z",
-      "items": 10,
-      "headlines": [
-        "Paramount clears final hurdles for $110bn Warner Bros merger after state, union settlements",
-        "Titan International to sell ITM business to USCO S.p.A. for up to $285 million",
-        "Vanguard Renewables and Pinta Energy split Generate Capital's 12-site RNG platform"
-      ]
-    },
-    {
-      "id": "2026-09-21-2100",
-      "label": "21 Sep 2026 · 21:00 SGT",
-      "generated_at": "2026-09-21T13:02:19Z",
-      "items": 10,
-      "headlines": [
-        "SoftBank launches bond sale of over US$10 billion to fund OpenAI investment",
-        "New World Development wins Shanghai nod for US$570 million REIT listing",
-        "Singapore earmarks S$3.7 billion of green-bond proceeds for rail expansion"
-      ]
-    }
-  ]
+ "editions": [
+  {
+   "id": "2026-12-09-0830",
+   "label": "9 Dec 2026 · 08:30 SGT",
+   "generated_at": "2026-12-09T00:36:09Z",
+   "items": 10,
+   "headlines": [
+    "Samsung agrees to buy US data-centre cooling firm Modexus for $14.5bn, its biggest-ever deal",
+    "NextEra and Dominion secure $499m South Carolina settlement to clear path for utility combination",
+    "Franco-Nevada agrees $2.75bn silver stream with Rio Tinto"
+   ]
+  },
+  {
+   "id": "2026-12-08-1530",
+   "label": "8 Dec 2026 · 15:30 SGT",
+   "generated_at": "2026-12-08T07:35:54Z",
+   "items": 4,
+   "headlines": [
+    "Marubeni to acquire US haircare brand Kitsch for over ¥100bn, eyes Japan-US-Korea expansion",
+    "China's Meichen Technology to sell landscaping unit for 1 yuan, write off 553m yuan of debt",
+    "Zojirushi shares rise after move to fully absorb commercial pizza-oven maker Next"
+   ]
+  },
+  {
+   "id": "2026-12-08-1230",
+   "label": "8 Dec 2026 · 12:30 SGT",
+   "generated_at": "2026-12-08T04:34:30Z",
+   "items": 6,
+   "headlines": [
+    "IHH to lift Fortis Healthcare stake to about 35% in $453m India hospital consolidation deal",
+    "Northern Star rejects Gold Fields' roughly A$39bn takeover approach, cites fair value",
+    "Mattel shares jump over 6% on buyout speculation involving Authentic Brands Group"
+   ]
+  },
+  {
+   "id": "2026-12-08-0830",
+   "label": "8 Dec 2026 · 08:30 SGT",
+   "generated_at": "2026-12-08T00:35:18Z",
+   "items": 10,
+   "headlines": [
+    "Tesla and SpaceX call off merger talks after failing to agree on valuation",
+    "Verizon to buy Fidium Fiber for $6.5bn and Array's C-band spectrum for $1.5bn",
+    "Aquarian abandons $4.1bn Brighthouse Financial buyout after missing financing deadline"
+   ]
+  },
+  {
+   "id": "2026-12-07-1530",
+   "label": "7 Dec 2026 · 15:30 SGT",
+   "generated_at": "2026-12-07T07:35:00Z",
+   "items": 7,
+   "headlines": [
+    "IOI Properties in due diligence to buy Frasers' 50% stake in Frasers Tower for about S$1bn",
+    "HealthKois closes first tranche of third healthcare VC fund at $80m",
+    "Yujin Investment Securities says TOB still undecided, stresses shareholder protection after pricing criticism"
+   ]
+  },
+  {
+   "id": "2026-12-07-1230",
+   "label": "7 Dec 2026 · 12:30 SGT",
+   "generated_at": "2026-12-07T04:35:00Z",
+   "items": 6,
+   "headlines": [
+    "Warburg Pincus withdraws $1.5bn buyout proposal for Australia's Ingenia Communities, ending contest with AVID",
+    "OmniVision Group's roughly $1.3bn acquisition faces regulatory review, shares fall",
+    "South Korean watchdog publicly criticizes Yujin Investment Securities' Daol Investment Securities buyout over pricing gap"
+   ]
+  },
+  {
+   "id": "2026-12-07-0830",
+   "label": "7 Dec 2026 · 08:30 SGT",
+   "generated_at": "2026-12-07T00:36:24Z",
+   "items": 7,
+   "headlines": [
+    "Authentic Brands Group enters exclusive talks to acquire denim label True Religion",
+    "Adani Ports wins approval to buy shipping terminal near Mumbai, plans ₹20bn upgrade",
+    "Indonesia's Danantara development arm seeks investors for $3bn of projects"
+   ]
+  },
+  {
+   "id": "2026-12-06-1530",
+   "label": "6 Dec 2026 · 15:30 SGT",
+   "generated_at": "2026-12-06T07:38:23Z",
+   "items": 6,
+   "headlines": [
+    "SpaceX agrees to buy an AI startup for about ¥9tn in its first large deal since listing",
+    "ANA Holdings moves to acquire a mid-tier domestic carrier as weak demand drives consolidation",
+    "Japan's ruling party weighs changes to mandatory tender-offer rules on fears of further share-price falls"
+   ]
+  },
+  {
+   "id": "2026-12-06-1230",
+   "label": "6 Dec 2026 · 12:30 SGT",
+   "generated_at": "2026-12-06T04:35:11Z",
+   "items": 4,
+   "headlines": [
+    "I-ne's go-private tender offer priced at ¥2,248 a share, an 11% discount to its last close",
+    "Skylark to acquire Fukuoka ramen chain ShinShin for ¥12bn",
+    "Bumble founder to get $5.7m severance as Ithaca Holdings' buyout of the dating app completes"
+   ]
+  },
+  {
+   "id": "2026-12-06-0830",
+   "label": "6 Dec 2026 · 08:30 SGT",
+   "generated_at": "2026-12-06T00:35:22Z",
+   "items": 2,
+   "headlines": [
+    "Analog Devices to buy AI-focused chipmaker Alif Semiconductor for $1.35bn",
+    "Japan government approves MBK Partners' acquisition of Artemira, economic-security review criteria still unclear"
+   ]
+  },
+  {
+   "id": "2026-12-05-1530",
+   "label": "5 Dec 2026 · 15:30 SGT",
+   "generated_at": "2026-12-05T07:40:00Z",
+   "items": 4,
+   "headlines": [
+    "MatHolding agrees to buy 70% of irrigation group Netafim from Orbia, co-investor Hatzerim to raise stake to 30%",
+    "BYD enters exclusive talks to buy a French car plant to boost European production",
+    "AEA Investors completes combination of Numotion with Hanger in complex-rehab mobility sector"
+   ]
+  },
+  {
+   "id": "2026-12-05-1230",
+   "label": "5 Dec 2026 · 12:30 SGT",
+   "generated_at": "2026-12-05T04:35:56Z",
+   "items": 3,
+   "headlines": [
+    "Samsung agrees $15bn all-cash deal for Modine, its largest-ever outbound acquisition",
+    "Valtes Holdings takes web development and consulting firm Lifebook as a subsidiary",
+    "Yamae Group Holdings takes used-condominium dealer Efstage as a subsidiary"
+   ]
+  },
+  {
+   "id": "2026-12-05-0830",
+   "label": "5 Dec 2026 · 08:30 SGT",
+   "generated_at": "2026-12-05T00:35:52Z",
+   "items": 10,
+   "headlines": [
+    "Renesas confirms ¥70bn deal to buy Sharp's Kameyama No. 2 plant for AI-chip output",
+    "Marvell's $115bn Lumentum deal carries $3.2bn reverse break fee if regulators block it",
+    "Samsung's talks to buy data-centre cooling maker Modine reach final stage at ~$15bn, stock surges 65%"
+   ]
+  },
+  {
+   "id": "2026-12-04-1530",
+   "label": "4 Dec 2026 · 15:30 SGT",
+   "generated_at": "2026-12-04T07:35:00Z",
+   "items": 6,
+   "headlines": [
+    "Integral raises Kadoya Seiyu tender offer again, to ¥3,210 a share",
+    "AirTrunk plans $20bn investment in new Japan data centres",
+    "Yanmar completes acquisition of Norway's AKVA group"
+   ]
+  },
+  {
+   "id": "2026-12-04-1230",
+   "label": "4 Dec 2026 · 12:30 SGT",
+   "generated_at": "2026-12-04T04:45:00Z",
+   "items": 6,
+   "headlines": [
+    "Senate Democrats urge DOJ to review DoorDash's Instacart acquisition as potentially unlawful",
+    "Renesas moves to acquire Sharp's Kameyama No. 2 plant for AI chip output, shares extend rally to seventh day",
+    "Indonesia's BTN confirms Rp7.47tn purchase of loan assets from SMBC"
+   ]
+  },
+  {
+   "id": "2026-12-04-0830",
+   "label": "4 Dec 2026 · 08:30 SGT",
+   "generated_at": "2026-12-04T00:39:12Z",
+   "items": 10,
+   "headlines": [
+    "Apollo and CPP Investments agree C$14bn take-private of Canada's Capital Power",
+    "US lawmaker alleges Nvidia agreed to limit tech transfers to win Beijing's approval of $7bn Mellanox deal",
+    "Hershey to acquire protein-bar maker BUILT Brands for $2.8bn, with up to $400m in earnouts"
+   ]
+  },
+  {
+   "id": "2026-12-03-1530",
+   "label": "3 Dec 2026 · 15:30 SGT",
+   "generated_at": "2026-12-03T07:37:39Z",
+   "items": 6,
+   "headlines": [
+    "Thunes to acquire Januar, pairing stablecoin network with MiCA-licensed crypto infrastructure",
+    "Acuity completes $675m purchase of May River Capital's Parameter",
+    "Gemspring's Airswift agrees to acquire workforce-solutions rival NES Fircroft"
+   ]
+  },
+  {
+   "id": "2026-12-03-1230",
+   "label": "3 Dec 2026 · 12:30 SGT",
+   "generated_at": "2026-12-03T04:36:44Z",
+   "items": 8,
+   "headlines": [
+    "Kobayashi Pharmaceutical buyout not dead: NSSK seeks new co-investor after UK fund exits",
+    "TEPCO to let outside investors take majority stake in new non-nuclear holding company, Nikkei reports",
+    "Cintas to challenge US and Canadian regulators over blocked UniFirst acquisition"
+   ]
+  },
+  {
+   "id": "2026-12-03-0830",
+   "label": "3 Dec 2026 · 08:30 SGT",
+   "generated_at": "2026-12-03T00:36:21Z",
+   "items": 10,
+   "headlines": [
+    "AES completes take-private by GIP-EQT consortium, appoints Ricardo Manuel Falú as CEO",
+    "Merck KGaA completes $11.3bn acquisition of Bio-Techne, adding spatial biology and diagnostics tools",
+    "Yellow Wood Partners completes $1bn buyout of Nestlé's wellness brands, rebrands unit 71 Wellness"
+   ]
+  },
+  {
+   "id": "2026-12-02-1530",
+   "label": "2 Dec 2026 · 15:30 SGT",
+   "generated_at": "2026-12-02T07:37:44Z",
+   "items": 7,
+   "headlines": [
+    "Adventure completes buyouts of South Korea's Tidesquare and India's Ottila, lifting travel volume to about ¥180bn",
+    "WuXi Biologics acquires Hangzhou Xiaoshan site, boosting bulk drug-substance capacity by about 20%",
+    "Bohai Leasing unit Global Aircraft Leasing completes tender offer, refinances existing debt"
+   ]
+  },
+  {
+   "id": "2026-12-02-1230",
+   "label": "2 Dec 2026 · 12:30 SGT",
+   "generated_at": "2026-12-02T04:36:19Z",
+   "items": 10,
+   "headlines": [
+    "Marvell Technology falls as much as 6% on dilution fears from reported $115bn Lumentum deal",
+    "Fox completes acquisition of Roku, expanding into streaming and advertising",
+    "Visa completes $2.4bn acquisition of fraud-detection firm BioCatch"
+   ]
+  },
+  {
+   "id": "2026-12-02-0830",
+   "label": "2 Dec 2026 · 08:30 SGT",
+   "generated_at": "2026-12-02T00:36:38Z",
+   "items": 9,
+   "headlines": [
+    "Tata Steel withdraws $3.4bn APL Apollo asset-sale plan, scales back stake purchase",
+    "EIG's MidOcean Energy acquires 13.05% economic interest in Australia's Santos",
+    "Shell completes buyout of Tri Star Energy, lifting stake to 100%"
+   ]
+  },
+  {
+   "id": "2026-12-01-1530",
+   "label": "1 Dec 2026 · 15:30 SGT",
+   "generated_at": "2026-12-01T07:36:13Z",
+   "items": 6,
+   "headlines": [
+    "Thames Water lenders offer to write off 40% of £17bn debt in rescue bid",
+    "Orchestra PE buys Japanese copper-tube maker KMCT, a company with about ¥1tn in revenue",
+    "OpenAI struggles to close $20bn fundraising round as investor doubts mount, FT reports"
+   ]
+  },
+  {
+   "id": "2026-12-01-1230",
+   "label": "1 Dec 2026 · 12:30 SGT",
+   "generated_at": "2026-12-01T04:37:06Z",
+   "items": 5,
+   "headlines": [
+    "Kobayashi Pharmaceutical shares slide as reports say take-private plan has collapsed",
+    "Cheche Group to pay $98m for stake in solar-and-storage firm Long Way Fortune, with option to raise holding to 51%",
+    "Moody's turns negative on Genting Singapore as parent's debt strain weighs on rating outlook"
+   ]
+  },
+  {
+   "id": "2026-12-01-0830",
+   "label": "1 Dec 2026 · 08:30 SGT",
+   "generated_at": "2026-12-01T00:37:53Z",
+   "items": 10,
+   "headlines": [
+    "KKR to take Japan's CoCo Ichibanya private in ¥1.3bn deal, House Foods exits for ¥71bn",
+    "Shionogi to acquire UK biopharma F2G for ¥127.5bn",
+    "Nippon Life launches ¥22bn TOB for Data Horizon, DeNA won't tender"
+   ]
+  },
+  {
+   "id": "2026-11-30-1530",
+   "label": "30 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-30T07:36:26Z",
+   "items": 8,
+   "headlines": [
+    "Clariant agrees $4.7bn deal for Ashland, adds adsorbents sale",
+    "BOE weighs Visionox buy that would make it world's No.2 AMOLED supplier",
+    "NYK to launch tender offer for NS United Kaiun from December 1"
+   ]
+  },
+  {
+   "id": "2026-11-30-1230",
+   "label": "30 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-30T04:37:00Z",
+   "items": 5,
+   "headlines": [
+    "AEM shares fall to 7-month low after US trade secrets suit names CEO",
+    "ValueAct discloses 6.33% stake in Japan's Maruwa, shares jump up to 10.9%",
+    "Sitara Capital reaches $40m first close for debut fund"
+   ]
+  },
+  {
+   "id": "2026-11-30-0830",
+   "label": "30 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-30T00:35:10Z",
+   "items": 9,
+   "headlines": [
+    "Dai-ichi Life unit lifts Challenger bid to A$12.40 a share, wins exclusivity on ~$5.5bn offer",
+    "Kirin Holdings completes ¥218.3bn acquisition of Canadian supplement maker",
+    "ENEOS Holdings completes full takeover of road-paving group NIPPO"
+   ]
+  },
+  {
+   "id": "2026-11-29-1530",
+   "label": "29 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-29T07:33:41Z",
+   "items": 3,
+   "headlines": [
+    "Homeplus staff exodus tops 2,261 in three months as Korea retailer's sale talks stall",
+    "Mitsubishi Corp lifts dividend to forecast ¥125 a share, flags up to ¥1tn buyback",
+    "Singapore's Peter Kwee ruling puts family trust structures under legal scrutiny"
+   ]
+  },
+  {
+   "id": "2026-11-29-0830",
+   "label": "29 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-29T00:35:56Z",
+   "items": 4,
+   "headlines": [
+    "ANA to acquire a mid-tier Japanese carrier in first industry consolidation move in 30 years",
+    "Itochu names Malaysian cloud firm G-AsiaPacific as $22.8m acquisition target",
+    "China's Shanghai DZH calls off business integration with Xiangcai Securities"
+   ]
+  },
+  {
+   "id": "2026-11-28-1530",
+   "label": "28 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-28T07:36:22Z",
+   "items": 7,
+   "headlines": [
+    "Banks agree to pay over $400m to settle US bond price-fixing class action",
+    "India's SEBI opens review of Tata Steel's over $3bn APL Apollo takeover",
+    "Peak Credit Union agrees all-cash deal to acquire Southwest Heritage Bank"
+   ]
+  },
+  {
+   "id": "2026-11-28-1230",
+   "label": "28 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-28T04:36:00Z",
+   "items": 3,
+   "headlines": [
+    "First Citizens Bank agrees to buy United Fidelity Bank, fsb in whole-bank deal",
+    "China's Zhongnan Culture buys Jiangyin Tianli for 4.3bn yuan, entering gas sector",
+    "Japan's Gijutsu Shokei Kiko (Technology Succession Organization) buys crusher and pump maker Karui"
+   ]
+  },
+  {
+   "id": "2026-11-28-0830",
+   "label": "28 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-28T00:35:43Z",
+   "items": 8,
+   "headlines": [
+    "Uber lifts Delivery Hero stake to 87%, advancing $14.8bn buyout",
+    "MDA Space completes acquisition of satellite maker Blue Canyon Technologies",
+    "Verizon in talks to buy fiber operator Fidium for $6bn, report says"
+   ]
+  },
+  {
+   "id": "2026-11-27-1530",
+   "label": "27 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-27T07:32:00Z",
+   "items": 6,
+   "headlines": [
+    "KKR again delays TOB for Japan's Taiyo Holdings as domestic and overseas approvals drag",
+    "EQT Healthcare Growth to take majority stake in UK-based specialty pharma group Kelso Pharma",
+    "JPMorgan, BlackRock and Endowus emerge as frontrunners for mandate to manage S$700bn of Singapore's CPF savings"
+   ]
+  },
+  {
+   "id": "2026-11-27-1230",
+   "label": "27 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-27T04:35:00Z",
+   "items": 3,
+   "headlines": [
+    "Japan Tobacco and Altria now reported weighing joint Imperial Brands bid as JT shares surge as much as 17%",
+    "Kadoya Seiyu tender deadline extended to Dec 15 as third bidder J-Oil Mills reported to withdraw",
+    "EQT receives bids for minority stake in Singapore's HMI Medical"
+   ]
+  },
+  {
+   "id": "2026-11-27-0830",
+   "label": "27 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-27T00:35:00Z",
+   "items": 9,
+   "headlines": [
+    "Altria explores all-cash bid for Imperial Brands as Japan Tobacco weighs rival move",
+    "UniCredit clears final hurdle for Commerzbank takeover, moves to oust chairman",
+    "KKR withdraws counter-bid for Sankei Real Estate, leaving ex-Murakami group as lead bidder"
+   ]
+  },
+  {
+   "id": "2026-11-26-1530",
+   "label": "26 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-26T07:35:34Z",
+   "items": 5,
+   "headlines": [
+    "Mizuho completes Avendus purchase, takes over 60% stake for more than ¥55bn",
+    "Vanke again seeks delay on 1.2bn yuan bond repayment as distress deepens",
+    "South Korea's Homeplus confirms sale LOIs received as union drops opposition"
+   ]
+  },
+  {
+   "id": "2026-11-26-1230",
+   "label": "26 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-26T04:35:27Z",
+   "items": 6,
+   "headlines": [
+    "Unnamed billionaire's US-backed consortium signs deal for Lukoil International's energy assets",
+    "Banks lead $4.5bn sale of CoreWeave's Meta-linked loan next week",
+    "Mizuho to acquire stake in India's Avendus for over ¥55bn"
+   ]
+  },
+  {
+   "id": "2026-11-26-0830",
+   "label": "26 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-26T00:40:56Z",
+   "items": 10,
+   "headlines": [
+    "Targa Resources reported in talks to acquire Kinetik Holdings as shares surge",
+    "LS Power completes acquisition of 4.4 GW of gas generation assets from Constellation",
+    "Walmart-backed PhonePe restarts IPO process, eyeing valuation of up to $15bn"
+   ]
+  },
+  {
+   "id": "2026-11-25-1530",
+   "label": "25 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-25T07:37:42Z",
+   "items": 4,
+   "headlines": [
+    "NSK and NTN target full integration, including production, by 2032 with ¥50bn-¥60bn in synergies",
+    "Cognizant in talks to acquire parts of S&P Global's Capital IQ operations, sources say",
+    "US activist fund Sapphire Terra calls Sanyo Shokai's dividend cut a 'mistake,' demands increase to ¥40"
+   ]
+  },
+  {
+   "id": "2026-11-25-1230",
+   "label": "25 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-25T04:35:00Z",
+   "items": 6,
+   "headlines": [
+    "BlackRock-led consortium said to be weighing lower bid for Stack Infrastructure's Asia unit",
+    "Starbucks engages banks to explore sale of its Japan business, Bloomberg reports",
+    "Netflix buys Radford Studio Center for $380m, its first full ownership of a major LA lot"
+   ]
+  },
+  {
+   "id": "2026-11-25-0830",
+   "label": "25 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-25T00:41:35Z",
+   "items": 10,
+   "headlines": [
+    "NSK and NTN sign definitive agreement for merger into joint holding company",
+    "Cerberus Capital Management agrees to acquire Airbus's US space systems business",
+    "CF Industries agrees to acquire Mosaic's Faustina ammonia plant in Louisiana"
+   ]
+  },
+  {
+   "id": "2026-11-24-1530",
+   "label": "24 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-24T07:37:31Z",
+   "items": 5,
+   "headlines": [
+    "Sanofi agrees to acquire Insmed for about $41bn in cash, confirming earlier takeover report",
+    "Mitsui Chemicals moves to acquire JSR for about ¥1.8tn",
+    "SpaceX and Tesla reportedly tap five directors to lead merger talks"
+   ]
+  },
+  {
+   "id": "2026-11-24-1230",
+   "label": "24 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-24T04:37:00Z",
+   "items": 6,
+   "headlines": [
+    "Progress Software completes acquisition of Domo, pairing AI data preparation with execution tools",
+    "POSCO completes ₩740bn acquisition of US shale gas field, securing North American production base",
+    "Reliance Worldwide shares jump 12% as top holder Australian Super backs Brookfield's A$2.53bn bid"
+   ]
+  },
+  {
+   "id": "2026-11-24-0830",
+   "label": "24 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-24T00:39:00Z",
+   "items": 10,
+   "headlines": [
+    "CrowdStrike agrees $44bn all-stock takeover of Zscaler, the largest-ever cybersecurity deal",
+    "StarHub and M1 confirm S$1.1 billion merger, StarHub to also acquire Circles.Life Singapore",
+    "Texas Pacific Land to buy EagleRock Land for $3bn in all-stock deal"
+   ]
+  },
+  {
+   "id": "2026-11-23-1530",
+   "label": "23 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-23T07:35:00Z",
+   "items": 4,
+   "headlines": [
+    "Brookfield reported to acquire PGP Glass from Blackstone",
+    "Partners Group reported to acquire New Zealand's StraitNZ",
+    "Seino Holdings to acquire a Mitsubishi Electric logistics unit"
+   ]
+  },
+  {
+   "id": "2026-11-23-1230",
+   "label": "23 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-23T04:35:00Z",
+   "items": 7,
+   "headlines": [
+    "Clariant and CD&R said to be in talks to acquire Ashland",
+    "SoftBank Group targets 2026 completion of ABB robotics acquisition, weighs options if China blocks it",
+    "Tata Steel moves to take control of APL Apollo with $1.67bn stake buy and open offer"
+   ]
+  },
+  {
+   "id": "2026-11-23-0830",
+   "label": "23 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-23T00:40:00Z",
+   "items": 8,
+   "headlines": [
+    "Wacom MBO tender offer priced at ¥1,030 a share",
+    "SK Hynix denies any knowledge of Son's reported $1tn buyout approach",
+    "Amazon moves to acquire Israeli AI startup Decart for about $7.5bn"
+   ]
+  },
+  {
+   "id": "2026-11-22-0830",
+   "label": "22 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-22T00:40:00Z",
+   "items": 4,
+   "headlines": [
+    "MBK raises Wacom buyout to ¥136.6bn as Samsung commits to reinvest",
+    "Reports put CrowdStrike's Zscaler approach at $32bn valuation",
+    "Satellite imaging group ICEYE proposes ~€2bn buyout of rocket maker Avio"
+   ]
+  },
+  {
+   "id": "2026-11-21-1530",
+   "label": "21 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-21T07:40:00Z",
+   "items": 5,
+   "headlines": [
+    "Advent-FedEx-PPF consortium completes €7.8bn buyout of InPost",
+    "Nvidia in talks to buy AI startup Inception for more than $500m",
+    "Watami founder Miki Watanabe launches MBO to take restaurant chain private"
+   ]
+  },
+  {
+   "id": "2026-11-21-1230",
+   "label": "21 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-21T04:35:00Z",
+   "items": 5,
+   "headlines": [
+    "SoftBank confirms Son once explored $1tn SK Hynix buyout, not actively pursuing it now",
+    "LINE Yahoo makes formal takeover proposal for Tabelog as bidding contest heats up",
+    "Databricks in early talks to raise funding at $225bn valuation, WSJ reports"
+   ]
+  },
+  {
+   "id": "2026-11-21-0830",
+   "label": "21 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-21T00:33:31Z",
+   "items": 10,
+   "headlines": [
+    "CrowdStrike in talks to acquire AI-security partner Zscaler in what could be cybersecurity's largest-ever deal",
+    "GTCR explores roughly $50bn takeover of Global Payments, shares jump over 10%",
+    "Apollo and Goldman lead $44bn debt financing for SpaceX's GPU purchases"
+   ]
+  },
+  {
+   "id": "2026-11-20-1530",
+   "label": "20 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-20T07:35:39Z",
+   "items": 4,
+   "headlines": [
+    "Jianye New Life Services' control in flux as 20% debt-to-equity swap completes, 33% in options could force full offer",
+    "Singapore's DayOne pauses US IPO plans amid data-centre valuation concerns",
+    "Sompo approves ¥68bn buyback even as interim net profit falls about 40%"
+   ]
+  },
+  {
+   "id": "2026-11-20-1230",
+   "label": "20 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-20T04:36:19Z",
+   "items": 4,
+   "headlines": [
+    "NextEra's $66.8bn Dominion takeover clears US antitrust review",
+    "Kraken parent Payward reaches final agreement to acquire Tribe Capital",
+    "EQT agrees to buy Australian auction marketplace Pickles from Apax"
+   ]
+  },
+  {
+   "id": "2026-11-20-0830",
+   "label": "20 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-20T00:38:12Z",
+   "items": 10,
+   "headlines": [
+    "Anthropic's Nasdaq debut peaks near $2tn as Wall Street sells off",
+    "Intuit sells Mailchimp to Bending Spoons for $3.68bn, a third of 2021 price",
+    "TPG and Corpay agree ~$6bn take-private of Bill Holdings"
+   ]
+  },
+  {
+   "id": "2026-11-19-1530",
+   "label": "19 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-19T07:41:46Z",
+   "items": 9,
+   "headlines": [
+    "Anthropic valued at up to $1.5tn as shares begin trading",
+    "Logisteed's Neovia acquisition priced at about ¥150bn",
+    "Adicon abandons $204m bid for Crown Bioscience"
+   ]
+  },
+  {
+   "id": "2026-11-19-1230",
+   "label": "19 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-19T04:37:04Z",
+   "items": 6,
+   "headlines": [
+    "Bid for Sankei Building could reach up to ¥1.2tn as Fuji Media weighs sale",
+    "Dai-ichi Life's revised ¥700bn Challenger bid rejected again",
+    "KeyHolder's board accepts HYBE's ¥1,200-a-share tender offer"
+   ]
+  },
+  {
+   "id": "2026-11-19-0830",
+   "label": "19 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-19T00:31:45Z",
+   "items": 8,
+   "headlines": [
+    "Anthropic completes record US$81.3bn IPO, pricing shares at $83",
+    "Palo Alto Networks to acquire Applied Compute for $4.5bn in enterprise AI security push",
+    "UniCredit, German government agree on key terms for Commerzbank takeover"
+   ]
+  },
+  {
+   "id": "2026-11-18-1530",
+   "label": "18 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-18T07:35:00Z",
+   "items": 9,
+   "headlines": [
+    "Workday announces deal to acquire AI semantic-layer startup Honeydew",
+    "Japan's Logisteed moves to acquire US 3PL provider Neovia",
+    "Konoike Transport takes full control of NS Holdings, adding plant-maintenance firm Nissin Kiko"
+   ]
+  },
+  {
+   "id": "2026-11-18-1230",
+   "label": "18 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-18T04:34:59Z",
+   "items": 7,
+   "headlines": [
+    "Orix agrees to buy Recruit's Studysapuri online-learning business for ¥60bn",
+    "AMPERA and Berto agree business combination valuing AMPERA at about $900m",
+    "Banks pause $480m chip-related loan tied to ByteDance after new US licensing rule"
+   ]
+  },
+  {
+   "id": "2026-11-18-0830",
+   "label": "18 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-18T00:36:49Z",
+   "items": 10,
+   "headlines": [
+    "AES gets final FERC approval for take-private by GIP-EQT consortium, closing set for Dec 2",
+    "TPG nears take-private of Bill Holdings as talks reach final stage",
+    "AppLovin among bidders exploring Criteo takeover, Reuters reports"
+   ]
+  },
+  {
+   "id": "2026-11-17-1530",
+   "label": "17 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-17T07:35:00Z",
+   "items": 10,
+   "headlines": [
+    "KKR wins preferred negotiating rights for Ichibanya, operator of CoCo Ichibanya curry chain",
+    "Chevron nears $5bn deal for stake in Beacon Offshore Energy",
+    "ElevenLabs' first Japan acquisition, Kotoba Technologies, priced at about ¥15.9bn"
+   ]
+  },
+  {
+   "id": "2026-11-17-1230",
+   "label": "17 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-17T04:36:16Z",
+   "items": 6,
+   "headlines": [
+    "UniCredit's Commerzbank takeover clears European Commission and US Federal Reserve approval",
+    "J&J agrees to buy ophthalmic drugmaker Ollin for $3.33bn, above earlier $2.2bn report",
+    "US DOJ opens antitrust review of DoorDash's $17bn Instacart acquisition"
+   ]
+  },
+  {
+   "id": "2026-11-17-0830",
+   "label": "17 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-17T00:40:00Z",
+   "items": 10,
+   "headlines": [
+    "Quebecor proposes $31bn takeover of Telus at 60% premium, stock jumps 29%",
+    "EU clears UniCredit's takeover of Commerzbank unconditionally",
+    "Aon completes $17bn acquisition of USI, forming its US middle-market insurance platform"
+   ]
+  },
+  {
+   "id": "2026-11-16-1530",
+   "label": "16 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-16T07:39:59Z",
+   "items": 8,
+   "headlines": [
+    "Sun Pharma seeks $4bn syndicated loan to refinance Organon acquisition",
+    "J&J reportedly in talks to buy ophthalmic-drug developer Ollin for about $3.4bn",
+    "Stripe completes OpenRouter acquisition to sharpen AI usage cost and revenue optimisation"
+   ]
+  },
+  {
+   "id": "2026-11-16-1230",
+   "label": "16 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-16T04:38:42Z",
+   "items": 7,
+   "headlines": [
+    "China's DCP Capital lines up roughly $2bn deal for meat producer Jinluo",
+    "IDP Education rejects Blackstone's A$833.7m buyout proposal for a third time",
+    "Warburg Pincus agrees to buy 38.51% stake in India's Pricol Autotech"
+   ]
+  },
+  {
+   "id": "2026-11-16-0830",
+   "label": "16 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-16T00:33:00Z",
+   "items": 8,
+   "headlines": [
+    "New World Development formally proposes $3.2bn rights issue",
+    "Diamondback Energy nears roughly $5bn deal for Double Eagle V in the Permian Basin",
+    "Samsung Biologics' public offering draws record 11.4tn-won in subscription deposits"
+   ]
+  },
+  {
+   "id": "2026-11-15-1230",
+   "label": "15 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-15T04:36:38Z",
+   "items": 2,
+   "headlines": [
+    "Nvidia approaches Arm's Rene Haas for CEO race as Musk warns of lost deals without Huang",
+    "ServiceNow to cut jobs in US, UK and India while booking $211m to retain acquired talent"
+   ]
+  },
+  {
+   "id": "2026-11-15-0830",
+   "label": "15 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-15T00:34:46Z",
+   "items": 2,
+   "headlines": [
+    "Japan's Chuo Group to draw M&A attention as four units in rehabilitation ready stakeholder briefings",
+    "Advanta agreed in August to acquire Egypt's Misr Hytech from Helios Investment Partners"
+   ]
+  },
+  {
+   "id": "2026-11-14-1230",
+   "label": "14 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-14T04:35:00Z",
+   "items": 4,
+   "headlines": [
+    "Bain Capital closes third Asia special situations fund at $1.81bn",
+    "Birch Hill Equity Partners acquires US lawn-care company TruGreen",
+    "Ex-Murakami fund affiliate takes 3% stake in Chugoku Electric Power, becomes utility's No.2 activist holder"
+   ]
+  },
+  {
+   "id": "2026-11-14-0830",
+   "label": "14 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-14T00:35:00Z",
+   "items": 9,
+   "headlines": [
+    "Watami launches ¥32bn MBO tender offer at ¥1,284 a share, founder Watanabe's holding company to take it private",
+    "Modine shares jump 29% after-hours on report Samsung is in talks to buy the data-centre cooling maker",
+    "Yamaha to buy UK stage-visuals specialist Disguise Technologies for ¥46.1bn, taking stake from Carlyle"
+   ]
+  },
+  {
+   "id": "2026-11-13-1230",
+   "label": "13 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-13T04:37:34Z",
+   "items": 7,
+   "headlines": [
+    "ByteDance plans share buyback that would value TikTok owner at $400bn",
+    "New World Development weighs rights issue of up to $3.2bn, Bloomberg reports",
+    "JD.com completes €1.3bn Ceconomy acquisition after EU's conditional approval, taking 59.8% stake"
+   ]
+  },
+  {
+   "id": "2026-11-13-0830",
+   "label": "13 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-13T00:35:00Z",
+   "items": 8,
+   "headlines": [
+    "Asahi Kasei Homes launches ¥129bn tender offer for general contractor Morigumi at ¥564 a share",
+    "Watami founder Watanabe to take restaurant chain private in MBO, repositioning as a comprehensive dining operator",
+    "Skylark puts ¥12bn price tag on Shin-Shin ramen deal, targets 300 stores at home and abroad"
+   ]
+  },
+  {
+   "id": "2026-11-12-1530",
+   "label": "12 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-12T07:39:00Z",
+   "items": 4,
+   "headlines": [
+    "Nvidia board said to favour CFO Kress, data-centre chief Buck as successors to Huang",
+    "Mitsubishi Warehouse to buy Hankyu Hanshin Express for ¥120bn, becoming Japan's No. 4 logistics group",
+    "Alphabet sets initial price guidance for Hong Kong, Singapore dollar bond sales"
+   ]
+  },
+  {
+   "id": "2026-11-12-1230",
+   "label": "12 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-12T04:31:00Z",
+   "items": 8,
+   "headlines": [
+    "Nvidia board meets on Huang's future as company works with outside firm to find CEO candidates",
+    "Alibaba's AI chip unit T-Head files for Hong Kong IPO",
+    "Skylark Holdings buys Hakata ramen chain Shin-Shin to build out its budget dining line-up"
+   ]
+  },
+  {
+   "id": "2026-11-12-0830",
+   "label": "12 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-12T00:31:00Z",
+   "items": 9,
+   "headlines": [
+    "Nvidia board said to be preparing to replace CEO Jensen Huang after report of relationship with subordinate executive",
+    "EQT matches rival bid, raising Kakaku.com tender offer to ¥3,700 a share and extending deadline to Nov 26",
+    "Orix launches tender offer at ¥1,490 a share to take system-monitoring firm IBC fully private"
+   ]
+  },
+  {
+   "id": "2026-11-11-1530",
+   "label": "11 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-11T07:35:00Z",
+   "items": 5,
+   "headlines": [
+    "Kobelco Construction Machinery weighs ¥110bn ($730m) purchase of a UK business",
+    "Western Union terminates deal to acquire money-transfer rival Intermex",
+    "Cathay Pacific orders 14 Airbus jets worth $5.1bn, mixing widebody and narrowbody types"
+   ]
+  },
+  {
+   "id": "2026-11-11-1230",
+   "label": "11 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-11T04:35:40Z",
+   "items": 7,
+   "headlines": [
+    "Hokuriku Denki Kogyo's board backs Bain Capital's ¥32.8bn tender offer, clearing path to go private",
+    "European logistics developer CTP agrees $500m acquisition in Vietnam to expand in Asia",
+    "CDL Hospitality Trusts raises about S$148.5m via preferential offering to fund Moxy Singapore hotel buy"
+   ]
+  },
+  {
+   "id": "2026-11-11-0830",
+   "label": "11 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-11T00:38:47Z",
+   "items": 8,
+   "headlines": [
+    "Bain Capital launches ¥32.8bn tender offer for Hokuriku Denki Kogyo at ¥4,180 a share",
+    "Anthropic's draft IPO prospectus points to a $64.4bn raise, shares to price at $70-$78",
+    "OpenAI acquires AI travel agent Odessia, Expedia and Booking shares fall"
+   ]
+  },
+  {
+   "id": "2026-11-10-1530",
+   "label": "10 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-10T07:35:16Z",
+   "items": 7,
+   "headlines": [
+    "Resona Holdings signs capital alliance with M&A Capital Partners, buys shares in tender-like market purchase",
+    "SoftBank Group posts $7bn quarterly net loss on hit from US data-centre investments",
+    "Morita Holdings buys German fire-engine maker for about ¥11.5bn to expand overseas"
+   ]
+  },
+  {
+   "id": "2026-11-10-1230",
+   "label": "10 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-10T04:35:00Z",
+   "items": 10,
+   "headlines": [
+    "Anthropic eyes up to $69.3bn IPO after filing details were briefly sent to banks, then retracted",
+    "EU set to unconditionally approve UniCredit's bid for Commerzbank, decision due by Nov 16",
+    "Market skepticism grows over Marvell's Lumentum deal, with completion odds seen near 50%"
+   ]
+  },
+  {
+   "id": "2026-11-10-0830",
+   "label": "10 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-10T00:31:00Z",
+   "items": 10,
+   "headlines": [
+    "argenx shares jump as it agrees to buy Un-Natural Products for about $1.15bn, including $550m upfront, betting on oral peptide drugs",
+    "LS Power to buy 4.9GW of NRG Energy gas-fired power plants across three US grid regions",
+    "Royal Bank of Canada agrees to acquire Australian asset manager Yarra Capital Management"
+   ]
+  },
+  {
+   "id": "2026-11-09-1530",
+   "label": "9 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-09T07:37:23Z",
+   "items": 5,
+   "headlines": [
+    "Strathcona Resources agrees to acquire Greenfire Resources for about $2bn, consolidating Canadian oil sands",
+    "Kobe Steel subsidiary to acquire CNH Industrial's construction-machinery business",
+    "JX Metals and crystal-materials maker Oxide sign capital and business alliance"
+   ]
+  },
+  {
+   "id": "2026-11-09-1230",
+   "label": "9 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-09T04:35:08Z",
+   "items": 6,
+   "headlines": [
+    "Mitsui Chemicals formally announces ¥1.84tn ($11.6bn) JSR buyout, backed by DBJ bridge loan",
+    "China's Huaxin to buy Brazil's No. 2 cement producer, investing ¥260bn in South America push",
+    "Japan's newmo raises ¥20.8bn Series B led by KDDI for taxi and autonomous-driving business"
+   ]
+  },
+  {
+   "id": "2026-11-09-0830",
+   "label": "9 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-09T00:35:14Z",
+   "items": 10,
+   "headlines": [
+    "ANA Holdings to take full ownership of AirDo-Solaseed holding company, citing domestic-route losses",
+    "Hobe sets ¥1,140-a-share tender price for management buyout",
+    "Shobunsha sets ¥752-a-share MBO price, with president's own holding company as bidder"
+   ]
+  },
+  {
+   "id": "2026-11-08-1230",
+   "label": "8 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-08T04:37:46Z",
+   "items": 3,
+   "headlines": [
+    "Berkshire Hathaway buys back record $9.6bn of stock in first full quarter under CEO Greg Abel",
+    "BabyCalendar takes Orange Page private as wholly owned subsidiary, buying out JR East's stake",
+    "Schroders taps Knight Frank, Savills to sell Singapore's Wisteria Mall for about S$220m"
+   ]
+  },
+  {
+   "id": "2026-11-08-0830",
+   "label": "8 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-08T00:36:18Z",
+   "items": 6,
+   "headlines": [
+    "SoftBank and ABB weigh splitting off China unit to salvage $5.4bn robotics deal",
+    "Aave Labs buys fixed-rate protocol Avon, pushing network deposits above $33bn",
+    "Shobunsha Holdings to go private via management buyout"
+   ]
+  },
+  {
+   "id": "2026-11-07-1530",
+   "label": "7 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-07T07:37:03Z",
+   "items": 7,
+   "headlines": [
+    "Alphabet takes $548m stake in Qualcomm to deepen AI data-centre partnership",
+    "Mitsui Chemicals set to formally announce ¥1.3tn JSR acquisition as soon as next week",
+    "Canadian billionaire agrees to buy UK drugstore chain Boots for £6.7bn"
+   ]
+  },
+  {
+   "id": "2026-11-07-1230",
+   "label": "7 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-07T04:33:45Z",
+   "items": 2,
+   "headlines": [
+    "Intel discloses terms of Classiq acquisition: $1.9bn plus up to $350m earn-out",
+    "Kokuyo to take full control of Thien Long shareholder TLAT, subsidiary from January 2027"
+   ]
+  },
+  {
+   "id": "2026-11-07-0830",
+   "label": "7 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-07T00:35:23Z",
+   "items": 10,
+   "headlines": [
+    "Fox completes $22bn Roku acquisition, delisting streaming platform from Nasdaq",
+    "OpenAI closes funding round, raising $11bn at $1.25 trillion valuation",
+    "American Water and Essential Utilities win Illinois approval for merger"
+   ]
+  },
+  {
+   "id": "2026-11-06-1530",
+   "label": "6 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-06T07:35:39Z",
+   "items": 3,
+   "headlines": [
+    "PE fund formally declares intent to take Sankei Real Estate Investment Corp private",
+    "IFC weighs $300m debt investment in India's Hexa Climate renewable energy projects",
+    "China Investment Corp and PGIM put 50% stake in Singapore's Nex mall up for sale at about S$1.2bn"
+   ]
+  },
+  {
+   "id": "2026-11-06-1230",
+   "label": "6 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-06T04:35:43Z",
+   "items": 10,
+   "headlines": [
+    "Adani buys Dutch liquid-storage major for ¥210bn (~$1.4bn), pushing further into Europe",
+    "Oasis raises Nidec stake to 9%, pushes scandal-hit motor maker to weigh going private",
+    "China formally notifies SoftBank of prohibition on $5.4bn ABB robotics deal"
+   ]
+  },
+  {
+   "id": "2026-11-06-0830",
+   "label": "6 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-06T00:36:00Z",
+   "items": 10,
+   "headlines": [
+    "Wendy's board rejects Trian's $1.4bn, $7.35-a-share buyout bid, adopts poison pill",
+    "Shield AI to buy radar maker Echodyne for $5.3bn, raises $2.5bn at $28.8bn valuation",
+    "Dropbox to buy Tigris Data for ¥53bn in its largest-ever acquisition, targeting AI-agent storage"
+   ]
+  },
+  {
+   "id": "2026-11-05-1530",
+   "label": "5 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-05T07:36:00Z",
+   "items": 5,
+   "headlines": [
+    "Toyota raises buyback ceiling to ¥1.3tn, launches first-ever tender-offer buyback worth ¥300bn",
+    "Rival PE fund raises counter-bid by over 5% in fight to take Sankei Building-linked REIT private",
+    "onsemi lifts 2030 AI-datacentre revenue target above $3bn after Ferric acquisition, cites 175% sales growth"
+   ]
+  },
+  {
+   "id": "2026-11-05-1230",
+   "label": "5 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-05T04:40:00Z",
+   "items": 6,
+   "headlines": [
+    "China blocks SoftBank's $5.4bn bid for ABB's robotics division, FT reports",
+    "Meta acquires AI coding startup Conductor to build out agentic development tools",
+    "Guidewire acquires AI underwriting platform hyperexponential"
+   ]
+  },
+  {
+   "id": "2026-11-05-0830",
+   "label": "5 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-05T00:35:00Z",
+   "items": 8,
+   "headlines": [
+    "Goldman Sachs and Apollo seek buyers for $40bn SpaceX AI-chip financing deal",
+    "AstraZeneca offers about $10bn for Rhythm Pharmaceuticals, shares jump 28%",
+    "Samsung transfers 10.16% TCL CSOT stake from its display unit, deepening tie-up"
+   ]
+  },
+  {
+   "id": "2026-11-04-1530",
+   "label": "4 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-04T07:37:59Z",
+   "items": 6,
+   "headlines": [
+    "Mitsui Chemicals confirms JSR review is real as Tokyo exchange flags unclear information",
+    "Oracle scraps $7bn chip-leasing deal with Tencent after US pressure, FT reports",
+    "AMD takes $1bn charge tied to OpenAI, Meta chip agreements"
+   ]
+  },
+  {
+   "id": "2026-11-04-1230",
+   "label": "4 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-04T04:36:57Z",
+   "items": 7,
+   "headlines": [
+    "Japan's state fund JIC to sell JSR to Mitsui Chemicals for over ¥1.3tn in one of chemicals' largest reshuffles",
+    "Lonza's US manufacturing network reaches nine sites after fresh CDMO-site purchase",
+    "Leopalace21 tender offer succeeds, clearing way for delisting under Hikari Tsushin unit"
+   ]
+  },
+  {
+   "id": "2026-11-04-0830",
+   "label": "4 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-04T00:36:08Z",
+   "items": 10,
+   "headlines": [
+    "CVR Energy to buy two Marathon Petroleum refineries for $4.2bn, launches $750m equity raise",
+    "JD.com wins conditional EU approval for $2.5bn Ceconomy acquisition",
+    "Shell to sell $1.5bn stake in Australian LNG plant to Adnoc's XRG"
+   ]
+  },
+  {
+   "id": "2026-11-03-1530",
+   "label": "3 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-03T07:34:56Z",
+   "items": 7,
+   "headlines": [
+    "ACG Metals to acquire Blue Moon Norway and its Nussir copper mine for $220m in stock",
+    "Windward acquires maritime-surveillance startup Azimut.ai to track vessels that go dark",
+    "Lonza agrees to acquire five US manufacturing sites from Merck & Co"
+   ]
+  },
+  {
+   "id": "2026-11-03-1230",
+   "label": "3 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-03T04:35:57Z",
+   "items": 7,
+   "headlines": [
+    "Oracle to raise $20bn in bonds and stock sales to fund AI expansion",
+    "Salesforce agrees to acquire voice-AI startup Cresta",
+    "Fox's roughly $22bn Roku buyout nears US antitrust clearance under DOJ consent decree"
+   ]
+  },
+  {
+   "id": "2026-11-03-0830",
+   "label": "3 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-03T00:36:26Z",
+   "items": 10,
+   "headlines": [
+    "Marvell signs $115bn all-stock deal to buy Lumentum, setting up direct fight with Broadcom in optics",
+    "Kimberly-Clark closes roughly $49bn Kenvue acquisition, folding in Tylenol",
+    "SpaceX in talks to buy EchoStar's Boost Mobile or lease its network, Washington Post reports"
+   ]
+  },
+  {
+   "id": "2026-11-02-1530",
+   "label": "2 Nov 2026 · 15:30 SGT",
+   "generated_at": "2026-11-02T07:38:42Z",
+   "items": 6,
+   "headlines": [
+    "Anthropic to sell $3.5bn of shares to Japan investors ahead of IPO",
+    "Singapore's STT GDC seeks $2.4bn loan to fund data-centre assets",
+    "TotalEnergies to buy 30% stake in two Malaysian offshore gas fields"
+   ]
+  },
+  {
+   "id": "2026-11-02-1230",
+   "label": "2 Nov 2026 · 12:30 SGT",
+   "generated_at": "2026-11-02T04:37:00Z",
+   "items": 5,
+   "headlines": [
+    "Lockheed Martin closes $3.45bn purchase of Ultra Maritime",
+    "Leopalace21 tender offer succeeds, clearing path to delisting",
+    "Peltz's Trian renews $1.4bn Wendy's take-private push as China expansion plan clouds"
+   ]
+  },
+  {
+   "id": "2026-11-02-0830",
+   "label": "2 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-02T00:40:00Z",
+   "items": 8,
+   "headlines": [
+    "Accenture sets ¥8,500-a-share tender offer price for Japan's Global Security Expert, teeing up delisting",
+    "Czech billionaire's €30bn Ray-Ban holding-company bid rejected by half-siblings",
+    "Mitsubishi Warehouse to acquire Hankyu Hanshin Express for ¥121.3bn"
+   ]
+  },
+  {
+   "id": "2026-11-01-0830",
+   "label": "1 Nov 2026 · 08:30 SGT",
+   "generated_at": "2026-11-01T00:34:00Z",
+   "items": 2,
+   "headlines": [
+    "OpenAI cuts new funding round target by $10bn as investors face Friday deadline",
+    "Binance says it has covered 90% of $6.3bn hack losses as FBI blames North Korea's TraderTraitor"
+   ]
+  },
+  {
+   "id": "2026-10-31-1530",
+   "label": "31 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-31T07:36:00Z",
+   "items": 4,
+   "headlines": [
+    "Reports raise Thrive's ADT buyout price tag to $15.3bn, tie deal to OpenAI-backed holding vehicle",
+    "Hong Kong telecom operator agrees to halt US operations following FCC pressure",
+    "Cross Marketing Group takes website-development firm Chotto as a subsidiary"
+   ]
+  },
+  {
+   "id": "2026-10-31-1230",
+   "label": "31 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-31T04:35:00Z",
+   "items": 4,
+   "headlines": [
+    "Mirae Asset to take full control of Japan's Sanko Securities via a US subsidiary",
+    "Nireco to take semiconductor wafer-inspection equipment maker YGK as a subsidiary",
+    "Hanwha wins 360bn-won US Navy medium landing ship order two years after Philly Shipyard buy"
+   ]
+  },
+  {
+   "id": "2026-10-31-0830",
+   "label": "31 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-31T00:40:00Z",
+   "items": 10,
+   "headlines": [
+    "CD&R and GTCR weigh roughly $40bn take-private of Global Payments, shares jump 12%",
+    "Accenture to take Japan's Global Security Expert private via tender offer",
+    "Salesforce's Rune Technologies buyout priced at $375m in cash and stock"
+   ]
+  },
+  {
+   "id": "2026-10-30-1530",
+   "label": "30 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-30T07:36:53Z",
+   "items": 5,
+   "headlines": [
+    "China's Orient Securities clears final approval for RMB25.1bn purchase of Shanghai Securities",
+    "Daiwa Securities Group affiliate buys Akasaka Prince Hotel office tower for about ¥300bn",
+    "South Korea's F&F starts due diligence on $2.85bn TaylorMade buyout"
+   ]
+  },
+  {
+   "id": "2026-10-30-1230",
+   "label": "30 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-30T04:35:14Z",
+   "items": 10,
+   "headlines": [
+    "Binance halts withdrawals after suspected hack hits $6.3bn, vows to cover all losses",
+    "PAG to acquire 51% of China Evergrande's property unit for HK$4.03bn, triggering mandatory offer",
+    "Czech billionaire proposes €30bn buyout of Ray-Ban family's holding company"
+   ]
+  },
+  {
+   "id": "2026-10-30-0830",
+   "label": "30 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-30T00:36:49Z",
+   "items": 10,
+   "headlines": [
+    "DoorDash agrees to buy Instacart for $17bn, confirming deal flagged days earlier",
+    "Thrive Capital agrees to buy ADT for $7.6bn, sending shares up 34%",
+    "Salesforce agrees to buy defence-tech firm Rune, pushing into military software"
+   ]
+  },
+  {
+   "id": "2026-10-29-1530",
+   "label": "29 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-29T07:37:55Z",
+   "items": 6,
+   "headlines": [
+    "Shiga Bank and Ikeda Senshu HD reach basic agreement to merge, targeting April 2028",
+    "ANA agrees to take AirDo and Solaseed Air's parent as a wholly owned subsidiary by April 2027",
+    "Anthropic names its one-employee biotech buy as Mithril, applying Claude to rare-disease drug research"
+   ]
+  },
+  {
+   "id": "2026-10-29-1230",
+   "label": "29 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-29T04:39:10Z",
+   "items": 4,
+   "headlines": [
+    "NOK and Eagle Industry to merge into roughly ¥1tn auto-parts group, but shares stay soft on synergy doubts",
+    "Shiga Bank, Ikeda Senshu HD to formally announce Kansai bank merger plan on Oct 29",
+    "SIA agrees to buy up to 4,800 tonnes of sustainable aviation fuel from Aether's Singapore plant"
+   ]
+  },
+  {
+   "id": "2026-10-29-0830",
+   "label": "29 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-29T00:38:06Z",
+   "items": 10,
+   "headlines": [
+    "Trian-led group proposes to take Wendy's private for $1.4bn, at $7.35 a share",
+    "GE Vernova to acquire major transmission-equipment maker Trench for $9bn",
+    "Marvell reported in final talks to acquire optical-component maker Lumentum in large AI deal"
+   ]
+  },
+  {
+   "id": "2026-10-28-1530",
+   "label": "28 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-28T07:36:24Z",
+   "items": 8,
+   "headlines": [
+    "TPG nears $5bn deal to acquire UK data-centre operator Ark",
+    "Macquarie Asset Management to buy Gabia and KINX at over 10% premium to first tender offer",
+    "Fox's acquisition of Roku clears shareholder vote; platform neutrality remains open issue"
+   ]
+  },
+  {
+   "id": "2026-10-28-1230",
+   "label": "28 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-28T04:35:17Z",
+   "items": 10,
+   "headlines": [
+    "OpenAI in talks to purchase Google-designed AI chips, report says",
+    "onsemi in talks to acquire chip startup Felix for about $1bn",
+    "A. O. Smith sells 81% of its China business to CPE, keeps 19% stake and brand license"
+   ]
+  },
+  {
+   "id": "2026-10-28-0830",
+   "label": "28 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-28T00:37:05Z",
+   "items": 10,
+   "headlines": [
+    "US regulator approves Amazon Leo's $11.5bn acquisition of Globalstar",
+    "FTC moves to block Cintas's $5.5bn acquisition of UniFirst",
+    "Ares Capital agrees to acquire MidCap Financial for about $2.6bn"
+   ]
+  },
+  {
+   "id": "2026-10-27-1530",
+   "label": "27 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-27T07:37:50Z",
+   "items": 6,
+   "headlines": [
+    "Nvidia to invest $3bn in Meta, deepening AI partnership on Muse agent",
+    "Perfect completes founder-led take-private of YouCam Makeup operator, four years after listing",
+    "Truelink Capital agrees to acquire Johnson Controls' global intrusion products business"
+   ]
+  },
+  {
+   "id": "2026-10-27-1230",
+   "label": "27 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-27T04:36:53Z",
+   "items": 6,
+   "headlines": [
+    "Anthropic to raise $63bn in bank and Blackstone financing to fund AI-chip purchases",
+    "Universal Music Group in talks on a potential take-private, approached by a major US investment firm",
+    "ENEOS completes $758m acquisition of US chemicals maker TPC Holdings"
+   ]
+  },
+  {
+   "id": "2026-10-27-0830",
+   "label": "27 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-27T00:43:03Z",
+   "items": 10,
+   "headlines": [
+    "EQT agrees all-stock merger with Range Resources in deal valued above $50bn",
+    "DoorDash nears roughly $17bn deal to acquire Instacart, agreement possible within days",
+    "Surgery Partners agrees to go private in Bon Secours-linked deal worth about $5.7bn"
+   ]
+  },
+  {
+   "id": "2026-10-26-1530",
+   "label": "26 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-26T07:40:32Z",
+   "items": 7,
+   "headlines": [
+    "LINE Yahoo, Bain raise Kakaku.com tender offer price to ¥3,700 a share",
+    "Ikuyo launches ¥3,000-a-share tender offer for Muraki, to keep it listed",
+    "TPG-backed One Aged Care acquires Active Global"
+   ]
+  },
+  {
+   "id": "2026-10-26-1230",
+   "label": "26 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-26T04:36:50Z",
+   "items": 6,
+   "headlines": [
+    "Galderma to acquire ZO Skin Health for $1.5bn",
+    "EU clears Kimberly-Clark's $40bn Kenvue takeover on condition it sells three feminine-hygiene brands",
+    "Shiga Bank, Ikeda Senshu HD said to be in final-stage talks on Kansai bank merger"
+   ]
+  },
+  {
+   "id": "2026-10-26-0830",
+   "label": "26 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-26T00:36:56Z",
+   "items": 8,
+   "headlines": [
+    "Bon Secours to acquire Bain Capital-backed Surgery for $6bn, FT reports",
+    "SpaceX raises $40bn in debt to fund GPU buildout, Musk says",
+    "Tokyo Gas to take full ownership of Indonesia's AGPIU, expanding into LNG infrastructure"
+   ]
+  },
+  {
+   "id": "2026-10-25-1230",
+   "label": "25 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-25T04:34:37Z",
+   "items": 2,
+   "headlines": [
+    "Fireblocks to cut about 7% of staff as Visa acquisition speculation resurfaces",
+    "South Africa's IDC nears $610m deal for ArcelorMittal's distressed unit"
+   ]
+  },
+  {
+   "id": "2026-10-25-0830",
+   "label": "25 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-25T00:34:45Z",
+   "items": 6,
+   "headlines": [
+    "RedotPay acquires Japan's BTCBOX in bid to secure a crypto licence",
+    "Frasers Group acquires Hugo Boss as part of new luxury group plan",
+    "Stout acquires Flightline to bring AI due-diligence work in-house"
+   ]
+  },
+  {
+   "id": "2026-10-24-1530",
+   "label": "24 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-24T07:34:35Z",
+   "items": 3,
+   "headlines": [
+    "Instacart in talks with DoorDash and Uber over a potential sale",
+    "Shein agrees to pay $100m to settle US FTC probe, EU investigation continues",
+    "Indonesia cuts piped gas exports to Singapore by about 8% from Oct 24"
+   ]
+  },
+  {
+   "id": "2026-10-24-0830",
+   "label": "24 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-24T00:40:54Z",
+   "items": 10,
+   "headlines": [
+    "Shiga Bank, Ikeda Senshu HD coordinate merger to create Kansai's largest regional bank group, assets top ¥14tn",
+    "ENEOS to take NIPPO fully in-house, reversing re-listing plan for road-paving unit",
+    "Shanghai International offers $1.2bn for 51% stake in Haitong UniTrust"
+   ]
+  },
+  {
+   "id": "2026-10-23-1530",
+   "label": "23 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-23T07:35:00Z",
+   "items": 6,
+   "headlines": [
+    "Standard Chartered signs final agreement to acquire Zodia Custody, to fold in its custody business",
+    "Musk invests about ¥157bn in Skydance to help address debt from its Warner acquisition",
+    "Itochu to acquire Hitachi Construction Machinery's Taiwan sales unit, Nikkei reports"
+   ]
+  },
+  {
+   "id": "2026-10-23-1230",
+   "label": "23 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-23T04:37:00Z",
+   "items": 6,
+   "headlines": [
+    "OpenAI's valuation marked down to $1.25 trillion from $1.4 trillion ahead of funding close",
+    "SK Group's data-centre unit in talks to finance $350bn AI buildout, 15GW planned in South Korea by 2030",
+    "Nippon Steel to invest ¥470bn in US Steel hot-rolling upgrade, largest project under acquisition pledge"
+   ]
+  },
+  {
+   "id": "2026-10-23-0830",
+   "label": "23 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-23T00:35:00Z",
+   "items": 10,
+   "headlines": [
+    "EQT's Qiagen buyout now valued at €10.8bn, structured to limit dissenting shareholders",
+    "LSEG agrees $3.54bn cash deal for credit-data provider Octus, completion targeted for H1 2027",
+    "Hillhouse-linked Singapore fund launches ¥2,020-a-share tender for Japan's Circlace, to delist it"
+   ]
+  },
+  {
+   "id": "2026-10-22-1530",
+   "label": "22 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-22T07:33:00Z",
+   "items": 5,
+   "headlines": [
+    "EQT agrees to acquire Qiagen for €9.6bn, confirming earlier buyout talks",
+    "Axel Springer proposes acquiring TikTok's European operations, FT reports",
+    "China's Midea completes acquisition of Italian diagnostic-imaging maker Esaote"
+   ]
+  },
+  {
+   "id": "2026-10-22-1230",
+   "label": "22 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-22T04:35:00Z",
+   "items": 10,
+   "headlines": [
+    "CIMB denies plan to take Indonesia's CIMB Niaga private",
+    "DeepSeek raises $15bn in challenge to leading US AI labs",
+    "Legendary makes buyout proposal for Lionsgate Studios"
+   ]
+  },
+  {
+   "id": "2026-10-22-0830",
+   "label": "22 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-22T00:38:33Z",
+   "items": 10,
+   "headlines": [
+    "Cencora agrees to acquire American Oncology Network for $2.4bn",
+    "Taiwan blocks Grab's $600m foodpanda Taiwan acquisition for a second time",
+    "Labcorp-OPKO BioReference asset sale priced at $722m or more"
+   ]
+  },
+  {
+   "id": "2026-10-21-1530",
+   "label": "21 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-21T07:37:05Z",
+   "items": 5,
+   "headlines": [
+    "Fortrea completes acquisition of early-stage clinical services unit from Worldwide Clinical Trials",
+    "DayOne weighs delaying or shrinking US IPO after data-centre stock rout",
+    "OrbiMed secures over $1bn for sixth Asia healthcare fund"
+   ]
+  },
+  {
+   "id": "2026-10-21-1230",
+   "label": "21 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-21T04:39:31Z",
+   "items": 5,
+   "headlines": [
+    "Progress Software completes acquisition of Domo's AI and data-platform business",
+    "CVC Capital Partners in talks to acquire a stake in Thai soy milk maker Tofusan",
+    "Nvidia in talks to raise its investment in AI cloud firm Firmus after its IPO flop"
+   ]
+  },
+  {
+   "id": "2026-10-21-0830",
+   "label": "21 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-21T00:39:53Z",
+   "items": 10,
+   "headlines": [
+    "Musk says Tesla and SpaceX have formed special committees to explore a merger",
+    "Salesforce to acquire Braze for $5.66bn in all-cash deal at $47.50 a share",
+    "CBRE to acquire London-based network infrastructure firm Onnec for up to $1bn, WSJ reports"
+   ]
+  },
+  {
+   "id": "2026-10-20-1530",
+   "label": "20 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-20T07:33:00Z",
+   "items": 4,
+   "headlines": [
+    "EU accuses KKR of misleading regulators in Telecom Italia network deal, weighs fine",
+    "GCash parent Mynt raises ~$967m in Southeast Asia's top 2026 IPO, shares rise in debut",
+    "Seoul data-centre infrastructure firm Elice plunges 33% in debut after raising Won201bn IPO"
+   ]
+  },
+  {
+   "id": "2026-10-20-1230",
+   "label": "20 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-20T04:35:00Z",
+   "items": 10,
+   "headlines": [
+    "Kimberly-Clark lines up $4.9bn bond sale to help fund $40bn Kenvue takeover",
+    "Maximus agrees to acquire Agile Defense for $660m",
+    "China's Neolix raises nearly $400m in Series E for robovan delivery business"
+   ]
+  },
+  {
+   "id": "2026-10-20-0830",
+   "label": "20 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-20T00:41:02Z",
+   "items": 10,
+   "headlines": [
+    "Silgan, American Industrial Partners to buy Trivium Packaging for $3.4bn",
+    "Tradeweb to acquire bond-trading platform Trumid for $1.97bn; shares fall 11%",
+    "Merck KGaA to acquire Silence Therapeutics for $1.3bn to build siRNA pipeline"
+   ]
+  },
+  {
+   "id": "2026-10-19-1230",
+   "label": "19 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-19T04:39:06Z",
+   "items": 6,
+   "headlines": [
+    "Fairfax revives India bank privatisation with $5.6bn bid for IDBI",
+    "SG Fleet agrees to buy Australia's FleetPartners for A$1.13bn, sending both shares to highs",
+    "IFC weighs $400m loan to Malaysia's Affin Bank as Thailand's Muangthai Capital secures $60m from FinDev Canada"
+   ]
+  },
+  {
+   "id": "2026-10-19-0830",
+   "label": "19 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-19T00:36:10Z",
+   "items": 10,
+   "headlines": [
+    "EQT agrees to acquire Australia's Cleanaway in $6.5bn deal",
+    "Daiichi Life unit tables A$7.94bn takeover bid for Australia's Challenger, valued at about ¥700bn",
+    "Accenture looks to sell Chinese operations for up to $1.5bn, FT reports"
+   ]
+  },
+  {
+   "id": "2026-10-18-1530",
+   "label": "18 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-18T07:38:17Z",
+   "items": 4,
+   "headlines": [
+    "CCC Intelligent Solutions agrees to $6.1bn take-private buyout by GTCR and Elliott",
+    "AI-debt jitters spread beyond CoreWeave to Oracle and SoftBank as data-centre delays mount",
+    "Doubts over AI infrastructure financing cool rally in Asia's 'picks-and-shovels' stocks"
+   ]
+  },
+  {
+   "id": "2026-10-17-1530",
+   "label": "17 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-17T07:40:45Z",
+   "items": 4,
+   "headlines": [
+    "Proofpoint lines up $1.25bn in financing for $6.3bn Varonis takeover",
+    "Parkview Health agrees to acquire shared-services provider Ovation Healthcare",
+    "Allstate's Arity unit signs definitive agreement to acquire mobility-data firm INRIX"
+   ]
+  },
+  {
+   "id": "2026-10-17-1230",
+   "label": "17 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-17T04:37:00Z",
+   "items": 4,
+   "headlines": [
+    "Anthropic offers Blackstone double-digit yield in AI chip-financing deal",
+    "Panzani and Cerealis to merge into European food group with €1bn in combined revenue",
+    "Klook Technology withdraws US listing filing, had applied for IPO last November"
+   ]
+  },
+  {
+   "id": "2026-10-17-0830",
+   "label": "17 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-17T00:35:00Z",
+   "items": 9,
+   "headlines": [
+    "SoftBank Group weighs Allied Universal buyout at up to $30bn including debt",
+    "AkzoNobel and Axalta offer EU remedies to clear $25bn tie-up",
+    "CoreWeave bonds and shares head for steep weekly losses as AI debt concerns mount"
+   ]
+  },
+  {
+   "id": "2026-10-16-1530",
+   "label": "16 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-16T07:40:00Z",
+   "items": 9,
+   "headlines": [
+    "South Korea's NongHyup to channel Won2.6 trillion to MBK Partners over 10 years amid Korea Zinc, Homeplus funding dispute",
+    "CJ Group teams with Daou Kiwoom for JoongAng Ilbo takeover bid ahead of Oct 19 final round",
+    "AIIB commits $100m to TPG Rise Climate's emerging markets fund"
+   ]
+  },
+  {
+   "id": "2026-10-16-1230",
+   "label": "16 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-16T04:40:00Z",
+   "items": 6,
+   "headlines": [
+    "MSCI proposes downgrading Indonesia to standalone status; Jakarta shares drop as much as 11%",
+    "JPMorgan and Goldman raise yield on Volta AI loan to clear investor demand",
+    "Investors pare back Anthropic IPO valuation expectations as revenue growth slows"
+   ]
+  },
+  {
+   "id": "2026-10-16-0830",
+   "label": "16 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-16T00:42:53Z",
+   "items": 10,
+   "headlines": [
+    "Thoma Bravo's Proofpoint to acquire Varonis Systems for $6.3bn in cash",
+    "Penske Automotive to go private in deal with Penske Corp and Mitsui at $212 a share",
+    "Richemont and Signet in talks to join consortium bidding for De Beers"
+   ]
+  },
+  {
+   "id": "2026-10-15-1530",
+   "label": "15 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-15T07:37:22Z",
+   "items": 5,
+   "headlines": [
+    "EQT to acquire Stockbridge, a US real estate manager with $16.5bn in fee-paying AUM",
+    "Oasis, Kobayashi Pharmaceutical's top shareholder, demands a competitive process for go-private",
+    "Kikkoman emerges as bidder in unusual contest for sesame-oil maker Kadoya"
+   ]
+  },
+  {
+   "id": "2026-10-15-1230",
+   "label": "15 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-15T04:36:25Z",
+   "items": 4,
+   "headlines": [
+    "ByteDance nears chip-supply deal with MediaTek for AI data centres, Bloomberg reports",
+    "Nippon Seiki completes buyout of remaining Toyo Denso shares, making it wholly owned",
+    "Polygon completes acquisition of CoinMe, gaining money-transmission compliance across 48 US states"
+   ]
+  },
+  {
+   "id": "2026-10-15-0830",
+   "label": "15 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-15T00:37:55Z",
+   "items": 10,
+   "headlines": [
+    "Clear Channel Outdoor completes buyout by Abu Dhabi's Mubadala Capital",
+    "3C merges with Datalec to form US$400m-plus liquid-cooling and data-centre services group",
+    "Aurora Cannabis rejects Curaleaf's revised hostile takeover bid"
+   ]
+  },
+  {
+   "id": "2026-10-14-1530",
+   "label": "14 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-14T07:32:12Z",
+   "items": 6,
+   "headlines": [
+    "Singapore's Princeton Digital Group seeks up to US$1.2bn loan for Johor data centre",
+    "Japan's World and TSI Holdings agree to merge under new holding company Infinity United",
+    "Singapore's Nanyang Biologics eyes Nasdaq listing at US$1.5bn valuation"
+   ]
+  },
+  {
+   "id": "2026-10-14-1230",
+   "label": "14 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-14T04:39:00Z",
+   "items": 8,
+   "headlines": [
+    "LSEG in talks to acquire financial-data provider Octus for about $3.5bn",
+    "SK Group chairman Chey sells SK Corp stake to Dell-family office fund for $406mn",
+    "Kachitas launches ¥2,000-a-share tender offer for Tobu Jyuhan, aiming to delist it"
+   ]
+  },
+  {
+   "id": "2026-10-14-0830",
+   "label": "14 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-14T00:40:00Z",
+   "items": 8,
+   "headlines": [
+    "Kimberly-Clark wins conditional EU approval for $40bn Kenvue takeover, advances note exchange",
+    "AT&T agrees to sell AT&T Mexico to Grupo Televisa and Fintech Holdings",
+    "Bumble agrees to $1.3bn take-private deal with Ithaca Holdings at $6.05 a share"
+   ]
+  },
+  {
+   "id": "2026-10-13-1530",
+   "label": "13 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-13T07:41:00Z",
+   "items": 4,
+   "headlines": [
+    "Visa cleared to run domestic clearing network in China after years-long wait, tapping US$144tn payments market",
+    "Character.AI files for bankruptcy, sells some assets to Disney for $20mn",
+    "Freshworks signs final agreement to acquire Torii, folding AI spend-management tool into Freshservice"
+   ]
+  },
+  {
+   "id": "2026-10-13-1230",
+   "label": "13 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-13T04:36:26Z",
+   "items": 7,
+   "headlines": [
+    "NTT Data in final talks to build Anthropic's first data centre in Japan",
+    "Starbucks denies plan to acquire Chipotle after FT report, shares fall 3.8%",
+    "Tencent markets dollar and dim sum bonds in four tranches, advancing $5bn AI-funding plan"
+   ]
+  },
+  {
+   "id": "2026-10-13-0830",
+   "label": "13 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-13T00:36:55Z",
+   "items": 10,
+   "headlines": [
+    "Omron to acquire US industrial-PC maker OnLogic and parent Interlogic for ¥104.6bn",
+    "IonQ to acquire cybersecurity firm Elisity for up to $1.3bn in all-stock deal",
+    "Bumble in advanced talks to go private at $1bn valuation, shares jump"
+   ]
+  },
+  {
+   "id": "2026-10-12-1530",
+   "label": "12 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-12T07:37:48Z",
+   "items": 6,
+   "headlines": [
+    "SpaceX's spectrum deal with Grain Management for Starlink Mobile valued at about $8bn",
+    "1MDB settles US$1.1bn Deutsche Bank lawsuit over alleged fund siphoning",
+    "Moonshot AI executives negotiate shareholder settlement ahead of Hong Kong IPO"
+   ]
+  },
+  {
+   "id": "2026-10-12-1230",
+   "label": "12 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-12T04:36:36Z",
+   "items": 5,
+   "headlines": [
+    "Kim Dong-sun launches KRW128.5bn tender offer for Hanwha M&S to secure control, shares surge",
+    "Samsung SDS buys domestic air-cargo carrier Woojung Air to build out logistics arm",
+    "Gunma Bank and Daishi Hokuetsu Financial Group to merge management next April"
+   ]
+  },
+  {
+   "id": "2026-10-12-0830",
+   "label": "12 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-12T00:38:15Z",
+   "items": 8,
+   "headlines": [
+    "Nvidia has already put $800m into Reflection AI, now valued at $25bn, as buyout talks continue",
+    "Amazon discussing roughly $7bn deal to acquire AI startup Decart, WSJ reports",
+    "Masan Group to invest more than VND10 trillion in acquisition deal tied to consumer unit MCH"
+   ]
+  },
+  {
+   "id": "2026-10-11-0830",
+   "label": "11 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-11T00:36:13Z",
+   "items": 4,
+   "headlines": [
+    "China's Focus Media wins conditional approval for RMB8.3bn buyout of elevator-ad rival Xinchao Media",
+    "Nvidia in talks to acquire or boost stake in AI startup Reflection AI, FT reports",
+    "Cloudflare acquires Deno to strengthen Workers programming model"
+   ]
+  },
+  {
+   "id": "2026-10-10-1530",
+   "label": "10 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-10T07:41:13Z",
+   "items": 7,
+   "headlines": [
+    "Evernorth completes XRP-treasury SPAC merger with Armada II, lists on Nasdaq October 12",
+    "Midea completes controlling-stake acquisition of Italian medical-imaging maker Esaote",
+    "Alimentation Couche-Tard signs deal to buy Irving Oil retail assets in Québec and Ontario"
+   ]
+  },
+  {
+   "id": "2026-10-10-1230",
+   "label": "10 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-10T04:36:35Z",
+   "items": 3,
+   "headlines": [
+    "Investment fund's tender offer for Sapporo medical-records developer CEHD succeeds, delisting set for January 2027",
+    "Sequoia-backed chip startup Nuvacore in talks to raise funding at about $2.5bn valuation",
+    "Biren Technology relaunches HK$4bn share placement, stock drops nearly 12%"
+   ]
+  },
+  {
+   "id": "2026-10-10-0830",
+   "label": "10 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-10T00:39:31Z",
+   "items": 10,
+   "headlines": [
+    "KKR affiliate delays Taiyo Holdings tender offer to late November",
+    "Toho Holdings abandons plan to acquire PHC Holdings",
+    "GTCR and Elliott in advanced talks to acquire CCC Intelligent Solutions, Bloomberg reports"
+   ]
+  },
+  {
+   "id": "2026-10-09-1530",
+   "label": "9 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-09T07:35:51Z",
+   "items": 6,
+   "headlines": [
+    "PAG in exclusive talks to acquire majority stake in China Evergrande subsidiary",
+    "SoftBank seeks up to $100bn from Gulf investors to fund AI push, FT reports",
+    "Nuveen secures $698.6m first close of Australian real estate debt fund with Temasek as investor"
+   ]
+  },
+  {
+   "id": "2026-10-09-1230",
+   "label": "9 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-09T04:36:52Z",
+   "items": 6,
+   "headlines": [
+    "Nippon Express Holdings completes acquisition of Canada's Metro Supply Chain Group",
+    "Vietnam wins its first investment-grade sovereign credit rating",
+    "Sekisui Jushi acquires traffic-safety business Hi-Q in South Korea and Vietnam"
+   ]
+  },
+  {
+   "id": "2026-10-09-0830",
+   "label": "9 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-09T00:39:26Z",
+   "items": 9,
+   "headlines": [
+    "Starbucks weighed buyout of Chipotle at about ¥6.5 trillion market value, FT reports",
+    "SpaceX agrees to buy Grain Management's nationwide 800MHz spectrum for Starlink Mobile",
+    "Viatris to acquire Pacira BioSciences for $1.65bn, expanding non-opioid pain portfolio"
+   ]
+  },
+  {
+   "id": "2026-10-08-1530",
+   "label": "8 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-08T07:37:35Z",
+   "items": 5,
+   "headlines": [
+    "OUE Reit confirms IOI Properties, CapitaLand in exclusive talks for One Raffles Place",
+    "Taxi startup newmo signs deal for Hokkaido's Ebetsu Hire, launches Sapporo service",
+    "Stripe agrees to acquire Parafin"
+   ]
+  },
+  {
+   "id": "2026-10-08-1230",
+   "label": "8 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-08T04:36:15Z",
+   "items": 5,
+   "headlines": [
+    "Ellison family's stake in Paramount Skydance's Warner Bros Discovery deal disclosed at about ¥2.7 trillion",
+    "SK Hynix's Solidigm picks Goldman Sachs, Morgan Stanley for ~$10bn 2027 US IPO",
+    "Crypto platforms Orca and Loopscale merge to form Formation, target AI-era capital markets"
+   ]
+  },
+  {
+   "id": "2026-10-08-0830",
+   "label": "8 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-08T00:40:00Z",
+   "items": 10,
+   "headlines": [
+    "Activist investor Oasis urges Nidec to start going-private review",
+    "Hikari Tsushin launches ¥267.6 billion tender offer for Leopalace21, success in doubt",
+    "ANTA Sports completes purchase of 29.06% Puma stake, becomes top shareholder"
+   ]
+  },
+  {
+   "id": "2026-10-07-1530",
+   "label": "7 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-07T07:36:00Z",
+   "items": 6,
+   "headlines": [
+    "AirTrunk commits $1bn to new Japan data centre campus",
+    "Teijin Frontier and Asahi Kasei Advance combine to form TA Frontier",
+    "Dai-ichi Life passes on Prudential's Latin America business for now"
+   ]
+  },
+  {
+   "id": "2026-10-07-1230",
+   "label": "7 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-07T04:36:00Z",
+   "items": 6,
+   "headlines": [
+    "Brookfield denies cutting Soilbuild out of Mapletree-linked property bid",
+    "Harbor Health acquires 27 Village Medical clinics in Houston",
+    "Cainz to acquire building-materials wholesaler Sonitech outright"
+   ]
+  },
+  {
+   "id": "2026-10-07-0830",
+   "label": "7 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-07T00:35:00Z",
+   "items": 10,
+   "headlines": [
+    "Paramount Skydance completes $110bn Warner Bros Discovery merger, forms Hollywood giant",
+    "SpaceX seeks to raise $40bn to fund Nvidia chip purchases, FT reports",
+    "Bain Capital, GIC weigh IPO or sale of Japan's WHI at about $3.2bn valuation"
+   ]
+  },
+  {
+   "id": "2026-10-06-1530",
+   "label": "6 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-06T07:43:16Z",
+   "items": 10,
+   "headlines": [
+    "DeepSeek raising at least $12bn in Tencent-backed round ahead of market debut",
+    "NextEra's $67bn Dominion Energy deal hits political pushback in Virginia",
+    "Informa agrees to buy Clarion Events for £2.24bn, weighs Taylor & Francis split"
+   ]
+  },
+  {
+   "id": "2026-10-06-1230",
+   "label": "6 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-06T04:35:48Z",
+   "items": 6,
+   "headlines": [
+    "Moonshot AI weighs Hong Kong IPO in early 2027 after valuation hits $50 billion",
+    "KKR agrees to buy fund administrator Gen II Fund Services for $5.1 billion",
+    "DayOne Data Centers could seek up to $5 billion in US IPO at $20 billion valuation"
+   ]
+  },
+  {
+   "id": "2026-10-06-0830",
+   "label": "6 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-06T00:36:19Z",
+   "items": 10,
+   "headlines": [
+    "C.H. Robinson agrees to acquire rival freight broker RXO, shares jump",
+    "Mitsubishi Electric weighs ¥880bn bid for German elevator maker's Europe business",
+    "OpenAI's $30bn funding round draws UAE funds and BlackRock as investors"
+   ]
+  },
+  {
+   "id": "2026-10-05-1530",
+   "label": "5 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-05T07:32:56Z",
+   "items": 4,
+   "headlines": [
+    "Schneider Electric confirms $22.6bn deal to buy PTC, up from reported $20bn",
+    "BT agrees near-£400m rescue takeover of TalkTalk, pending regulatory approval",
+    "Shionogi to buy US biopharma IntraBio for ¥315.5bn to bolster neurological drug pipeline"
+   ]
+  },
+  {
+   "id": "2026-10-05-1230",
+   "label": "5 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-05T04:38:37Z",
+   "items": 5,
+   "headlines": [
+    "Schneider Electric nears $20bn deal to buy US software maker PTC",
+    "Firmus to allocate half its IPO shares to existing investors, letting Nvidia and Blackstone raise stakes",
+    "BASE backs SBI's tender offer, signs capital alliance with SBI Holdings"
+   ]
+  },
+  {
+   "id": "2026-10-05-0830",
+   "label": "5 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-05T00:36:27Z",
+   "items": 7,
+   "headlines": [
+    "Intesa Sanpaolo threatens to pull Monte dei Paschi offer as top shareholder Delfin tenders full 17.6% stake",
+    "Collapsed NGK Spark Plug-Denso deal was worth ¥180 billion, reports say",
+    "SBS Holdings to acquire India business of China's SF Group"
+   ]
+  },
+  {
+   "id": "2026-10-04-1530",
+   "label": "4 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-04T07:34:53Z",
+   "items": 4,
+   "headlines": [
+    "Hong Kong share sales hit record US$47.5 billion in Q3 as AI deal frenzy drives Asia-Pacific issuance past US$120 billion",
+    "Yagi Tsusho to acquire all shares of Sojitz Fashion, making it a wholly owned subsidiary",
+    "Thakral weighs lifestyle unit spinoff listing and India expansion after 18% H1 revenue growth"
+   ]
+  },
+  {
+   "id": "2026-10-04-0830",
+   "label": "4 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-04T00:33:50Z",
+   "items": 7,
+   "headlines": [
+    "Broadcom lines up $60 billion debt package to fund AI chips for Anthropic",
+    "Paramount Skydance's Warner Bros Discovery acquisition to close October 6, company renamed 'Skydance'",
+    "Intesa Sanpaolo sweetens Monte dei Paschi takeover bid with extra €800 million in cash"
+   ]
+  },
+  {
+   "id": "2026-10-03-1230",
+   "label": "3 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-03T04:38:01Z",
+   "items": 4,
+   "headlines": [
+    "Iwate, Akita and Aomori Michinoku banks to form new joint holding company, keep April 2028 integration target",
+    "SK Group chairman Chey to sell $700 million stake in SK Corp after divorce ruling",
+    "Nippon Seiki to acquire Toyo Denso for ¥49.9 billion, making it a wholly owned subsidiary"
+   ]
+  },
+  {
+   "id": "2026-10-03-0830",
+   "label": "3 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-03T00:39:00Z",
+   "items": 9,
+   "headlines": [
+    "Paramount Skydance confirms combined company will be renamed simply 'Skydance' as Warner Bros Discovery deal nears close",
+    "Bain Capital explores investment in Hong Kong developer New World Development",
+    "Infroneia Holdings to raise up to ¥147.2 billion to repay debt from Water ing and other acquisitions"
+   ]
+  },
+  {
+   "id": "2026-10-02-1530",
+   "label": "2 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-02T07:40:57Z",
+   "items": 5,
+   "headlines": [
+    "ProCrea, Iwate Bank and Akita Bank confirm merger talks, target April 2028 integration",
+    "GCash parent Mynt prices $845 million IPO on Philippine Stock Exchange",
+    "Evernorth's XRP treasury vehicle raises over $1 billion as shareholders approve SPAC merger with Armada II"
+   ]
+  },
+  {
+   "id": "2026-10-02-1230",
+   "label": "2 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-02T04:53:46Z",
+   "items": 8,
+   "headlines": [
+    "Anthropic said to target IPO before Thanksgiving at $1.8 trillion-$2 trillion valuation",
+    "Mattel shares jump 18% on report of $6bn-plus takeover approach from Authentic Brands Group",
+    "Crystal Jade holding companies in Singapore and Hong Kong placed under receivership"
+   ]
+  },
+  {
+   "id": "2026-10-02-0830",
+   "label": "2 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-02T00:35:50Z",
+   "items": 10,
+   "headlines": [
+    "ProCrea, Iwate Bank and Akita Bank weigh merger that would create Japan's largest regional banking group with ¥13 trillion in assets",
+    "Nuveen completes acquisition of Schroders, creating $2.6 trillion asset and wealth manager",
+    "ON Semiconductor revises Synaptics acquisition to roughly ¥901 billion all-cash deal"
+   ]
+  },
+  {
+   "id": "2026-10-01-1530",
+   "label": "1 Oct 2026 · 15:30 SGT",
+   "generated_at": "2026-10-01T07:36:01Z",
+   "items": 10,
+   "headlines": [
+    "Paramount Skydance's $110 billion Warner Bros Discovery deal gets antitrust approval, on track to close October 6",
+    "PHC Holdings confirms Toho's buyout proposal, shares hit near four-year high",
+    "Suncorp denies takeover talks with Tokio Marine, shares drop"
+   ]
+  },
+  {
+   "id": "2026-10-01-1230",
+   "label": "1 Oct 2026 · 12:30 SGT",
+   "generated_at": "2026-10-01T04:38:03Z",
+   "items": 7,
+   "headlines": [
+    "Toho Holdings submits non-binding proposal to acquire PHC Holdings",
+    "Paramount Skydance secures $52 billion in financing for Warner Bros Discovery deal",
+    "Kadoya Seiyu shares jump as J-Oil and others weigh rival moves to its go-private deal"
+   ]
+  },
+  {
+   "id": "2026-10-01-0830",
+   "label": "1 Oct 2026 · 08:30 SGT",
+   "generated_at": "2026-10-01T00:35:25Z",
+   "items": 10,
+   "headlines": [
+    "Hikari Tsushin signals ¥267.6 billion tender offer intent for Leopalace21",
+    "Toho Holdings in talks to acquire PHC Holdings for more than ¥200 billion",
+    "Polaris Capital moves to acquire tutoring group Try for about ¥140 billion"
+   ]
+  },
+  {
+   "id": "2026-09-30-1530",
+   "label": "30 Sep 2026 · 15:30 SGT",
+   "generated_at": "2026-09-30T07:36:34Z",
+   "items": 5,
+   "headlines": [
+    "Mitsubishi Kakoki, Tsukishima Holdings to merge under new holding company by April 2027",
+    "OPmobility to buy Hyundai Mobis' lighting unit for $443 million",
+    "KV Asia exits Indonesia's Victoria Care after five-year investment"
+   ]
+  },
+  {
+   "id": "2026-09-30-1230",
+   "label": "30 Sep 2026 · 12:30 SGT",
+   "generated_at": "2026-09-30T04:40:00Z",
+   "items": 10,
+   "headlines": [
+    "Nidec weighs selling electronic-components unit Nidec Components to Carlyle for about ¥100 billion",
+    "KKR exits Japan and Korea tank-storage businesses after five years, sells Korean unit CTK to Bain Capital",
+    "Evonik rejects BASF's €10.3 billion takeover offer"
+   ]
+  },
+  {
+   "id": "2026-09-30-0830",
+   "label": "30 Sep 2026 · 08:30 SGT",
+   "generated_at": "2026-09-30T00:35:23Z",
+   "items": 10,
+   "headlines": [
+    "OpenAI in talks for $30 billion funding round at $1.4 trillion valuation",
+    "PPIH's Don Quijote to acquire Toys 'R' Us Japan operations for about ¥10 billion",
+    "BASF offers €10.3 billion to acquire Evonik"
+   ]
+  },
+  {
+   "id": "2026-09-29-1530",
+   "label": "29 Sep 2026 · 15:30 SGT",
+   "generated_at": "2026-09-29T07:37:07Z",
+   "items": 8,
+   "headlines": [
+    "Kanadevia and Nippon Steel Engineering end merger integration talks",
+    "UniCredit could complete Commerzbank takeover as early as January, FT reports",
+    "Tokio Marine reportedly narrows acquisition focus to Australia's Suncorp"
+   ]
+  },
+  {
+   "id": "2026-09-29-1230",
+   "label": "29 Sep 2026 · 12:30 SGT",
+   "generated_at": "2026-09-29T04:36:10Z",
+   "items": 7,
+   "headlines": [
+    "Nvidia approves additional ¥23 trillion buyback, described as largest in market history",
+    "Samsung and affiliates to invest $1 billion in KKR-backed Helix Digital AI infrastructure buildout",
+    "Megaport signs US$687 million of AI infrastructure deals, lifts FY2027 earnings forecast"
+   ]
+  },
+  {
+   "id": "2026-09-29-0830",
+   "label": "29 Sep 2026 · 08:30 SGT",
+   "generated_at": "2026-09-29T00:38:34Z",
+   "items": 10,
+   "headlines": [
+    "AMD to acquire Fei-Fei Li's 'physical AI' startup World Labs for $8.2 billion",
+    "SBS Holdings to acquire Mitsubishi Chemical's logistics unit for ¥19.35 billion",
+    "TechnoPro's TX1 launches ¥2,200-a-share tender offer for Project Holdings, which agrees to go private"
+   ]
+  },
+  {
+   "id": "2026-09-28-1530",
+   "label": "28 Sep 2026 · 15:30 SGT",
+   "generated_at": "2026-09-28T07:37:44Z",
+   "items": 6,
+   "headlines": [
+    "Paramount to raise $7.5bn more debt to fund Warner Bros deal",
+    "Geely to take 30% of Nio Power, valuing unit at 16 billion yuan",
+    "Temasek buys 9% stake in Italy's FSI, commits capital to future funds"
+   ]
+  },
+  {
+   "id": "2026-09-28-1230",
+   "label": "28 Sep 2026 · 12:30 SGT",
+   "generated_at": "2026-09-28T04:35:44Z",
+   "items": 7,
+   "headlines": [
+    "City Developments to invest S$5 billion, target S$6 billion of divestments in strategy reset; shares fall 6%",
+    "Warburg Pincus raises takeover offer for Ingenia Communities to A$2.14 billion",
+    "City Index Fifth launches ¥125,000-per-unit tender offer for Sankei Real Estate, aiming to delist J-REIT"
+   ]
+  },
+  {
+   "id": "2026-09-28-0830",
+   "label": "28 Sep 2026 · 08:30 SGT",
+   "generated_at": "2026-09-28T00:36:30Z",
+   "items": 7,
+   "headlines": [
+    "Nippon Sheet Glass to delist from Tokyo Stock Exchange Prime market as it joins Apollo Global Management",
+    "Nubank in talks to acquire Monzo for up to $13 billion, reports say",
+    "At least eight foreign banks have signalled UBS merger interest, Swiss newspaper reports"
+   ]
+  },
+  {
+   "id": "2026-09-27-1530",
+   "label": "27 Sep 2026 · 15:30 SGT",
+   "generated_at": "2026-09-27T07:34:11Z",
+   "items": 2,
+   "headlines": [
+    "Stripe acquires AI model-routing startup OpenRouter",
+    "A24 and Sony emerge as bidders for Japanese movie-review platform"
+   ]
+  },
+  {
+   "id": "2026-09-27-0830",
+   "label": "27 Sep 2026 · 08:30 SGT",
+   "generated_at": "2026-09-27T00:34:18Z",
+   "items": 5,
+   "headlines": [
+    "Rocket Lab's $8b Iridium acquisition hinges on Neutron rocket's maiden flight",
+    "BASF explores multi-billion-euro takeover of Evonik",
+    "PayPal jumps 5% on all-stock takeover report, Meta buyout proposal also surfaces"
+   ]
+  },
+  {
+   "id": "2026-09-26-1530",
+   "label": "26 Sep 2026 · 15:30 SGT",
+   "generated_at": "2026-09-26T07:34:08Z",
+   "items": 3,
+   "headlines": [
+    "Kadoya Seiyu, Japan's top sesame oil maker, backs tender offer from investment fund",
+    "KYCOM Holdings acquires software developer Union Joho Kikaku as subsidiary",
+    "Valtes Holdings acquires IT staffing firm Optim as subsidiary"
+   ]
+  },
+  {
+   "id": "2026-09-26-1230",
+   "label": "26 Sep 2026 · 12:30 SGT",
+   "generated_at": "2026-09-26T04:33:16Z",
+   "items": 2,
+   "headlines": [
+    "Sabre Financial Borrower reports early tender results for cash tender offer and consent solicitation",
+    "Sunwest Bank acquires failed Nano Banc in FDIC-assisted transaction"
+   ]
+  },
+  {
+   "id": "2026-09-26-0830",
+   "label": "26 Sep 2026 · 08:30 SGT",
+   "generated_at": "2026-09-26T00:35:20Z",
+   "items": 7,
+   "headlines": [
+    "SK Hynix weighs listing for Solidigm at valuation of up to $150 billion",
+    "Rexel agrees to acquire US specialty wire and cable distributor GCG",
+    "Inpex to acquire JERA's stake in Ichthys LNG project via pre-emptive rights"
+   ]
+  },
+  {
+   "id": "2026-09-25-1530",
+   "label": "25 Sep 2026 · 15:30 SGT",
+   "generated_at": "2026-09-25T07:31:44Z",
+   "items": 4,
+   "headlines": [
+    "Judge casts doubt on Radiant World's claimed US$1b in receivables as KPMG named restructuring executive",
+    "SMBC in talks to raise stake in Vietnam's VPBank, sources say",
+    "Goldman Sachs named lead buyer for GSR Ventures's US$350m fund"
+   ]
+  },
+  {
+   "id": "2026-09-25-1230",
+   "label": "25 Sep 2026 · 12:30 SGT",
+   "generated_at": "2026-09-25T04:33:21Z",
+   "items": 2,
+   "headlines": [
+    "Far East Orchard buys London site for US$79.3m student housing project",
+    "Addvalue shareholders approve spinoff of unit for separate Nasdaq listing"
+   ]
+  },
+  {
+   "id": "2026-09-25-0830",
+   "label": "25 Sep 2026 · 08:30 SGT",
+   "generated_at": "2026-09-25T00:35:00Z",
+   "items": 9,
+   "headlines": [
+    "Akamai signs US$11.6bn cloud deal with Anthropic, grants warrant for up to 5% stake",
+    "BlackRock, IFM close in on $25bn Stack data center deal, Bloomberg reports",
+    "SoftBank prices US$11.1bn bond, the largest high-yield corporate sale on record"
+   ]
+  },
+  {
+   "id": "2026-09-24-1530",
+   "label": "24 Sep 2026 · 15:30 SGT",
+   "generated_at": "2026-09-24T07:33:34Z",
+   "items": 6,
+   "headlines": [
+    "Thai private equity firm Lakeshore Capital closes third fund above target at $305m",
+    "ESR acquires full ownership of Singapore-headquartered Aquila Clean Energy",
+    "IFC likely to invest $70m as cornerstone investor in GCash's IPO"
+   ]
+  },
+  {
+   "id": "2026-09-24-1230",
+   "label": "24 Sep 2026 · 12:30 SGT",
+   "generated_at": "2026-09-24T04:35:35Z",
+   "items": 4,
+   "headlines": [
+    "US's Elmet Group agrees to buy 5% of Masan High-Tech Materials, valuing it at $2.5bn",
+    "Aurora Cannabis challenges Curaleaf's takeover circular at Alberta securities regulator",
+    "Blackstone's Copeland completes purchase of May River-backed Dickson"
+   ]
+  },
+  {
+   "id": "2026-09-24-0830",
+   "label": "24 Sep 2026 · 08:30 SGT",
+   "generated_at": "2026-09-24T00:38:52Z",
+   "items": 10,
+   "headlines": [
+    "Hellman & Friedman explores sale of Applied Systems at up to $10bn",
+    "StarHub, Keppel confirm advanced talks over M1 deal",
+    "People Incorporated withdraws bid to take MGM Resorts private"
+   ]
+  },
+  {
+   "id": "2026-09-23-1530",
+   "label": "23 Sep 2026 · 15:30 SGT",
+   "generated_at": "2026-09-23T07:33:23Z",
+   "items": 3,
+   "headlines": [
+    "Huspy invests $86m in Italy, acquires Integra Finance to enter market",
+    "Incredible Holdings files for judicial management after CAD/MAS probe disclosure",
+    "EQT opens Abu Dhabi office to launch dedicated Middle East platform"
+   ]
+  },
+  {
+   "id": "2026-09-23-1230",
+   "label": "23 Sep 2026 · 12:30 SGT",
+   "generated_at": "2026-09-23T04:33:54Z",
+   "items": 4,
+   "headlines": [
+    "Apollo again limits withdrawals from private credit fund as 14.7% of investors seek to exit",
+    "Alibaba to build data centres in Europe and Middle East, escalating cloud rivalry with AWS, Google",
+    "Australian healthtech Heidi raises $100m in Series C round"
+   ]
+  },
+  {
+   "id": "2026-09-23-0830",
+   "label": "23 Sep 2026 · 08:30 SGT",
+   "generated_at": "2026-09-23T00:32:59Z",
+   "items": 7,
+   "headlines": [
+    "Blackstone and EQT complete $6.6bn purchase of Platinum Equity's Urbaser",
+    "Persistent's tender offer for Nagarro succeeds with 83.25% acceptance",
+    "AI infrastructure firm Accelevation targets $5.4bn valuation in US IPO"
+   ]
+  },
+  {
+   "id": "2026-09-22-1530",
+   "label": "22 Sep 2026 · 15:30 SGT",
+   "generated_at": "2026-09-22T07:31:00Z",
+   "items": 4,
+   "headlines": [
+    "Philippines taps India's GMR Group for $11 billion Manila airport project",
+    "MAS financial stability review flags AI-pullback and global-shock risks, says Singapore well-buffered",
+    "PhonePe secures initial UAE central bank approval for payment licence"
+   ]
+  },
+  {
+   "id": "2026-09-22-1230",
+   "label": "22 Sep 2026 · 12:30 SGT",
+   "generated_at": "2026-09-22T04:33:16Z",
+   "items": 6,
+   "headlines": [
+    "Singapore's BDx breaks ground on 640MW AI data centre in Indonesia, backed by $320m loan",
+    "Korean wealth fund weighs sale of more than $1 billion of PE stakes, report says",
+    "Australian regulator warns private credit sector of more enforcement after Bathla's A$3.4bn collapse"
+   ]
+  },
+  {
+   "id": "2026-09-22-0830",
+   "label": "22 Sep 2026 · 08:30 SGT",
+   "generated_at": "2026-09-22T00:40:00Z",
+   "items": 10,
+   "headlines": [
+    "Paramount clears final hurdles for $110bn Warner Bros merger after state, union settlements",
+    "Titan International to sell ITM business to USCO S.p.A. for up to $285 million",
+    "Vanguard Renewables and Pinta Energy split Generate Capital's 12-site RNG platform"
+   ]
+  },
+  {
+   "id": "2026-09-21-2100",
+   "label": "21 Sep 2026 · 21:00 SGT",
+   "generated_at": "2026-09-21T13:02:19Z",
+   "items": 10,
+   "headlines": [
+    "SoftBank launches bond sale of over US$10 billion to fund OpenAI investment",
+    "New World Development wins Shanghai nod for US$570 million REIT listing",
+    "Singapore earmarks S$3.7 billion of green-bond proceeds for rail expansion"
+   ]
+  }
+ ]
 }

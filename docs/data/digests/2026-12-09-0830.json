@@ -1,0 +1,296 @@
+{
+ "edition": "2026-12-09-0830",
+ "edition_label": "9 Dec 2026 · 08:30 SGT",
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T00:36:09Z",
+ "reading_minutes": 5,
+ "items": [
+  {
+   "headline": "Samsung agrees to buy US data-centre cooling firm Modexus for $14.5bn, its biggest-ever deal",
+   "summary": "Samsung Electronics has signed a definitive agreement to acquire Modexus Solutions for $267.35 per share in cash, a transaction CNA reported as worth $14.5bn and Samsung's biggest-ever acquisition. The companies said the deal significantly expands Samsung's global HVAC platform, combining Modexus's data-centre and commercial cooling capabilities with Samsung's scale and technology.",
+   "why_it_matters": "The deal shows Samsung reaching beyond chips to capture AI-driven data-centre infrastructure spending, and sets a new scale benchmark for Korean outbound M&A. It also puts pressure on rival industrial-cooling suppliers as hyperscalers race to secure thermal-management capacity.",
+   "summary_ja": "サムスン電子は、モデクサス・ソリューションズを1株267.35ドルの現金で買収する最終契約を締結した。CNAによれば取引額は145億ドルでサムスン史上最大の買収となる。両社は、この統合によりサムスンのHVAC事業がデータセンターおよび商業用冷却技術を取り込み、規模とスケールを拡大すると説明している。",
+   "why_it_matters_ja": "半導体以外の分野でもAI関連のデータセンター投資需要を取り込む動きであり、韓国企業による海外M&Aの規模感を一段と引き上げる案件だ。ハイパースケーラーが冷却設備の確保を競う中、競合する産業用冷却機器メーカーへの圧力も強まる。",
+   "status": "new",
+   "prev": null,
+   "key": "samsung-modexus-hvac",
+   "ids": [
+    "37110394c99ce9",
+    "7c7404faede09a"
+   ],
+   "links": [
+    {
+     "source": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-267-35-per-share-in-cash-302961163.html"
+    },
+    {
+     "source": "CNA Business",
+     "url": "https://www.channelnewsasia.com/business/samsung-electronics-buy-modexus-solutions-145-billion-6642016"
+    }
+   ],
+   "categories": [
+    "M&A",
+    "Infra"
+   ],
+   "countries": [],
+   "sectors": [
+    "TMT",
+    "Other"
+   ]
+  },
+  {
+   "headline": "NextEra and Dominion secure $499m South Carolina settlement to clear path for utility combination",
+   "summary": "NextEra Energy and Dominion Energy reached a South Carolina settlement agreement that would end the V.C. Summer nuclear surcharge early and provide $499m in shareholder-funded customer benefits, including $494m in bill credits, once their proposed combination closes. The agreement would keep SCE&G locally led from Cayce and add jobs and investment statewide.",
+   "why_it_matters": "Locking in state-level customer protections removes a key regulatory hurdle for the NextEra-Dominion combination, a sign the companies are moving toward closing. Other utility mergers facing similar ratepayer scrutiny may look to this settlement structure as a template.",
+   "summary_ja": "ネクステラ・エナジーとドミニオン・エナジーは、両社の経営統合完了時にV.C.サマー原発の追加料金を前倒しで終了し、株主負担で4億9900万ドル（うち4億9400万ドルは料金クレジット）の顧客還元を行うサウスカロライナ州での和解協定に達した。SCE&Gの運営はケイシーを拠点に地元主導を維持し、州内の雇用と投資拡大にもつながるとしている。",
+   "why_it_matters_ja": "州レベルで顧客保護についての合意を得たことは、両社の経営統合にとって重要な規制上のハードルを取り除くものであり、取引完了に向けた前進を示す。利用者保護の観点で同様の審査を受ける他の電力会社統合にとっても、今回の和解の枠組みが参考例となり得る。",
+   "status": "new",
+   "prev": null,
+   "key": "nextera-dominion-sceg-settlement",
+   "ids": [
+    "7f49529c0e210d"
+   ],
+   "links": [
+    {
+     "source": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/nextera-energy-and-dominion-energy-reach-south-carolina-agreement-and-stipulation-of-settlement-to-end-vc-summer-surcharge-early-and-restore-sceg-302960686.html"
+    }
+   ],
+   "categories": [
+    "Infra",
+    "M&A"
+   ],
+   "countries": [],
+   "sectors": [
+    "Real Estate",
+    "Energy"
+   ]
+  },
+  {
+   "headline": "Franco-Nevada agrees $2.75bn silver stream with Rio Tinto",
+   "summary": "Franco-Nevada's wholly owned subsidiary, Franco-Nevada International Corporation, has entered into a $2.75bn silver stream agreement with Rio Tinto, the companies announced.",
+   "why_it_matters": "The transaction ranks among the largest metal-streaming deals of the year and underscores streaming as an alternative financing route alongside traditional mine-project debt and equity. It also gives Rio Tinto upfront capital without diluting shareholders or adding balance-sheet debt.",
+   "summary_ja": "フランコ・ネバダの完全子会社フランコ・ネバダ・インターナショナルは、リオ・ティントとの間で27.5億ドル規模のシルバー・ストリーム契約を締結したと発表した。",
+   "why_it_matters_ja": "今年最大級の金属ストリーミング契約の一つであり、鉱山開発における従来型の融資や増資に代わる資金調達手法としてストリーミングの存在感を示している。リオ・ティントにとっても、株式の希薄化や負債増加を伴わずに前払い資金を得られる利点がある。",
+   "status": "new",
+   "prev": null,
+   "key": "franco-nevada-rio-tinto-silver-stream",
+   "ids": [
+    "d42fdf30204952"
+   ],
+   "links": [
+    {
+     "source": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/franco-nevada-announces-2-75-billion-silver-stream-with-rio-tinto-302961145.html"
+    }
+   ],
+   "categories": [
+    "M&A"
+   ],
+   "countries": [
+    "US"
+   ],
+   "sectors": [
+    "Other"
+   ]
+  },
+  {
+   "headline": "Gold Fields withdraws roughly A$39bn takeover approach for Northern Star",
+   "summary": "Gold Fields has withdrawn its takeover proposal for Northern Star Resources, according to Japanese-language wire reports, days after Northern Star's board rejected the roughly A$39bn approach as not reaching fair value for shareholders. The withdrawal ends, for now, Gold Fields' pursuit of its Australian gold-mining rival.",
+   "why_it_matters": "The collapse removes the near-term prospect of a major gold-sector consolidation and leaves Northern Star independent even as gold miners face pressure to build scale. Gold Fields will now need to look elsewhere for growth after walking away from one of the sector's largest proposed deals.",
+   "summary_ja": "ゴールド・フィールズは豪ノーザン・スターに対する買収提案を取り下げた。日本語の報道によると、ノーザン・スターの取締会が約390億豪ドルの提案を株主にとって正当な価値に達していないとして拒否した後の動きだ。これにより同社によるオーストラリアの金鉱大手買収の試みは一旦終了した。",
+   "why_it_matters_ja": "金鉱業界における大型統合の観測は後退し、ノーザン・スターは独立を維持する一方、金鉱会社には規模拡大を求める圧力が残る。業界最大級の提案案件から撤退したゴールド・フィールズは、今後別の成長戦略を模索する必要に迫られる。",
+   "status": "update",
+   "prev": {
+    "edition": "2026-12-08-1230",
+    "index": 1
+   },
+   "key": "northern-star-gold-fields-rejection",
+   "ids": [
+    "e9314f7fd2d9bf"
+   ],
+   "links": [
+    {
+     "source": "Japan M&A",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iS2tITF9IenFCZ3ZxZjlmNENMNlFVQVIyc2FDTjFjaFJoNEd4MzNyc0dCOHFWd0dJd2NTODNCVFJaeG0xMnUwdm91bVlSR2lCMFU1eWg5Q1JhUG0zZXc0TnB1eXAyelgzWWZNYmlLZnVRT1RuY0l6OA?oc=5"
+    }
+   ],
+   "categories": [
+    "M&A"
+   ],
+   "countries": [],
+   "sectors": [
+    "Other"
+   ]
+  },
+  {
+   "headline": "Accor completes sale of ~30.7% Essendi stake to Blackstone-Colony IM consortium",
+   "summary": "Accor has completed the sale of its roughly 30.7% stake in Essendi, formerly AccorInvest, to a consortium of Blackstone and Colony IM, following press releases on the planned transaction issued on April 1 and July 24. The disposal ends Accor's remaining minority holding in the hotel-property vehicle.",
+   "why_it_matters": "The exit completes Accor's long-running shift to an asset-light hotel-management model and hands Blackstone and Colony IM full control of the former AccorInvest property portfolio. It removes a legacy real-estate overhang that had periodically weighed on how investors value Accor's hotel-management business.",
+   "summary_ja": "アコーは、旧アコーインベストであるエサンディに対する約30.7%の株式について、ブラックストーンとコロニーIMの連合体への売却を完了したと発表した。4月1日および7月24日のプレスリリースで公表していた取引計画の完了となる。",
+   "why_it_matters_ja": "アコーが保有する少数株式の売却完了により、資産を持たないホテル運営モデルへの転換が一段と進み、旧アコーインベストの不動産ポートフォリオはブラックストーンとコロニーIMの完全な管理下に入る。これにより、投資家がアコーのホテル運営事業を評価する際に重荷となっていた不動産関連の懸念も解消される。",
+   "status": "new",
+   "prev": null,
+   "key": "accor-essendi-stake-sale",
+   "ids": [
+    "47f1d771447853"
+   ],
+   "links": [
+    {
+     "source": "PR Newswire M&A",
+     "url": "https://www.prnewswire.com/news-releases/accor-completes-the-disposal-of-its-stake-in-essendi-302960430.html"
+    }
+   ],
+   "categories": [
+    "M&A"
+   ],
+   "countries": [],
+   "sectors": [
+    "Other"
+   ]
+  },
+  {
+   "headline": "Manchester United shares jump 22% on report of $10bn Saudi takeover interest",
+   "summary": "Manchester United shares surged as much as 22% after Japanese-language wire reports said Saudi investors are considering a takeover worth about $10bn, following earlier reports that the stock had already risen on Saudi-linked takeover speculation.",
+   "why_it_matters": "A Saudi-backed bid would rank among the largest sports-ownership deals on record and would extend the kingdom's sports-investment push beyond LIV Golf and Newcastle United. The sharp share-price moves on unconfirmed reports also show how sensitive the stock has become to takeover speculation.",
+   "summary_ja": "日本語メディアの報道によると、サウジアラビアの投資家らが約100億ドル規模のマンチェスター・ユナイテッド買収を検討しているとされ、同社株は一時22%急伸した。これに先立ち、同様の買収観測を受けて株価が既に上昇していたとの報道も出ていた。",
+   "why_it_matters_ja": "実現すればスポーツ業界で最大級の買収案件となり、LIVゴルフやニューカッスル・ユナイテッドに続くサウジアラビアのスポーツ投資拡大を象徴する動きとなる。未確認の報道だけで株価が大きく動く様子は、同社株が買収観測に非常に敏感になっていることも示している。",
+   "status": "new",
+   "prev": null,
+   "key": "man-utd-saudi-takeover-interest",
+   "ids": [
+    "a760ea2772eedf",
+    "ad25aa65e0bc5f"
+   ],
+   "links": [
+    {
+     "source": "Japan M&A",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Kc2hJSFMxRVNVeWtkS19GdEpXckU4d3NoNHU5d2x3dWwyYzdhMEdMdlVialhOWTNTeld3VFJZRnJqTHN6SHZrNnNtc3NmYWhGQ09hdmRVWk1qb21KcEh1cm9kQXpRRXBjRXNsTXBrT2U0Sm5T?oc=5"
+    },
+    {
+     "source": "Japan M&A",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBUE53N3ZaSnpZUjBKQnpBbUhlMTg1ZGhMS1FkaVRIMTJlQW5LcnprYllYV3IxcTA5RWhtUzV2UzZIS2QtanFGb3NCWXZzWmE3U3FDalVtT0xBV2dXSUx3MnNZN1ZqWFM0S0pFRUktYWtNU29uZjJn?oc=5"
+    }
+   ],
+   "categories": [
+    "M&A"
+   ],
+   "countries": [],
+   "sectors": [
+    "Other"
+   ]
+  },
+  {
+   "headline": "GIC set to anchor $360m IPO of SoftBank-backed Oyo Hotels parent Prism, valuing it at $2.5bn",
+   "summary": "GIC is set to lead the anchor investment in the IPO of Prism, the SoftBank-backed parent of Oyo Hotels, according to sources. Prism is looking to raise US$360.3m in the offering, which would value the hospitality firm at US$2.5bn.",
+   "why_it_matters": "A GIC-anchored listing would give SoftBank a partial exit from its long-running Oyo bet and test investor appetite for Asian hospitality-tech IPOs. A sizeable anchor order from GIC would also lend the deal credibility with other institutional investors during bookbuilding.",
+   "summary_ja": "関係者によると、GICはソフトバンクが支援するOYOホテルズの親会社プリズムのIPOにおいてアンカー投資を主導する見通しだ。プリズムは3億6030万米ドルの資金調達を目指しており、これにより企業価値は25億米ドルと評価される見込みとなっている。",
+   "why_it_matters_ja": "GICがアンカー投資を行う上場が実現すれば、ソフトバンクは長期にわたるOYOへの投資の一部をエグジットすることになり、アジアのホスピタリティ・テック企業に対する投資家需要を試す機会となる。GICによる大型のアンカー注文は、ブックビルディングの過程で他の機関投資家に対する案件の信頼性を高める効果も持つ。",
+   "status": "new",
+   "prev": null,
+   "key": "gic-oyo-prism-ipo-anchor",
+   "ids": [
+    "520579a56bd284"
+   ],
+   "links": [
+    {
+     "source": "The Business Times",
+     "url": "https://www.businesstimes.com.sg/companies-markets/gic-set-lead-anchor-investment-ipo-softbank-backed-oyo-hotels-parent-sources"
+    }
+   ],
+   "categories": [
+    "PE"
+   ],
+   "countries": [
+    "SG",
+    "SEA"
+   ],
+   "sectors": [
+    "Real Estate"
+   ]
+  },
+  {
+   "headline": "Ares raises $13.4bn for infrastructure debt fund",
+   "summary": "Ares Management has raised $13.4bn for an infrastructure debt fund, Infrastructure Investor reported.",
+   "why_it_matters": "The scale of the raise points to strong institutional demand for infrastructure credit strategies even as fundraising across private markets stays selective. It also reinforces Ares's position as one of the larger managers in a crowded infrastructure-debt fundraising market.",
+   "summary_ja": "インフラストラクチャー・インベスターの報道によると、アレス・マネジメントはインフラ債務ファンドで134億ドルを調達した。",
+   "why_it_matters_ja": "プライベート市場全体での資金調達が選別的な中でも、インフラ関連クレジット戦略に対する機関投資家の強い需要を示す調達規模だ。競争が激化するインフラ債務ファンド市場において、アレスの存在感を一段と強めるものでもある。",
+   "status": "new",
+   "prev": null,
+   "key": "ares-infra-debt-fund",
+   "ids": [
+    "f0eb6479f45bab"
+   ],
+   "links": [
+    {
+     "source": "Infrastructure Investor",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV1pyWE1TOHZSWGZJMy1sZXlIU1lydmFYdXJDX21uZ211ZjNpS1ZlVTJTTHN4NFF3VVc3NGZmRXFJNGVPWDFyMkhzclJPdTVjUkRaR1lpSXhCXzJNRm9IVFc0bEk2UDF6c0wyVkR2ZG02VUp0VUVOelV6d3pEUlhRZTJ6ZFE?oc=5"
+    }
+   ],
+   "categories": [
+    "Credit",
+    "Infra"
+   ],
+   "countries": [],
+   "sectors": [
+    "Other"
+   ]
+  },
+  {
+   "headline": "Zebio Holdings to acquire Australia's Drummond Golf, arranges ¥2.37bn in financing",
+   "summary": "Zebio Holdings has signed an agreement to acquire Australian golf retailer Drummond Golf and separately plans to arrange ¥2.37bn in financing related to the deal, according to Japanese-language wire reports.",
+   "why_it_matters": "The deal extends a Japanese sporting-goods retailer's push into overseas specialty retail and points to continued Japanese outbound M&A into Australia's consumer sector. Arranging dedicated acquisition financing, rather than funding the purchase from cash alone, also signals the deal's scale relative to Zebio's balance sheet.",
+   "summary_ja": "日本語の報道によると、ゼビオホールディングスはオーストラリアのゴルフ用品店ドラモンド・ゴルフの買収契約を締結し、これとは別に買収関連で23億7000万円の融資を手配する計画だ。",
+   "why_it_matters_ja": "日本のスポーツ用品小売企業による海外専門店事業への展開拡大を示し、豪州の消費セクターに対する日本企業の対外M&Aが続いていることを表している。自己資金だけでなく買収専用の融資を手配している点は、ゼビオの財務規模に対する今回の買収の大きさを物語る。",
+   "status": "new",
+   "prev": null,
+   "key": "zebio-drummond-golf-acquisition",
+   "ids": [
+    "536c00a90dc23c"
+   ],
+   "links": [
+    {
+     "source": "Japan M&A",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObzdlZ2RjVm0ta1ZUQURNc3hsRXdORV9NMXY0NVNlTTNaOWc5OTBLdDFPZ0l1TWNKRUxaMFoyYl9TUTlTU2JTQm5XM1EwM2NzYk1oQVJOdjhmZm1MZmpBbHpBNGJHUnJXLUFBdXV2ZV9yVjlLSjJaUFpIS1ZJY3J1QksySW0zTEFxU2VQSzRxOVI?oc=5"
+    }
+   ],
+   "categories": [
+    "M&A",
+    "Credit"
+   ],
+   "countries": [
+    "JP"
+   ],
+   "sectors": [
+    "Other"
+   ]
+  },
+  {
+   "headline": "Chinese AI4Materials startup Kairos raises nearly $100m in pre-Series A round",
+   "summary": "Kairos, a Chinese AI4Materials startup, has raised nearly $100m in a pre-Series A funding round, DealStreetAsia reported.",
+   "why_it_matters": "The size of the early-stage round underscores investor appetite for AI-driven materials-science startups in China even as broader venture funding stays selective. A pre-Series A round of this scale also suggests backers expect a fast path to commercial materials applications.",
+   "summary_ja": "ディールストリートアジアの報道によると、中国のAI活用材料開発スタートアップ、カイロスはプレシリーズAラウンドで約1億ドルを調達した。",
+   "why_it_matters_ja": "ベンチャー投資全体が選別的な中でも、AIを活用した材料科学スタートアップに対する投資家の高い関心を示す大型の早期ラウンドとなっている。プレシリーズAの段階でこの規模の調達が実現したことは、出資者が素材分野での商用化を早期に見込んでいることも示している。",
+   "status": "new",
+   "prev": null,
+   "key": "kairos-ai4materials-preseries-a",
+   "ids": [
+    "c5d282c4f9d2a3"
+   ],
+   "links": [
+    {
+     "source": "DealStreetAsia",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44Nmoyc1ZCWnVPbTFTQ1l3bFVrZS10V0p1a0RXQ3dDem8xaXJLeFlmUjMxeFRhWGRnNnAtN1d4OTYtenpZWnpjWnhlS0hwUmdvdGRza3RmcEViWDF4WU1IV0JvYl95TkhiT2xEcnRuTVNjblRRYlJ4STNtUQ?oc=5"
+    }
+   ],
+   "categories": [],
+   "countries": [
+    "HK/CN"
+   ],
+   "sectors": [
+    "AI & Semis",
+    "TMT"
+   ]
+  }
+ ]
+}
