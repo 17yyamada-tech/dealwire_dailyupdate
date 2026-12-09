@@ -4,12 +4,16 @@
  "link": "https://www.businesstimes.com.sg/companies-markets/us-dollar-dips-oil-eases-yen-jumps-japan-remarks",
  "source": "The Business Times",
  "published": "2026-09-27T13:31:03Z",
- "checked_at": "2026-12-08T07:49:51Z",
+ "checked_at": "2026-12-09T00:54:50Z",
  "status": {
-  "as_of": "2026-12-06",
-  "text": "Yen under pressure: USD/JPY hit a fresh high of 161.48 on Dec 4 as Katayama warned of possible renewed intervention; swaps still imply ~93% odds of a Dec 17-18 BOJ hike to 1.5%.",
-  "text_ja": "ドル円は12月4日に161.48円の新高値をつけた。片山財務相は再介入の可能性を警告。日銀の12月17~18日会合での利上げ(1.5%)確率はなお約93%。",
+  "as_of": "2026-12-09",
+  "text": "USD/JPY near 160.7 amid intervention warnings; Japan's Q3 GDP contracted 0.2% QoQ (Dec 8), while Kyodo reports BOJ plans to hike to 1.5% at its Dec 17-18 meeting.",
+  "text_ja": "ドル円は160円台後半で推移、介入警戒続く。12月8日公表の7-9月期GDPは前期比0.2%減に下方修正。日銀は共同通信によれば12月17-18日に1.5%への利上げを計画。",
   "refs": [
+   {
+    "list": "since",
+    "url": "https://www.fxstreet.com/news/japanese-yen-underperforms-on-disappointing-domestic-data-fed-decision-looms-202612081812"
+   },
    {
     "list": "since",
     "url": "https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04"
@@ -17,10 +21,6 @@
    {
     "list": "since",
     "url": "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html"
-   },
-   {
-    "list": "since",
-    "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/"
    }
   ]
  },
@@ -91,6 +91,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-08",
+   "headline": "Japan's Q3 GDP revised to 0.2% QoQ contraction; Kyodo says BOJ plans Dec 18 hike to 1.5% as USD/JPY holds near 160.72",
+   "summary": "FXStreet reported on Dec 8 that Japan's revised third-quarter GDP showed a 0.2% quarter-on-quarter contraction, below expectations of flat growth, while USD/JPY traded near 160.72 ahead of the Fed's Dec 9 decision. Kyodo News reported that the BOJ has told the government it plans to raise its policy rate to 1.50% from 1.25% at its Dec 17-18 meeting.",
+   "summary_ja": "FXStreetは12月8日、日本の7-9月期GDP(改定値)が前期比0.2%減だったと報じた。市場予想は横ばいだった。ドル円は米FOMC(12月9日)を控え160.72円近辺で推移。共同通信によれば日銀は政府に対し、12月17-18日の会合で政策金利を1.25%から1.5%へ引き上げる方針を伝えたという。",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/news/japanese-yen-underperforms-on-disappointing-domestic-data-fed-decision-looms-202612081812"
+  },
   {
    "date": "2026-12-04",
    "headline": "USD/JPY hits fresh high of 161.48 as Katayama warns Japan may intervene again, US pledges support",
