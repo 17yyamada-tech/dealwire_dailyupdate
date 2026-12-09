@@ -4,15 +4,23 @@
  "link": "https://www.channelnewsasia.com/business/spacex-tesla-merger-talks-progress-bloomberg-news-reports-6547466",
  "source": "CNA Business",
  "published": "2026-11-12T20:42:41Z",
- "checked_at": "2026-12-09T00:54:50Z",
+ "checked_at": "2026-12-09T04:51:05Z",
  "status": {
-  "as_of": "2026-12-08",
-  "text": "Collapsed: Tesla disclosed Dec 7 that it and SpaceX terminated merger talks after their special committees failed to agree on valuation; Tesla's special committee was dissolved and shares fell about 10.4%.",
-  "text_ja": "破談：テスラは12月7日、スペースXとの経営統合協議をバリュエーション等で合意できず終了したと開示。特別委員会は解散、同日株価は約10.4%下落した。",
+  "as_of": "2026-12-09",
+  "text": "Collapsed: Tesla and SpaceX terminated merger talks Dec 7 over valuation; shares fell ~10.4%. Dec 8: Baird, JPMorgan cut Tesla targets to $375, $380; analysts split on whether a deal happens later.",
+  "text_ja": "破談：テスラとスペースXは12月7日、合意できず経営統合協議を終了、株価は約10.4%下落。12月8日、ベアードとJPモルガンが目標株価を引き下げ、統合実現はアナリストで分かれる。",
   "refs": [
    {
     "list": "since",
     "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm"
+   },
+   {
+    "list": "since",
+    "url": "https://eletric-vehicles.com/tesla/tesla-gets-baird-downgrade-jpmorgan-target-cut-after-spacex-talks-end/"
+   },
+   {
+    "list": "since",
+    "url": "https://stocktwits.com/news-articles/markets/equity/gene-munster-believes-a-deal-can-still-happen-after-tsla-spcx-merger-talks-collapse-but-glj-says-the-bid-that-carried-this-stock-is-gone/cN5Wqe9R9Mx"
    }
   ]
  },
@@ -59,6 +67,22 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-08",
+   "headline": "Baird cuts Tesla to Neutral with $375 target, JPMorgan lowers target to $380, after SpaceX merger talks end",
+   "summary": "Baird analyst Ben Kallo downgraded Tesla to Neutral from Outperform on Dec 8, 2026 and cut his price target to $375 from $475 after the Tesla-SpaceX merger talks ended, saying the firm would step aside until the uncertainty settles; JPMorgan separately cut its Tesla price target to $380 from $430 while keeping a Neutral rating.",
+   "summary_ja": "ベアードのアナリスト、ベン・カロ氏は2026年12月8日、テスラとスペースXの合併協議終了を受けテスラの評価を「アウトパフォーム」から「ニュートラル」に下げ、目標株価を475ドルから375ドルに引き下げた。不確実性が収まるまで様子を見る姿勢を示した。JPモルガンも目標株価を430ドルから380ドルに引き下げ、ニュートラル評価を維持した。",
+   "source": "Electric Vehicles (via Benzinga)",
+   "url": "https://eletric-vehicles.com/tesla/tesla-gets-baird-downgrade-jpmorgan-target-cut-after-spacex-talks-end/"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Analysts split on Tesla-SpaceX outlook after merger collapse: Munster still expects a deal, Ives calls it a 'shocker'",
+   "summary": "Following the termination of Tesla-SpaceX merger talks, Deepwater Asset Management's Gene Munster said he still expects the two companies to combine within two to five years, while Wedbush's Dan Ives called the breakdown a 'shocker' and said Tesla needs to be re-underwritten as a standalone company; Ross Gerber said the outcome favors SpaceX because it avoids overpaying for Tesla.",
+   "summary_ja": "テスラ・スペースX合併協議の終了を受け、ディープウォーター・アセット・マネジメントのジーン・マンスター氏は今後2~5年以内に両社が統合する可能性を依然見込むと述べた。ウェドブッシュのダン・アイブス氏は決裂を「衝撃的」と評し、テスラを単独企業として再評価する必要があるとした。ロス・ガーバー氏は、割高な買収を避けられた分スペースXに有利な結果だと指摘した。",
+   "source": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/gene-munster-believes-a-deal-can-still-happen-after-tsla-spcx-merger-talks-collapse-but-glj-says-the-bid-that-carried-this-stock-is-gone/cN5Wqe9R9Mx"
+  },
   {
    "date": "2026-12-07",
    "headline": "Tesla and SpaceX terminate merger talks after special committees fail to agree on valuation terms",
