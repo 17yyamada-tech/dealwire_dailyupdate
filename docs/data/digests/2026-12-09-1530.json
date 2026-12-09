@@ -1,0 +1,133 @@
+{
+  "edition": "2026-12-09-1530",
+  "edition_label": "9 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:35:47Z",
+  "reading_minutes": 3,
+  "items": [
+    {
+      "headline": "KKR and Blackstone emerge as lead bidders for TEPCO's non-nuclear holding company stake, sources say",
+      "summary": "KKR and Blackstone have emerged as the leading bidders in the process to take a majority stake in Tokyo Electric Power's planned non-nuclear holding company, people familiar with the matter said. TEPCO had earlier said it would let outside investors hold a majority stake in the new entity, which would house its non-nuclear businesses.",
+      "why_it_matters": "Confirmation of two of the largest global buyout firms as frontrunners suggests the auction for part of Japan's largest utility is drawing serious capital, and the eventual structure and price will be watched as a marker for further privatization of Japanese utility assets.",
+      "summary_ja": "関係者によると、ＫＫＲとブラックストーンが、東京電力が新設する非核事業の持株会社の過半数株式取得に向けた買収プロセスで先行している。東電は以前、新会社に外部投資家の過半数出資を認める方針を示していた。",
+      "why_it_matters_ja": "世界有数の大型バイアウトファンド2社が最有力候補として名前が挙がったことは、日本最大の電力会社の一部を巡る争奪戦に本格的な資金が集まっていることを示す。最終的な出資構造と価格は、日本の電力資産の民営化の先行事例として注目される。",
+      "status": "update",
+      "prev": {"edition": "2026-12-03-1230", "index": 1},
+      "key": "tepco-nonnuclear-holdco-stake",
+      "ids": ["0f1821c27e2226"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qVVI1ZVI0QkNtcENtcnN1OVdQSXhyU0FBOWNBWmNhQzROSmsyY1dyRkhsSWJ3aTBIdjZLZGhYWnVRbjB5Yy05RTVVZi1hNm80YjIzLW1KYWZJRzBKejQzOHNSYWN4ajItU1Qwb1FGM2tpRTdwUXN4cw?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["JP"],
+      "sectors": ["Energy"]
+    },
+    {
+      "headline": "EQT raises Kakaku.com tender offer price to ¥3,750 a share for the tenth time, with KDDI's backing",
+      "summary": "EQT has raised its tender offer price for price-comparison site operator Kakaku.com to ¥3,750 a share, the tenth increase in the bidding process, Japanese reports said. Kakaku.com's largest shareholder, KDDI, has voiced support for the latest price.",
+      "why_it_matters": "Ten successive increases underline how contested the take-private process for Kakaku.com has become, and backing from KDDI as the largest shareholder makes the deal more likely to close at a materially higher price than the original offer.",
+      "summary_ja": "ＥＱＴが価格比較サイト運営会社カカクコムへのＴＯＢ価格を1株3750円に引き上げた。10回目の増額となる。カカクコムの大株主であるＫＤＤＩも最新の価格に賛同を示した。",
+      "why_it_matters_ja": "10回連続の増額は、カカクコムの非公開化プロセスがいかに競合的になっているかを示す。大株主ＫＤＤＩの賛同により、当初提示額を大幅に上回る価格での成立の可能性が高まった。",
+      "status": "new",
+      "prev": null,
+      "key": "kakaku-com-eqt-tob-raise",
+      "ids": ["adf7b7e75996fa", "05956aeced2bed"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oX3hyS0lYTzd5eXhkeTJzd0JHVnVFaHNOaWRScnFNbFVXT1VMLTZ4X3VOR2tuc2ZLMEJqZHZMR3RucnJvc2NmTTBhYS1RRmV3MGZSdFNOc3I1YzA4dHg4NFROZFMwWDFaQ1g0Tw?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbDJRbWk4Y0VmQWNpN1VtN1NVT0N1cGI3YjlpX1BPZENDckEyUldXREhZSU9aT2pHSk9SVl9ucUJXRWtGeVp6eGN5cEcxMUFUR0Y0bmVJQzFWTUU2dGN4OUNqNFFVSG1fYXRUN2hjd3hnaEVvTFYzcUVGbHZmbTN4SzRPQnpLYXU3VENEZA?oc=5"}
+      ],
+      "categories": ["M&A", "PE"],
+      "countries": ["JP"],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Tohoku Hoso, TV-U Fukushima and TV-U Yamagata agree to merge under new holding company from April 2027",
+      "summary": "Three JNN-affiliated regional broadcasters — Tohoku Hoso (Miyagi), TV-U Fukushima and TV-U Yamagata — have agreed to combine under a newly established holding company from April 2027, according to Japanese reports. The reports describe it as the first-ever merger between television broadcasters in neighbouring prefectures.",
+      "why_it_matters": "Japan's regional broadcasters face shrinking advertising revenue and declining populations in their home markets, and this is the clearest sign yet that networks are willing to consolidate stations across prefectural lines rather than only within them. It could become a template for further tie-ups among Japan's roughly 100 local TV stations.",
+      "summary_ja": "JNN系列の地方局3社、東北放送（宮城）、テレビユー福島、テレビユー山形が、2027年4月に新設する持株会社の下で経営統合することに合意した。日本の報道によれば、隣接する県同士の放送局統合は全国初となる。",
+      "why_it_matters_ja": "日本の地方放送局は広告収入の縮小と地元人口の減少に直面しており、今回の統合は県境を越えた再編に乗り出す動きとして最も明確な例だ。全国に約100局ある地方局の間で、今後の統合の先例となる可能性がある。",
+      "status": "new",
+      "prev": null,
+      "key": "tohoku-tv-triple-merger",
+      "ids": ["04bfd00f86bde1", "aee2796454f8c3", "f7b833c7283c86"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01RU4xZEVMNUlVcUttMFlVV094eGRIWGRwQlFsbXNwOWRfcmg4emxjQld4RGp0UkVDNGE3a1J0a2laeWRYM3dLMG9ZTXZvR3c3eUROMlIwcw?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zejFOU3JNUkE5RVQ0SWpTZUZyVVhEazdmNkpHVjZ4WVhZSkVRRmJDdE5NUFFTd1RCdlYwYVlnWkhkZVVOeWFkclZSR2VpNjhKTVFfcEFzaTI3N0xxdEVvR1hGaDhCS1U?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hMGVvT1AzOHlVQXFLdkVwVmFqaDVySXNlNDN4ajljcVFGZV9BWFN5eU1CWFJ3TE1BWVlBcmdTQ01SeFV6NjQ2QmZ4d0hWTXJGdVg0aFZ1QUFGZw?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["JP"],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Olam Group agrees to sell remaining 32% stake in Arise P&L for up to $185m, weeks after an earlier $175m deal collapsed",
+      "summary": "Olam Group has agreed to sell its remaining 32% stake in agri-logistics group Arise P&L for up to US$185 million, coming weeks after a previous US$175 million sale of the stake fell through. Olam plans a special payout to shareholders upon completion of the sale.",
+      "why_it_matters": "Securing a sale at a higher price than the collapsed earlier deal removes a balance-sheet overhang for Olam and signals renewed buyer appetite for African agri-logistics assets even after one attempt failed.",
+      "summary_ja": "オラム・グループは、アグリ物流企業アライズＰ＆Ｌの残り32%株式を最大1.85億米ドルで売却することに合意した。数週間前に成立しなかった1.75億米ドルでの売却に続くものだ。オラムは売却完了時に特別配当を実施する計画。",
+      "why_it_matters_ja": "前回の破談より高い価格での売却成立は、オラムのバランスシート上の懸念材料を取り除くとともに、一度は破談になったにもかかわらずアフリカのアグリ物流資産への買い手需要が根強いことを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "olam-arise-stake-sale",
+      "ids": ["2499cf79514804", "6868c63a9bec74"],
+      "links": [
+        {"source": "The Business Times", "url": "https://www.businesstimes.com.sg/companies-markets/olam-group-sell-remaining-stake-arise-pl-us185-million"},
+        {"source": "The Business Times", "url": "https://www.businesstimes.com.sg/companies-markets/olam-group-plans-special-payout-upon-completion-arise-pl-sale-us185-million"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["SG", "SEA"],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Telkom to sell 70% stake in its banking software subsidiary",
+      "summary": "Telkom plans to divest a 70% stake in its banking software subsidiary, DealStreetAsia reported.",
+      "why_it_matters": "The divestment points to Telkom narrowing its focus away from a non-core software unit as it concentrates capital on its core telecoms and digital-infrastructure business.",
+      "summary_ja": "ディールストリートアジアの報道によると、テルコムは銀行向けソフトウェア子会社の70%株式を売却する方針だ。",
+      "why_it_matters_ja": "同事業の売却は、テルコムが非中核のソフトウェア事業から手を引き、通信・デジタル基盤事業に資本を集中させる動きを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "telkom-banking-software-divestment",
+      "ids": ["1d116df034f91b"],
+      "links": [
+        {"source": "DealStreetAsia", "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxdk43YnZrNDgzZldWQXhhcU9TZWNPQ3d1MDNnYmZhMUs4amtIckFOV1JkLWo5Q21FR2d0MWYzZXdrZG5YMnR1S2lYd0JXZVZSM0JlMlVKTFRBNHJ4M3BaeGE5NW1ERzF1VDBkSUcwTThJS0lWUG5DYnFNSDY4ZUU?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["SEA"],
+      "sectors": ["Financials", "TMT"]
+    },
+    {
+      "headline": "Qol Holdings shares surge after pharmacy operator agrees to buy three Tokyo dispensing-pharmacy companies, adding six stores",
+      "summary": "Qol Holdings has agreed to acquire three Tokyo-based dispensing-pharmacy companies, adding six stores to its network, Japanese reports said. Qol shares rallied sharply after the deal was announced.",
+      "why_it_matters": "The deal adds to a wave of consolidation among Japan's fragmented dispensing-pharmacy operators, as larger chains buy up smaller urban pharmacies to capture scale and offset thinning reimbursement margins.",
+      "summary_ja": "クオールホールディングスは、東京都内の調剤薬局3社を買収し、6店舗を傘下に加えることで合意したと日本の報道が伝えた。発表を受け、クオール株は大幅に上昇した。",
+      "why_it_matters_ja": "この買収は、分散した日本の調剤薬局業界で進む統合の波の一例であり、大手チェーンが都市部の小規模薬局を取り込んで規模を確保し、薄くなる調剤報酬マージンを補う動きを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "qol-holdings-tokyo-pharmacy-acquisition",
+      "ids": ["dbf60be6939f31", "efad05f8352e3a"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yUHRCLXVrNndQU2RVclFIQ2g2cVBDNjR2MEt2UUtMNnFUeldnVllQREd3d2dpSWVUY1JRenVwQUFJYkNsYjE5RUMxUUd3cllfWGc?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vdERlYXVka0tlUEJkcUJtYzNDVzRoQi1rNmpWOEo2bTRkV2NqdG9LMndBTm9PbkhTdGN5OEdZS0JQejZrckVEZmdfalZEMWVPN3hSUW5hTQ?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["JP"],
+      "sectors": ["Healthcare"]
+    },
+    {
+      "headline": "Resonance Consultancy acquires JLL's global tourism and destination advisory practice, becoming North America's leading destination consultancy",
+      "summary": "Resonance Consultancy has acquired JLL's global tourism and destination advisory practice. The combined business is positioned as the leading destination-consulting firm in North America, according to the companies.",
+      "why_it_matters": "The deal consolidates destination-marketing and tourism-advisory work under one roof at a time when cities and governments increasingly outsource place-branding and visitor-strategy mandates, giving Resonance added scale as it claims the top spot in a fragmented North American advisory market.",
+      "summary_ja": "レゾナンス・コンサルタンシーは、ＪＬＬのグローバル観光・デスティネーション・アドバイザリー事業を買収した。両社の発表によると、統合後の会社は北米で最大のデスティネーション・コンサルティング会社になるとされている。",
+      "why_it_matters_ja": "都市や政府が観光戦略や地域ブランディング業務の外部委託を増やす中、この買収は観光アドバイザリーサービスを一つの会社に集約するものだ。レゾナンスは、分断された北米のアドバイザリー市場で首位を名乗るだけの規模を手に入れた。",
+      "status": "new",
+      "prev": null,
+      "key": "resonance-jll-tourism-acquisition",
+      "ids": ["30ec6c95740de6"],
+      "links": [
+        {"source": "PR Newswire M&A", "url": "https://www.prnewswire.com/news-releases/resonance-consultancy-acquiert-lactivite-mondiale-de-conseil-en-tourisme-et-en-destinations-de-jll-devenant-ainsi-le-premier-cabinet-conseil-en-destinations-en-amerique-du-nord-302961527.html"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["US"],
+      "sectors": ["Other"]
+    }
+  ]
+}

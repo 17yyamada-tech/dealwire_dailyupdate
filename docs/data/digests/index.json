@@ -1,6 +1,17 @@
 {
  "editions": [
   {
+   "id": "2026-12-09-1530",
+   "label": "9 Dec 2026 · 15:30 SGT",
+   "generated_at": "2026-12-09T07:35:47Z",
+   "items": 7,
+   "headlines": [
+    "KKR and Blackstone emerge as lead bidders for TEPCO's non-nuclear holding company stake, sources say",
+    "EQT raises Kakaku.com tender offer price to ¥3,750 a share for the tenth time, with KDDI's backing",
+    "Tohoku Hoso, TV-U Fukushima and TV-U Yamagata agree to merge under new holding company from April 2027"
+   ]
+  },
+  {
    "id": "2026-12-09-1230",
    "label": "9 Dec 2026 · 12:30 SGT",
    "generated_at": "2026-12-09T04:33:11Z",
