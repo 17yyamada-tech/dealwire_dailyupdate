@@ -1,6 +1,17 @@
 {
  "editions": [
   {
+   "id": "2026-12-09-1230",
+   "label": "9 Dec 2026 · 12:30 SGT",
+   "generated_at": "2026-12-09T04:33:11Z",
+   "items": 6,
+   "headlines": [
+    "China's Xi government stalls SoftBank's planned ¥800bn+ robotics acquisition, Japanese reports say",
+    "DealStreetAsia founder buys out Nikkei's 90.1% stake, plans Japan and Middle East expansion",
+    "South Korea committee denies report that Yujin was told to buy all of Daol shares"
+   ]
+  },
+  {
    "id": "2026-12-09-0830",
    "label": "9 Dec 2026 · 08:30 SGT",
    "generated_at": "2026-12-09T00:36:09Z",

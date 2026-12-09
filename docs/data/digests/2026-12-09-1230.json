@@ -1,0 +1,111 @@
+{
+ "edition": "2026-12-09-1230",
+ "edition_label": "9 Dec 2026 · 12:30 SGT",
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T04:33:11Z",
+ "reading_minutes": 4,
+ "items": [
+  {
+   "headline": "China's Xi government stalls SoftBank's planned ¥800bn+ robotics acquisition, Japanese reports say",
+   "summary": "SoftBank Group chairman Masayoshi Son had been poised to acquire a robotics business for more than ¥800bn, but Japanese-language wire reports say the deal has stalled amid intervention linked to China's Xi Jinping administration. The reports did not name the target company or detail the nature of Beijing's involvement.",
+   "why_it_matters": "A blocked deal of this size would be a setback for SoftBank's robotics ambitions and shows how Chinese political and regulatory scrutiny can derail major technology acquisitions. It also points to rising geopolitical risk for Japanese buyers of robotics assets with China exposure.",
+   "summary_ja": "ソフトバンクグループの孫正義会長は、8000億円超でロボット事業を買収する計画だったが、日本語の報道によれば、中国の習近平政権の関与とみられる動きにより取引が停滞しているという。報道は対象企業名や北京側の関与の具体的内容には言及していない。",
+   "why_it_matters_ja": "この規模の買収が阻まれれば、ソフトバンクのロボット事業戦略にとって打撃となり、中国側の政治・規制上の監視が大型テクノロジー買収を頓挫させ得ることを示す。中国関連資産を持つロボティクス企業を買収しようとする日本企業にとって、地政学リスクの高まりを浮き立たせる案件でもある。",
+   "status": "new",
+   "prev": null,
+   "key": "softbank-robotics-china-block",
+   "ids": ["9f87269e8cc63e"],
+   "links": [
+    {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sVTFKRzlERU4wczhtdHN4RTJiRlhGcE9EblNaVXR5YllVQUszelh1VzB0QWRHZF9EZ0xQM29DRTMycnFTTTFjRlFpT2toZlk5OVBLbnZoNUNIY0JPcmlKbTZheW1DLWVNVktheW9NOEVHb2NLdmVwODlzQy1HSFk?oc=5"}
+   ],
+   "categories": ["M&A"],
+   "countries": ["JP"],
+   "sectors": ["Other"]
+  },
+  {
+   "headline": "DealStreetAsia founder buys out Nikkei's 90.1% stake, plans Japan and Middle East expansion",
+   "summary": "DealStreetAsia founder Joji Philip has bought out Nikkei's 90.1% stake in the Singapore-based deal-news outlet for an undisclosed sum. Philip plans to expand the company's coverage into Japan and the Middle East.",
+   "why_it_matters": "The buyback returns full ownership of a leading Southeast Asian deal-news platform to its founder and signals an expansion push into two markets where PE and M&A coverage demand is rising. It also marks an exit for Nikkei from a minority media investment.",
+   "summary_ja": "ディールストリートアジア創業者のジョジ・フィリップ氏は、同社に対する日経の90.1%の株式を非公開の金額で買い取った。フィリップ氏は同社の報道対象をさらに日本と中東に拡大する計画だとしている。",
+   "why_it_matters_ja": "この買い戻しにより、東南アジアを代表するディール報道メディアの経営権が創業者の手に戻り、PEやM&A報道の需要が高まる2つの市場への展開姿勢を示す。日経にとっては、少数株主として保有していたメディア投資からの撤退を意味する。",
+   "status": "new",
+   "prev": null,
+   "key": "dealstreetasia-nikkei-buyout",
+   "ids": ["4ce0712e9f2853"],
+   "links": [
+    {"source": "The Business Times", "url": "https://www.businesstimes.com.sg/startups-tech/startups/dealstreetasia-founder-joji-philip-buys-out-nikkeis-90-1-stake-undisclosed-sum"}
+   ],
+   "categories": ["M&A"],
+   "countries": ["JP"],
+   "sectors": ["Other"]
+  },
+  {
+   "headline": "South Korea committee denies report that Yujin was told to buy all of Daol shares",
+   "summary": "South Korea's Capital Markets Grand Transformation Committee has denied reports that it demanded Yujin Investment Securities acquire 100% of Daol Investment Securities in its planned buyout, according to Japanese-language wire reports. The denial follows the committee's earlier public criticism of a pricing gap in the deal.",
+   "why_it_matters": "The denial narrows the regulatory uncertainty hanging over the Yujin-Daol tender offer after days of conflicting reports on the terms being demanded. Clarity on the scope of any acquisition requirement will shape how Yujin structures the offer and what general shareholders ultimately receive.",
+   "summary_ja": "韓国の資本市場大転換委員会は、Daol投資証券の買収計画においてYujin投資証券に対し株式の100%取得を求めたとの報道を否定したと、日本語の報道が伝えた。この否定は、委員会が同買収の価格差について公に批判した後に出されたものだ。",
+   "why_it_matters_ja": "この否定により、条件面で相反する報道が続いていたYujinとDaolのTOBを巡る規制上の不確実性はいくらか和らぐ。取得義務の範囲が明確になることは、Yujinが買収条件をどう設計し、一般株主が最終的に何を受け取るかに影響する。",
+   "status": "update",
+   "prev": {"edition": "2026-12-07-1530", "index": 2},
+   "key": "yujin-daol-securities-pricing",
+   "ids": ["e5534dd290e634"],
+   "links": [
+    {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZzJwMnF2SGZUYzF6cGRMM09kMnJoVWV0eWNYVk5TVWJLTGUyUWd1YkJOVmZHV2VHQXdsSW1lT0NrLUxpcUFCWUlmOXVoOGRTQzkwRlZTSVN0aGdqRFlPdGtlbGJRYWRKNGdLbDBwZEFWSUJ3aG9GOGhDWjlYTzZxdktacE9GWDYxRlBmblZCbXhmVmtSa2xpWHhReUk4c2MtQjFaT2ZBUlkzQm1ROF81MkFVdnNCYkRtNXdYVTRncnFuYnh6ZHFfMUJDeWpKb0s3N3IzYjZyOVhkMkRy?oc=5"}
+   ],
+   "categories": ["M&A"],
+   "countries": [],
+   "sectors": ["Other"]
+  },
+  {
+   "headline": "Atome secures $170m credit facility to fund Malaysia expansion",
+   "summary": "Buy-now-pay-later provider Atome has secured a $170m credit facility to fund its expansion in Malaysia, DealStreetAsia reported.",
+   "why_it_matters": "The facility gives Atome fresh firepower to scale lending in one of Southeast Asia's largest BNPL markets without issuing equity. It also points to continued lender appetite for consumer-credit fintechs in the region even as funding stays selective elsewhere.",
+   "summary_ja": "ディールストリートアジアの報道によると、後払い決済(BNPL)サービスのアトムは、マレーシアでの事業拡大資金として1.7億ドルの信用供与枠を確保した。",
+   "why_it_matters_ja": "この信用枠により、アトムは増資を行わずに東南アジア最大級のBNPL市場であるマレーシアで融資規模を拡大する資金を得る。他地域で資金調達が選別的になる中でも、同地域の消費者向けクレジット企業に対する貸し手の意欲が続いていることを示す。",
+   "status": "new",
+   "prev": null,
+   "key": "atome-malaysia-credit-facility",
+   "ids": ["35561ac9f275e7"],
+   "links": [
+    {"source": "DealStreetAsia", "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZVF4OHUtaGxveENPV2NfOHo3Ty1RYXNLdXIzOWZ0cS02aDAxeXRaYUNZNzZtRnZ2blptT20ySzR0aW94eXg5WlFnX1p5RnR3WTlJLXdYY21hS0drTTByTmFUQTRybDJXTkVzVnhLZmlqeVVCeHFnVnVIbDc3M043VDB2Nm9Qb3hibFZiYnpyUDZqYnA0NHkyaW1CSEU2WVV0U3NGWHZB?oc=5"}
+   ],
+   "categories": ["Credit"],
+   "countries": ["SEA"],
+   "sectors": ["Financials"]
+  },
+  {
+   "headline": "Thurston Group's Pixel Health acquires healthcare IT consultancy HealthNET Systems",
+   "summary": "Pixel Health, a healthcare technology consulting and managed-services platform backed by Thurston Group, has acquired HealthNET Systems Consulting, expanding its healthcare consulting, strategic advisory and managed IT services nationwide in the US.",
+   "why_it_matters": "The add-on acquisition extends a private equity-backed roll-up in healthcare IT services, a sector where sponsors continue to consolidate smaller consultancies to build scale. It signals continued deal appetite in healthcare services even as broader M&A activity stays selective.",
+   "summary_ja": "サースタン・グループが支援するヘルスケアIT領域のコンサルティング・マネージドサービス企業、ピクセル・ヘルスは、ヘルスネット・システムズ・コンサルティングを買収した。これにより米国全土でヘルスケアコンサルティング、戦略アドバイザリー、マネージドITサービスの提供体制を拡大する。",
+   "why_it_matters_ja": "このアドオン買収は、ヘルスケアIT分野におけるプライベートエクイティ主導のロールアップ戦略を拡張するもので、スポンサーが規模拡大のために中小コンサル企業の統合を続けていることを示す。M&A市場全体が選別的な中でも、ヘルスケアサービス分野への投資意欲が続いていることがうかがえる。",
+   "status": "new",
+   "prev": null,
+   "key": "pixel-health-healthnet-acquisition",
+   "ids": ["e3641f405d3b84"],
+   "links": [
+    {"source": "PR Newswire M&A", "url": "https://www.prnewswire.com/news-releases/healthnet-systems-consulting-joins-pixel-health-302961249.html"}
+   ],
+   "categories": ["M&A"],
+   "countries": [],
+   "sectors": ["TMT", "Healthcare"]
+  },
+  {
+   "headline": "Infcurion makes systems developer atWare a subsidiary",
+   "summary": "Infcurion has made atWare, a systems development company, its subsidiary, according to Japanese-language wire reports.",
+   "why_it_matters": "The deal gives Infcurion in-house systems-development capacity, a capability fintech platforms increasingly bring in-house rather than outsource. It adds to a steady run of small bolt-on acquisitions among Japanese fintech and payments players.",
+   "summary_ja": "日本語の報道によると、インフキュリオンはシステム開発会社のアットウェアを子会社化した。",
+   "why_it_matters_ja": "この買収によりインフキュリオンは外部委託に頼らず社内でシステム開発体制を持つことになる。これはフィンテック企業が内製化を強める潮流に沿った動きであり、日本のフィンテック・決済関連企業による小規模なアドオン買収が続いていることも示している。",
+   "status": "new",
+   "prev": null,
+   "key": "infcurion-atware-subsidiary",
+   "ids": ["bd50b041ecabd0"],
+   "links": [
+    {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yeGQzYXlPb3NlYmIwUnlKd0lVWWlnNnVyV0NRdTBFb3dvdDlGbGxBUmhXR3Bfc2JQNEw1SkpFdVkyWS1pZ3lPXzkzNGJxeXBudDctdVp1MjNpZm5KZWxr?oc=5"}
+   ],
+   "categories": ["M&A"],
+   "countries": [],
+   "sectors": ["Other"]
+  }
+ ]
+}
