@@ -1,131 +1,131 @@
 {
- "id": "f03ac8571eea3c",
- "title": "かどや製油のTOB、インテグラルが提案額引き上げ 対抗案を1円超え",
- "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tXzM0a0JmZHp6NWIwR202UTJHUl9jVnRXMTFsd2JtNWxwMXlxdllaQU5yZkd4NFpPXzNYYktRam5xbFJMbkU3dHBMY3JpM3NQdWx6dmthMHMwUzFqX0VoZlphd3Jad3dTRDdPRQ?oc=5",
- "source": "Japan M&A",
- "published": "2026-11-09T13:24:04Z",
- "checked_at": "2026-12-10T00:46:56Z",
- "status": {
-  "as_of": "2026-12-08",
-  "text": "Two-way contest: Mitsubishi (26.4%) and Mitsui (21.5%) signed Dec 4 pacts not to tender outside Company C's (Advantage Partners) bid, which would price at ¥3,101-3,200/share versus Integral's ¥2,893-3,210 TOB, running to Dec 15.",
-  "text_ja": "三菱商事(26.4%)と三井物産(21.5%)は12月4日、C社と不応募契約。C社提示3,101~3,200円、インテグラル2,893~3,210円で12月15日まで継続。",
-  "refs": [
-   {
-    "list": "since",
-    "url": "https://minkabu.jp/news/4680273"
-   },
-   {
-    "list": "since",
-    "url": "https://web.matrixnews.in/news/7bfmdipxz3ie4/mitsubishi-backs-aps-competing-bid-for-kadoya-sesame-mills"
-   }
+  "id": "f03ac8571eea3c",
+  "title": "かどや製油のTOB、インテグラルが提案額引き上げ 対抗案を1円超え",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tXzM0a0JmZHp6NWIwR202UTJHUl9jVnRXMTFsd2JtNWxwMXlxdllaQU5yZkd4NFpPXzNYYktRam5xbFJMbkU3dHBMY3JpM3NQdWx6dmthMHMwUzFqX0VoZlphd3Jad3dTRDdPRQ?oc=5",
+  "source": "Japan M&A",
+  "published": "2026-11-09T13:24:04Z",
+  "checked_at": "2026-12-10T04:49:49Z",
+  "status": {
+    "as_of": "2026-12-08",
+    "text": "Two-way contest: Mitsubishi (26.4%) and Mitsui (21.5%) signed Dec 4 pacts not to tender outside Company C's (Advantage Partners) bid, which would price at ¥3,101-3,200/share versus Integral's ¥2,893-3,210 TOB, running to Dec 15.",
+    "text_ja": "三菱商事(26.4%)と三井物産(21.5%)は12月4日、C社と不応募契約。C社提示3,101~3,200円、インテグラル2,893~3,210円で12月15日まで継続。",
+    "refs": [
+      {
+        "list": "since",
+        "url": "https://minkabu.jp/news/4680273"
+      },
+      {
+        "list": "since",
+        "url": "https://web.matrixnews.in/news/7bfmdipxz3ie4/mitsubishi-backs-aps-competing-bid-for-kadoya-sesame-mills"
+      }
+    ]
+  },
+  "background": [
+    {
+      "date": "2026-10-29",
+      "headline": "Kadoya Seiyu shares hit 10-year high of ¥3,110 as market prices in a rival bid",
+      "summary": "Nikkei reported that Kadoya Seiyu shares rose to ¥3,110, a 10-year high, on October 29, 2026, as the market anticipated a competing proposal to Integral's tender offer.",
+      "summary_ja": "日本経済新聞によると、かどや製油の株価は2026年10月29日に10年来高値の3,110円まで上昇した。市場がインテグラルのTOBに対する対抗提案を期待したことが背景とされる。",
+      "source": "Nikkei",
+      "url": "https://www.nikkei.com/article/DGKKZO99058640R01C26A0DTB000/"
+    },
+    {
+      "date": "2026-10-28",
+      "headline": "Advantage Partners reported to have proposed a rival acquisition of Kadoya Seiyu",
+      "summary": "Nikkei reported on the night of October 27, 2026 that Advantage Partners had proposed an acquisition of Kadoya Seiyu competing with Integral's tender offer; Integral's ¥2,514 offer price could rise to ¥2,760 if top shareholders Mitsubishi Corp and Mitsui & Co agree, and Advantage's rival price could exceed that level depending on conditions.",
+      "summary_ja": "日本経済新聞は2026年10月27日夜、投資ファンドのアドバンテッジパートナーズがかどや製油に対しインテグラルのTOBに対抗する買収を提案したと報じた。インテグラルの買付価格2,514円は大株主の三菱商事・三井物産の同意を前提に2,760円まで上がる可能性があり、アドバンテッジの対抗価格は条件次第でそれを上回るとされる。",
+      "source": "Traders Web (citing Nikkei)",
+      "url": "https://www.traders.co.jp/news/article/1_2210346"
+    },
+    {
+      "date": "2026-10",
+      "headline": "Kadoya Seiyu extends Integral's tender-offer deadline to Nov 13",
+      "summary": "Kadoya Seiyu announced it was extending the deadline for Integral's tender offer to November 13, 2026, as the original October 30 deadline approached amid the emerging bidding war.",
+      "summary_ja": "かどや製油は、インテグラルによるTOBの期限を2026年11月13日まで延長すると発表した。当初の10月30日の期限を控え、買収合戦が激化する中での対応だった。",
+      "source": "Nikkei",
+      "url": "https://www.nikkei.com/article/DGXZQOUC29AG50Z21C26A0000000/"
+    },
+    {
+      "date": "2026-09-14",
+      "headline": "Integral launches ¥2,514/share tender offer for Kadoya Seiyu with founding family",
+      "summary": "Integral, via its ITG-G Holdings vehicle, announced a tender offer for Kadoya Seiyu at ¥2,514 per share, running September 15 to October 30, 2026, in partnership with the founding family, which would not tender its roughly 16.5% stake and would hold about 25% after delisting; Kadoya Seiyu's board recommended shareholders accept.",
+      "summary_ja": "インテグラルは傘下のITG-Gホールディングスを通じ、かどや製油に対し1株2,514円でのTOBを発表した。期間は2026年9月15日から10月30日。創業家と組み、創業家は約16.5%の株式を応募せず非公開化後も約25%を保有する。かどや製油の取締役会は応募を推奨した。",
+      "source": "Nihon M&A",
+      "url": "https://www.nihon-ma.co.jp/news/20260914_2612-5/"
+    }
+  ],
+  "since": [
+    {
+      "date": "2026-12-07",
+      "headline": "Kadoya discloses Mitsubishi, Mitsui signed Dec 4 non-tender pacts locking them to rival bidder's offer",
+      "summary": "Kadoya Seiyu disclosed on Dec 7 that top shareholders Mitsubishi Corp (about 26.4%) and Mitsui & Co. (about 21.5%) signed agreements on Dec 4 not to tender into any offer other than rival bidder 'Company C' (reported to be Advantage Partners); under the pacts, Company C's price would be ¥3,101/share if only the two corporate shareholders agree, or ¥3,200/share with unanimous major-shareholder agreement, versus Integral's TOB price of ¥2,893/share rising to ¥3,210/share under similar conditions. Kadoya shares fell about 0.8% to ¥3,225 on Dec 8 after touching ¥3,200 intraday.",
+      "summary_ja": "かどや製油は12月7日、大株主の三菱商事(約26.4%)と三井物産(約21.5%)が12月4日付でC社(アドバンテッジパートナーズとされる)以外の買付けには応募しない契約を結んだと開示した。契約では、法人株主2社のみが合意した場合のC社提示額は1株3,101円、大株主全員が合意すれば3,200円となり、インテグラルのTOB価格2,893円(同条件で3,210円)と比較される。かどや製油株は12月8日、一時3,200円まで下落後、前日比0.8%安の3,225円で推移した。",
+      "source": "Minkabu",
+      "url": "https://minkabu.jp/news/4680273"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Mitsubishi Corp, Kadoya's top shareholder with 26.9%, said to back Advantage Partners' rival bid, joining Mitsui",
+      "summary": "Nikkei reported on Dec 4 that Mitsubishi Corp, Kadoya Seiyu's largest shareholder with roughly 26.9%, will support Advantage Partners' competing takeover proposal, joining second-largest shareholder Mitsui & Co., which had already backed the rival bid.",
+      "summary_ja": "日本経済新聞は12月4日、かどや製油の筆頭株主である三菱商事(出資比率約26.9%)がアドバンテッジパートナーズの対抗TOB案を支持すると報じた。既に対抗案支持を示していた第2位株主の三井物産に続く動きとなる。",
+      "source": "Matrix News (citing Nikkei)",
+      "url": "https://web.matrixnews.in/news/7bfmdipxz3ie4/mitsubishi-backs-aps-competing-bid-for-kadoya-sesame-mills"
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "Integral raises Kadoya tender offer to ¥2,893/share, up to ¥3,210 with shareholder cooperation, topping Advantage Partners' ¥3,200 cap; founding family and Mitsui split",
+      "summary": "Nikkei reported that Integral raised its tender-offer price for Kadoya Seiyu to ¥2,893 per share on Dec 3, rising to ¥3,210 if major shareholders (the founding family, Mitsubishi Corp and Mitsui & Co.) cooperate, above rival Advantage Partners' maximum ¥3,200 offer; Kadoya's founding family said it backs Integral's bid, while Mitsui & Co. indicated it supports the Advantage Partners proposal instead.",
+      "summary_ja": "日本経済新聞によると、インテグラルは12月3日、かどや製油へのTOB価格を1株2,893円に引き上げた。創業家や三菱商事、三井物産が協力すれば3,210円まで上がり、対抗するアドバンテッジパートナーズの最高額3,200円を上回る。かどや製油の創業家はインテグラル案を支持する一方、三井物産はアドバンテッジパートナーズ案を支持する意向を示した。",
+      "source": "Nikkei",
+      "url": "https://www.nikkei.com/article/DGXZQOUC014TG0R01C26A2000000/"
+    },
+    {
+      "date": "2026-11-26",
+      "headline": "Kadoya bidder J-Oil Mills withdraws; Integral extends ¥2,655 TOB to Dec 15 as contest narrows to two",
+      "summary": "Kadoya Seiyu disclosed on Nov 26 that one of the three going-private bidders, referred to as 'Company B' and reported to be J-Oil Mills, withdrew its proposal in writing, narrowing the contest to Integral's tender offer and a rival proposal from 'Company C,' reported to be Advantage Partners, at ¥2,830/share without full major-shareholder consent or up to ¥3,200/share with it; Integral extended its ¥2,655/share tender offer deadline from Nov 26 to Dec 15, 2026, and Kadoya's board continues to recommend shareholders tender into Integral's offer.",
+      "summary_ja": "かどや製油は11月26日、非公開化を提案していた3者のうち「B社」(報道ではJオイルミルズとされる)が書面で提案を撤回したと開示し、買収候補はインテグラルのTOBと、「C社」(報道ではアドバンテッジパートナーズとされる)による対抗案(大株主全員の同意がなければ1株2,830円、同意があれば最大3,200円)の2陣営に絞られた。インテグラルは同日、1株2,655円のTOB期限を11月26日から12月15日に延長し、かどや製油取締役会はなおインテグラルのTOBへの応募を推奨している。",
+      "source": "Media-IR",
+      "url": "https://www.media-ir.com/news/?p=189629"
+    },
+    {
+      "date": "2026-11-21",
+      "headline": "Kadoya asks Integral to review TOB price, warns it may drop board support by Dec 2",
+      "summary": "Kadoya Seiyu asked Integral in writing on Nov 21 to reconsider its ¥2,655/share tender-offer price, saying its board could withdraw support for the TOB by Dec 2 if Integral does not present a price topping rival bidder Advantage Partners' offer.",
+      "summary_ja": "かどや製油は11月21日付でインテグラルに2,655円のTOB価格見直しを文書で申し入れた。インテグラルが対抗するアドバンテッジパートナーズの提示額を上回る価格を12月2日までに示さなければ、取締役会はTOBへの支持を撤回する可能性があるとした。",
+      "source": "Minkabu",
+      "url": "https://s.minkabu.jp/news/4672558"
+    },
+    {
+      "date": "2026-11-20",
+      "headline": "Mitsui & Co. to back J-Oil Mills' raised ¥2,914-3,044/share bid for Kadoya Seiyu if it tops rivals",
+      "summary": "Nikkei reported that Kadoya Seiyu's second-largest shareholder, Mitsui & Co. (a 21.92% stake), said it would support J-Oil Mills' revised takeover proposal, priced at roughly ¥2,914 to ¥3,044 per share, and sell its stake, provided the offer beats rival bids and satisfies financing conditions; Kadoya's board said it still backs Integral and that J-Oil's proposal does not qualify as a contractual competing offer.",
+      "summary_ja": "日本経済新聞によると、かどや製油の大株主である三井物産(出資比率21.92%)は、Jオイルミルズが引き上げた1株2,914~3,044円の買収案について、他候補を上回る価格と資金調達などの条件を満たせば支持し持株を売却する意向を示した。かどや製油の取締役会はインテグラルへの賛同を維持し、Jオイル案は契約上の対抗提案に該当しないとの立場を示している。",
+      "source": "Nikkei",
+      "url": "https://www.nikkei.com/article/DGXZQOUC20BFV0Q6A121C2000000/"
+    },
+    {
+      "date": "2026-11-16",
+      "headline": "Mitsui & Co. reported to back J-Oil Mills' emerging rival bid for Kadoya Seiyu, making it a three-way contest",
+      "summary": "Bloomberg reported that people familiar with the matter said Kadoya Seiyu shareholder Mitsui & Co. was backing a takeover proposal from J-Oil Mills, adding a third bidder alongside Integral's tender offer and Advantage Partners' earlier competing proposal.",
+      "summary_ja": "ブルームバーグは関係者の話として、かどや製油株主の三井物産がJオイルミルズによる買収提案を支持しているとの見方を報じ、インテグラルのTOBとアドバンテッジパートナーズの対抗提案に続く第三の買い手の登場で争奪戦が三つ巴になったことが明らかになった。",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/jp/news/articles/2026-11-16/TO9WFXT96OSG00"
+    },
+    {
+      "date": "2026-11-11",
+      "headline": "Integral extends Kadoya Seiyu tender offer deadline again, to Nov 26, as bidding war continues",
+      "summary": "Kadoya Seiyu disclosed that Integral's ITG-G Holdings tender offer, previously extended to November 13, was extended a second time to November 26, 2026 (47 business days in total) following a corrected offer-document filing, as the takeover contest with Advantage Partners continued.",
+      "summary_ja": "かどや製油は、インテグラル傘下ITG-GホールディングスによるTOB期間が訂正届出書の提出に伴い再延長され、11月13日までだった期限が2026年11月26日まで(通算47営業日)に延びたと開示した。アドバンテッジパートナーズとの買収合戦は続いている。",
+      "source": "Nikkei",
+      "url": "https://www.nikkei.com/article/DGXZQOUC11CBE0R11C26A1000000/"
+    },
+    {
+      "date": "2026-11-09",
+      "headline": "Integral raises Kadoya Seiyu tender offer to ¥2,655/share, topping rival Advantage Partners' ¥2,654 bid by ¥1",
+      "summary": "Nikkei reported that Integral raised its tender-offer price for Kadoya Seiyu to ¥2,655 per share, exceeding rival bidder Advantage Partners' competing proposal of ¥2,654 per share by ¥1, as the two funds continue to compete for control of the company.",
+      "summary_ja": "日本経済新聞によると、インテグラルはかどや製油へのTOB価格を1株2,655円に引き上げ、対抗するアドバンテッジパートナーズの2,654円案を1円上回った。両ファンドによる買収合戦は続いている。",
+      "source": "Nikkei",
+      "url": "https://www.nikkei.com/article/DGXZQOUC09A100Z01C26A1000000/"
+    }
   ]
- },
- "background": [
-  {
-   "date": "2026-10-29",
-   "headline": "Kadoya Seiyu shares hit 10-year high of ¥3,110 as market prices in a rival bid",
-   "summary": "Nikkei reported that Kadoya Seiyu shares rose to ¥3,110, a 10-year high, on October 29, 2026, as the market anticipated a competing proposal to Integral's tender offer.",
-   "summary_ja": "日本経済新聞によると、かどや製油の株価は2026年10月29日に10年来高値の3,110円まで上昇した。市場がインテグラルのTOBに対する対抗提案を期待したことが背景とされる。",
-   "source": "Nikkei",
-   "url": "https://www.nikkei.com/article/DGKKZO99058640R01C26A0DTB000/"
-  },
-  {
-   "date": "2026-10-28",
-   "headline": "Advantage Partners reported to have proposed a rival acquisition of Kadoya Seiyu",
-   "summary": "Nikkei reported on the night of October 27, 2026 that Advantage Partners had proposed an acquisition of Kadoya Seiyu competing with Integral's tender offer; Integral's ¥2,514 offer price could rise to ¥2,760 if top shareholders Mitsubishi Corp and Mitsui & Co agree, and Advantage's rival price could exceed that level depending on conditions.",
-   "summary_ja": "日本経済新聞は2026年10月27日夜、投資ファンドのアドバンテッジパートナーズがかどや製油に対しインテグラルのTOBに対抗する買収を提案したと報じた。インテグラルの買付価格2,514円は大株主の三菱商事・三井物産の同意を前提に2,760円まで上がる可能性があり、アドバンテッジの対抗価格は条件次第でそれを上回るとされる。",
-   "source": "Traders Web (citing Nikkei)",
-   "url": "https://www.traders.co.jp/news/article/1_2210346"
-  },
-  {
-   "date": "2026-10",
-   "headline": "Kadoya Seiyu extends Integral's tender-offer deadline to Nov 13",
-   "summary": "Kadoya Seiyu announced it was extending the deadline for Integral's tender offer to November 13, 2026, as the original October 30 deadline approached amid the emerging bidding war.",
-   "summary_ja": "かどや製油は、インテグラルによるTOBの期限を2026年11月13日まで延長すると発表した。当初の10月30日の期限を控え、買収合戦が激化する中での対応だった。",
-   "source": "Nikkei",
-   "url": "https://www.nikkei.com/article/DGXZQOUC29AG50Z21C26A0000000/"
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "Integral launches ¥2,514/share tender offer for Kadoya Seiyu with founding family",
-   "summary": "Integral, via its ITG-G Holdings vehicle, announced a tender offer for Kadoya Seiyu at ¥2,514 per share, running September 15 to October 30, 2026, in partnership with the founding family, which would not tender its roughly 16.5% stake and would hold about 25% after delisting; Kadoya Seiyu's board recommended shareholders accept.",
-   "summary_ja": "インテグラルは傘下のITG-Gホールディングスを通じ、かどや製油に対し1株2,514円でのTOBを発表した。期間は2026年9月15日から10月30日。創業家と組み、創業家は約16.5%の株式を応募せず非公開化後も約25%を保有する。かどや製油の取締役会は応募を推奨した。",
-   "source": "Nihon M&A",
-   "url": "https://www.nihon-ma.co.jp/news/20260914_2612-5/"
-  }
- ],
- "since": [
-  {
-   "date": "2026-12-07",
-   "headline": "Kadoya discloses Mitsubishi, Mitsui signed Dec 4 non-tender pacts locking them to rival bidder's offer",
-   "summary": "Kadoya Seiyu disclosed on Dec 7 that top shareholders Mitsubishi Corp (about 26.4%) and Mitsui & Co. (about 21.5%) signed agreements on Dec 4 not to tender into any offer other than rival bidder 'Company C' (reported to be Advantage Partners); under the pacts, Company C's price would be ¥3,101/share if only the two corporate shareholders agree, or ¥3,200/share with unanimous major-shareholder agreement, versus Integral's TOB price of ¥2,893/share rising to ¥3,210/share under similar conditions. Kadoya shares fell about 0.8% to ¥3,225 on Dec 8 after touching ¥3,200 intraday.",
-   "summary_ja": "かどや製油は12月7日、大株主の三菱商事(約26.4%)と三井物産(約21.5%)が12月4日付でC社(アドバンテッジパートナーズとされる)以外の買付けには応募しない契約を結んだと開示した。契約では、法人株主2社のみが合意した場合のC社提示額は1株3,101円、大株主全員が合意すれば3,200円となり、インテグラルのTOB価格2,893円(同条件で3,210円)と比較される。かどや製油株は12月8日、一時3,200円まで下落後、前日比0.8%安の3,225円で推移した。",
-   "source": "Minkabu",
-   "url": "https://minkabu.jp/news/4680273"
-  },
-  {
-   "date": "2026-12-04",
-   "headline": "Mitsubishi Corp, Kadoya's top shareholder with 26.9%, said to back Advantage Partners' rival bid, joining Mitsui",
-   "summary": "Nikkei reported on Dec 4 that Mitsubishi Corp, Kadoya Seiyu's largest shareholder with roughly 26.9%, will support Advantage Partners' competing takeover proposal, joining second-largest shareholder Mitsui & Co., which had already backed the rival bid.",
-   "summary_ja": "日本経済新聞は12月4日、かどや製油の筆頭株主である三菱商事(出資比率約26.9%)がアドバンテッジパートナーズの対抗TOB案を支持すると報じた。既に対抗案支持を示していた第2位株主の三井物産に続く動きとなる。",
-   "source": "Matrix News (citing Nikkei)",
-   "url": "https://web.matrixnews.in/news/7bfmdipxz3ie4/mitsubishi-backs-aps-competing-bid-for-kadoya-sesame-mills"
-  },
-  {
-   "date": "2026-12-03",
-   "headline": "Integral raises Kadoya tender offer to ¥2,893/share, up to ¥3,210 with shareholder cooperation, topping Advantage Partners' ¥3,200 cap; founding family and Mitsui split",
-   "summary": "Nikkei reported that Integral raised its tender-offer price for Kadoya Seiyu to ¥2,893 per share on Dec 3, rising to ¥3,210 if major shareholders (the founding family, Mitsubishi Corp and Mitsui & Co.) cooperate, above rival Advantage Partners' maximum ¥3,200 offer; Kadoya's founding family said it backs Integral's bid, while Mitsui & Co. indicated it supports the Advantage Partners proposal instead.",
-   "summary_ja": "日本経済新聞によると、インテグラルは12月3日、かどや製油へのTOB価格を1株2,893円に引き上げた。創業家や三菱商事、三井物産が協力すれば3,210円まで上がり、対抗するアドバンテッジパートナーズの最高額3,200円を上回る。かどや製油の創業家はインテグラル案を支持する一方、三井物産はアドバンテッジパートナーズ案を支持する意向を示した。",
-   "source": "Nikkei",
-   "url": "https://www.nikkei.com/article/DGXZQOUC014TG0R01C26A2000000/"
-  },
-  {
-   "date": "2026-11-26",
-   "headline": "Kadoya bidder J-Oil Mills withdraws; Integral extends ¥2,655 TOB to Dec 15 as contest narrows to two",
-   "summary": "Kadoya Seiyu disclosed on Nov 26 that one of the three going-private bidders, referred to as 'Company B' and reported to be J-Oil Mills, withdrew its proposal in writing, narrowing the contest to Integral's tender offer and a rival proposal from 'Company C,' reported to be Advantage Partners, at ¥2,830/share without full major-shareholder consent or up to ¥3,200/share with it; Integral extended its ¥2,655/share tender offer deadline from Nov 26 to Dec 15, 2026, and Kadoya's board continues to recommend shareholders tender into Integral's offer.",
-   "summary_ja": "かどや製油は11月26日、非公開化を提案していた3者のうち「B社」(報道ではJオイルミルズとされる)が書面で提案を撤回したと開示し、買収候補はインテグラルのTOBと、「C社」(報道ではアドバンテッジパートナーズとされる)による対抗案(大株主全員の同意がなければ1株2,830円、同意があれば最大3,200円)の2陣営に絞られた。インテグラルは同日、1株2,655円のTOB期限を11月26日から12月15日に延長し、かどや製油取締役会はなおインテグラルのTOBへの応募を推奨している。",
-   "source": "Media-IR",
-   "url": "https://www.media-ir.com/news/?p=189629"
-  },
-  {
-   "date": "2026-11-21",
-   "headline": "Kadoya asks Integral to review TOB price, warns it may drop board support by Dec 2",
-   "summary": "Kadoya Seiyu asked Integral in writing on Nov 21 to reconsider its ¥2,655/share tender-offer price, saying its board could withdraw support for the TOB by Dec 2 if Integral does not present a price topping rival bidder Advantage Partners' offer.",
-   "summary_ja": "かどや製油は11月21日付でインテグラルに2,655円のTOB価格見直しを文書で申し入れた。インテグラルが対抗するアドバンテッジパートナーズの提示額を上回る価格を12月2日までに示さなければ、取締役会はTOBへの支持を撤回する可能性があるとした。",
-   "source": "Minkabu",
-   "url": "https://s.minkabu.jp/news/4672558"
-  },
-  {
-   "date": "2026-11-20",
-   "headline": "Mitsui & Co. to back J-Oil Mills' raised ¥2,914-3,044/share bid for Kadoya Seiyu if it tops rivals",
-   "summary": "Nikkei reported that Kadoya Seiyu's second-largest shareholder, Mitsui & Co. (a 21.92% stake), said it would support J-Oil Mills' revised takeover proposal, priced at roughly ¥2,914 to ¥3,044 per share, and sell its stake, provided the offer beats rival bids and satisfies financing conditions; Kadoya's board said it still backs Integral and that J-Oil's proposal does not qualify as a contractual competing offer.",
-   "summary_ja": "日本経済新聞によると、かどや製油の大株主である三井物産(出資比率21.92%)は、Jオイルミルズが引き上げた1株2,914~3,044円の買収案について、他候補を上回る価格と資金調達などの条件を満たせば支持し持株を売却する意向を示した。かどや製油の取締役会はインテグラルへの賛同を維持し、Jオイル案は契約上の対抗提案に該当しないとの立場を示している。",
-   "source": "Nikkei",
-   "url": "https://www.nikkei.com/article/DGXZQOUC20BFV0Q6A121C2000000/"
-  },
-  {
-   "date": "2026-11-16",
-   "headline": "Mitsui & Co. reported to back J-Oil Mills' emerging rival bid for Kadoya Seiyu, making it a three-way contest",
-   "summary": "Bloomberg reported that people familiar with the matter said Kadoya Seiyu shareholder Mitsui & Co. was backing a takeover proposal from J-Oil Mills, adding a third bidder alongside Integral's tender offer and Advantage Partners' earlier competing proposal.",
-   "summary_ja": "ブルームバーグは関係者の話として、かどや製油株主の三井物産がJオイルミルズによる買収提案を支持しているとの見方を報じ、インテグラルのTOBとアドバンテッジパートナーズの対抗提案に続く第三の買い手の登場で争奪戦が三つ巴になったことが明らかになった。",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/jp/news/articles/2026-11-16/TO9WFXT96OSG00"
-  },
-  {
-   "date": "2026-11-11",
-   "headline": "Integral extends Kadoya Seiyu tender offer deadline again, to Nov 26, as bidding war continues",
-   "summary": "Kadoya Seiyu disclosed that Integral's ITG-G Holdings tender offer, previously extended to November 13, was extended a second time to November 26, 2026 (47 business days in total) following a corrected offer-document filing, as the takeover contest with Advantage Partners continued.",
-   "summary_ja": "かどや製油は、インテグラル傘下ITG-GホールディングスによるTOB期間が訂正届出書の提出に伴い再延長され、11月13日までだった期限が2026年11月26日まで(通算47営業日)に延びたと開示した。アドバンテッジパートナーズとの買収合戦は続いている。",
-   "source": "Nikkei",
-   "url": "https://www.nikkei.com/article/DGXZQOUC11CBE0R11C26A1000000/"
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "Integral raises Kadoya Seiyu tender offer to ¥2,655/share, topping rival Advantage Partners' ¥2,654 bid by ¥1",
-   "summary": "Nikkei reported that Integral raised its tender-offer price for Kadoya Seiyu to ¥2,655 per share, exceeding rival bidder Advantage Partners' competing proposal of ¥2,654 per share by ¥1, as the two funds continue to compete for control of the company.",
-   "summary_ja": "日本経済新聞によると、インテグラルはかどや製油へのTOB価格を1株2,655円に引き上げ、対抗するアドバンテッジパートナーズの2,654円案を1円上回った。両ファンドによる買収合戦は続いている。",
-   "source": "Nikkei",
-   "url": "https://www.nikkei.com/article/DGXZQOUC09A100Z01C26A1000000/"
-  }
- ]
 }

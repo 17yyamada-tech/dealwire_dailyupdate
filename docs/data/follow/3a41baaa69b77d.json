@@ -1,151 +1,151 @@
 {
- "id": "3a41baaa69b77d",
- "title": "SpaceX, Tesla merger talks progress, Bloomberg News reports",
- "link": "https://www.channelnewsasia.com/business/spacex-tesla-merger-talks-progress-bloomberg-news-reports-6547466",
- "source": "CNA Business",
- "published": "2026-11-12T20:42:41Z",
- "checked_at": "2026-12-10T00:48:21Z",
- "status": {
-  "as_of": "2026-12-09",
-  "text": "Collapsed: Tesla and SpaceX terminated merger talks Dec 7 over valuation; shares fell ~10.4%. Dec 8: Baird, JPMorgan cut Tesla targets to $375, $380; analysts split on whether a deal happens later.",
-  "text_ja": "破談：テスラとスペースXは12月7日、合意できず経営統合協議を終了、株価は約10.4%下落。12月8日、ベアードとJPモルガンが目標株価を引き下げ、統合実現はアナリストで分かれる。",
-  "refs": [
-   {
-    "list": "since",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm"
-   },
-   {
-    "list": "since",
-    "url": "https://eletric-vehicles.com/tesla/tesla-gets-baird-downgrade-jpmorgan-target-cut-after-spacex-talks-end/"
-   },
-   {
-    "list": "since",
-    "url": "https://stocktwits.com/news-articles/markets/equity/gene-munster-believes-a-deal-can-still-happen-after-tsla-spcx-merger-talks-collapse-but-glj-says-the-bid-that-carried-this-stock-is-gone/cN5Wqe9R9Mx"
-   }
+  "id": "3a41baaa69b77d",
+  "title": "SpaceX, Tesla merger talks progress, Bloomberg News reports",
+  "link": "https://www.channelnewsasia.com/business/spacex-tesla-merger-talks-progress-bloomberg-news-reports-6547466",
+  "source": "CNA Business",
+  "published": "2026-11-12T20:42:41Z",
+  "checked_at": "2026-12-10T04:49:49Z",
+  "status": {
+    "as_of": "2026-12-09",
+    "text": "Collapsed: Tesla and SpaceX terminated merger talks Dec 7 over valuation; shares fell ~10.4%. Dec 8: Baird, JPMorgan cut Tesla targets to $375, $380; analysts split on whether a deal happens later.",
+    "text_ja": "破談：テスラとスペースXは12月7日、合意できず経営統合協議を終了、株価は約10.4%下落。12月8日、ベアードとJPモルガンが目標株価を引き下げ、統合実現はアナリストで分かれる。",
+    "refs": [
+      {
+        "list": "since",
+        "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm"
+      },
+      {
+        "list": "since",
+        "url": "https://eletric-vehicles.com/tesla/tesla-gets-baird-downgrade-jpmorgan-target-cut-after-spacex-talks-end/"
+      },
+      {
+        "list": "since",
+        "url": "https://stocktwits.com/news-articles/markets/equity/gene-munster-believes-a-deal-can-still-happen-after-tsla-spcx-merger-talks-collapse-but-glj-says-the-bid-that-carried-this-stock-is-gone/cN5Wqe9R9Mx"
+      }
+    ]
+  },
+  "background": [
+    {
+      "date": "2026-10-20",
+      "headline": "SpaceX, Tesla boards form independent special committees to study a possible merger; Musk recuses",
+      "summary": "On SpaceX's Q3 earnings call on Oct 20, 2026, Elon Musk said the boards of SpaceX and Tesla had each formed special committees of independent directors, at shareholders' request, to study a potential merger; Musk said he had recused himself from the committees' deliberations as a conflicted party and that no deal was guaranteed.",
+      "summary_ja": "イーロン・マスク氏は2026年10月20日のスペースX第3四半期決算説明会で、株主の要請を受け両社の取締役会がそれぞれ独立社外取締役による特別委員会を設置し、合併の可能性を検討していると述べた。マスク氏は利害関係者として委員会の協議から外れているとし、合併成立は確約されていないとも述べた。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/10/20/spacex-and-tesla-boards-form-special-committees-to-review-merger/"
+    },
+    {
+      "date": "2026-05-27",
+      "headline": "Musk says SpaceX-Tesla merger is 'a good idea' as SpaceX nears Nasdaq debut; report says insiders rattled",
+      "summary": "Around May 27, 2026, as SpaceX prepared for its Nasdaq listing, Elon Musk said a SpaceX-Tesla merger was 'a good idea' though no deal had been agreed; Reuters reported that Musk's public backing for the idea unsettled some insiders at both companies.",
+      "summary_ja": "2026年5月27日前後、スペースXのナスダック上場を控える中、イーロン・マスク氏はスペースXとテスラの合併は「良い考えだ」と述べたが、合意には至っていないとした。ロイターは、マスク氏が合併案を公に支持したことで両社の関係者の一部に動揺が広がったと報じた。",
+      "source": "Reuters (via TheNextWeb)",
+      "url": "https://thenextweb.com/news/spacex-tesla-merger-musk-insiders-reuters"
+    },
+    {
+      "date": "2026-02-02",
+      "headline": "SpaceX acquires xAI for $250bn in all-stock deal, creating $1.25tn combined group",
+      "summary": "SpaceX announced on Feb 2, 2026 that it would acquire Elon Musk's AI startup xAI in an all-stock deal valuing xAI at $250 billion and the combined SpaceX-xAI group at about $1.25 trillion; xAI investors received 0.1433 SpaceX shares per xAI share, with some executives able to take cash instead.",
+      "summary_ja": "スペースXは2026年2月2日、イーロン・マスク氏のAI企業xAIを全株式交換方式で買収すると発表した。xAIの評価額は2500億ドル、合併後のスペースX・xAI連合の評価額は約1.25兆ドルとされた。xAI株1株につきスペースX株0.1433株が割り当てられ、一部幹部は現金での受領も選べるとされた。",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/elon-musk-merges-spacex-artificial-233427458.html"
+    },
+    {
+      "date": "2026-01-29",
+      "headline": "Bloomberg first reports SpaceX considering merger with Tesla or xAI",
+      "summary": "Bloomberg reported on Jan 29, 2026 that Elon Musk's SpaceX was considering a merger with either Tesla or xAI, the first report of merger discussions involving the three companies; no decision had been made at the time.",
+      "summary_ja": "ブルームバーグは2026年1月29日、イーロン・マスク氏のスペースXがテスラまたはxAIとの合併を検討していると報じた。3社を巡る合併協議についての最初の報道で、当時は決定には至っていなかった。",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-01-29/elon-musk-s-spacex-is-said-to-consider-merger-with-tesla-or-xai"
+    },
+    {
+      "date": "2026-01-16",
+      "headline": "Tesla agrees to invest about $2bn in xAI's Series E preferred stock",
+      "summary": "Tesla disclosed in its Q4 2025 shareholder letter that it entered an agreement on Jan 16, 2026 to invest approximately $2 billion in xAI's Series E preferred stock, about 10% of xAI's $20 billion funding round that valued the AI startup at roughly $230 billion; the investment was expected to close in the first quarter.",
+      "summary_ja": "テスラは2025年第4四半期の株主向け書簡で、2026年1月16日にxAIのシリーズE優先株へ約20億ドルを投資する契約を結んだと開示した。これはxAIが実施した200億ドルの資金調達ラウンド(企業価値約2300億ドル)の約10%に相当し、投資は第1四半期中の完了が見込まれていた。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/01/28/tesla-invested-2b-in-elon-musks-xai"
+    }
+  ],
+  "since": [
+    {
+      "date": "2026-12-08",
+      "headline": "Baird cuts Tesla to Neutral with $375 target, JPMorgan lowers target to $380, after SpaceX merger talks end",
+      "summary": "Baird analyst Ben Kallo downgraded Tesla to Neutral from Outperform on Dec 8, 2026 and cut his price target to $375 from $475 after the Tesla-SpaceX merger talks ended, saying the firm would step aside until the uncertainty settles; JPMorgan separately cut its Tesla price target to $380 from $430 while keeping a Neutral rating.",
+      "summary_ja": "ベアードのアナリスト、ベン・カロ氏は2026年12月8日、テスラとスペースXの合併協議終了を受けテスラの評価を「アウトパフォーム」から「ニュートラル」に下げ、目標株価を475ドルから375ドルに引き下げた。不確実性が収まるまで様子を見る姿勢を示した。JPモルガンも目標株価を430ドルから380ドルに引き下げ、ニュートラル評価を維持した。",
+      "source": "Electric Vehicles (via Benzinga)",
+      "url": "https://eletric-vehicles.com/tesla/tesla-gets-baird-downgrade-jpmorgan-target-cut-after-spacex-talks-end/"
+    },
+    {
+      "date": "2026-12-08",
+      "headline": "Analysts split on Tesla-SpaceX outlook after merger collapse: Munster still expects a deal, Ives calls it a 'shocker'",
+      "summary": "Following the termination of Tesla-SpaceX merger talks, Deepwater Asset Management's Gene Munster said he still expects the two companies to combine within two to five years, while Wedbush's Dan Ives called the breakdown a 'shocker' and said Tesla needs to be re-underwritten as a standalone company; Ross Gerber said the outcome favors SpaceX because it avoids overpaying for Tesla.",
+      "summary_ja": "テスラ・スペースX合併協議の終了を受け、ディープウォーター・アセット・マネジメントのジーン・マンスター氏は今後2~5年以内に両社が統合する可能性を依然見込むと述べた。ウェドブッシュのダン・アイブス氏は決裂を「衝撃的」と評し、テスラを単独企業として再評価する必要があるとした。ロス・ガーバー氏は、割高な買収を避けられた分スペースXに有利な結果だと指摘した。",
+      "source": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/gene-munster-believes-a-deal-can-still-happen-after-tsla-spcx-merger-talks-collapse-but-glj-says-the-bid-that-carried-this-stock-is-gone/cN5Wqe9R9Mx"
+    },
+    {
+      "date": "2026-12-07",
+      "headline": "Tesla and SpaceX terminate merger talks after special committees fail to agree on valuation terms",
+      "summary": "Tesla disclosed in a Dec 7, 2026 SEC Form 8-K that it and SpaceX have terminated discussions on a potential business combination after the companies' special committees could not agree on terms, including valuation; Tesla's special committee was dissolved and its advisers' engagements ended. Tesla shares fell about 10.4% in regular trading that day.",
+      "summary_ja": "テスラは2026年12月7日付のSEC提出書類(8-K)で、スペースXとの経営統合協議を終了したと開示した。両社の特別委員会はバリュエーション等の条件で合意できず、テスラ側の特別委員会は解散、助言者との契約も終了した。同日、テスラ株は約10.4%下落した。",
+      "source": "Tesla Inc. (SEC Form 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "SpaceX shares fall below $135 IPO price, Tesla drops 2-3% after Denholm says no merger deal reached",
+      "summary": "SpaceX shares fell about 5% on Dec 4, 2026, dropping below their $135 IPO price, and Tesla shares fell about 2-3%, after Tesla chair Robyn Denholm told the Dec 3 annual meeting that no SpaceX-Tesla merger agreement had been reached.",
+      "summary_ja": "テスラのロビン・デンホルム会長が12月3日の株主総会で合併合意に未到達と述べたことを受け、スペースX株は12月4日に約5%下落し135ドルのIPO価格を割り込んだ。テスラ株も約2~3%下落した。",
+      "source": "Tech Times",
+      "url": "https://www.techtimes.com/articles/332227/20261204/tesla-spacex-merger-not-yet-finalized-board-chair-says-elon-musk-backs-idea.htm"
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "CNBC: SpaceX and Tesla aim to announce merger agreement by Christmas amid 'heated negotiations'",
+      "summary": "CNBC reported on Dec 3, 2026, citing sources, that SpaceX and Tesla are in heated negotiations and aiming to announce a merger agreement by Christmas; terms and a share-exchange ratio have not been finalized.",
+      "summary_ja": "CNBCは2026年12月3日、関係者の話として、スペースXとテスラが合併合意をクリスマスまでに発表することを目指し、激しい交渉を続けていると報じた。条件や株式交換比率はまだ決まっていない。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "Tesla chair Denholm tells annual meeting no SpaceX merger agreement reached, outcome not guaranteed",
+      "summary": "At Tesla's Dec 3, 2026 annual meeting, board chair Robyn Denholm said Tesla and SpaceX \"have not yet reached an agreement, and we cannot guarantee that we will,\" tempering market speculation about an imminent deal.",
+      "summary_ja": "テスラのロビン・デンホルム会長は2026年12月3日の年次株主総会で、スペースXとの合併について「まだ合意に至っておらず、合意できる保証もない」と述べ、早期合意への市場の期待をけん制した。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "WSJ sources: SpaceX-Tesla merger talks could drag into 2027; Dec 3 Tesla annual meeting ballot excludes any merger item",
+      "summary": "24/7 Wall St., citing The Wall Street Journal, reported that as of Nov 30 no final SpaceX-Tesla merger agreement had been announced and sources cautioned the talks could continue into 2027. Tesla's December 3 annual meeting ballot was limited to re-electing directors Musk, Robyn Denholm and JB Straubel, a say-on-pay vote and ratifying the auditor, and did not include any item on the proposed merger.",
+      "summary_ja": "24/7ウォール・ストリート紙がウォール・ストリート・ジャーナルの報道として伝えたところによると、11月30日時点でスペースXとテスラの合併で最終合意は発表されておらず、関係者は協議が2027年まで続く可能性があるとした。テスラの12月3日の年次株主総会の議案は、マスク氏・ロビン・デンホルム氏・JBストローベル氏の取締役再任、役員報酬に関する勧告的投票、監査人承認に限られ、合併に関する議案は含まれていなかった。",
+      "source": "24/7 Wall St. (citing The Wall Street Journal)",
+      "url": "https://247wallst.com/investing/2026/11/30/elon-musks-spacex-is-nearing-a-deal-for-tesla-and-musk-says-the-vote-may-or-may-not-succeed-a-66-year-old-who-paid-2389-on-teslas-first-day-now-holds-600000-o/"
+    },
+    {
+      "date": "2026-11-24",
+      "headline": "FT: SpaceX and Tesla start formal merger talks via five-director teams, deal eyed at $3.5 trillion",
+      "summary": "The Financial Times reported on Nov 24, 2026 that SpaceX's and Tesla's special committees moved into formal negotiations on an all-stock merger valuing the combined company at about $3.5 trillion, with SpaceX represented by directors Roelof Botha and Randy Glein, advised by Morgan Stanley and Goldman Sachs, and Tesla by Robyn Denholm, Kathleen Wilson-Thompson and Jack Hartung, advised by Evercore. The report said the companies are targeting completion before the end of 2026, though Tesla's China operations could complicate approval.",
+      "summary_ja": "FTは2026年11月24日、スペースXとテスラの特別委員会が総額約3.5兆ドルの全株式交換型合併で正式交渉に入ったと報じた。スペースX側はロエロフ・ボサ氏とランディ・グレイン氏(モルガン・スタンレー、ゴールドマン・サックスが助言)、テスラ側はロビン・デンホルム氏、キャスリーン・ウィルソン-トンプソン氏、ジャック・ハートゥング氏(エバコアが助言)が交渉を担当し、年内完了を目指すが、テスラの中国事業が承認の障害となり得るという。",
+      "source": "Financial Times (via Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-directors-negotiate-potential-062339987.html"
+    },
+    {
+      "date": "2026-11-19",
+      "headline": "Musk says SpaceX-Tesla merger should not trigger extra pay for him",
+      "summary": "Benzinga reported on Nov 19, 2026 that Elon Musk said a potential SpaceX-Tesla merger should not entitle him to additional compensation beyond his existing Tesla pay package.",
+      "summary_ja": "ベンジンガは2026年11月19日、イーロン・マスク氏がスペースXとテスラの合併によって既存のテスラ報酬パッケージを超える追加の対価を得るべきではないと述べたと報じた。",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/prediction-markets/26/11/63440349/tesla-spacex-merger-pay"
+    },
+    {
+      "date": "2026-11-19",
+      "headline": "Musk says SpaceX-Tesla merger would make companies 'better together,' but leaves decision to shareholders",
+      "summary": "On Nov 19, 2026, Elon Musk said a SpaceX-Tesla merger would probably make the companies \"better together\" given growing convergence between them, but said the ultimate decision rests with shareholders rather than with him.",
+      "summary_ja": "イーロン・マスク氏は2026年11月19日、両社の事業の重なりが増していることから合併すれば「より良い組み合わせ」になりそうだと述べたが、最終判断は自分ではなく株主に委ねられるとした。",
+      "source": "24/7 Wall St",
+      "url": "https://247wallst.com/investing/2026/11/19/elon-musk-says-tesla-and-spacex-would-probably-be-better-together/"
+    }
   ]
- },
- "background": [
-  {
-   "date": "2026-10-20",
-   "headline": "SpaceX, Tesla boards form independent special committees to study a possible merger; Musk recuses",
-   "summary": "On SpaceX's Q3 earnings call on Oct 20, 2026, Elon Musk said the boards of SpaceX and Tesla had each formed special committees of independent directors, at shareholders' request, to study a potential merger; Musk said he had recused himself from the committees' deliberations as a conflicted party and that no deal was guaranteed.",
-   "summary_ja": "イーロン・マスク氏は2026年10月20日のスペースX第3四半期決算説明会で、株主の要請を受け両社の取締役会がそれぞれ独立社外取締役による特別委員会を設置し、合併の可能性を検討していると述べた。マスク氏は利害関係者として委員会の協議から外れているとし、合併成立は確約されていないとも述べた。",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/10/20/spacex-and-tesla-boards-form-special-committees-to-review-merger/"
-  },
-  {
-   "date": "2026-05-27",
-   "headline": "Musk says SpaceX-Tesla merger is 'a good idea' as SpaceX nears Nasdaq debut; report says insiders rattled",
-   "summary": "Around May 27, 2026, as SpaceX prepared for its Nasdaq listing, Elon Musk said a SpaceX-Tesla merger was 'a good idea' though no deal had been agreed; Reuters reported that Musk's public backing for the idea unsettled some insiders at both companies.",
-   "summary_ja": "2026年5月27日前後、スペースXのナスダック上場を控える中、イーロン・マスク氏はスペースXとテスラの合併は「良い考えだ」と述べたが、合意には至っていないとした。ロイターは、マスク氏が合併案を公に支持したことで両社の関係者の一部に動揺が広がったと報じた。",
-   "source": "Reuters (via TheNextWeb)",
-   "url": "https://thenextweb.com/news/spacex-tesla-merger-musk-insiders-reuters"
-  },
-  {
-   "date": "2026-02-02",
-   "headline": "SpaceX acquires xAI for $250bn in all-stock deal, creating $1.25tn combined group",
-   "summary": "SpaceX announced on Feb 2, 2026 that it would acquire Elon Musk's AI startup xAI in an all-stock deal valuing xAI at $250 billion and the combined SpaceX-xAI group at about $1.25 trillion; xAI investors received 0.1433 SpaceX shares per xAI share, with some executives able to take cash instead.",
-   "summary_ja": "スペースXは2026年2月2日、イーロン・マスク氏のAI企業xAIを全株式交換方式で買収すると発表した。xAIの評価額は2500億ドル、合併後のスペースX・xAI連合の評価額は約1.25兆ドルとされた。xAI株1株につきスペースX株0.1433株が割り当てられ、一部幹部は現金での受領も選べるとされた。",
-   "source": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/news/elon-musk-merges-spacex-artificial-233427458.html"
-  },
-  {
-   "date": "2026-01-29",
-   "headline": "Bloomberg first reports SpaceX considering merger with Tesla or xAI",
-   "summary": "Bloomberg reported on Jan 29, 2026 that Elon Musk's SpaceX was considering a merger with either Tesla or xAI, the first report of merger discussions involving the three companies; no decision had been made at the time.",
-   "summary_ja": "ブルームバーグは2026年1月29日、イーロン・マスク氏のスペースXがテスラまたはxAIとの合併を検討していると報じた。3社を巡る合併協議についての最初の報道で、当時は決定には至っていなかった。",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-01-29/elon-musk-s-spacex-is-said-to-consider-merger-with-tesla-or-xai"
-  },
-  {
-   "date": "2026-01-16",
-   "headline": "Tesla agrees to invest about $2bn in xAI's Series E preferred stock",
-   "summary": "Tesla disclosed in its Q4 2025 shareholder letter that it entered an agreement on Jan 16, 2026 to invest approximately $2 billion in xAI's Series E preferred stock, about 10% of xAI's $20 billion funding round that valued the AI startup at roughly $230 billion; the investment was expected to close in the first quarter.",
-   "summary_ja": "テスラは2025年第4四半期の株主向け書簡で、2026年1月16日にxAIのシリーズE優先株へ約20億ドルを投資する契約を結んだと開示した。これはxAIが実施した200億ドルの資金調達ラウンド(企業価値約2300億ドル)の約10%に相当し、投資は第1四半期中の完了が見込まれていた。",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/01/28/tesla-invested-2b-in-elon-musks-xai"
-  }
- ],
- "since": [
-  {
-   "date": "2026-12-08",
-   "headline": "Baird cuts Tesla to Neutral with $375 target, JPMorgan lowers target to $380, after SpaceX merger talks end",
-   "summary": "Baird analyst Ben Kallo downgraded Tesla to Neutral from Outperform on Dec 8, 2026 and cut his price target to $375 from $475 after the Tesla-SpaceX merger talks ended, saying the firm would step aside until the uncertainty settles; JPMorgan separately cut its Tesla price target to $380 from $430 while keeping a Neutral rating.",
-   "summary_ja": "ベアードのアナリスト、ベン・カロ氏は2026年12月8日、テスラとスペースXの合併協議終了を受けテスラの評価を「アウトパフォーム」から「ニュートラル」に下げ、目標株価を475ドルから375ドルに引き下げた。不確実性が収まるまで様子を見る姿勢を示した。JPモルガンも目標株価を430ドルから380ドルに引き下げ、ニュートラル評価を維持した。",
-   "source": "Electric Vehicles (via Benzinga)",
-   "url": "https://eletric-vehicles.com/tesla/tesla-gets-baird-downgrade-jpmorgan-target-cut-after-spacex-talks-end/"
-  },
-  {
-   "date": "2026-12-08",
-   "headline": "Analysts split on Tesla-SpaceX outlook after merger collapse: Munster still expects a deal, Ives calls it a 'shocker'",
-   "summary": "Following the termination of Tesla-SpaceX merger talks, Deepwater Asset Management's Gene Munster said he still expects the two companies to combine within two to five years, while Wedbush's Dan Ives called the breakdown a 'shocker' and said Tesla needs to be re-underwritten as a standalone company; Ross Gerber said the outcome favors SpaceX because it avoids overpaying for Tesla.",
-   "summary_ja": "テスラ・スペースX合併協議の終了を受け、ディープウォーター・アセット・マネジメントのジーン・マンスター氏は今後2~5年以内に両社が統合する可能性を依然見込むと述べた。ウェドブッシュのダン・アイブス氏は決裂を「衝撃的」と評し、テスラを単独企業として再評価する必要があるとした。ロス・ガーバー氏は、割高な買収を避けられた分スペースXに有利な結果だと指摘した。",
-   "source": "Stocktwits",
-   "url": "https://stocktwits.com/news-articles/markets/equity/gene-munster-believes-a-deal-can-still-happen-after-tsla-spcx-merger-talks-collapse-but-glj-says-the-bid-that-carried-this-stock-is-gone/cN5Wqe9R9Mx"
-  },
-  {
-   "date": "2026-12-07",
-   "headline": "Tesla and SpaceX terminate merger talks after special committees fail to agree on valuation terms",
-   "summary": "Tesla disclosed in a Dec 7, 2026 SEC Form 8-K that it and SpaceX have terminated discussions on a potential business combination after the companies' special committees could not agree on terms, including valuation; Tesla's special committee was dissolved and its advisers' engagements ended. Tesla shares fell about 10.4% in regular trading that day.",
-   "summary_ja": "テスラは2026年12月7日付のSEC提出書類(8-K)で、スペースXとの経営統合協議を終了したと開示した。両社の特別委員会はバリュエーション等の条件で合意できず、テスラ側の特別委員会は解散、助言者との契約も終了した。同日、テスラ株は約10.4%下落した。",
-   "source": "Tesla Inc. (SEC Form 8-K)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm"
-  },
-  {
-   "date": "2026-12-04",
-   "headline": "SpaceX shares fall below $135 IPO price, Tesla drops 2-3% after Denholm says no merger deal reached",
-   "summary": "SpaceX shares fell about 5% on Dec 4, 2026, dropping below their $135 IPO price, and Tesla shares fell about 2-3%, after Tesla chair Robyn Denholm told the Dec 3 annual meeting that no SpaceX-Tesla merger agreement had been reached.",
-   "summary_ja": "テスラのロビン・デンホルム会長が12月3日の株主総会で合併合意に未到達と述べたことを受け、スペースX株は12月4日に約5%下落し135ドルのIPO価格を割り込んだ。テスラ株も約2~3%下落した。",
-   "source": "Tech Times",
-   "url": "https://www.techtimes.com/articles/332227/20261204/tesla-spacex-merger-not-yet-finalized-board-chair-says-elon-musk-backs-idea.htm"
-  },
-  {
-   "date": "2026-12-03",
-   "headline": "CNBC: SpaceX and Tesla aim to announce merger agreement by Christmas amid 'heated negotiations'",
-   "summary": "CNBC reported on Dec 3, 2026, citing sources, that SpaceX and Tesla are in heated negotiations and aiming to announce a merger agreement by Christmas; terms and a share-exchange ratio have not been finalized.",
-   "summary_ja": "CNBCは2026年12月3日、関係者の話として、スペースXとテスラが合併合意をクリスマスまでに発表することを目指し、激しい交渉を続けていると報じた。条件や株式交換比率はまだ決まっていない。",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
-  },
-  {
-   "date": "2026-12-03",
-   "headline": "Tesla chair Denholm tells annual meeting no SpaceX merger agreement reached, outcome not guaranteed",
-   "summary": "At Tesla's Dec 3, 2026 annual meeting, board chair Robyn Denholm said Tesla and SpaceX \"have not yet reached an agreement, and we cannot guarantee that we will,\" tempering market speculation about an imminent deal.",
-   "summary_ja": "テスラのロビン・デンホルム会長は2026年12月3日の年次株主総会で、スペースXとの合併について「まだ合意に至っておらず、合意できる保証もない」と述べ、早期合意への市場の期待をけん制した。",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "WSJ sources: SpaceX-Tesla merger talks could drag into 2027; Dec 3 Tesla annual meeting ballot excludes any merger item",
-   "summary": "24/7 Wall St., citing The Wall Street Journal, reported that as of Nov 30 no final SpaceX-Tesla merger agreement had been announced and sources cautioned the talks could continue into 2027. Tesla's December 3 annual meeting ballot was limited to re-electing directors Musk, Robyn Denholm and JB Straubel, a say-on-pay vote and ratifying the auditor, and did not include any item on the proposed merger.",
-   "summary_ja": "24/7ウォール・ストリート紙がウォール・ストリート・ジャーナルの報道として伝えたところによると、11月30日時点でスペースXとテスラの合併で最終合意は発表されておらず、関係者は協議が2027年まで続く可能性があるとした。テスラの12月3日の年次株主総会の議案は、マスク氏・ロビン・デンホルム氏・JBストローベル氏の取締役再任、役員報酬に関する勧告的投票、監査人承認に限られ、合併に関する議案は含まれていなかった。",
-   "source": "24/7 Wall St. (citing The Wall Street Journal)",
-   "url": "https://247wallst.com/investing/2026/11/30/elon-musks-spacex-is-nearing-a-deal-for-tesla-and-musk-says-the-vote-may-or-may-not-succeed-a-66-year-old-who-paid-2389-on-teslas-first-day-now-holds-600000-o/"
-  },
-  {
-   "date": "2026-11-24",
-   "headline": "FT: SpaceX and Tesla start formal merger talks via five-director teams, deal eyed at $3.5 trillion",
-   "summary": "The Financial Times reported on Nov 24, 2026 that SpaceX's and Tesla's special committees moved into formal negotiations on an all-stock merger valuing the combined company at about $3.5 trillion, with SpaceX represented by directors Roelof Botha and Randy Glein, advised by Morgan Stanley and Goldman Sachs, and Tesla by Robyn Denholm, Kathleen Wilson-Thompson and Jack Hartung, advised by Evercore. The report said the companies are targeting completion before the end of 2026, though Tesla's China operations could complicate approval.",
-   "summary_ja": "FTは2026年11月24日、スペースXとテスラの特別委員会が総額約3.5兆ドルの全株式交換型合併で正式交渉に入ったと報じた。スペースX側はロエロフ・ボサ氏とランディ・グレイン氏(モルガン・スタンレー、ゴールドマン・サックスが助言)、テスラ側はロビン・デンホルム氏、キャスリーン・ウィルソン-トンプソン氏、ジャック・ハートゥング氏(エバコアが助言)が交渉を担当し、年内完了を目指すが、テスラの中国事業が承認の障害となり得るという。",
-   "source": "Financial Times (via Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-directors-negotiate-potential-062339987.html"
-  },
-  {
-   "date": "2026-11-19",
-   "headline": "Musk says SpaceX-Tesla merger should not trigger extra pay for him",
-   "summary": "Benzinga reported on Nov 19, 2026 that Elon Musk said a potential SpaceX-Tesla merger should not entitle him to additional compensation beyond his existing Tesla pay package.",
-   "summary_ja": "ベンジンガは2026年11月19日、イーロン・マスク氏がスペースXとテスラの合併によって既存のテスラ報酬パッケージを超える追加の対価を得るべきではないと述べたと報じた。",
-   "source": "Benzinga",
-   "url": "https://www.benzinga.com/markets/prediction-markets/26/11/63440349/tesla-spacex-merger-pay"
-  },
-  {
-   "date": "2026-11-19",
-   "headline": "Musk says SpaceX-Tesla merger would make companies 'better together,' but leaves decision to shareholders",
-   "summary": "On Nov 19, 2026, Elon Musk said a SpaceX-Tesla merger would probably make the companies \"better together\" given growing convergence between them, but said the ultimate decision rests with shareholders rather than with him.",
-   "summary_ja": "イーロン・マスク氏は2026年11月19日、両社の事業の重なりが増していることから合併すれば「より良い組み合わせ」になりそうだと述べたが、最終判断は自分ではなく株主に委ねられるとした。",
-   "source": "24/7 Wall St",
-   "url": "https://247wallst.com/investing/2026/11/19/elon-musk-says-tesla-and-spacex-would-probably-be-better-together/"
-  }
- ]
 }

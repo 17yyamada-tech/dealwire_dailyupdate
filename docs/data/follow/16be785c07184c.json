@@ -1,99 +1,99 @@
 {
- "id": "16be785c07184c",
- "title": "Goldman, Apollo seek buyers for $40 billion SpaceX AI chip deal, Bloomberg News reports",
- "link": "https://www.channelnewsasia.com/business/goldman-apollo-seek-buyers-40-billion-spacex-ai-chip-deal-bloomberg-news-reports-6525526",
- "source": "CNA Business",
- "published": "2026-11-04T21:54:23Z",
- "checked_at": "2026-12-10T00:49:13Z",
- "status": {
-  "as_of": "2026-12-07",
-  "text": "SpaceX's Nvidia-chip financing priced Nov 20 at $44bn (upsized, oversubscribed) via Apollo-Goldman notes, after an initial $32bn bond tranche cleared above 8% yield on Nov 19-20; SPCX shares fell about 6.6%.",
-  "text_ja": "スペースXのGPU融資は11月20日、アポロ・ゴールドマン主導で440億ドル(増額・需要超過)に価格決定。先行の320億ドル債券部分は利回り8%超、SPCX株は約6.6%下落した。",
-  "refs": [
-   {
-    "list": "since",
-    "url": "https://apollo.com/insights-news/pressreleases/2026/11/apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing-3407671"
-   },
-   {
-    "list": "since",
-    "url": "https://www.theedgesingapore.com/news/bonds-and-treasuries/spacex-sold-us32-bil-ai-chip-debt-yields-topping-8--bloomberg"
-   }
+  "id": "16be785c07184c",
+  "title": "Goldman, Apollo seek buyers for $40 billion SpaceX AI chip deal, Bloomberg News reports",
+  "link": "https://www.channelnewsasia.com/business/goldman-apollo-seek-buyers-40-billion-spacex-ai-chip-deal-bloomberg-news-reports-6525526",
+  "source": "CNA Business",
+  "published": "2026-11-04T21:54:23Z",
+  "checked_at": "2026-12-10T04:49:49Z",
+  "status": {
+    "as_of": "2026-12-07",
+    "text": "SpaceX's Nvidia-chip financing priced Nov 20 at $44bn (upsized, oversubscribed) via Apollo-Goldman notes, after an initial $32bn bond tranche cleared above 8% yield on Nov 19-20; SPCX shares fell about 6.6%.",
+    "text_ja": "スペースXのGPU融資は11月20日、アポロ・ゴールドマン主導で440億ドル(増額・需要超過)に価格決定。先行の320億ドル債券部分は利回り8%超、SPCX株は約6.6%下落した。",
+    "refs": [
+      {
+        "list": "since",
+        "url": "https://apollo.com/insights-news/pressreleases/2026/11/apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing-3407671"
+      },
+      {
+        "list": "since",
+        "url": "https://www.theedgesingapore.com/news/bonds-and-treasuries/spacex-sold-us32-bil-ai-chip-debt-yields-topping-8--bloomberg"
+      }
+    ]
+  },
+  "background": [
+    {
+      "date": "2026-10-26",
+      "headline": "SpaceX discloses binding ~$40bn lease commitment with Apollo-managed entity for Nvidia Vera Rubin chips",
+      "summary": "SpaceX disclosed in a regulatory filing that it had reached a binding commitment for an approximately $40 billion master finance lease with an Apollo-managed entity covering Nvidia's Vera Rubin AI chips and related equipment, aiming to finalize the deal by year-end; Elon Musk separately wrote on X that SpaceX had \"closed\" $40 billion of debt for GPUs, though people familiar with the talks said pricing was still under discussion.",
+      "summary_ja": "スペースXは規制当局への提出書類で、アポロが運用する事業体との間でエヌビディアの「ヴェラ・ルービン」AIチップなどを対象とする約400億ドルのマスターファイナンスリースについて拘束力ある合意に達したと開示し、年内の最終合意を目指すとした。イーロン・マスク氏はXで400億ドルの債務調達を「完了した」と投稿したが、関係者によると価格条件は依然協議中だった。",
+      "source": "The Star (Reuters)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/10/27/musks-spacex-closes-us40bil-deal-in-ai-push"
+    },
+    {
+      "date": "2026-10-06",
+      "headline": "FT first reports SpaceX seeking $40bn Apollo-led financing for Nvidia chips, split $10bn loans and $30bn bonds",
+      "summary": "The Financial Times first reported that SpaceX was seeking to raise about $40 billion in financing led by Apollo Global Management to buy Nvidia chips, structured as roughly $10 billion in bank loans and $30 billion in investment-grade debt, with bond manager Pimco among a small group of lenders in talks and the transaction then expected to close in 2027.",
+      "summary_ja": "フィナンシャル・タイムズは、スペースXがエヌビディア製チップ購入のため、アポロ・グローバル・マネジメント主導で約400億ドル(銀行融資約100億ドル、投資適格債約300億ドル)の資金調達を検討していると初めて報じた。PIMCOが融資協議に加わる少数の貸し手の一つとされ、当時の報道では成約は2027年を見込んでいた。",
+      "source": "The Star (Financial Times)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/10/07/spacex-seeks-40-billion-to-buy-nvidia-chips-ft-reports"
+    },
+    {
+      "date": "2026-08-10",
+      "headline": "Nvidia partners with Apollo, BlackRock, Blackstone, Brookfield, Goldman Sachs and KKR on AI financing platforms targeting over $500bn",
+      "summary": "Nvidia announced partnerships with Apollo, BlackRock, Blackstone, Brookfield, Goldman Sachs and KKR to establish AI compute infrastructure financing platforms aimed at mobilizing more than $500 billion of third-party capital for AI customers, with the arrangements described as memorandums of understanding subject to final agreements and no individual firm commitments disclosed.",
+      "summary_ja": "エヌビディアは、アポロ、ブラックロック、ブラックストーン、ブルックフィールド、ゴールドマン・サックス、KKRと提携し、AI向け顧客に対し5000億ドル超の第三者資本を動員するAI計算基盤の資金調達プラットフォームを設立すると発表した。これらは基本合意(MOU)段階で最終契約を要するとされ、各社の個別出資額は公表されなかった。",
+      "source": "Nvidia Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-partners-with-apollo-blackrock-blackstone-brookfield-goldman-sachs-and-kkr-to-establish-ai-compute-infrastructure-financing-platforms-to-mobilize-over-500-billion-of-third-party-capital"
+    }
+  ],
+  "since": [
+    {
+      "date": "2026-11-20",
+      "headline": "Apollo and Goldman Sachs price upsized, oversubscribed $44bn SpaceX GPU financing; BlackRock, GSAM, KKR anchor",
+      "summary": "Apollo Global Management and Goldman Sachs announced the pricing of approximately $44 billion of senior and subordinated notes to fund SpaceX's Nvidia GPU purchases, saying the offering was oversubscribed and increased in size after investor demand, with accounts advised by BlackRock, Goldman Sachs Asset Management and KKR providing anchor commitments.",
+      "summary_ja": "アポロ・グローバル・マネジメントとゴールドマン・サックスは、スペースXのエヌビディア製GPU購入資金として約440億ドルのシニア債・劣後債の価格決定を発表した。投資家需要を受けて規模を増額し需要超過となったとし、ブラックロック、ゴールドマン・サックス・アセット・マネジメント、KKRが運用する口座がアンカー投資家として参加したとした。",
+      "source": "Apollo Global Management (press release)",
+      "url": "https://apollo.com/insights-news/pressreleases/2026/11/apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing-3407671"
+    },
+    {
+      "date": "2026-11-20",
+      "headline": "SpaceX prices $32bn Nvidia chip bonds at yields topping 8%, largest tranche 8.259%; shares fall 6.57% premarket",
+      "summary": "SpaceX, through the Apollo-backed Saturn Funding Trust vehicle, priced about $32 billion of bonds in three tranches to fund its Nvidia GPU purchases, with the largest tranche yielding 8.259% versus roughly 5.95% for the average US investment-grade note; Goldman Sachs and Apollo Global Management led the sale, and SpaceX's Nasdaq-listed shares (SPCX) fell about 6.57% in premarket trading on Nov 20.",
+      "summary_ja": "スペースXは、アポロが関与する特別目的事業体サターン・ファンディング・トラストを通じ、エヌビディア製GPU購入資金として約320億ドルの債券を3トランシェで発行した。最大トランシェの利回りは8.259%で、米投資適格債の平均利回り約5.95%を上回った。ゴールドマン・サックスとアポロ・グローバル・マネジメントが売却を主導し、スペースXのナスダック上場株(SPCX)は11月20日のプレマーケット取引で約6.57%下落した。",
+      "source": "The Edge Singapore (Bloomberg)",
+      "url": "https://www.theedgesingapore.com/news/bonds-and-treasuries/spacex-sold-us32-bil-ai-chip-debt-yields-topping-8--bloomberg"
+    },
+    {
+      "date": "2026-11-19",
+      "headline": "Bloomberg: SpaceX plans $32bn+ bond sale for Nvidia chips, yields reported above 8%",
+      "summary": "Bloomberg reported on Nov 19 that SpaceX planned to sell at least $32 billion of bonds that day to help fund its Nvidia chip purchases, with Goldman Sachs and Apollo Global Management managing the sale and yields on the debt reported above 8%; the bond tranche sits within the broader $40 billion-plus off-balance-sheet financing that also includes bank loans, with chips leased to SpaceX for about five years.",
+      "summary_ja": "ブルームバーグによると、スペースXは11月19日、エヌビディア製AIチップ購入資金に充てるため少なくとも320億ドルの債券売却を計画。ゴールドマン・サックスとアポロ・グローバル・マネジメントが売却を主導し、利回りは8%を超えると報じられた。この債券部分は、銀行融資も含む400億ドル超のオフバランス融資全体の一部で、チップは約5年間スペースXにリースされる。",
+      "source": "Bloomberg News",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-19/spacex-eyes-at-least-32-billion-ai-chip-debt-sale-on-thursday"
+    },
+    {
+      "date": "2026-11-19",
+      "headline": "FT: lenders seek safeguards against Musk sending debt-backed Nvidia chips into orbit",
+      "summary": "The Financial Times reported that lenders involved in SpaceX's Nvidia chip financing are seeking contractual safeguards to prevent Elon Musk from sending the chips backing the debt into space for orbital data centers.",
+      "summary_ja": "フィナンシャル・タイムズによると、スペースXのエヌビディア製AIチップ融資に関わる貸し手側が、イーロン・マスク氏が同チップを軌道上データセンター用に宇宙へ送ることを防ぐ契約上の安全策を求めている。",
+      "source": "Financial Times (via Yahoo Finance)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/spacex-lenders-seek-safeguards-against-031830082.html"
+    },
+    {
+      "date": "2026-11-06",
+      "headline": "Goldman leads loan tranche, Apollo leads bond tranche as SpaceX chip-lease financing heads to syndication with slices up to $500m",
+      "summary": "Bloomberg reported that Goldman Sachs is leading the loan portion and Apollo Global Management is the principal investor in the bond tranche of SpaceX's roughly $40 billion Nvidia chip financing, with investors in some cases asked to buy slices of up to $500 million before formal syndication begins; the leases are reported to run a little over five years from equipment delivery, expected in the first half of 2027.",
+      "summary_ja": "ブルームバーグによると、スペースXの約400億ドルのエヌビディア製チップ向け融資で、ゴールドマン・サックスが融資(ローン)部分を主導し、アポロ・グローバル・マネジメントが債券部分の主要投資家となっている。正式シンジケーション開始前に、一部投資家には最大5億ドルの出資が求められており、リース期間は機材納入(2027年上期予定)から5年強とされる。",
+      "source": "The Star (Bloomberg)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/06/goldman-apollo-in-talks-to-sell-spacexs-ai-deal"
+    },
+    {
+      "date": "2026-11-05",
+      "headline": "SpaceX shares fall 6.8%, debt-insurance costs rise after Goldman-Apollo syndication report",
+      "summary": "Yahoo Finance reported that SpaceX's Nasdaq-listed shares (SPCX) fell about 6.8% in morning trading on November 5, 2026, after Bloomberg reported that Goldman Sachs and Apollo Global Management were in talks with Wall Street investors to sell pieces of the roughly $40 billion chip financing, and that the cost of insuring SpaceX's debt rose the same day.",
+      "summary_ja": "ヤフー・ファイナンスによると、2026年11月5日、ブルームバーグがゴールドマン・サックスとアポロ・グローバル・マネジメントが約400億ドルのチップ融資の一部売却に向け投資家と協議していると報じたことを受け、スペースXのナスダック上場株(SPCX)は朝方の取引で約6.8%下落し、同日中に同社債務の保証コストも上昇した。",
+      "source": "Yahoo Finance (Reuters)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stock-falls-banks-test-175943061.html"
+    }
   ]
- },
- "background": [
-  {
-   "date": "2026-10-26",
-   "headline": "SpaceX discloses binding ~$40bn lease commitment with Apollo-managed entity for Nvidia Vera Rubin chips",
-   "summary": "SpaceX disclosed in a regulatory filing that it had reached a binding commitment for an approximately $40 billion master finance lease with an Apollo-managed entity covering Nvidia's Vera Rubin AI chips and related equipment, aiming to finalize the deal by year-end; Elon Musk separately wrote on X that SpaceX had \"closed\" $40 billion of debt for GPUs, though people familiar with the talks said pricing was still under discussion.",
-   "summary_ja": "スペースXは規制当局への提出書類で、アポロが運用する事業体との間でエヌビディアの「ヴェラ・ルービン」AIチップなどを対象とする約400億ドルのマスターファイナンスリースについて拘束力ある合意に達したと開示し、年内の最終合意を目指すとした。イーロン・マスク氏はXで400億ドルの債務調達を「完了した」と投稿したが、関係者によると価格条件は依然協議中だった。",
-   "source": "The Star (Reuters)",
-   "url": "https://www.thestar.com.my/business/business-news/2026/10/27/musks-spacex-closes-us40bil-deal-in-ai-push"
-  },
-  {
-   "date": "2026-10-06",
-   "headline": "FT first reports SpaceX seeking $40bn Apollo-led financing for Nvidia chips, split $10bn loans and $30bn bonds",
-   "summary": "The Financial Times first reported that SpaceX was seeking to raise about $40 billion in financing led by Apollo Global Management to buy Nvidia chips, structured as roughly $10 billion in bank loans and $30 billion in investment-grade debt, with bond manager Pimco among a small group of lenders in talks and the transaction then expected to close in 2027.",
-   "summary_ja": "フィナンシャル・タイムズは、スペースXがエヌビディア製チップ購入のため、アポロ・グローバル・マネジメント主導で約400億ドル(銀行融資約100億ドル、投資適格債約300億ドル)の資金調達を検討していると初めて報じた。PIMCOが融資協議に加わる少数の貸し手の一つとされ、当時の報道では成約は2027年を見込んでいた。",
-   "source": "The Star (Financial Times)",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/10/07/spacex-seeks-40-billion-to-buy-nvidia-chips-ft-reports"
-  },
-  {
-   "date": "2026-08-10",
-   "headline": "Nvidia partners with Apollo, BlackRock, Blackstone, Brookfield, Goldman Sachs and KKR on AI financing platforms targeting over $500bn",
-   "summary": "Nvidia announced partnerships with Apollo, BlackRock, Blackstone, Brookfield, Goldman Sachs and KKR to establish AI compute infrastructure financing platforms aimed at mobilizing more than $500 billion of third-party capital for AI customers, with the arrangements described as memorandums of understanding subject to final agreements and no individual firm commitments disclosed.",
-   "summary_ja": "エヌビディアは、アポロ、ブラックロック、ブラックストーン、ブルックフィールド、ゴールドマン・サックス、KKRと提携し、AI向け顧客に対し5000億ドル超の第三者資本を動員するAI計算基盤の資金調達プラットフォームを設立すると発表した。これらは基本合意(MOU)段階で最終契約を要するとされ、各社の個別出資額は公表されなかった。",
-   "source": "Nvidia Newsroom",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-partners-with-apollo-blackrock-blackstone-brookfield-goldman-sachs-and-kkr-to-establish-ai-compute-infrastructure-financing-platforms-to-mobilize-over-500-billion-of-third-party-capital"
-  }
- ],
- "since": [
-  {
-   "date": "2026-11-20",
-   "headline": "Apollo and Goldman Sachs price upsized, oversubscribed $44bn SpaceX GPU financing; BlackRock, GSAM, KKR anchor",
-   "summary": "Apollo Global Management and Goldman Sachs announced the pricing of approximately $44 billion of senior and subordinated notes to fund SpaceX's Nvidia GPU purchases, saying the offering was oversubscribed and increased in size after investor demand, with accounts advised by BlackRock, Goldman Sachs Asset Management and KKR providing anchor commitments.",
-   "summary_ja": "アポロ・グローバル・マネジメントとゴールドマン・サックスは、スペースXのエヌビディア製GPU購入資金として約440億ドルのシニア債・劣後債の価格決定を発表した。投資家需要を受けて規模を増額し需要超過となったとし、ブラックロック、ゴールドマン・サックス・アセット・マネジメント、KKRが運用する口座がアンカー投資家として参加したとした。",
-   "source": "Apollo Global Management (press release)",
-   "url": "https://apollo.com/insights-news/pressreleases/2026/11/apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing-3407671"
-  },
-  {
-   "date": "2026-11-20",
-   "headline": "SpaceX prices $32bn Nvidia chip bonds at yields topping 8%, largest tranche 8.259%; shares fall 6.57% premarket",
-   "summary": "SpaceX, through the Apollo-backed Saturn Funding Trust vehicle, priced about $32 billion of bonds in three tranches to fund its Nvidia GPU purchases, with the largest tranche yielding 8.259% versus roughly 5.95% for the average US investment-grade note; Goldman Sachs and Apollo Global Management led the sale, and SpaceX's Nasdaq-listed shares (SPCX) fell about 6.57% in premarket trading on Nov 20.",
-   "summary_ja": "スペースXは、アポロが関与する特別目的事業体サターン・ファンディング・トラストを通じ、エヌビディア製GPU購入資金として約320億ドルの債券を3トランシェで発行した。最大トランシェの利回りは8.259%で、米投資適格債の平均利回り約5.95%を上回った。ゴールドマン・サックスとアポロ・グローバル・マネジメントが売却を主導し、スペースXのナスダック上場株(SPCX)は11月20日のプレマーケット取引で約6.57%下落した。",
-   "source": "The Edge Singapore (Bloomberg)",
-   "url": "https://www.theedgesingapore.com/news/bonds-and-treasuries/spacex-sold-us32-bil-ai-chip-debt-yields-topping-8--bloomberg"
-  },
-  {
-   "date": "2026-11-19",
-   "headline": "Bloomberg: SpaceX plans $32bn+ bond sale for Nvidia chips, yields reported above 8%",
-   "summary": "Bloomberg reported on Nov 19 that SpaceX planned to sell at least $32 billion of bonds that day to help fund its Nvidia chip purchases, with Goldman Sachs and Apollo Global Management managing the sale and yields on the debt reported above 8%; the bond tranche sits within the broader $40 billion-plus off-balance-sheet financing that also includes bank loans, with chips leased to SpaceX for about five years.",
-   "summary_ja": "ブルームバーグによると、スペースXは11月19日、エヌビディア製AIチップ購入資金に充てるため少なくとも320億ドルの債券売却を計画。ゴールドマン・サックスとアポロ・グローバル・マネジメントが売却を主導し、利回りは8%を超えると報じられた。この債券部分は、銀行融資も含む400億ドル超のオフバランス融資全体の一部で、チップは約5年間スペースXにリースされる。",
-   "source": "Bloomberg News",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-19/spacex-eyes-at-least-32-billion-ai-chip-debt-sale-on-thursday"
-  },
-  {
-   "date": "2026-11-19",
-   "headline": "FT: lenders seek safeguards against Musk sending debt-backed Nvidia chips into orbit",
-   "summary": "The Financial Times reported that lenders involved in SpaceX's Nvidia chip financing are seeking contractual safeguards to prevent Elon Musk from sending the chips backing the debt into space for orbital data centers.",
-   "summary_ja": "フィナンシャル・タイムズによると、スペースXのエヌビディア製AIチップ融資に関わる貸し手側が、イーロン・マスク氏が同チップを軌道上データセンター用に宇宙へ送ることを防ぐ契約上の安全策を求めている。",
-   "source": "Financial Times (via Yahoo Finance)",
-   "url": "https://finance.yahoo.com/technology/ai/articles/spacex-lenders-seek-safeguards-against-031830082.html"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "Goldman leads loan tranche, Apollo leads bond tranche as SpaceX chip-lease financing heads to syndication with slices up to $500m",
-   "summary": "Bloomberg reported that Goldman Sachs is leading the loan portion and Apollo Global Management is the principal investor in the bond tranche of SpaceX's roughly $40 billion Nvidia chip financing, with investors in some cases asked to buy slices of up to $500 million before formal syndication begins; the leases are reported to run a little over five years from equipment delivery, expected in the first half of 2027.",
-   "summary_ja": "ブルームバーグによると、スペースXの約400億ドルのエヌビディア製チップ向け融資で、ゴールドマン・サックスが融資(ローン)部分を主導し、アポロ・グローバル・マネジメントが債券部分の主要投資家となっている。正式シンジケーション開始前に、一部投資家には最大5億ドルの出資が求められており、リース期間は機材納入(2027年上期予定)から5年強とされる。",
-   "source": "The Star (Bloomberg)",
-   "url": "https://www.thestar.com.my/business/business-news/2026/11/06/goldman-apollo-in-talks-to-sell-spacexs-ai-deal"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "SpaceX shares fall 6.8%, debt-insurance costs rise after Goldman-Apollo syndication report",
-   "summary": "Yahoo Finance reported that SpaceX's Nasdaq-listed shares (SPCX) fell about 6.8% in morning trading on November 5, 2026, after Bloomberg reported that Goldman Sachs and Apollo Global Management were in talks with Wall Street investors to sell pieces of the roughly $40 billion chip financing, and that the cost of insuring SpaceX's debt rose the same day.",
-   "summary_ja": "ヤフー・ファイナンスによると、2026年11月5日、ブルームバーグがゴールドマン・サックスとアポロ・グローバル・マネジメントが約400億ドルのチップ融資の一部売却に向け投資家と協議していると報じたことを受け、スペースXのナスダック上場株(SPCX)は朝方の取引で約6.8%下落し、同日中に同社債務の保証コストも上昇した。",
-   "source": "Yahoo Finance (Reuters)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stock-falls-banks-test-175943061.html"
-  }
- ]
 }

@@ -1,263 +1,263 @@
 {
- "id": "7b6397f5b86c07",
- "title": "US dollar dips as oil eases, yen jumps on Japan remarks",
- "link": "https://www.businesstimes.com.sg/companies-markets/us-dollar-dips-oil-eases-yen-jumps-japan-remarks",
- "source": "The Business Times",
- "published": "2026-09-27T13:31:03Z",
- "checked_at": "2026-12-10T00:49:29Z",
- "status": {
-  "as_of": "2026-12-09",
-  "text": "USD/JPY near 160.7 amid intervention warnings; Japan's Q3 GDP contracted 0.2% QoQ (Dec 8), while Kyodo reports BOJ plans to hike to 1.5% at its Dec 17-18 meeting.",
-  "text_ja": "ドル円は160円台後半で推移、介入警戒続く。12月8日公表の7-9月期GDPは前期比0.2%減に下方修正。日銀は共同通信によれば12月17-18日に1.5%への利上げを計画。",
-  "refs": [
-   {
-    "list": "since",
-    "url": "https://www.fxstreet.com/news/japanese-yen-underperforms-on-disappointing-domestic-data-fed-decision-looms-202612081812"
-   },
-   {
-    "list": "since",
-    "url": "https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04"
-   },
-   {
-    "list": "since",
-    "url": "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html"
-   }
+  "id": "7b6397f5b86c07",
+  "title": "US dollar dips as oil eases, yen jumps on Japan remarks",
+  "link": "https://www.businesstimes.com.sg/companies-markets/us-dollar-dips-oil-eases-yen-jumps-japan-remarks",
+  "source": "The Business Times",
+  "published": "2026-09-27T13:31:03Z",
+  "checked_at": "2026-12-10T04:49:49Z",
+  "status": {
+    "as_of": "2026-12-09",
+    "text": "USD/JPY near 160.7 amid intervention warnings; Japan's Q3 GDP contracted 0.2% QoQ (Dec 8), while Kyodo reports BOJ plans to hike to 1.5% at its Dec 17-18 meeting.",
+    "text_ja": "ドル円は160円台後半で推移、介入警戒続く。12月8日公表の7-9月期GDPは前期比0.2%減に下方修正。日銀は共同通信によれば12月17-18日に1.5%への利上げを計画。",
+    "refs": [
+      {
+        "list": "since",
+        "url": "https://www.fxstreet.com/news/japanese-yen-underperforms-on-disappointing-domestic-data-fed-decision-looms-202612081812"
+      },
+      {
+        "list": "since",
+        "url": "https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04"
+      },
+      {
+        "list": "since",
+        "url": "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html"
+      }
+    ]
+  },
+  "background": [
+    {
+      "date": "2026-09-26",
+      "headline": "Trump rejects Iran's conditional Hormuz ceasefire plan as Saudi-led coalition intercepts projectiles",
+      "summary": "CNBC, citing the Wall Street Journal, reported that President Trump rejected Iran's conditional ceasefire proposal tied to the Strait of Hormuz, while a Saudi-led coalition intercepted incoming projectiles, keeping Middle East war-risk elevated heading into the weekend.",
+      "summary_ja": "トランプ大統領はCNBCが報じたWSJ情報によると、ホルムズ海峡を巡るイランの条件付き停戦案を拒否した。同時にサウジ主導の連合軍は飛来物を迎撃し、中東の地政学リスクは週末を控えて高止まりした。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/26/trump-rejects-irans-conditional-ceasefire-proposal-wsj-reports.html"
+    },
+    {
+      "date": "2026-09-25",
+      "headline": "Katayama says Trump raised weak-yen concerns with Takaichi at their summit; Takaichi calls undervalued yen 'problematic'",
+      "summary": "Finance Minister Satsuki Katayama said President Trump raised concern about yen weakness with PM Sanae Takaichi during their summit that week, and Takaichi said an undervalued yen was problematic in principle; USD/JPY eased below 158.50 on the remarks.",
+      "summary_ja": "片山さつき財務相は、トランプ大統領が高市早苗首相との首脳会談で円安への懸念を伝えたと述べ、高市首相も円の過小評価は原則として問題だとの考えを示した。この発言を受け、ドル円は158.50円を下回る場面があった。",
+      "source": "InvestingLive",
+      "url": "https://investinglive.com/forex/katayama-says-trump-raised-weak-yen-concerns-with-takaichi-usd-jpy-eases-below-158-50/"
+    },
+    {
+      "date": "2026-09-25",
+      "headline": "Katayama and Bessent hold call, reaffirm yen undervaluation remains 'a matter of concern'",
+      "summary": "Japan's Finance Minister Katayama held a call with US Treasury Secretary Scott Bessent, with both sides reaffirming that yen undervaluation is a matter of concern and agreeing to step up Japan-US cooperation on currency markets.",
+      "summary_ja": "片山財務相は米財務長官ベッセント氏と電話会談を行い、円の過小評価は懸念事項であると改めて確認したうえで、日米両国で為替分野の協力を強化することで合意した。",
+      "source": "InvestingLive",
+      "url": "https://investinglive.com/news/japan-s-katayama-says-undervalued-yen-is-problematic-agrees-with-bessent-on-cooperation/"
+    },
+    {
+      "date": "2026-09-18",
+      "headline": "BOJ raises policy rate 25bp to 1.25% in 7-2 vote, highest since 1995",
+      "summary": "The Bank of Japan raised its policy rate by 25 basis points to 1.25% at its September meeting, in a 7-2 vote, the highest level since 1995, with two board members dissenting in favour of holding.",
+      "summary_ja": "日銀は9月18日の金融政策決定会合で、政策金利を0.25%引き上げ1.25%とすることを7対2の賛成多数で決定した。1995年以来の高水準で、2人の委員が据え置きを主張して反対した。",
+      "source": "New Straits Times (Reuters)",
+      "url": "https://www.nst.com.my/amp/business/economy/2026/09/1535285/bank-japan-raises-interest-rates-31-year-high"
+    },
+    {
+      "date": "2026-09-16",
+      "headline": "Fed raises rates 25bp to 3.75%-4.00% in unanimous vote, first hike since 2023",
+      "summary": "The US Federal Reserve raised the federal funds target range by 25 basis points to 3.75%-4.00% on Sept 16, its first increase since 2023, in a unanimous 12-0 vote, with the updated dot plot signalling one more hike was likely in 2026.",
+      "summary_ja": "米連邦準備制度理事会(FRB)は9月16日、フェデラルファンド金利の目標レンジを0.25%引き上げ3.75~4.00%とすることを12対0の全会一致で決定した。2023年以来初の利上げで、年内さらに1回の利上げが示唆された。",
+      "source": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/fed-raises-rates-by-quarter-point/"
+    },
+    {
+      "date": "2026-09-06",
+      "headline": "OPEC+ core eight hold October output flat after September's 188,000 bpd increase",
+      "summary": "OPEC+'s core eight members agreed to hold October production at September's level, pausing further increases after having raised output by 188,000 barrels per day in September.",
+      "summary_ja": "OPECプラスの主要8カ国は、9月に日量18万8000バレルの増産を実施した後、10月の生産量を9月と同水準に据え置くことで合意した。",
+      "source": "Energy Connects",
+      "url": "https://www.energyconnects.com/news/oil/2026/september/opecplus-keeps-output-policy-unchanged-for-october"
+    },
+    {
+      "date": "2026-08-03",
+      "headline": "Japan, US confirm rare joint yen-buying intervention conducted July 31; Bessent vows readiness for more",
+      "summary": "Japan and the US confirmed a coordinated yen-buying intervention carried out on July 31, with Treasury Secretary Bessent saying Washington would not hesitate to take part in further joint intervention if disorderly currency moves resumed.",
+      "summary_ja": "日本と米国は7月31日に実施した協調円買い介入を確認した。ベッセント米財務長官は、無秩序な相場変動が再発した場合、さらなる協調介入への参加も「ためらわない」と述べた。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/03/yen-intervention-us-japan-trump-bessent-katayama.html"
+    },
+    {
+      "date": "2026-07-31",
+      "headline": "BOJ holds rate at 1%, warns on inflation, same day as Japan-US joint yen intervention",
+      "summary": "The Bank of Japan held its policy rate at 1% while warning that core inflation could exceed its 2% target, the same day Tokyo and Washington carried out a joint yen-buying intervention.",
+      "summary_ja": "日銀は政策金利を1%に据え置く一方、コアインフレ率が2%目標を上回る可能性があると警告した。同日、日米は協調円買い介入を実施した。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/31/boj-rates-yen-intervention-inflation-japan.html"
+    }
+  ],
+  "since": [
+    {
+      "date": "2026-12-08",
+      "headline": "Japan's Q3 GDP revised to 0.2% QoQ contraction; Kyodo says BOJ plans Dec 18 hike to 1.5% as USD/JPY holds near 160.72",
+      "summary": "FXStreet reported on Dec 8 that Japan's revised third-quarter GDP showed a 0.2% quarter-on-quarter contraction, below expectations of flat growth, while USD/JPY traded near 160.72 ahead of the Fed's Dec 9 decision. Kyodo News reported that the BOJ has told the government it plans to raise its policy rate to 1.50% from 1.25% at its Dec 17-18 meeting.",
+      "summary_ja": "FXStreetは12月8日、日本の7-9月期GDP(改定値)が前期比0.2%減だったと報じた。市場予想は横ばいだった。ドル円は米FOMC(12月9日)を控え160.72円近辺で推移。共同通信によれば日銀は政府に対し、12月17-18日の会合で政策金利を1.25%から1.5%へ引き上げる方針を伝えたという。",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/japanese-yen-underperforms-on-disappointing-domestic-data-fed-decision-looms-202612081812"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "USD/JPY hits fresh high of 161.48 as Katayama warns Japan may intervene again, US pledges support",
+      "summary": "USD/JPY climbed back above 160 for the third time in 2026 and touched a fresh high of 161.48 during the week of December 4, after Japan spent roughly $97 billion on yen-buying intervention over the summer; Finance Minister Katayama warned Tokyo could step in again, and the US said it is ready to back Japan's efforts.",
+      "summary_ja": "ドル円は2026年に入り3度目の160円超えとなり、12月4日の週に過去最高の161.48円まで上昇した。日本は夏場に総額約970億ドルの円買い介入を実施しており、片山財務相は再び介入する可能性があると警告。米国もこうした東京の対応を支持する姿勢を示した。",
+      "source": "BabyPips",
+      "url": "https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04"
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "US Treasury's Bessent and Japan's Katayama hold call on yen; Katayama vows 'bold action' against rapid moves",
+      "summary": "US Treasury Secretary Bessent and Japan's Finance Minister Katayama held a virtual call on Dec 3, 2026 to discuss the yen outlook; Katayama said Japan would take 'bold action' against rapid, one-sided FX moves, and USD/JPY briefly dipped from 160.72 to 160.51 before reversing.",
+      "summary_ja": "米財務長官ベッセント氏と日本の片山財務相は2026年12月3日、円相場の見通しについて電話会談を行った。片山氏は急激で一方的な為替変動には断固たる対応を取ると述べ、ドル円は一時160.72円から160.51円まで下げたが反発した。",
+      "source": "Japan Ministry of Finance (via FXStreet)",
+      "url": "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html"
+    },
+    {
+      "date": "2026-12-02",
+      "headline": "USD/JPY breaks above 160 to four-month high of 160.99 despite Japanese verbal intervention",
+      "summary": "USD/JPY broke above the 160.00 level to a four-month high of 160.99 on Dec 2, 2026, as a widening US-Japan policy rate differential offset hawkish BOJ rhetoric and verbal-intervention warnings from Japan's finance ministry.",
+      "summary_ja": "ドル円は2026年12月2日、160円の節目を突破し4カ月ぶりの高値160.99円まで上昇した。日本の財務省による口先介入にもかかわらず、米日の政策金利差拡大が日銀のハト派的ではない発言を打ち消した。",
+      "source": "MarketPulse",
+      "url": "https://marketpulse.com/markets/usdjpy-bullish-breakout-widening-us-japan-rate-differential-overshadows-hawkish-boj"
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "Bloomberg: swaps imply about 93% odds BOJ hikes to 1.5% at Dec 17-18 meeting",
+      "summary": "Bloomberg reported on Dec 1 that BOJ officials were said to see a high chance of raising the policy rate from 1.25% at the Dec 17-18 meeting, with overnight index swaps implying about a 93% probability of a hike.",
+      "summary_ja": "ブルームバーグは12月1日、日銀関係者が12月17~18日の会合で政策金利を1.25%から引き上げる可能性が高いとみていると報じた。オーバーナイト・インデックス・スワップは利上げ確率を約93%と示した。",
+      "source": "The Japan Times (Bloomberg)",
+      "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "BOJ's Ueda tells Nagoya business leaders Dec 17-18 rate call will be 'appropriate', lifting hike odds to 1.5%",
+      "summary": "Bank of Japan Governor Kazuo Ueda told business leaders in Nagoya on Nov 30 that the BOJ would judge policy 'appropriately' at every meeting including the Dec 17-18 gathering, citing firms' continued shift toward raising wages and prices and the need to stabilize underlying inflation near 2%; Reuters reported the remarks raised perceived odds of a hike to 1.5% from 1.25%, lifting the yen and 10-year JGB yields.",
+      "summary_ja": "日銀の植田和男総裁は11月30日、名古屋での講演で12月17~18日の会合を含め毎回の会合で金融政策を「適切に」判断すると述べ、企業の賃上げ・価格上昇の動きと基調的インフレを2%程度で安定させる必要性を指摘した。ロイターによると、この発言で1.25%から1.5%への利上げ観測が強まり、円と10年物国債利回りが上昇した。",
+      "source": "Reuters (via Investing.com)",
+      "url": "https://www.investing.com/news/economy-news/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says-5054797"
+    },
+    {
+      "date": "2026-11-27",
+      "headline": "Tokyo's Nov core CPI accelerates to 2.9% YoY, just below 3% consensus, as yen edges lower",
+      "summary": "Japan's Statistics Bureau data released Nov 27 showed Tokyo's preliminary November core CPI (excluding fresh food) rose 2.9% year-on-year, up from 2.6% in October but slightly below the roughly 3% consensus forecast; USD/JPY softened modestly on the miss, holding near 159.20, with markets still largely expecting a BOJ rate hike in December.",
+      "summary_ja": "総務省が11月27日発表した東京都区部の11月コアCPI(生鮮食品除く・速報)は前年比2.9%となり、10月の2.6%から加速したが、市場予想の3%弱をやや下回った。発表後に円はやや軟化し、ドル円は159円台で推移。市場は12月の日銀追加利上げを依然として有力視している。",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/japanese-yen-softens-after-soft-tokyo-core-cpi-inflation-data-202611270027"
+    },
+    {
+      "date": "2026-11-26",
+      "headline": "BOJ's Tamura flags faster hike pace; markets price 70-80% odds of Dec 18 move, 90% odds of Fed hike Dec 9",
+      "summary": "Bank of Japan board member Naoki Tamura was reported on Nov 26 signaling openness to a faster pace of rate increases, with swaps pricing roughly 71-80% odds of a BOJ hike at its Dec 18 meeting, while markets separately priced about 90% odds of a Federal Reserve hike to 4.00%-4.25% at its Dec 9 meeting; USD/JPY held near 159.20-159.50, with Japan's cumulative 2026 yen-buying intervention cited at ¥27.13 trillion.",
+      "summary_ja": "日銀の田村直樹審議委員が11月26日、利上げペースを速める可能性を示唆したと報じられた。スワップ市場は12月18日の日銀会合での利上げ確率を7~8割程度と見込み、一方でFRBは12月9日の会合で4.00~4.25%への利上げを9割程度の確率で予想している。ドル円は159.20~159.50円で推移し、2026年の円買い介入総額は27.13兆円に達しているとされる。",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/japanese-yen-holds-gains-as-boj-policymaker-signals-chance-of-faster-pace-rate-hikes-202611260552"
+    },
+    {
+      "date": "2026-11-25",
+      "headline": "USD/JPY steadies near 159 as strong US data offsets fastest Japan services-price rise since 1990",
+      "summary": "On Nov 25, stronger-than-expected US economic data and the fastest annual rise in Japan's corporate services price index since 1990 pulled USD/JPY in opposite directions, leaving the pair little changed just above 159.00 ahead of US PCE data.",
+      "summary_ja": "11月25日、米国の強い経済指標と1990年以来最速のペースで上昇した日本の企業向けサービス価格指数が互いに相殺し、ドル円は米PCEデータ発表を控え159円台前半でほぼ変わらずの展開となった。",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/strong-us-data-leaves-the-yen-unmoved-before-tokyo-inflation-202611252307"
+    },
+    {
+      "date": "2026-11-20",
+      "headline": "Japan's October national CPI rises to 2.3% YoY, core CPI eases to 2.2%, keeping BOJ on track for a December hike",
+      "summary": "Japan's Statistics Bureau reported on Nov 20 that National CPI rose 2.3% year-on-year in October, up from 2.1% in September, while core CPI excluding fresh food eased to 2.2% from 2.4%; USD/JPY traded near 159.70 after the release, with overnight swaps pricing roughly an 80% probability that the BOJ raises its policy rate to 1.5% at its December 17-18 meeting.",
+      "summary_ja": "総務省は11月20日、10月の全国消費者物価指数(CPI)が前年比2.3%上昇したと発表した(9月は2.1%)。生鮮食品を除くコアCPIは2.4%から2.2%にやや鈍化した。発表後のドル円は159.70円近辺で推移し、オーバーナイト・スワップ市場は12月17~18日の日銀会合での1.5%への利上げの確率を約80%とみている。",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/23-japans-national-cpi-climbs-in-october-202611192331"
+    },
+    {
+      "date": "2026-11-18",
+      "headline": "Fed minutes show officials favoring a December rate hike, pushing USD/JPY back toward 160",
+      "summary": "Minutes from the Federal Reserve's October 27-28 meeting, released Nov 18, showed nearly all officials expected a quarter-point rate hike in December, with CME FedWatch pricing the probability at nearly 95%; the hawkish tone lifted the dollar and pushed USD/JPY back toward the 160 level watched for possible Japanese intervention.",
+      "summary_ja": "FRBが11月18日に公表した10月27~28日分の会合議事録によると、大半の当局者が12月の0.25%利上げを予想しており、CMEフェドウォッチの確率は95%近辺とされた。この内容を受けドルが上昇し、ドル円は介入の目安とされる160円近辺まで戻した。",
+      "source": "Associated Press (via Anchorage Daily News)",
+      "url": "https://www.adn.com/business-economy/2026/11/18/fed-minutes-higher-interest-rates-needed-in-december-as-inflation-worries-mount/"
+    },
+    {
+      "date": "2026-11-18",
+      "headline": "BOJ's Ueda signals readiness for more rate hikes as USD/JPY holds near 160",
+      "summary": "VT Markets reported that Bank of Japan Governor Kazuo Ueda told parliament on Nov 18 that the central bank should continue raising interest rates because financial conditions remain accommodative, as USD/JPY held near the 160 level seen as the threshold for possible intervention.",
+      "summary_ja": "VTマークスによると、日銀の植田和男総裁は11月18日、国会で金融環境は依然緩和的だとして追加利上げを継続すべきだと述べた。ドル円は介入の目安とされる160円近辺で推移した。",
+      "source": "VT Markets",
+      "url": "https://www.vtmarkets.com/en-asia/live-updates/ueda-signals-further-boj-rate-rises-as-usd-jpy-nears-160-intervention-risk/"
+    },
+    {
+      "date": "2026-11-17",
+      "headline": "USD/JPY pulls back to 159.45 as intervention risk resurfaces near 160",
+      "summary": "FXStreet reported USD/JPY fell to 159.45 on Nov 17 as traders grew wary of possible Japanese intervention near the 160 level, with the dollar's recent strength linked to growing bets on a Federal Reserve rate hike in December.",
+      "summary_ja": "FXStreetの報道によると、ドル円は11月17日に159.45円まで下落した。160円近辺での日本当局による介入への警戒が強まったためで、ドル高の背景には12月の米利上げ観測の高まりがあるとされた。",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/analysis/usd-jpy-intervention-risk-comes-to-the-fore-202611170819"
+    },
+    {
+      "date": "2026-11-13",
+      "headline": "Katayama renews yen warning as USD/JPY crosses 160 for first time since early September, pledges Treasury coordination",
+      "summary": "Japan's Finance Minister Satsuki Katayama said on Nov 13 that recent FX moves had been 'one-sided and rapid' and that Tokyo would continue to work closely with the US Treasury and respond appropriately, after the yen briefly crossed 160 per dollar for the first time since early September.",
+      "summary_ja": "片山さつき財務相は11月13日、最近の外国為替相場の動きは「一方的で急速」だとして、米財務省と緊密に連携し適切に対応すると述べた。ドル円は9月初旬以来初めて1ドル=160円を一時的に超えた。",
+      "source": "InvestingLive",
+      "url": "https://investinglive.com/news/japan-s-katayama-warns-of-one-sided-yen-moves-near-160-will-coordinate-with-us-treasury/"
+    },
+    {
+      "date": "2026-11-12",
+      "headline": "Japan's vice finance minister Mimura warns of 'too rapid' yen moves as dollar nears ¥160 again",
+      "summary": "Japan's Vice Finance Minister for International Affairs Atsushi Mimura said on Nov 12 that recent yen moves were too rapid and that markets should not forget the summer's intervention, as USD/JPY pushed back toward 160, a level it had not tested since early September.",
+      "summary_ja": "日本の三村財務官は11月12日、円相場の動きが行き過ぎだと警告し、夏の協調介入を市場は忘れるべきではないと述べた。ドル円は9月初旬以来初めて160円に迫った。",
+      "source": "InvestingLive",
+      "url": "https://investinglive.com/forex/japan-s-mimura-warns-yen-moves-are-too-rapid-as-usd-jpy-pushes-back-toward-160/"
+    },
+    {
+      "date": "2026-11-09",
+      "headline": "Japan's MOF discloses record ¥7.98trn single-day yen-buying intervention on July 30",
+      "summary": "Japan's Ministry of Finance disclosed on Nov 9 that it spent a record ¥7.9756 trillion buying yen on July 30, surpassing the prior single-day record of ¥6.2787 trillion set April 30. The same data showed ¥5.5523 trillion spent in the Jul 31 joint intervention with the US Treasury and ¥1.8714 trillion on Aug 3.",
+      "summary_ja": "財務省は11月9日、7月30日の円買い介入が過去最大の7入88〉5756億円だったと公表し、4月30日の6入82〉7787億円を超えた。同日の資料では、7月31日の日米協調介入が5入55〉5523億円、8月3日が1入87〉1714億円だったことも示された。",
+      "source": "Reuters (via Newsweek Japan)",
+      "url": "https://www.newsweekjapan.jp/articles/-/339419"
+    },
+    {
+      "date": "2026-11-02",
+      "headline": "Katayama says Japan-US joint FX statement 'remains alive', warns against disorderly yen moves as yen slips toward 158",
+      "summary": "Finance Minister Katayama said the joint Japan-US FX statement remains in force and that Tokyo would act against disorderly moves, after the yen weakened toward 158 per dollar on Nov 2, ending a three-day winning streak despite the renewed verbal warning.",
+      "summary_ja": "片山財務相は、日米の共同為替声明は「生きている」として無秩序な円相場の動きには対応すると警告したが、円は11月2日に1ドル=158円近辺まで下落し、3日続いた上昇の流れが止まった。",
+      "source": "InvestingLive",
+      "url": "https://investinglive.com/forex/japan-s-katayama-says-us-japan-fx-statement-alive-warns-on-disorderly-yen-moves/"
+    },
+    {
+      "date": "2026-10-30",
+      "headline": "BOJ holds rate at 1.25% in 8-1 vote, says underlying inflation has reached 2% target; Takata dissents for a hike to 1.5%",
+      "summary": "The Bank of Japan held its policy rate at 1.25% on Oct 30 in an 8-1 vote, saying underlying inflation had reached its 2% target and flagging further hikes ahead; board member Hajime Takata dissented, pushing for an immediate rise to 1.5%.",
+      "summary_ja": "日銀は10月30日の会合で政策金利を1.25%に据え置くことを8対1の賛成多数で決定し、基調的インフレは2%目標に達したとして今後の追加利上げを示唆した。高田創審議委員は1.5%への即時利上げを主張して反対した。",
+      "source": "ActionForex",
+      "url": "https://actionforex.com/live-comments/659210-boj-holds-at-1-25-as-underlying-inflation-reaches-target-further-hikes-ahead"
+    },
+    {
+      "date": "2026-10-28",
+      "headline": "Fed holds rate at 3.75%-4.00% in 10-2 vote; Cook and Hammack dissent in favour of a hike",
+      "summary": "The Federal Reserve held its benchmark rate at 3.75%-4.00% on Oct 28 in a 10-2 vote, with Governor Lisa Cook and Cleveland Fed President Beth Hammack dissenting in favour of a quarter-point hike; focus shifted to the December meeting.",
+      "summary_ja": "FRBは10月28日、政策金利を3.75~4.00%で維持することを10対2の賛成多数で決定した。クック理事とハマック・クリーブランド連銀総裁は0.25%の利上げを求めて反対し、焦点は12月会合に移った。",
+      "source": "InvestingLive",
+      "url": "https://investinglive.com/central-banks/recap-fed-holds-at-3-75-4-in-10-2-vote-as-cook-dissents-for-a-hike-december-move-in-focus/"
+    },
+    {
+      "date": "2026-10-27",
+      "headline": "Katayama repeats readiness to take 'decisive steps' in FX market, pledges heightened vigilance",
+      "summary": "Finance Minister Katayama said on Oct 27 that the government was prepared to take decisive steps in the currency market and would monitor moves with heightened urgency, repeating language used after earlier yen declines.",
+      "summary_ja": "片山財務相は10月27日、政府は為替市場で断固たる対応を取る準備があると改めて述べ、相場の動きを強い警戒感を持って注視すると述べた。",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/japans-katayama-says-government-is-prepared-to-take-decisive-steps-in-fx-market-202610270549"
+    },
+    {
+      "date": "2026-09-29",
+      "headline": "Katayama says Japan and US agreed to step up currency cooperation after Bessent call",
+      "summary": "Following her Sept 25 call with Treasury Secretary Bessent, Finance Minister Katayama said on Sept 29 that Japan and the US had agreed to step up coordination on yen stability.",
+      "summary_ja": "片山財務相は、9月25日のベッセント米財務長官との電話会談を受け、9月29日に日米が円相場の安定に向けた協調を強化することで合意したと述べた。",
+      "source": "The Express Tribune",
+      "url": "https://tribune.com.pk/story/2626858/japan-us-agree-to-continue-coordination-on-yen-katayama-says"
+    }
   ]
- },
- "background": [
-  {
-   "date": "2026-09-26",
-   "headline": "Trump rejects Iran's conditional Hormuz ceasefire plan as Saudi-led coalition intercepts projectiles",
-   "summary": "CNBC, citing the Wall Street Journal, reported that President Trump rejected Iran's conditional ceasefire proposal tied to the Strait of Hormuz, while a Saudi-led coalition intercepted incoming projectiles, keeping Middle East war-risk elevated heading into the weekend.",
-   "summary_ja": "トランプ大統領はCNBCが報じたWSJ情報によると、ホルムズ海峡を巡るイランの条件付き停戦案を拒否した。同時にサウジ主導の連合軍は飛来物を迎撃し、中東の地政学リスクは週末を控えて高止まりした。",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/09/26/trump-rejects-irans-conditional-ceasefire-proposal-wsj-reports.html"
-  },
-  {
-   "date": "2026-09-25",
-   "headline": "Katayama says Trump raised weak-yen concerns with Takaichi at their summit; Takaichi calls undervalued yen 'problematic'",
-   "summary": "Finance Minister Satsuki Katayama said President Trump raised concern about yen weakness with PM Sanae Takaichi during their summit that week, and Takaichi said an undervalued yen was problematic in principle; USD/JPY eased below 158.50 on the remarks.",
-   "summary_ja": "片山さつき財務相は、トランプ大統領が高市早苗首相との首脳会談で円安への懸念を伝えたと述べ、高市首相も円の過小評価は原則として問題だとの考えを示した。この発言を受け、ドル円は158.50円を下回る場面があった。",
-   "source": "InvestingLive",
-   "url": "https://investinglive.com/forex/katayama-says-trump-raised-weak-yen-concerns-with-takaichi-usd-jpy-eases-below-158-50/"
-  },
-  {
-   "date": "2026-09-25",
-   "headline": "Katayama and Bessent hold call, reaffirm yen undervaluation remains 'a matter of concern'",
-   "summary": "Japan's Finance Minister Katayama held a call with US Treasury Secretary Scott Bessent, with both sides reaffirming that yen undervaluation is a matter of concern and agreeing to step up Japan-US cooperation on currency markets.",
-   "summary_ja": "片山財務相は米財務長官ベッセント氏と電話会談を行い、円の過小評価は懸念事項であると改めて確認したうえで、日米両国で為替分野の協力を強化することで合意した。",
-   "source": "InvestingLive",
-   "url": "https://investinglive.com/news/japan-s-katayama-says-undervalued-yen-is-problematic-agrees-with-bessent-on-cooperation/"
-  },
-  {
-   "date": "2026-09-18",
-   "headline": "BOJ raises policy rate 25bp to 1.25% in 7-2 vote, highest since 1995",
-   "summary": "The Bank of Japan raised its policy rate by 25 basis points to 1.25% at its September meeting, in a 7-2 vote, the highest level since 1995, with two board members dissenting in favour of holding.",
-   "summary_ja": "日銀は9月18日の金融政策決定会合で、政策金利を0.25%引き上げ1.25%とすることを7対2の賛成多数で決定した。1995年以来の高水準で、2人の委員が据え置きを主張して反対した。",
-   "source": "New Straits Times (Reuters)",
-   "url": "https://www.nst.com.my/amp/business/economy/2026/09/1535285/bank-japan-raises-interest-rates-31-year-high"
-  },
-  {
-   "date": "2026-09-16",
-   "headline": "Fed raises rates 25bp to 3.75%-4.00% in unanimous vote, first hike since 2023",
-   "summary": "The US Federal Reserve raised the federal funds target range by 25 basis points to 3.75%-4.00% on Sept 16, its first increase since 2023, in a unanimous 12-0 vote, with the updated dot plot signalling one more hike was likely in 2026.",
-   "summary_ja": "米連邦準備制度理事会(FRB)は9月16日、フェデラルファンド金利の目標レンジを0.25%引き上げ3.75~4.00%とすることを12対0の全会一致で決定した。2023年以来初の利上げで、年内さらに1回の利上げが示唆された。",
-   "source": "StockAnalysis",
-   "url": "https://stockanalysis.com/news/fed-raises-rates-by-quarter-point/"
-  },
-  {
-   "date": "2026-09-06",
-   "headline": "OPEC+ core eight hold October output flat after September's 188,000 bpd increase",
-   "summary": "OPEC+'s core eight members agreed to hold October production at September's level, pausing further increases after having raised output by 188,000 barrels per day in September.",
-   "summary_ja": "OPECプラスの主要8カ国は、9月に日量18万8000バレルの増産を実施した後、10月の生産量を9月と同水準に据え置くことで合意した。",
-   "source": "Energy Connects",
-   "url": "https://www.energyconnects.com/news/oil/2026/september/opecplus-keeps-output-policy-unchanged-for-october"
-  },
-  {
-   "date": "2026-08-03",
-   "headline": "Japan, US confirm rare joint yen-buying intervention conducted July 31; Bessent vows readiness for more",
-   "summary": "Japan and the US confirmed a coordinated yen-buying intervention carried out on July 31, with Treasury Secretary Bessent saying Washington would not hesitate to take part in further joint intervention if disorderly currency moves resumed.",
-   "summary_ja": "日本と米国は7月31日に実施した協調円買い介入を確認した。ベッセント米財務長官は、無秩序な相場変動が再発した場合、さらなる協調介入への参加も「ためらわない」と述べた。",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/08/03/yen-intervention-us-japan-trump-bessent-katayama.html"
-  },
-  {
-   "date": "2026-07-31",
-   "headline": "BOJ holds rate at 1%, warns on inflation, same day as Japan-US joint yen intervention",
-   "summary": "The Bank of Japan held its policy rate at 1% while warning that core inflation could exceed its 2% target, the same day Tokyo and Washington carried out a joint yen-buying intervention.",
-   "summary_ja": "日銀は政策金利を1%に据え置く一方、コアインフレ率が2%目標を上回る可能性があると警告した。同日、日米は協調円買い介入を実施した。",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/07/31/boj-rates-yen-intervention-inflation-japan.html"
-  }
- ],
- "since": [
-  {
-   "date": "2026-12-08",
-   "headline": "Japan's Q3 GDP revised to 0.2% QoQ contraction; Kyodo says BOJ plans Dec 18 hike to 1.5% as USD/JPY holds near 160.72",
-   "summary": "FXStreet reported on Dec 8 that Japan's revised third-quarter GDP showed a 0.2% quarter-on-quarter contraction, below expectations of flat growth, while USD/JPY traded near 160.72 ahead of the Fed's Dec 9 decision. Kyodo News reported that the BOJ has told the government it plans to raise its policy rate to 1.50% from 1.25% at its Dec 17-18 meeting.",
-   "summary_ja": "FXStreetは12月8日、日本の7-9月期GDP(改定値)が前期比0.2%減だったと報じた。市場予想は横ばいだった。ドル円は米FOMC(12月9日)を控え160.72円近辺で推移。共同通信によれば日銀は政府に対し、12月17-18日の会合で政策金利を1.25%から1.5%へ引き上げる方針を伝えたという。",
-   "source": "FXStreet",
-   "url": "https://www.fxstreet.com/news/japanese-yen-underperforms-on-disappointing-domestic-data-fed-decision-looms-202612081812"
-  },
-  {
-   "date": "2026-12-04",
-   "headline": "USD/JPY hits fresh high of 161.48 as Katayama warns Japan may intervene again, US pledges support",
-   "summary": "USD/JPY climbed back above 160 for the third time in 2026 and touched a fresh high of 161.48 during the week of December 4, after Japan spent roughly $97 billion on yen-buying intervention over the summer; Finance Minister Katayama warned Tokyo could step in again, and the US said it is ready to back Japan's efforts.",
-   "summary_ja": "ドル円は2026年に入り3度目の160円超えとなり、12月4日の週に過去最高の161.48円まで上昇した。日本は夏場に総額約970億ドルの円買い介入を実施しており、片山財務相は再び介入する可能性があると警告。米国もこうした東京の対応を支持する姿勢を示した。",
-   "source": "BabyPips",
-   "url": "https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04"
-  },
-  {
-   "date": "2026-12-03",
-   "headline": "US Treasury's Bessent and Japan's Katayama hold call on yen; Katayama vows 'bold action' against rapid moves",
-   "summary": "US Treasury Secretary Bessent and Japan's Finance Minister Katayama held a virtual call on Dec 3, 2026 to discuss the yen outlook; Katayama said Japan would take 'bold action' against rapid, one-sided FX moves, and USD/JPY briefly dipped from 160.72 to 160.51 before reversing.",
-   "summary_ja": "米財務長官ベッセント氏と日本の片山財務相は2026年12月3日、円相場の見通しについて電話会談を行った。片山氏は急激で一方的な為替変動には断固たる対応を取ると述べ、ドル円は一時160.72円から160.51円まで下げたが反発した。",
-   "source": "Japan Ministry of Finance (via FXStreet)",
-   "url": "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html"
-  },
-  {
-   "date": "2026-12-02",
-   "headline": "USD/JPY breaks above 160 to four-month high of 160.99 despite Japanese verbal intervention",
-   "summary": "USD/JPY broke above the 160.00 level to a four-month high of 160.99 on Dec 2, 2026, as a widening US-Japan policy rate differential offset hawkish BOJ rhetoric and verbal-intervention warnings from Japan's finance ministry.",
-   "summary_ja": "ドル円は2026年12月2日、160円の節目を突破し4カ月ぶりの高値160.99円まで上昇した。日本の財務省による口先介入にもかかわらず、米日の政策金利差拡大が日銀のハト派的ではない発言を打ち消した。",
-   "source": "MarketPulse",
-   "url": "https://marketpulse.com/markets/usdjpy-bullish-breakout-widening-us-japan-rate-differential-overshadows-hawkish-boj"
-  },
-  {
-   "date": "2026-12-01",
-   "headline": "Bloomberg: swaps imply about 93% odds BOJ hikes to 1.5% at Dec 17-18 meeting",
-   "summary": "Bloomberg reported on Dec 1 that BOJ officials were said to see a high chance of raising the policy rate from 1.25% at the Dec 17-18 meeting, with overnight index swaps implying about a 93% probability of a hike.",
-   "summary_ja": "ブルームバーグは12月1日、日銀関係者が12月17~18日の会合で政策金利を1.25%から引き上げる可能性が高いとみていると報じた。オーバーナイト・インデックス・スワップは利上げ確率を約93%と示した。",
-   "source": "The Japan Times (Bloomberg)",
-   "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "BOJ's Ueda tells Nagoya business leaders Dec 17-18 rate call will be 'appropriate', lifting hike odds to 1.5%",
-   "summary": "Bank of Japan Governor Kazuo Ueda told business leaders in Nagoya on Nov 30 that the BOJ would judge policy 'appropriately' at every meeting including the Dec 17-18 gathering, citing firms' continued shift toward raising wages and prices and the need to stabilize underlying inflation near 2%; Reuters reported the remarks raised perceived odds of a hike to 1.5% from 1.25%, lifting the yen and 10-year JGB yields.",
-   "summary_ja": "日銀の植田和男総裁は11月30日、名古屋での講演で12月17~18日の会合を含め毎回の会合で金融政策を「適切に」判断すると述べ、企業の賃上げ・価格上昇の動きと基調的インフレを2%程度で安定させる必要性を指摘した。ロイターによると、この発言で1.25%から1.5%への利上げ観測が強まり、円と10年物国債利回りが上昇した。",
-   "source": "Reuters (via Investing.com)",
-   "url": "https://www.investing.com/news/economy-news/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says-5054797"
-  },
-  {
-   "date": "2026-11-27",
-   "headline": "Tokyo's Nov core CPI accelerates to 2.9% YoY, just below 3% consensus, as yen edges lower",
-   "summary": "Japan's Statistics Bureau data released Nov 27 showed Tokyo's preliminary November core CPI (excluding fresh food) rose 2.9% year-on-year, up from 2.6% in October but slightly below the roughly 3% consensus forecast; USD/JPY softened modestly on the miss, holding near 159.20, with markets still largely expecting a BOJ rate hike in December.",
-   "summary_ja": "総務省が11月27日発表した東京都区部の11月コアCPI(生鮮食品除く・速報)は前年比2.9%となり、10月の2.6%から加速したが、市場予想の3%弱をやや下回った。発表後に円はやや軟化し、ドル円は159円台で推移。市場は12月の日銀追加利上げを依然として有力視している。",
-   "source": "FXStreet",
-   "url": "https://www.fxstreet.com/news/japanese-yen-softens-after-soft-tokyo-core-cpi-inflation-data-202611270027"
-  },
-  {
-   "date": "2026-11-26",
-   "headline": "BOJ's Tamura flags faster hike pace; markets price 70-80% odds of Dec 18 move, 90% odds of Fed hike Dec 9",
-   "summary": "Bank of Japan board member Naoki Tamura was reported on Nov 26 signaling openness to a faster pace of rate increases, with swaps pricing roughly 71-80% odds of a BOJ hike at its Dec 18 meeting, while markets separately priced about 90% odds of a Federal Reserve hike to 4.00%-4.25% at its Dec 9 meeting; USD/JPY held near 159.20-159.50, with Japan's cumulative 2026 yen-buying intervention cited at ¥27.13 trillion.",
-   "summary_ja": "日銀の田村直樹審議委員が11月26日、利上げペースを速める可能性を示唆したと報じられた。スワップ市場は12月18日の日銀会合での利上げ確率を7~8割程度と見込み、一方でFRBは12月9日の会合で4.00~4.25%への利上げを9割程度の確率で予想している。ドル円は159.20~159.50円で推移し、2026年の円買い介入総額は27.13兆円に達しているとされる。",
-   "source": "FXStreet",
-   "url": "https://www.fxstreet.com/news/japanese-yen-holds-gains-as-boj-policymaker-signals-chance-of-faster-pace-rate-hikes-202611260552"
-  },
-  {
-   "date": "2026-11-25",
-   "headline": "USD/JPY steadies near 159 as strong US data offsets fastest Japan services-price rise since 1990",
-   "summary": "On Nov 25, stronger-than-expected US economic data and the fastest annual rise in Japan's corporate services price index since 1990 pulled USD/JPY in opposite directions, leaving the pair little changed just above 159.00 ahead of US PCE data.",
-   "summary_ja": "11月25日、米国の強い経済指標と1990年以来最速のペースで上昇した日本の企業向けサービス価格指数が互いに相殺し、ドル円は米PCEデータ発表を控え159円台前半でほぼ変わらずの展開となった。",
-   "source": "FXStreet",
-   "url": "https://www.fxstreet.com/news/strong-us-data-leaves-the-yen-unmoved-before-tokyo-inflation-202611252307"
-  },
-  {
-   "date": "2026-11-20",
-   "headline": "Japan's October national CPI rises to 2.3% YoY, core CPI eases to 2.2%, keeping BOJ on track for a December hike",
-   "summary": "Japan's Statistics Bureau reported on Nov 20 that National CPI rose 2.3% year-on-year in October, up from 2.1% in September, while core CPI excluding fresh food eased to 2.2% from 2.4%; USD/JPY traded near 159.70 after the release, with overnight swaps pricing roughly an 80% probability that the BOJ raises its policy rate to 1.5% at its December 17-18 meeting.",
-   "summary_ja": "総務省は11月20日、10月の全国消費者物価指数(CPI)が前年比2.3%上昇したと発表した(9月は2.1%)。生鮮食品を除くコアCPIは2.4%から2.2%にやや鈍化した。発表後のドル円は159.70円近辺で推移し、オーバーナイト・スワップ市場は12月17~18日の日銀会合での1.5%への利上げの確率を約80%とみている。",
-   "source": "FXStreet",
-   "url": "https://www.fxstreet.com/news/23-japans-national-cpi-climbs-in-october-202611192331"
-  },
-  {
-   "date": "2026-11-18",
-   "headline": "Fed minutes show officials favoring a December rate hike, pushing USD/JPY back toward 160",
-   "summary": "Minutes from the Federal Reserve's October 27-28 meeting, released Nov 18, showed nearly all officials expected a quarter-point rate hike in December, with CME FedWatch pricing the probability at nearly 95%; the hawkish tone lifted the dollar and pushed USD/JPY back toward the 160 level watched for possible Japanese intervention.",
-   "summary_ja": "FRBが11月18日に公表した10月27~28日分の会合議事録によると、大半の当局者が12月の0.25%利上げを予想しており、CMEフェドウォッチの確率は95%近辺とされた。この内容を受けドルが上昇し、ドル円は介入の目安とされる160円近辺まで戻した。",
-   "source": "Associated Press (via Anchorage Daily News)",
-   "url": "https://www.adn.com/business-economy/2026/11/18/fed-minutes-higher-interest-rates-needed-in-december-as-inflation-worries-mount/"
-  },
-  {
-   "date": "2026-11-18",
-   "headline": "BOJ's Ueda signals readiness for more rate hikes as USD/JPY holds near 160",
-   "summary": "VT Markets reported that Bank of Japan Governor Kazuo Ueda told parliament on Nov 18 that the central bank should continue raising interest rates because financial conditions remain accommodative, as USD/JPY held near the 160 level seen as the threshold for possible intervention.",
-   "summary_ja": "VTマークスによると、日銀の植田和男総裁は11月18日、国会で金融環境は依然緩和的だとして追加利上げを継続すべきだと述べた。ドル円は介入の目安とされる160円近辺で推移した。",
-   "source": "VT Markets",
-   "url": "https://www.vtmarkets.com/en-asia/live-updates/ueda-signals-further-boj-rate-rises-as-usd-jpy-nears-160-intervention-risk/"
-  },
-  {
-   "date": "2026-11-17",
-   "headline": "USD/JPY pulls back to 159.45 as intervention risk resurfaces near 160",
-   "summary": "FXStreet reported USD/JPY fell to 159.45 on Nov 17 as traders grew wary of possible Japanese intervention near the 160 level, with the dollar's recent strength linked to growing bets on a Federal Reserve rate hike in December.",
-   "summary_ja": "FXStreetの報道によると、ドル円は11月17日に159.45円まで下落した。160円近辺での日本当局による介入への警戒が強まったためで、ドル高の背景には12月の米利上げ観測の高まりがあるとされた。",
-   "source": "FXStreet",
-   "url": "https://www.fxstreet.com/analysis/usd-jpy-intervention-risk-comes-to-the-fore-202611170819"
-  },
-  {
-   "date": "2026-11-13",
-   "headline": "Katayama renews yen warning as USD/JPY crosses 160 for first time since early September, pledges Treasury coordination",
-   "summary": "Japan's Finance Minister Satsuki Katayama said on Nov 13 that recent FX moves had been 'one-sided and rapid' and that Tokyo would continue to work closely with the US Treasury and respond appropriately, after the yen briefly crossed 160 per dollar for the first time since early September.",
-   "summary_ja": "片山さつき財務相は11月13日、最近の外国為替相場の動きは「一方的で急速」だとして、米財務省と緊密に連携し適切に対応すると述べた。ドル円は9月初旬以来初めて1ドル=160円を一時的に超えた。",
-   "source": "InvestingLive",
-   "url": "https://investinglive.com/news/japan-s-katayama-warns-of-one-sided-yen-moves-near-160-will-coordinate-with-us-treasury/"
-  },
-  {
-   "date": "2026-11-12",
-   "headline": "Japan's vice finance minister Mimura warns of 'too rapid' yen moves as dollar nears ¥160 again",
-   "summary": "Japan's Vice Finance Minister for International Affairs Atsushi Mimura said on Nov 12 that recent yen moves were too rapid and that markets should not forget the summer's intervention, as USD/JPY pushed back toward 160, a level it had not tested since early September.",
-   "summary_ja": "日本の三村財務官は11月12日、円相場の動きが行き過ぎだと警告し、夏の協調介入を市場は忘れるべきではないと述べた。ドル円は9月初旬以来初めて160円に迫った。",
-   "source": "InvestingLive",
-   "url": "https://investinglive.com/forex/japan-s-mimura-warns-yen-moves-are-too-rapid-as-usd-jpy-pushes-back-toward-160/"
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "Japan's MOF discloses record ¥7.98trn single-day yen-buying intervention on July 30",
-   "summary": "Japan's Ministry of Finance disclosed on Nov 9 that it spent a record ¥7.9756 trillion buying yen on July 30, surpassing the prior single-day record of ¥6.2787 trillion set April 30. The same data showed ¥5.5523 trillion spent in the Jul 31 joint intervention with the US Treasury and ¥1.8714 trillion on Aug 3.",
-   "summary_ja": "財務省は11月9日、7月30日の円買い介入が過去最大の7入88〉5756億円だったと公表し、4月30日の6入82〉7787億円を超えた。同日の資料では、7月31日の日米協調介入が5入55〉5523億円、8月3日が1入87〉1714億円だったことも示された。",
-   "source": "Reuters (via Newsweek Japan)",
-   "url": "https://www.newsweekjapan.jp/articles/-/339419"
-  },
-  {
-   "date": "2026-11-02",
-   "headline": "Katayama says Japan-US joint FX statement 'remains alive', warns against disorderly yen moves as yen slips toward 158",
-   "summary": "Finance Minister Katayama said the joint Japan-US FX statement remains in force and that Tokyo would act against disorderly moves, after the yen weakened toward 158 per dollar on Nov 2, ending a three-day winning streak despite the renewed verbal warning.",
-   "summary_ja": "片山財務相は、日米の共同為替声明は「生きている」として無秩序な円相場の動きには対応すると警告したが、円は11月2日に1ドル=158円近辺まで下落し、3日続いた上昇の流れが止まった。",
-   "source": "InvestingLive",
-   "url": "https://investinglive.com/forex/japan-s-katayama-says-us-japan-fx-statement-alive-warns-on-disorderly-yen-moves/"
-  },
-  {
-   "date": "2026-10-30",
-   "headline": "BOJ holds rate at 1.25% in 8-1 vote, says underlying inflation has reached 2% target; Takata dissents for a hike to 1.5%",
-   "summary": "The Bank of Japan held its policy rate at 1.25% on Oct 30 in an 8-1 vote, saying underlying inflation had reached its 2% target and flagging further hikes ahead; board member Hajime Takata dissented, pushing for an immediate rise to 1.5%.",
-   "summary_ja": "日銀は10月30日の会合で政策金利を1.25%に据え置くことを8対1の賛成多数で決定し、基調的インフレは2%目標に達したとして今後の追加利上げを示唆した。高田創審議委員は1.5%への即時利上げを主張して反対した。",
-   "source": "ActionForex",
-   "url": "https://actionforex.com/live-comments/659210-boj-holds-at-1-25-as-underlying-inflation-reaches-target-further-hikes-ahead"
-  },
-  {
-   "date": "2026-10-28",
-   "headline": "Fed holds rate at 3.75%-4.00% in 10-2 vote; Cook and Hammack dissent in favour of a hike",
-   "summary": "The Federal Reserve held its benchmark rate at 3.75%-4.00% on Oct 28 in a 10-2 vote, with Governor Lisa Cook and Cleveland Fed President Beth Hammack dissenting in favour of a quarter-point hike; focus shifted to the December meeting.",
-   "summary_ja": "FRBは10月28日、政策金利を3.75~4.00%で維持することを10対2の賛成多数で決定した。クック理事とハマック・クリーブランド連銀総裁は0.25%の利上げを求めて反対し、焦点は12月会合に移った。",
-   "source": "InvestingLive",
-   "url": "https://investinglive.com/central-banks/recap-fed-holds-at-3-75-4-in-10-2-vote-as-cook-dissents-for-a-hike-december-move-in-focus/"
-  },
-  {
-   "date": "2026-10-27",
-   "headline": "Katayama repeats readiness to take 'decisive steps' in FX market, pledges heightened vigilance",
-   "summary": "Finance Minister Katayama said on Oct 27 that the government was prepared to take decisive steps in the currency market and would monitor moves with heightened urgency, repeating language used after earlier yen declines.",
-   "summary_ja": "片山財務相は10月27日、政府は為替市場で断固たる対応を取る準備があると改めて述べ、相場の動きを強い警戒感を持って注視すると述べた。",
-   "source": "FXStreet",
-   "url": "https://www.fxstreet.com/news/japans-katayama-says-government-is-prepared-to-take-decisive-steps-in-fx-market-202610270549"
-  },
-  {
-   "date": "2026-09-29",
-   "headline": "Katayama says Japan and US agreed to step up currency cooperation after Bessent call",
-   "summary": "Following her Sept 25 call with Treasury Secretary Bessent, Finance Minister Katayama said on Sept 29 that Japan and the US had agreed to step up coordination on yen stability.",
-   "summary_ja": "片山財務相は、9月25日のベッセント米財務長官との電話会談を受け、9月29日に日米が円相場の安定に向けた協調を強化することで合意したと述べた。",
-   "source": "The Express Tribune",
-   "url": "https://tribune.com.pk/story/2626858/japan-us-agree-to-continue-coordination-on-yen-katayama-says"
-  }
- ]
 }
