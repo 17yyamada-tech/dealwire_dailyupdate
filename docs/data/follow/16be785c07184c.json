@@ -4,19 +4,19 @@
   "link": "https://www.channelnewsasia.com/business/goldman-apollo-seek-buyers-40-billion-spacex-ai-chip-deal-bloomberg-news-reports-6525526",
   "source": "CNA Business",
   "published": "2026-11-04T21:54:23Z",
-  "checked_at": "2026-12-10T04:49:49Z",
+  "checked_at": "2026-12-10T12:00:00Z",
   "status": {
-    "as_of": "2026-12-07",
-    "text": "SpaceX's Nvidia-chip financing priced Nov 20 at $44bn (upsized, oversubscribed) via Apollo-Goldman notes, after an initial $32bn bond tranche cleared above 8% yield on Nov 19-20; SPCX shares fell about 6.6%.",
-    "text_ja": "スペースXのGPU融資は11月20日、アポロ・ゴールドマン主導で440億ドル(増額・需要超過)に価格決定。先行の320億ドル債券部分は利回り8%超、SPCX株は約6.6%下落した。",
+    "as_of": "2026-12-10",
+    "text": "SpaceX signed a definitive up-to-$51.3bn Apollo GPU lease (Dec 1, disclosed Dec 4) with ~$43.6bn financed at ~8.28%, building on the $44bn Apollo-Goldman notes priced Nov 20.",
+    "text_ja": "スペースXは12月1日、アポロ系事業体とGPUリース契約(上限約513億ドル)に署名し12月4日に開示。融資額約436億ドル、利率約8.28%、11月の440億ドル債券に続く動き。",
     "refs": [
       {
         "list": "since",
-        "url": "https://apollo.com/insights-news/pressreleases/2026/11/apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing-3407671"
+        "url": "https://247wallst.com/investing/2026/12/05/spacex-signs-a-gpu-lease-for-up-to-51-3-billion-in-ai-chips/"
       },
       {
         "list": "since",
-        "url": "https://www.theedgesingapore.com/news/bonds-and-treasuries/spacex-sold-us32-bil-ai-chip-debt-yields-topping-8--bloomberg"
+        "url": "https://apollo.com/insights-news/pressreleases/2026/11/apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing-3407671"
       }
     ]
   },
@@ -47,6 +47,14 @@
     }
   ],
   "since": [
+    {
+      "date": "2026-12-01",
+      "headline": "SpaceX signs definitive $51.3bn Apollo GPU lease at 8.28%, financed cost ~$43.6bn, 15% upfront per tranche",
+      "summary": "SpaceX disclosed in a Dec. 4 SEC filing that it signed a definitive master equipment lease on Dec. 1 with an entity managed by an Apollo Global Management affiliate, covering GPU pods and related equipment for up to about $51.3 billion; the financed cost is about $43.6 billion at a weighted-average rate of roughly 8.28%, SpaceX must pay 15% upfront on each tranche, and the lease runs about five years with a nominal purchase option at the end.",
+      "summary_ja": "スペースXは12月4日のSEC提出書類で、12月1日にアポロ・グローバル・マネジメント系列企業が運用する事業体との間でGPUポッド等を対象とする確定的なマスターリース契約に署名したと開示した。契約上限は約513億ドルで、融資対象額は約436億ドル、加重平均利率は約8.28%。各トランシェごとに15%の頭金が必要で、リース期間は約5年、期間終了時には名目額での買い取り選択権があるとした。",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/05/spacex-signs-a-gpu-lease-for-up-to-51-3-billion-in-ai-chips/"
+    },
     {
       "date": "2026-11-20",
       "headline": "Apollo and Goldman Sachs price upsized, oversubscribed $44bn SpaceX GPU financing; BlackRock, GSAM, KKR anchor",

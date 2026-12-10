@@ -4,19 +4,19 @@
   "link": "https://www.businesstimes.com.sg/companies-markets/blackstone-reit-buys-amazon-data-centres-us5-billion-deal",
   "source": "The Business Times",
   "published": "2026-11-16T13:11:42Z",
-  "checked_at": "2026-12-10T04:49:49Z",
+  "checked_at": "2026-12-10T12:00:00Z",
   "status": {
-    "as_of": "2026-11-21",
-    "text": "Blackstone's BXDC agreed Nov 16 to buy 75.1% of two AWS data-centre joint ventures (647MW) for $5bn at a 7.0% cap rate; BXDC shares rose about 9% on the news, while Amazon fell 3%.",
-    "text_ja": "ブラックストーンのBXDCは11月16日、AWSとの2合弁(647MW)の75.1%権益を約50億ドルで買収合意。発表後BXDC株は9%上昇、アマゾン株は3%下落した。",
+    "as_of": "2026-12-10",
+    "text": "Blackstone's BXDC is seeking ~$720m in CMBS financing via Morgan Stanley to help fund its $5bn AWS data-centre stake deal, agreed Nov 16 and still expected to close by end-2026.",
+    "text_ja": "BXDCは11月合意の50億ドルAWS買収資金の一部として、モルガン・スタンレー主導で約7.2億ドルのCMBS発行を検討中。2026年末完了目標。",
     "refs": [
       {
         "list": "since",
-        "url": "https://www.sec.gov/Archives/edgar/data/0002100161/000119312526461954/d115778dex991.htm"
+        "url": "https://www.rttnews.com/3719673/blackstone-reportedly-plans-720-mln-cmbs-for-amazon-leased-data-center.aspx"
       },
       {
         "list": "since",
-        "url": "https://blockonomi.com/blackstone-digital-infrastructure-trust-bxdc-stock-jumps-after-5-billion-deal-for-amazon-data-centers/"
+        "url": "https://www.sec.gov/Archives/edgar/data/0002100161/000119312526461954/d115778dex991.htm"
       }
     ]
   },
@@ -63,6 +63,14 @@
     }
   ],
   "since": [
+    {
+      "date": "2026-12-02",
+      "headline": "Blackstone's BXDC reportedly plans ~$720m CMBS offering led by Morgan Stanley to help fund AWS data-centre stake purchase",
+      "summary": "Bloomberg reported that Blackstone Digital Infrastructure Trust is planning to raise roughly $720 million through a commercial mortgage-backed securities offering, led by Morgan Stanley with most of the bonds expected to carry a AAA rating, to help finance its purchase of the majority stake in the AWS-leased data-centre portfolio; people familiar with the matter said the transaction is still in early stages and its terms and timing could change.",
+      "summary_ja": "ブルームバーグ報道によると、ブラックストーンのデータセンターREIT・BXDCは、AWSリース済みデータセンターの権益取得資金の一部として、モルガン・スタンレー主導で約7.2億ドル規模のCMBS(商業用不動産担保証券)発行を計画中。大半はAAA格付け見込みだが、関係者によれば取引はまだ初期段階で条件や時期は変わる可能性がある。",
+      "source": "RTTNews (Bloomberg)",
+      "url": "https://www.rttnews.com/3719673/blackstone-reportedly-plans-720-mln-cmbs-for-amazon-leased-data-center.aspx"
+    },
     {
       "date": "2026-11-16",
       "headline": "BXDC shares rise about 9%, Amazon shares fall about 3% after $5bn AWS data-centre deal is announced",

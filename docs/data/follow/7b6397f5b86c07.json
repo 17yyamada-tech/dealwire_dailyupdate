@@ -4,23 +4,19 @@
   "link": "https://www.businesstimes.com.sg/companies-markets/us-dollar-dips-oil-eases-yen-jumps-japan-remarks",
   "source": "The Business Times",
   "published": "2026-09-27T13:31:03Z",
-  "checked_at": "2026-12-10T04:49:49Z",
+  "checked_at": "2026-12-10T05:45:00Z",
   "status": {
-    "as_of": "2026-12-09",
-    "text": "USD/JPY near 160.7 amid intervention warnings; Japan's Q3 GDP contracted 0.2% QoQ (Dec 8), while Kyodo reports BOJ plans to hike to 1.5% at its Dec 17-18 meeting.",
-    "text_ja": "ドル円は160円台後半で推移、介入警戒続く。12月8日公表の7-9月期GDPは前期比0.2%減に下方修正。日銀は共同通信によれば12月17-18日に1.5%への利上げを計画。",
+    "as_of": "2026-12-10",
+    "text": "USD/JPY near 161.7 after Fed hiked to 4.00%-4.25% (unanimous) on Dec 9, nearing intervention territory ahead of BOJ's Dec 17-18 meeting, where markets price a hike to 1.5%.",
+    "text_ja": "FRBは12月9日、政策金利を全会一致で4.00~4.25%に上げた。ドル円は161.7円まで上昇し介入警戒圏に接近。日銀は12月17~18日に1.5%利上げが有力視される。",
     "refs": [
       {
         "list": "since",
+        "url": "https://piqmarkets.com/story/yen-hits-four-month-low-near-161-7-per-dollar-after-fed-raises-rates"
+      },
+      {
+        "list": "since",
         "url": "https://www.fxstreet.com/news/japanese-yen-underperforms-on-disappointing-domestic-data-fed-decision-looms-202612081812"
-      },
-      {
-        "list": "since",
-        "url": "https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04"
-      },
-      {
-        "list": "since",
-        "url": "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html"
       }
     ]
   },
@@ -91,6 +87,14 @@
     }
   ],
   "since": [
+    {
+      "date": "2026-12-09",
+      "headline": "Fed raises rates 25bp to 4.00%-4.25% in unanimous vote, second hike of 2026; yen slides to four-month low near 161.7",
+      "summary": "The Federal Reserve raised its benchmark rate by a quarter point to a 4.00%-4.25% target range in a unanimous vote on Dec 9, 2026, its second hike of the year, and signalled two more increases in 2027. The dollar jumped and USD/JPY rose to roughly 161.7, the yen's weakest level since July 30, before paring some of the move during Fed Chair Kevin Warsh's press conference, pushing the pair back near levels that have previously prompted Japanese intervention ahead of the BOJ's Dec 17-18 meeting.",
+      "summary_ja": "FRBは2026年12月9日、政策金利を0.25%引き上げ4.00~4.25%とすることを全会一致で決定した。年内2回目の利上げで、2027年にさらに2回の利上げを見込むとした。発表を受けドルが上昇し、ドル円は7月30日以来の安値となる161.7円近辺まで下落(円安)したが、ウォーシュ議長の記者会見で上げ幅をいくらか縮小。12月17~18日の日銀会合を前に、過去に介入を招いた水域に再び近づいた。",
+      "source": "PiQ",
+      "url": "https://piqmarkets.com/story/yen-hits-four-month-low-near-161-7-per-dollar-after-fed-raises-rates"
+    },
     {
       "date": "2026-12-08",
       "headline": "Japan's Q3 GDP revised to 0.2% QoQ contraction; Kyodo says BOJ plans Dec 18 hike to 1.5% as USD/JPY holds near 160.72",
