@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-10-1230",
+      "label": "10 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-10T04:38:11Z",
+      "items": 5,
+      "headlines": [
+        "France's TF1 in talks to acquire M6 for €1.9bn",
+        "Samsung's $14.5bn Modexus deal carries $525m break fee tied to US regulatory risk",
+        "Ares buys 2.5% stake in Copenhagen Infrastructure Partners, eyes larger holding"
+      ]
+    },
+    {
       "id": "2026-12-10-0830",
       "label": "10 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-10T00:38:25Z",
