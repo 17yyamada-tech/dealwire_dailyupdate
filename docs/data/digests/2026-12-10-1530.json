@@ -1,0 +1,133 @@
+{
+  "edition": "2026-12-10-1530",
+  "edition_label": "10 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T07:38:28Z",
+  "reading_minutes": 1,
+  "items": [
+    {
+      "headline": "Soochow Securities wins approval for RMB11.5bn deal, becomes top shareholder of Donghai Securities",
+      "summary": "China's Soochow Securities has received regulatory approval for an RMB11.5bn acquisition tied to Donghai Securities. The approval makes Soochow Securities the largest shareholder of Donghai Securities.",
+      "why_it_matters": "The approval marks a concrete step in Beijing's push to consolidate China's brokerage industry into fewer, larger players, and gives Soochow Securities control of another regional securities firm.",
+      "summary_ja": "中国の東呉証券（Soochow Securities）が東海証券（Donghai Securities）に絡む115億元の買収について規制当局の承認を得た。この承認により東呉証券は東海証券の筆頭株主となる。",
+      "why_it_matters_ja": "この承認は、中国当局が進める証券業界の統合をより少数の大手プレーヤーへ集約する動きの具体的な一歩であり、東呉証券は別の地域証券会社の支配権を握ることになる。",
+      "status": "new",
+      "prev": null,
+      "key": "soochow-donghai-approval",
+      "ids": [
+        "43046cef931c6b"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCTV9PZEpNSlNmQTh5NXI2M2xMY3NBUmxiZDJnVjM4bXRTbXpoZktVaTRKTzNnNVhTQ3pQZEl0S1BURnQwam9qWTl4X2hnZFhvVFk3S1pGbWxfcnNiWlA3Z2V2UkVsQ1J6bEpVQnc3QlFqZWpo?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Financials"
+      ]
+    },
+    {
+      "headline": "Japan's Merchant Bankers takes US and Singapore AI firms Firstgate.net and Chronos Data Technology as subsidiaries",
+      "summary": "Japan's Merchant Bankers has made Singapore's Chronos Data Technology and US-based Firstgate.net wholly owned subsidiaries, expanding into AI-related business. Merchant Bankers shares have risen for three straight sessions since the subsidiarizations were announced.",
+      "why_it_matters": "The deals give a small Japanese holding company direct exposure to AI services in both Singapore and the US, part of a broader trend of Japanese firms using bolt-on acquisitions to buy into AI without disclosing terms.",
+      "summary_ja": "日本のマーチャント・バンカーズ（Merchant Bankers）が、シンガポールのChronos Data Technologyと米国のFirstgate.netを完全子会社化し、AI関連事業に進出した。子会社化の発表以降、マーチャント・バンカーズの株価は3営業日続伸している。",
+      "why_it_matters_ja": "この一連の買収により、小規模な日本の持株会社がシンガポールと米国のAI事業に直接関与することになる。条件を開示せずに買収でAI分野に参入する日本企業の広がりを示す一例だ。",
+      "status": "new",
+      "prev": null,
+      "key": "merchant-bankers-ai-subsidiaries",
+      "ids": [
+        "de3e88fab99755",
+        "6682d3aa954ecd",
+        "2d9ea6128ed406"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmRVIyTzRmTVhFTmttR1oxZUw3Wksway1sam02cFJTNldhaWxQYk4yWDhBRE1kOFg2QllKcDZaMEdOWm5DenR5Y2lEOXA1VEZ6WF9hdHV4eFhpQWlqU1ln?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IWVBDdjc0X3NnVFFMXzd4a3JsMXNIT0VBeElzMUlNMU5RQ3FRQmlKZXNoZjFVX0pfc050Q2lPekdBRDc5b3VacFJocFVDVVJ3Sk4zeld4SnZLdnM4cjlR?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1zdUY3TWN4bmhNMDdvR1BZU18tZUtqNC15cV9DUXlheTE5WElVWUpVTWJma05uMXJhX3VMQjU2VWl5NXc3RFE?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SG",
+        "SEA",
+        "US"
+      ],
+      "sectors": [
+        "AI & Semis",
+        "TMT",
+        "Other"
+      ]
+    },
+    {
+      "headline": "Mimaki Engineering signs deal to acquire equipment wholesaler Toyo Corporation",
+      "summary": "Mimaki Engineering has signed a share transfer agreement to acquire Toyo Corporation, a wholesale distributor of equipment and materials. Financial terms were not disclosed.",
+      "why_it_matters": "The deal extends Mimaki's reach into distribution for the industrial and materials-handling equipment it makes, though the lack of disclosed terms makes it hard to gauge scale.",
+      "summary_ja": "ミマキエンジニアリングが、資機材卸売販売会社のトーヨーコーポレーションを買収する株式譲渡契約を締結した。財務条件は開示されていない。",
+      "why_it_matters_ja": "この買収により、ミマキは自社の機器・資機材の流通網を強化する。ただ条件が開示されていないため、規模感を把握するのは難しい。",
+      "status": "new",
+      "prev": null,
+      "key": "mimaki-toyo-corporation-acquisition",
+      "ids": [
+        "0ab2a6f4f86f17"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3NkpGaWVJNmlOYVZjRnJra0YxbDdyUUxxSV8zbTc2ZjVZUFlpdTh2UWhKTm5oQkpRQ196Z3libWxfMVZxQ1pTbERBdkZHR0dSbmMyeTcxaEszeVREc3Y5bmlIR2JwSmJlMVN6aw?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Proad Peak acquires 35% stake in Indonesia's Praktis",
+      "summary": "Proad Peak has acquired a 35% stake in Indonesia's Praktis, according to DealStreetAsia's deal-tracker roundup. No financial terms or further details were disclosed.",
+      "why_it_matters": "The minority-stake purchase adds to a steady stream of mid-sized private deals in Indonesia that rarely come with pricing disclosure, underscoring how opaque Southeast Asia's private markets remain.",
+      "summary_ja": "Proad Peakが、インドネシアのPraktisの株式35％を取得した。DealStreetAsiaのディールトラッカーがまとめた情報によるもので、財務条件や詳細は開示されていない。",
+      "why_it_matters_ja": "この少数株取得は、価格が開示されないことの多いインドネシアの中規模非公開取引の一例であり、東南アジアの未公開市場の不透明さを改めて示している。",
+      "status": "new",
+      "prev": null,
+      "key": "proadpeak-praktis-stake",
+      "ids": [
+        "743f99f9c09334"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYkVyaWJxRlc0bEVqUXBrSmF6U21HUHRMam9iRmJBODhKM2JnOWZveHItNENLVjFIWko0eWRsOGp6NXUzM2xXOWczVXhLb2NMUzlwSFotM3BsM0FKdzJUTG03TVlhLUFWNmhPdWtfQWZPS0dLZjlYbTRINGlzdzU3UkVRczB6Y2pvWmwtVUx5ZHVPMERZbmZqa1ZtNEpVS2dVa0dkOFp2M2I0T3FsNXFmeXRZc1FhYjVIaGszM2d4RQ?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SEA"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}

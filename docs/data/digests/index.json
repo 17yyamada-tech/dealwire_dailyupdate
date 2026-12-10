@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-10-1530",
+      "label": "10 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-10T07:38:28Z",
+      "items": 4,
+      "headlines": [
+        "Soochow Securities wins approval for RMB11.5bn deal, becomes top shareholder of Donghai Securities",
+        "Japan's Merchant Bankers takes US and Singapore AI firms Firstgate.net and Chronos Data Technology as subsidiaries",
+        "Mimaki Engineering signs deal to acquire equipment wholesaler Toyo Corporation"
+      ]
+    },
+    {
       "id": "2026-12-10-1230",
       "label": "10 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-10T04:38:11Z",
