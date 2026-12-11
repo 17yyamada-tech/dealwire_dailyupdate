@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-11-1230",
+      "label": "11 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-11T04:34:14Z",
+      "items": 6,
+      "headlines": [
+        "Sojitz buys top US food-and-beverage plant engineer Dennis Group for about ¥80.5bn",
+        "Samsung's $14.5bn Modexus deal now described as Korea's largest-ever outbound acquisition",
+        "Itochu and three partners buy Southeast Asian shipping firm for about ¥100bn to expand energy transport network"
+      ]
+    },
+    {
       "id": "2026-12-11-0830",
       "label": "11 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-11T00:40:55Z",

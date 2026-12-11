@@ -1,0 +1,199 @@
+{
+  "edition": "2026-12-11-1230",
+  "edition_label": "11 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T04:34:14Z",
+  "reading_minutes": 3,
+  "items": [
+    {
+      "headline": "Sojitz buys top US food-and-beverage plant engineer Dennis Group for about ¥80.5bn",
+      "summary": "Sojitz is acquiring The Dennis Group, a US engineering firm that designs and builds food and beverage manufacturing plants, through its American subsidiaries in a deal reported at about ¥80.5bn. Local reports describe Dennis Group as the leading engineering firm for US food and beverage plants, and frame the purchase as Sojitz's move beyond energy into manufacturing-related industrials.",
+      "why_it_matters": "The deal gives Sojitz a foothold in US food-and-beverage capital projects as plant investment accelerates, and signals a broader shift among Japanese trading houses toward industrial services rather than pure energy and commodity trading.",
+      "summary_ja": "双日は米子会社等を通じ、食品・飲料工場向けエンジニアリングを手掛ける米The Dennis Groupを買収する。買収額は約805億円と報じられている。同社は米食品・飲料工場エンジニアリングで首位とされ、双日はエネルギー分野に続き製造業関連事業への展開を進める。",
+      "why_it_matters_ja": "この買収により双日は米国の食品・飲料関連の設備投資需要を取り込む足場を得る。日本の商社がエネルギー・資源取引から製造関連サービスへ軸足を広げる動きの一例でもある。",
+      "status": "new",
+      "prev": null,
+      "key": "sojitz-dennis-group",
+      "ids": [
+        "9169874ea6e658",
+        "5b00ecdef70297",
+        "af097dacabc18b"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US",
+        "JP"
+      ],
+      "sectors": [
+        "Consumer",
+        "Energy",
+        "Industrials"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EMUM0MEpBcEtSTm5GNUl0Q0FqbTFvMjNIU3RjVFR5d1NaVTVVaUZMTFBxcFNRTUtOR1JVSi1OZkR5YnhBTkFCSWJmdnFiLU9IbnJ1MC12alkyeHFMaC1xSlhzeEhtLTE0aGlKTzFfQ2g0REM1?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96OGNXejkwRkltOHNFYWtGRkd4NFhPdDFCcTFYZXpqMGFiaWQ3Z19LWHcwTXUtSng1cE1QRlhRdWJEUl9yT1V3eUZOcVBzVmM?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iR0M3V1BwMFZEMDRjcU13bVJOaWRmbFNyYkxpTmxJTEgySHJycHNtQ0pQck56aEU0RE12cFpuM04tUmVqWmxub25zd0JyOE1wM0hR?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Samsung's $14.5bn Modexus deal now described as Korea's largest-ever outbound acquisition",
+      "summary": "Samsung Electronics' roughly ¥2.3tn ($14.5bn) agreement to buy US data-centre cooling firm Modexus is being described in Japanese-language wire reports as the largest overseas acquisition ever made by a Korean company.",
+      "why_it_matters": "Framing the deal as a record outbound acquisition underscores how much capital Korean conglomerates are now willing to commit to US data-centre infrastructure, raising the stakes further for the US regulatory review already written into the contract.",
+      "summary_ja": "サムスン電子による米データセンター冷却企業モデクサスの買収（約2.3兆円、14億5000万ドル）について、日本語報道では韓国企業による海外企業買収として過去最大規模と位置づけられている。",
+      "why_it_matters_ja": "過去最大の対外買収と位置づけられたことで、韓国企業が米データセンター関連インフラにどれほどの資金を投じる構えかが浮き彫りになり、契約に明記された米規制審査のリスクも一段と重みを増す。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-10-1230",
+        "index": 1
+      },
+      "key": "samsung-modexus-hvac",
+      "ids": [
+        "02bbcb1f7e36b5"
+      ],
+      "categories": [
+        "M&A",
+        "Infra"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFMkhDSTFpMTZIQTMyb0lKMVJiU2RvUS1wRVFHOHlRU1c3ZWhWWWZ4YnY2Rnk2eVhEV25IeWdLeE5NMkp2T0ZFTkticUdiM1hzc05BclJUaExmdmpmVXpRM1ZCVVhlX0hpMmlOZXhOeEp5SHBHYjlOWWpHNzdiLWc?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Itochu and three partners buy Southeast Asian shipping firm for about ¥100bn to expand energy transport network",
+      "summary": "Itochu, together with three other Japanese companies, is acquiring a Southeast Asian shipping company for about ¥100bn, according to Japanese-language wire reports. The reports frame the deal as expanding the group's energy transport network in the region.",
+      "why_it_matters": "The purchase gives the Itochu-led group direct shipping capacity to move energy cargoes through Southeast Asia, reducing reliance on third-party carriers as Japanese trading houses compete for regional energy logistics.",
+      "summary_ja": "伊藤忠商事を含む日本企業4社が、東南アジアの海運会社を約1000億円で買収する。報道はこれをエネルギー輸送網の拡大策と位置づけている。",
+      "why_it_matters_ja": "伊藤忠を含む企業連合は東南アジアでエネルギー貨物を自前で運ぶ輸送力を手にし、外部の運航会社への依存を減らせる。日本の商社が地域のエネルギー物流で競う動きの一端でもある。",
+      "status": "new",
+      "prev": null,
+      "key": "itochu-sea-shipping-acquisition",
+      "ids": [
+        "10be85c4d13cc1"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Energy"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KcThqdFFoS2JYOVVsV2dtdnpwMndzZk9MeFVBWG9zY0lQeWVyLUlvWVN0WGtsZnhsZG5GSWNtRDdkUUJDVjRIeFVScVRYSlVCR0Yyc29hLXlzQzZUTXUya1A3WjFabmdyRTFMdA?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Hong Kong introduces tax break on carried interest aimed at reshaping private-equity fund strategy",
+      "summary": "Hong Kong has introduced a tax break on carried interest that is expected to reshape how private equity funds structure their strategies in the territory, DealStreetAsia reports.",
+      "why_it_matters": "A more favourable tax treatment for carry gives Hong Kong a tool to compete with Singapore for PE fund domiciliation, at a time when fund managers are reassessing where in Asia to base new vehicles.",
+      "summary_ja": "香港はキャリード・インタレストに対する税制優遇制度を導入し、プライベートエクイティ・ファンドの戦略を変える可能性があるとDealStreetAsiaが報じた。",
+      "why_it_matters_ja": "キャリーへの税制優遇が手厚くなることで、香港はファンドの拠点選びでシンガポールと競う手段を得る。アジアでファンドの組成地を見直す動きが続く中、この制度変更は意味を持つ。",
+      "status": "new",
+      "prev": null,
+      "key": "hk-carry-tax-break",
+      "ids": [
+        "b29b541a423ad2"
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc2ZMakNCM2VMY2d4dGhfR1lvMGN0b195RWNlZUhFb192RElVMzhRX1ViVFUwVE4xNVZ0TGxyTmVRb3lyeVVzOE9PVzZ5UzRXaVZVdWVDNlM2UVBSX19iYVUwNHFYOE5NUXBsT3R6cFlId09rRGFoRGNtVDdlZ1gyREQ3NmU?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Ingenia rejects Discovery Parks' $720m takeover proposal, shares fall to six-year low",
+      "summary": "Australia's Ingenia Communities has rejected a $720m buyout proposal from Discovery Parks, with shares falling to a six-year low on the news, Japanese-language wire reports said. The approach follows Warburg Pincus's withdrawal of its own $1.5bn bid for Ingenia and the end of its bidding contest with AVID earlier this month.",
+      "why_it_matters": "A third suitor's rejected approach, at a price far below Warburg Pincus's earlier bid, suggests the market sees declining takeover value for Ingenia even as consolidation interest in the Australian retirement and holiday-park sector persists.",
+      "summary_ja": "オーストラリアのIngenia Communitiesは、Discovery Parksによる7億2000万ドルの買収提案を拒否し、株価は6年ぶりの安値まで下落したと日本語報道が伝えた。この提案は、ウォーバーグ・ピンカスが15億ドルの買収案を撤回しAVIDとの争奪戦を終えた直後に出された。",
+      "why_it_matters_ja": "ウォーバーグの提示額を大きく下回る水準での3番目の買収提案が拒否されたことは、Ingeniaに対する買収価値を市場がより低く見ていることを示す一方、豪州のリタイアメント・ホリデーパーク業界では統合への関心が残っていることも示す。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-07-1230",
+        "index": 0
+      },
+      "key": "warburg-ingenia-withdrawal",
+      "ids": [
+        "083e0fcf39874a"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMQ0hkaTNkdTJHbkRERTQ5TlpsTE9oT1BTT1kzVXVnTFBoNGlEY3ExMm8wMTVSNWF6di1JOEtyRGdxb090aWpzU2xndnladlBvcWdYdThZUzJrMlRWck9KNjlLRURfZTlrVEowdjZFRng?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Hanwa Homes to fully acquire Osaka-area builder Kansai Home, expanding from exteriors into real-estate development",
+      "summary": "Hanwa Homes is making Kansai Home, a homebuilder in southern Osaka, a wholly owned subsidiary, according to Japanese-language wire reports. The reports describe the move as expanding Hanwa Homes from exterior-construction work into real-estate development, with an eye on redevelopment opportunities tied to municipal mergers in the area.",
+      "why_it_matters": "The deal lets Hanwa Homes move up the value chain from subcontracted exterior work to owning development projects outright, positioning it to capture redevelopment opportunities as nearby municipalities consolidate.",
+      "summary_ja": "ハンワホームズは南大阪の住宅メーカー、関西ホームを完全子会社化すると日本語報道が伝えた。報道はこれを外構工事事業から不動産開発事業への領域拡大と位置づけ、市町村合併に伴う再開発機会も見据えているとしている。",
+      "why_it_matters_ja": "この買収によりハンワホームズは外構工事の受注立場から、開発事業そのものを担う立場へ移行できる。周辺市町村の合併が進む中、再開発機会を取り込む布陣を整えることにもなる。",
+      "status": "new",
+      "prev": null,
+      "key": "hanwa-homes-kansai-home",
+      "ids": [
+        "48ad31a5beca7b",
+        "98d4c013bac354"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other",
+        "Real Estate"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wNlJaSXFIcTA5LS1OY0Y2UkR6X2hVNVZRWmYyVzRGMEZjZVJ6bGNGUnRNMG5HTkctUkdlM05yRGc1cnhGX3N2SmtyMk5KT04yOFIzXw?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VRTBYcldqSUo3WWNtU2xBZHM1NFJIX1V6R2FaZk9GaTgxRnVkRXFFckM2c3JiUmNXcFNaaUcxemFrb3IzakZ0elNZTHgyRVlVYlQ1cFRWZE5adURFN3QxZVl3d1d4NTduT2ZwNA?oc=5"
+        }
+      ]
+    }
+  ]
+}
