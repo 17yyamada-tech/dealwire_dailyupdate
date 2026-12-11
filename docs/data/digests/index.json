@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-11-1530",
+      "label": "11 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-11T07:34:31Z",
+      "items": 4,
+      "headlines": [
+        "Temasek and Universal Music Group launch $800m joint venture to invest in Chinese music catalogues",
+        "Korea Investment Holdings agrees to buy Cardif Life Insurance for about ¥9.7bn, entering life insurance",
+        "Triide acquires Innovare, expanding APAC business-services platform to 14 jurisdictions"
+      ]
+    },
+    {
       "id": "2026-12-11-1230",
       "label": "11 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-11T04:34:14Z",

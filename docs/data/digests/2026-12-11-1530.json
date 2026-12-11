@@ -1,0 +1,138 @@
+{
+  "edition": "2026-12-11-1530",
+  "edition_label": "11 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T07:34:31Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "Temasek and Universal Music Group launch $800m joint venture to invest in Chinese music catalogues",
+      "summary": "Temasek has formed a joint venture with Universal Music Group with a proposed US$800 million initial commitment to invest in music catalogues, Business Times reported, with CNA describing the vehicle as targeting Chinese music catalogues specifically.",
+      "why_it_matters": "The tie-up gives Temasek direct exposure to music-rights assets in China through a strategic partner, part of a broader trend of institutional investors treating song catalogues as a yield-bearing alternative asset class.",
+      "summary_ja": "テマセクはユニバーサル・ミュージック・グループと合弁事業を設立し、音楽カタログへの投資に向けて初期コミットメント8億米ドル規模を計画していると、ビジネスタイムズが報じた。CNAの報道では、同合弁は中国の音楽カタログを対象とするとされている。",
+      "why_it_matters_ja": "この提携により、テマセクは戦略的パートナーを通じて中国の音楽権利資産への直接的な関与を得る。機関投資家が音楽カタログを利回りを生む代替資産として扱う動きが広がる中での一手である。",
+      "status": "new",
+      "prev": null,
+      "key": "temasek-umg-china-music-jv",
+      "ids": [
+        "7c9016f4df1a05",
+        "fb89dbd0256310"
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [
+        "SG",
+        "SEA",
+        "HK/CN"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/temasek-forms-joint-venture-universal-music-invest-music-catalogues"
+        },
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/temasek-universal-music-group-launch-china-venture-6709861"
+        }
+      ]
+    },
+    {
+      "headline": "Korea Investment Holdings agrees to buy Cardif Life Insurance for about ¥9.7bn, entering life insurance",
+      "summary": "Korea Investment Holdings has agreed to acquire Cardif Life Insurance, Japanese-language wire reports said, in a deal valued at about ¥9.7bn. The reports describe the purchase as the group's long-sought entry into the life insurance business after roughly two years of deliberation.",
+      "why_it_matters": "The deal lets a securities-led financial group add underwriting capability alongside its existing brokerage and asset-management businesses, broadening its push into full-service financial services.",
+      "summary_ja": "韓国投資金融（Korea Investment Holdings）がカーディフ生命保険を約97億円で買収することで合意したと日本語報道が伝えた。報道はこれを、約2年の検討を経た生命保険事業への長年の悲願の実現と位置づけている。",
+      "why_it_matters_ja": "この買収により、証券業を中核とする金融グループは既存の証券・資産運用事業に保険引受機能を加えることになる。総合金融サービスへの展開を広げる動きの一例である。",
+      "status": "new",
+      "prev": null,
+      "key": "korea-investment-cardif-life",
+      "ids": [
+        "8003a2233c3a48",
+        "8e3a512a0a5ca7"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16cE9DV3lud0tXNFd1OGJsYTVqd0VYQVZISHlrMF85TE1DeTl5enlLc1RyZHpwLXNJaHcwSjRpTkRZcy1jNVppSl9iQzhSUHM?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xcXdFZnVxU050OTRjcHV3akRKVy1Idm5QOVVsYTZCOGloNUZmU1lNZEVfN0RpdHd5ZW1rRGhZajFZTEktTW1MU1YxXzYyV29YM2szbVl4WUJPVEFHeU8zWTRERThxanU4MHlBZEE0Z2FsZG1K?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Triide acquires Innovare, expanding APAC business-services platform to 14 jurisdictions",
+      "summary": "Triide has acquired Innovare, expanding its Asia-Pacific business-services platform to 14 jurisdictions, according to a press release carried by Kyodo PR Wire and other Japanese-language wire reports.",
+      "why_it_matters": "The deal adds regional scale to Triide's compliance and corporate-services footprint at a time when multinational clients are consolidating around providers that can cover multiple jurisdictions rather than using local specialists market by market.",
+      "summary_ja": "Triideはイノバーレ（Innovare）を買収し、アジア太平洋地域のビジネスサービス・プラットフォームの展開先を14の管轄区域に拡大したと、共同通信PRワイヤーなど日本語報道が伝えた。",
+      "why_it_matters_ja": "この買収によりTriideは地域のコンプライアンス・コーポレートサービス事業の規模を拡大する。多国籍企業の顧客が市場ごとの現地専門業者ではなく、複数拠点を一括してカバーできるプロバイダーへ集約する動きが進む中での一手である。",
+      "status": "new",
+      "prev": null,
+      "key": "triide-innovare-apac-expansion",
+      "ids": [
+        "2de3ba034eaf26",
+        "16b236d030f7ba"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "TMT",
+        "Financials",
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBseDdoU29FX2stN25pM0JxU1JlbUdJX3h6NkhwcEliaFFVUURDdXcxWlhTbVJHMzN5VC1xX2pjbXNVYXVQa0VBWkM2NTBoWXRxYWlrbzJQSlBSTExsTnpQVGMwamV6WEhZ?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MVXQ2bkFxTkZKMU1QUE4xTC1mRnd0VkkyZE53bHFwajNiVGl2cm5ISVZad1RBYnJCVEozZE5PQW1EakR1cHNpZVBFb1k1d2YyOGdKMWpMSllxSzNh?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Tomoku acquires Vietnam's PHUC HAO Packaging, adding a subsidiary production base",
+      "summary": "Tomoku has acquired shares in PHUC HAO Packaging Investment JSC, a Vietnamese packaging company, making it a subsidiary, according to a Tokyo Stock Exchange filing.",
+      "why_it_matters": "The purchase gives Tomoku a direct manufacturing base in Vietnam, extending its packaging operations beyond Japan as supply chains in the sector diversify across Southeast Asia.",
+      "summary_ja": "トーモクはベトナムの包装会社PHUC HAO PACKAGING INVESTMENT JSCの株式を取得し、子会社化したと東京証券取引所への開示で発表した。",
+      "why_it_matters_ja": "この買収によりトーモクはベトナムに直接の生産拠点を持つことになり、国内に留まらない包装事業の展開を進める。東南アジアでの包装分野のサプライチェーン多様化が進む中での動きである。",
+      "status": "new",
+      "prev": null,
+      "key": "tomoku-phuc-hao-vietnam",
+      "ids": [
+        "e50e2de63dd972"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBObEhQUWhrM3JiUXBMYnNBZDhvaDE3QmlXRTlnRktFTENaMFp2a3EybHllakh0N0hCbzhxZzdaRVRnZVFvX2ExUFJZRElVU1J0UG8weFBTV1hVeGRBTzdnUV9RVEFDdHZ5emc?oc=5"
+        }
+      ]
+    }
+  ]
+}
