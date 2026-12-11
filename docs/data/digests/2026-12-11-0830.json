@@ -1,0 +1,301 @@
+{
+  "edition": "2026-12-11-0830",
+  "edition_label": "11 Dec 2026 · 08:30 SGT",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T00:40:55Z",
+  "reading_minutes": 5,
+  "items": [
+    {
+      "headline": "Bausch Health proposes $7.00-a-share, all-cash bid for Vanda Pharmaceuticals",
+      "summary": "Bausch Health has proposed an all-cash acquisition of Vanda Pharmaceuticals at $7.00 per share, a 66% premium to Vanda's prior closing price and an 80% premium to its 30-day volume-weighted average price as of November 30. Bausch said the roughly $423 million proposal would be fully funded from cash on hand with no financing condition. Vanda's shares jumped 40% after the approach became public.",
+      "why_it_matters": "The scale of the premium, offered with no financing contingency, signals how urgently Bausch wants this deal done, and now puts the decision on Vanda's board: engage, or hold out for more.",
+      "summary_ja": "Bausch Healthはヴァンダ・ファーマシューティカルズを1株7.00ドルの全額現金で買収する提案をした。直前終値に対し66%、11月30日時点の30日間出来高加重平均価格に対し80%のプレミアムとなる。バウシュは約4.23億ドルの提案を手元資金で全額調達し、資金調達の条件は付けないとしている。買収提案の発表後、ヴァンダ株は40%急騰した。",
+      "why_it_matters_ja": "資金調達条件を付けずにこの規模のプレミアムを提示したことは、バウシュがこの買収を急いでいることを示しており、ヴァンダの取締会は応じるかより高い提案を求めるかの判断を迫られる。",
+      "status": "new",
+      "prev": null,
+      "key": "bausch-vanda-pharmaceuticals",
+      "ids": [
+        "07ee8dd453fd22",
+        "86acd9608a2955",
+        "624aef58cb422c"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/bausch-health-announces-proposal-to-acquire-vanda-pharmaceuticals-for-7-00-per-share-in-an-all-cash-transaction-302962703.html"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zdFJKcEFZTmIyVm9xWExmTGlVMlFQY0RYTzdKWUdQM1YwSWNoYnFKOW5ZTXFZUXNTV2w2OUtWdS1FclZMRnFRLTdNSnZhbWdmZ1htVWl5R0tFUWdLd1pSMzBjb0FydTc4dlBvR01oOEZlYlZBZDU5ZA?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTZ2hacmFJeUUtOW5tMHcta3lkMEJkd1V2MV9ER0VMSGtoblFUTHpRY0UtaDNhdnFQWF9TSUFma3NGRHpHeG03ZWk3YWZYMVlmTGlsYUdhal9BemJvVnRzekFpZnY5bmhrQU13RllCTzNwWVhS?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "DeepSeek weighs $250bn valuation for IPO, filing seen as early as February",
+      "summary": "DeepSeek is weighing a valuation of about US$250 billion for an initial public offering, with a listing filing that could come as early as February, according to people familiar with the matter. A source said the company expects recent price increases to give a significant lift to its revenue growth.",
+      "why_it_matters": "A listing of that size would rank among the largest technology IPOs in years and would be an early test of investor appetite for Chinese AI assets under continued cross-border scrutiny.",
+      "summary_ja": "DeepSeekがIPOで約2500億ドルの評価額を検討しており、上場申請は早ければ2月にも行われる見通しだと関係者が明らかにした。関係者によると、同社は最近の値上げが売上成長を大きく押し上げると見込んでいる。",
+      "why_it_matters_ja": "この規模の上場が実現すれば近年最大級のテクノロジーIPOとなり、国境を越えた審査が続く中で中国系AI資産への投資家の需要を試す初期の試金石となる。",
+      "status": "new",
+      "prev": null,
+      "key": "deepseek-ipo-valuation",
+      "ids": [
+        "f539b8e020bb28"
+      ],
+      "categories": [],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/international/deepseek-weighs-us250-billion-ipo-valuation-filing-early-february-people-say"
+        }
+      ]
+    },
+    {
+      "headline": "Infroneer's Maeda Road launches ¥47.7bn tender offer for road-maintenance firm Subaru Kogyo",
+      "summary": "Maeda Road Construction, a subsidiary of Infroneer Holdings, has launched a tender offer for Subaru Kogyo, a road-maintenance company, at ¥7,824 per share, in a deal worth up to ¥47.7 billion that would make it a wholly owned subsidiary. Toho, Subaru Kogyo's current parent, will separately sell its stake to Maeda Road at ¥5,478 per share, a different price from the tender offer.",
+      "why_it_matters": "The deal extends Infroneer's roll-up of road-services firms and gives Maeda Road full control of maintenance capacity without a minority shareholder, while Toho exits a non-core holding at a different price than other shareholders receive.",
+      "summary_ja": "インフロニア・ホールディングス傘下の前田道路は、道路維持管理会社のスバル興業に対し1株7824円、買付総額最大477億円のTOBを実施し、完全子会社化する。東宝は現在の親会社として、保有株をTOBとは別枠で前田道路に1株5478円で売却する。",
+      "why_it_matters_ja": "この買収はインフロニアによる道路関連サービス企業の統合を一段進め、前田道路は少数株主の制約を受けずに維持管理の能力を完全に取り込む一方、東宝は他の株主と異なる価格で非中核資産を手放す。",
+      "status": "new",
+      "prev": null,
+      "key": "maeda-road-subaru-kogyo-tob",
+      "ids": [
+        "8696adc6c53cf8",
+        "81e717c796f915",
+        "d1008c394a3b21"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ3FCWHFVRzduMnRHVU0tNDNYSHdlZUhVOFVYY09JdkNwMG9NNFdCTVZuRDhzVk9YMGdUMEZnNzBubGRjcGdyNUZsMFRualBZalBXejhKZTVDaG41eXN1MG9RUjdhZ0hURmlFaEloSW53OW1tVjIycTJsQkVyak9WZm1HN3JfTU93Rkhr?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZXFQSi1ZZGhZOU5HQ2hucHNxUm9hMFBERlVqNkRLTGREajV1U3hXZ1NiaUFTSlVmdTFvUWZFLUROblBJNURwaUhlcXFuekZ1NHhFLXhQS1dsU2pON0hsZENDbjVNajNpUjJydmJ3Y0V0RnpvU19qS0lET0M1WjhIcGRR0gGHAUFVX3lxTE5HSGlVR2lpeGY4OHh1U29RTU5CMHpEUTl0UHM3d2pJbGZPQ0EzenNxdzJ0VFNjNjAybTVXRXQ0SzF5MnZrb0xXUE4tUGFnMEtCRkROcmZtN29DUXdoMHEwc2M2MXY3UjJXaFNCeE9sdTdTN19Sd2JOSmFiZWM2RWJVNHFVdmktQQ?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZU3VEOXQ1NklST19oNWJ6VC1TM0RsWUpTR0ZFRmtKSEdHQ3o1bTI3MmpOb0k2WHI2ZExkZlZjQWpNakREa2xnaWJkNkg4R1g4ZVAwYjVjVVJ2NWpUS2xBNmlLV0JpaWMwbmJLOA?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Hogan Lovells Cadwalader to combine with Cahill Gordon & Reindel, builds global finance practice",
+      "summary": "Hogan Lovells Cadwalader has announced its intent to combine with Cahill Gordon & Reindel, building on the earlier Hogan Lovells-Cadwalader combination. The firms said the deal would offer end-to-end finance services and create a top global law firm with strength across key G20 economies.",
+      "why_it_matters": "Consolidation among the law firms that structure and finance large M&A deals reshapes the advisory landscape dealmakers rely on, concentrating finance-side legal expertise in fewer, larger platforms.",
+      "summary_ja": "ホーガン・ラヴェルズ・キャドワラダーは、キャヒル・ゴードン・アンド・ラインデルとの統合方針を発表した。これは先に実施されたホーガン・ラヴェルズとキャドワラダーの統合に続くものである。両社は、この統合によりファイナンス分野で一体的なサービスを提供し、主要なG20経済圏で強みを持つ世界的な大手法律事務所を生み出すとしている。",
+      "why_it_matters_ja": "大型M&Aの組成や資金調達を手掛ける法律事務所の統合は、ディールメーカーが依拠する助言業界の構造を変え、ファイナンス分野の専門知識をより少数の大規模プラットフォームに集中させる。",
+      "status": "new",
+      "prev": null,
+      "key": "hogan-lovells-cadwalader-cahill-gordon",
+      "ids": [
+        "d7870b968210c0"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-and-cahill-gordon--reindel-announce-intent-to-combine-302963751.html"
+        }
+      ]
+    },
+    {
+      "headline": "Bristol-Myers Squibb to buy Halia Therapeutics for $1.8bn, betting on blood-cancer pipeline",
+      "summary": "Bristol-Myers Squibb has agreed to acquire Halia Therapeutics in an all-cash transaction valued at $1.8 billion. The deal adds a blood-cancer drug pipeline to Bristol-Myers' portfolio.",
+      "why_it_matters": "The deal adds early-stage hematology assets at a time when large pharma companies are turning to bolt-on acquisitions to refill oncology pipelines ahead of patent expirations.",
+      "summary_ja": "ブリストル・マイヤーズ スクイブは、ハリア・セラピューティクスを総額18億ドルの全額現金で買収することに合意した。この買収により血液がん領域のパイプラインが同社のポートフォリオに加わる。",
+      "why_it_matters_ja": "この買収は、大手製薬会社が特許切れを控えてがん領域のパイプラインを補強するためボルトオン型買収に動く中、血液がん分野の初期段階の資産を取り込むものだ。",
+      "status": "new",
+      "prev": null,
+      "key": "bristol-myers-halia-therapeutics",
+      "ids": [
+        "e9ed9f14faa85c"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84aVQyUEZzeWZxLWN2MU1yQjhGNHdoSTFHcjRJRnZISzNqSFpkNUszWEl5UjExdzhHRFh6VmozbHhLVGY0ckgtM1NsYXNTNDlJT29ma29UN21QakFLam9pRmNtQWJLajJ1WEQzTzljNjB3Y2wy?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Couche-Tard completes acquisition of controlling stake in Poland's Żabka Group",
+      "summary": "Alimentation Couche-Tard has completed its acquisition of a controlling stake in Żabka Group, the Polish convenience retailer. The company described the deal as a transformational combination that creates a stronger platform for convenience-retail growth in Europe.",
+      "why_it_matters": "The deal gives Couche-Tard a foothold in one of Europe's fastest-growing convenience markets and signals continued consolidation appetite even as it separately pursues Cumberland Farms in the US.",
+      "summary_ja": "アリマンテーション・クシュタールは、ポーランドのコンビニエンスストア企業ジャブカ・グループの支配的株式の取得を完了した。同社はこの買収を欧州でのコンビニエンス事業成長のための基盤を強化する「変革的な組み合わせ」と説明した。",
+      "why_it_matters_ja": "この買収によりクシュタールは欧州で最も成長が速いコンビニエンス市場の一つに足場を得ることになり、米国でのカンバーランド・ファームズへの提案を並行して進める中でも、同社の統合意欲が続いていることを示している。",
+      "status": "new",
+      "prev": null,
+      "key": "couche-tard-zabka-stake",
+      "ids": [
+        "6ee2743dcb8962"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/alimentation-couche-tard-completes-acquisition-of-controlling-stake-in-abka-group-302963594.html"
+        }
+      ]
+    },
+    {
+      "headline": "CTBC Financial weighs NT$32bn cash bid for Antai Bank, regulator says no filing yet",
+      "summary": "Media reports said Taiwan's CTBC Financial Holding is considering an all-cash acquisition of Antai Bank worth NT$32 billion. Taiwan's Financial Supervisory Commission said it has not yet received an application for the deal.",
+      "why_it_matters": "The regulator's pushback signals the report is still unconfirmed, but a deal of this size would mark further consolidation among Taiwan's smaller banks.",
+      "summary_ja": "台湾の中信金融控股（CTBC）が、安泰銀行を320億台湾ドルで現金買収することを検討しているとの報道があった。台湾の金融監督管理委員会は、この買収に関する申請はまだ受理していないとしている。",
+      "why_it_matters_ja": "規制当局の反応は、この報道がまだ確定した事実ではないことを示しているが、この規模の買収が実現すれば台湾の中小銀行の再編がさらに進むことになる。",
+      "status": "new",
+      "prev": null,
+      "key": "ctbc-antai-bank-acquisition",
+      "ids": [
+        "d0ca55297c34f6"
+      ],
+      "categories": [],
+      "countries": [],
+      "sectors": [
+        "Financials"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TeFItcXluUllZaUlWSVRFXy1icGlTeXV0aGJQZDlkNTQzMmlRRmoxaWFOaFNpWnBLR2FVcU9MdHFKV0tCOG9HSzNvODVyUUtpTnFaekZPSE1Uc2xIZkx0a1ZLQm5wMmNMSTdla1FOMGZqdlFT?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Blue Owl drops sale of Stack's Asia-Pacific data-centre business",
+      "summary": "Blue Owl Capital has dropped the planned sale of the Asia-Pacific data-centre business of its portfolio company Stack, Bloomberg News reported.",
+      "why_it_matters": "The reversal points to a gap between seller expectations and buyer bids for APAC data-centre assets even as capital keeps flowing into the sector, a signal worth watching for other infrastructure sales in the pipeline.",
+      "summary_ja": "Blue Owl Capitalは、傘下企業Stackのアジア太平洋地域データセンター事業の売却計画を取りやめたと、ブルームバーグ・ニュースが報じた。",
+      "why_it_matters_ja": "この撤回は、資金がデータセンター分野に流入し続ける中でも、アジア太平洋地域のデータセンター資産について売り手の期待と買い手の提示額に差があることを示しており、他のインフラ売却案件の行方を見る上でも注目される。",
+      "status": "new",
+      "prev": null,
+      "key": "blue-owl-stack-apac-datacenters",
+      "ids": [
+        "04a9b9ec35b9e7"
+      ],
+      "categories": [
+        "M&A",
+        "Infra"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/blue-owl-drops-sale-stacks-asia-pacific-data-centers-bloomberg-news-reports-6696551"
+        }
+      ]
+    },
+    {
+      "headline": "TKO denies report of early talks to acquire Formula One for $28bn",
+      "summary": "TKO has denied a media report that it held early-stage talks to acquire Formula One in a deal valued at $28 billion.",
+      "why_it_matters": "The denial doesn't rule out future interest, but it undercuts, for now, speculation about a tie-up between two of the largest properties in global sports and entertainment.",
+      "summary_ja": "TKOは、280億ドル規模でフォーミュラ1を買収する初期協議を行っているとの報道を否定した。",
+      "why_it_matters_ja": "この否定によって将来的な関心が排除されるわけではないが、世界のスポーツ・エンターテインメント業界で最大級の2つの資産の統合をめぐる観測は、現時点では後退した。",
+      "status": "new",
+      "prev": null,
+      "key": "tko-formula-one-talks-denial",
+      "ids": [
+        "7f153e40a94345",
+        "bfe5109aca7689"
+      ],
+      "categories": [],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83d1VUdm5yVWRvNUdrb1lURUZGYnpkMWJNVXdWY1cwRHplSnQ1OTl3bzhRd0psaGVrZzBRREt1MFVVbkhLY2N2UVBTYnFhYmlqcGlyU2JvNGs3WVZZNnl5V0d1MHdlNlZRS0RHMkpzMWhNanht?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FT0FneG5XTXFGWVVuelZQUkNnZnhqWGlPYTQxQzFqX05jdTlRaERDN1BudTc1MlFDWUIyVFliODlVOEkwcDFYWDhRaVo5NmFIT3Q1VExkZlZtaHFYY05jTEV6YzZVT3Z0blRmVVowVkE?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Integral extends Kadoya Seiyu tender offer deadline to December 24",
+      "summary": "Integral has extended the deadline for its tender offer for Kadoya Seiyu to December 24, prolonging a monthslong bidding contest for the Japanese sesame-oil maker.",
+      "why_it_matters": "The extension gives Kadoya Seiyu's board and the rival camp of corporate shareholders more time to maneuver, keeping the outcome of one of this year's longest-running Japanese takeover battles undecided.",
+      "summary_ja": "インテグラルは、かどや製油に対するTOBの期限を12月24日まで延長した。これにより、この日本の胡麻油メーカーをめぐる数カ月にわたる争奪戦がさらに続くことになる。",
+      "why_it_matters_ja": "この延長により、かどや製油の取締会と対抗陣営の法人株主側はそれぞれ駆け引きの時間を得ることになり、今年最も長期化している日本の買収合戦の一つの行方は依然決着していない。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-08-1230",
+        "index": 5
+      },
+      "key": "kadoya-seiyu-tob-bidding-war",
+      "ids": [
+        "da71aab0fddadd"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81OXR1OTlqWFRhcjZPX3d5YVRvOS1qT2IzSUdCOWNPaFZFd0tPaWkwVC1BelBKLWxnRll0a2tIRnVaZy1leHdBY0dYRTNuZHp0TzBEeEJ6eHVNVzQwdEUyQ21MT0pKY1dZdUd2Tg?oc=5"
+        }
+      ]
+    }
+  ]
+}

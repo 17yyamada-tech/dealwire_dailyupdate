@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-11-0830",
+      "label": "11 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-11T00:40:55Z",
+      "items": 10,
+      "headlines": [
+        "Bausch Health proposes $7.00-a-share, all-cash bid for Vanda Pharmaceuticals",
+        "DeepSeek weighs $250bn valuation for IPO, filing seen as early as February",
+        "Infroneer's Maeda Road launches ¥47.7bn tender offer for road-maintenance firm Subaru Kogyo"
+      ]
+    },
+    {
       "id": "2026-12-10-1530",
       "label": "10 Dec 2026 · 15:30 SGT",
       "generated_at": "2026-12-10T07:38:28Z",
