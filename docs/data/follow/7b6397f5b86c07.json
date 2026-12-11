@@ -4,19 +4,19 @@
   "link": "https://www.businesstimes.com.sg/companies-markets/us-dollar-dips-oil-eases-yen-jumps-japan-remarks",
   "source": "The Business Times",
   "published": "2026-09-27T13:31:03Z",
-  "checked_at": "2026-12-11T04:51:33Z",
+  "checked_at": "2026-12-11T07:53:10Z",
   "status": {
-    "as_of": "2026-12-10",
-    "text": "USD/JPY near 161.7 after Fed hiked to 4.00%-4.25% (unanimous) on Dec 9, nearing intervention territory ahead of BOJ's Dec 17-18 meeting, where markets price a hike to 1.5%.",
-    "text_ja": "FRBは12月9日、政策金利を全会一致で4.00~4.25%に上げた。ドル円は161.7円まで上昇し介入警戒圏に接近。日銀は12月17~18日に1.5%利上げが有力視される。",
+    "as_of": "2026-12-11",
+    "text": "USD/JPY hit 161.75 on Dec 10 on a hot US CPI print, then eased below 161.00 on Dec 11 as Tokyo renewed intervention warnings; BOJ seen hiking to 1.5% on Dec 17-18.",
+    "text_ja": "ドル円は12月10日、米CPI高騰を受け161.75円まで上昇。11日は当局の介入警戒発言で161.00円を割った。日銀は12月17~18日に1.5%利上げが有力視される。",
     "refs": [
       {
         "list": "since",
-        "url": "https://piqmarkets.com/story/yen-hits-four-month-low-near-161-7-per-dollar-after-fed-raises-rates"
+        "url": "https://www.fxstreet.com/news/japanese-yen-gains-ground-amid-tokyo-intervention-warnings-boj-rate-hike-expectations-202612110546"
       },
       {
         "list": "since",
-        "url": "https://www.fxstreet.com/news/japanese-yen-underperforms-on-disappointing-domestic-data-fed-decision-looms-202612081812"
+        "url": "https://piqmarkets.com/story/yen-hits-four-month-low-near-161-7-per-dollar-after-fed-raises-rates"
       }
     ]
   },
@@ -87,6 +87,14 @@
     }
   ],
   "since": [
+    {
+      "date": "2026-12-10",
+      "headline": "Hot US CPI print lifts dollar to 21-month high, pushing USD/JPY to fresh high of 161.75 before Tokyo intervention warnings pull it back below 161.00",
+      "summary": "A stronger-than-expected US inflation reading released Dec 10, 2026 lifted the dollar to a 21-month high and pushed USD/JPY to an intraday high of 161.75, before the pair eased back below the 161.00 level on Dec 11 as Japanese officials renewed warnings against excessive, one-sided currency moves, with markets still pricing a BOJ rate hike to 1.5% at the Dec 17-18 meeting.",
+      "summary_ja": "2026年12月10日発表の米インフレ指標が予想を上回り、ドルは21カ月ぶりの高値まで上昇、ドル円は一時161.75円の高値をつけた。その後12月11日には、日本当局が一方的で過度な相場変動への警戒を改めて表明したことで161.00円を割り込む水準まで値を戻した。市場は依然、日銀が12月17~18日の会合で1.5%への利上げに動くと見込んでいる。",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/japanese-yen-gains-ground-amid-tokyo-intervention-warnings-boj-rate-hike-expectations-202612110546"
+    },
     {
       "date": "2026-12-09",
       "headline": "Fed raises rates 25bp to 4.00%-4.25% in unanimous vote, second hike of 2026; yen slides to four-month low near 161.7",
