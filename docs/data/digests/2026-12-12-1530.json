@@ -1,0 +1,79 @@
+{
+  "edition": "2026-12-12-1530",
+  "edition_label": "12 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T07:35:58Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "Kirkbi, Lego's owner, to buy out Blackstone and CPPIB from Legoland operator Merlin",
+      "summary": "Kirkbi, the family holding company that owns Lego, has agreed to acquire the remaining 52.5% of Merlin Entertainments that it does not already own, buying out shareholders including Blackstone and the Canada Pension Plan Investment Board. The deal gives Kirkbi full ownership of Merlin, which operates the Legoland theme parks.",
+      "why_it_matters": "The buyout ends sponsor ownership of one of the world's largest theme-park operators and ties Legoland's expansion more closely to Lego's own brand strategy, while giving Blackstone and CPPIB a clean exit from a consumer asset they held through the pandemic downturn.",
+      "summary_ja": "レゴの持ち株会社カービーは、ブラックストーンやカナダ年金制度投資委員会（CPPIB）を含む株主から、マーリン・エンターテイメンツの未保有分52.5%を買収することで合意した。これによりカービーはレゴランドを運営するマーリンを完全子会社化する。",
+      "why_it_matters_ja": "この買収により世界最大級のテーマパーク運営会社からスポンサー系資本が退き、レゴランドの拡大戦略はレゴ本体のブランド戦略とより緊密に結び付く。ブラックストーンとCPPIBは、コロナ後の消費関連資産から明確な出口を手にする。",
+      "status": "new",
+      "prev": null,
+      "key": "kirkbi-merlin-legoland-buyout",
+      "ids": ["26aeea7d8d0a9e"],
+      "categories": ["M&A", "PE"],
+      "countries": ["SG", "SEA"],
+      "sectors": ["Other"],
+      "links": [
+        {"source": "The Business Times", "url": "https://www.businesstimes.com.sg/companies-markets/lego-owner-buy-blackstone-cppib-out-legoland-operator"}
+      ]
+    },
+    {
+      "headline": "PAG to become top shareholder of Evergrande Property Services via HK$4.03bn tender offer priced about 30% below market",
+      "summary": "PAG, the Hong Kong-based private equity firm, is making a tender offer worth HK$4.026bn to become the largest shareholder of China Evergrande's property-services arm. The offer price sits roughly 30% below the stock's market price, according to Japanese-language wire reports.",
+      "why_it_matters": "A discounted tender for a stake tied to the defaulted developer is a concrete sign of outside capital stepping into the wreckage of China's property crisis, and marks PAG as a buyer willing to take a control position in distressed China real-estate services.",
+      "summary_ja": "香港を拠点とするプライベートエクイティ運用会社の太盟（PAG）は、中国恒大（エバーグランデ）系の不動産管理会社の筆頭株主となるため、40.26億香港ドル規模の公開買付けを実施する。買付価格は市場価格より約3割低いと日本語報道が伝えている。",
+      "why_it_matters_ja": "経営破綻した恒大グループに連なる企業の株式を市場価格より大幅に低い価格で買い取る動きは、中国不動産危機の残存資産に外部資本が入り込んでいる具体例だ。PAGが不良化した中国不動産サービス事業に対して支配的な出資を取りにいく姿勢を示している。",
+      "status": "new",
+      "prev": null,
+      "key": "pag-evergrande-property-stake",
+      "ids": ["cb9ab70fae7c7e"],
+      "categories": ["M&A"],
+      "countries": ["HK/CN"],
+      "sectors": ["Other"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nblVFOGFObVZTUjJzeW1hdjkwTnZnRkVuT1FzWkp6Ml91bTNSbUVCbVYwTWswM3VPUWFuV0JBdGVDekoyX213OWtOVXBKWFZpVGM4ajBmNzFVemNjQTRPeGtuakw0Rzc3dk43dXhLeFlBdnFv?oc=5"}
+      ]
+    },
+    {
+      "headline": "Itochu-led group names Iino Kaiun as partner in ¥100bn purchase of Singapore's largest small-LPG carrier operator",
+      "summary": "Itochu's consortium of four Japanese companies has been identified more specifically as including Iino Kaiun, and the target has been named as Singapore's largest operator of small liquefied-gas carriers. The roughly ¥100bn deal, first reported without these details, is framed as expanding the group's regional energy transport network.",
+      "why_it_matters": "Naming the partner and confirming the target's position as the top operator in a niche gas-shipping segment sharpens the strategic picture: Japanese trading houses are consolidating direct control of energy transport capacity in Southeast Asia rather than relying on third-party carriers.",
+      "summary_ja": "伊藤忠商事を含む日本企業4社による買収について、新たに飯野海運が参加企業として明らかになり、買収対象もシンガポール最大の小型液化ガス船運航会社と特定された。約1000億円規模とされるこの買収は、当初は詳細不明のまま報じられていたが、地域のエネルギー輸送網拡大策と位置づけられている。",
+      "why_it_matters_ja": "参加企業名と買収対象の市場での位置付けが明らかになったことで、戦略的な狙いがより鮮明になった。日本の商社は東南アジアのエネルギー輸送能力を外部の運航会社に頼らず自前で握ろうとしている。",
+      "status": "update",
+      "prev": {"edition": "2026-12-11-1230", "index": 2},
+      "key": "itochu-sea-shipping-acquisition",
+      "ids": ["10be85c4d13cc1", "3b9ddc0e50d2e1"],
+      "categories": ["M&A"],
+      "countries": ["JP", "SG", "SEA"],
+      "sectors": ["Energy"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KcThqdFFoS2JYOVVsV2dtdnpwMndzZk9MeFVBWG9zY0lQeWVyLUlvWVN0WGtsZnhsZG5GSWNtRDdkUUJDVjRIeFVScVRYSlVCR0Yyc29hLXlzQzZUTXUya1A3WjFabmdyRTFMdA?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FMGZIeFRfLW5OcWwybFZVYl9kTF9fRFV6X1lRR1kyRmN2Qms1UDdEMTRHcG1FREc3VHhRQXVPcUJ6UkNqTklLeGhqOA?oc=5"}
+      ]
+    },
+    {
+      "headline": "Coconala to acquire AI-agent developer Laplas as a subsidiary, funding part of the deal with its own shares",
+      "summary": "Coconala, the Tokyo-listed skills marketplace operator, is acquiring AI agent developer Laplas and making it a subsidiary. Regulatory filings describe the purchase alongside a third-party allotment disposal of treasury shares, indicating part of the consideration is being funded with Coconala's own stock.",
+      "why_it_matters": "The deal gives a gig-platform operator in-house AI-agent development capability as marketplace companies look to add automation tools, and the use of treasury shares as consideration points to a capital-light way for a mid-cap tech company to fund a bolt-on acquisition.",
+      "summary_ja": "スキルマーケットプレース運営のココナラ（東証上場）は、AIエージェント開発企業ラプラスを子会社化する。開示資料によると、この買収は自己株式の第三者割当による処分と併せて実施され、対価の一部をココナラ自社株で充てる構成になっている。",
+      "why_it_matters_ja": "この買収によりマーケットプレース運営会社が自前のAIエージェント開発力を得ることになり、プラットフォーム各社が自動化機能の取り込みを急ぐ流れに沿う。自己株式を対価に使う手法は、中型テック企業が小規模買収の資金を手元現金に頼らず調達する一つのやり方を示している。",
+      "status": "new",
+      "prev": null,
+      "key": "coconala-laplas-subsidiary",
+      "ids": ["d1322986401173", "e850fc20ba1d54"],
+      "categories": ["M&A"],
+      "countries": ["JP"],
+      "sectors": ["AI & Semis", "TMT", "Other"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84Mk1BU080OXc1aVRiNGs5bVBtQmRpRHNfazJ2TXlnazZRSVRTWkNrdDJDMlRVb0Fxd1JnZTZrUWdlZXZGYkpYWjlzLVZWSzN3TlhPWFJuYktBZHVHdUVF?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sWDVFSVhaTVJiV0ZCeEpwLWhNcVlRSEk3eVhpYkI5WnRLOW1WNzhTNzRuNjhHRVNUdUk5V0lnSHVOM013cWJlVFZacUZiLXpTbk9PQUhqd2lJS0dUV1lyVDJqV1Bxak54eWc?oc=5"}
+      ]
+    }
+  ]
+}
