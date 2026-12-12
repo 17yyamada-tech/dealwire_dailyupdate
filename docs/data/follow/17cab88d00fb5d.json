@@ -4,9 +4,9 @@
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Lc3RjdmdYb3pWWG9zN1ljaWU2ZE00alZ3QmpOaG1aekJBcXpBM3Fja0d1a1JjY2hWSmlmemlXbVI0azR3dURvQUx6NGtZbVZhMkpDSnJ2cTA2NUdMLUR4NU9ha181YXllZkJnb0xZV0JndFVGWWV4T19lOHphWTQ?oc=5",
   "source": "Japan M&A",
   "published": "2026-09-27T10:00:23Z",
-  "checked_at": "2026-12-11T07:53:10Z",
+  "checked_at": "2026-12-12T00:52:24Z",
   "status": {
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-12",
     "text": "Expanding into banking via multiple pending deals: Payward won conditional OCC approval (Dec 4) to charter a digital-asset trust bank, while its Saldo Bank and Tribe Capital acquisitions remain unclosed, expected in 2027.",
     "text_ja": "Paywardは複数の銀行関連買収を進行中。12月4日に米OCCから信託銀行設立の条件付き認可を取得。サルドバンクとトライブ・キャピタルの買収は未完了で2027年中の完了を見込む。",
     "refs": [
@@ -67,6 +67,14 @@
     }
   ],
   "since": [
+    {
+      "date": "2026-12-08",
+      "headline": "Kraken goes live for UAE clients with AED spot and margin trading after VARA Full Market Approval",
+      "summary": "Kraken, operated by Payward, announced on December 8, 2026 that it went live for clients in the UAE following the Full Market Approval it received from Dubai's Virtual Assets Regulatory Authority; retail and professional clients can trade spot and margin in AED-denominated pairs and fund and withdraw in dirhams, with institutional access through OTC and Kraken Prime.",
+      "summary_ja": "Payward傘下のクラーケンは2026年12月8日、ドバイの仮想資産規制当局(VARA)から得た本免許を受けてUAEでのサービス提供を開始したと発表した。リテール・プロフェッショナル向け顧客はAED建てペアでスポット・マージン取引ができ、ディルハムでの入出金も可能。機関投資家にはOTCとKraken Prime経由でアクセスを提供する。",
+      "source": "Kraken (press release)",
+      "url": "https://blog.kraken.com/news/kraken-goes-live-in-the-uae"
+    },
     {
       "date": "2026-12-04",
       "headline": "Payward wins conditional OCC approval to charter Payward National Trust Company for digital-asset custody",
