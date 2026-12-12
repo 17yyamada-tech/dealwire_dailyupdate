@@ -1,0 +1,293 @@
+{
+  "edition": "2026-12-12-0830",
+  "edition_label": "12 Dec 2026 · 08:30 SGT",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T00:37:06Z",
+  "reading_minutes": 4,
+  "items": [
+    {
+      "headline": "Altria and Japan Tobacco said to plan joint bid worth more than ¥5tn for UK's Imperial Brands",
+      "summary": "Altria and Japan Tobacco are preparing a joint takeover proposal for UK cigarette maker Imperial Brands worth more than ¥5tn, Nikkei Asia reported. The approach would combine the two companies' resources for one of the largest cross-border tobacco deals in years.",
+      "why_it_matters": "A joint bid spreads the financing load and lets JT add international brands without overextending its own balance sheet, underscoring continued consolidation appetite even as cigarette volumes decline structurally.",
+      "summary_ja": "アルトリアと日本たばこ産業（JT）は、英たばこ大手インペリアル・ブランズに対し5兆円超の共同買収提案を準備していると日経アジアが報じた。両社の資本を組み合わせ、近年最大級のクロスボーダーたばこ取引となる見通し。",
+      "why_it_matters_ja": "共同提案により資金負担を分散し、JTは自社のバランスシートを過度に拡大せずに海外ブランドを取得できる。紙巻きたばこの販売量が構造的に減少する中でも、業界の統合意欲が続いていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "altria-jt-imperial-brands-bid",
+      "ids": [
+        "6d3703835330f1",
+        "5e295b79f04f08"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Consumer"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RS09aeGNpMXFLNU12MDVjZTZMSHF4T0Y0dDhHU0tGdEo0T3FPSXE3amdqU3RST0dnTEE0WGJTbFhEV0FhelE0bkpHMXJUN2FHS1MtVklHWjNuWWpiLWpmQlBzejhnN05UMjhfbA?oc=5"
+        },
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/altria-japan-tobacco-plan-joint-takeover-bid-uks-imperial-brands-nikkei-asia-reports-6710686"
+        }
+      ]
+    },
+    {
+      "headline": "TEPCO moves toward full privatisation plan with Japanese government retaining majority stake",
+      "summary": "Tokyo Electric Power is reportedly advancing a plan to take its holding company private, with the Japanese government retaining a majority stake and outside capital brought in alongside it. Reports say the overall shape of the tie-up is becoming clear, with the heavy financial burden of TEPCO's nuclear business cited as a driver.",
+      "why_it_matters": "Moving from a non-nuclear-unit capital tie-up to a full take-private of the holding company would be a much larger restructuring of Japan's biggest utility, setting a precedent for how the state balances outside capital against strategic control of nuclear liabilities.",
+      "summary_ja": "東京電力は、持株会社を非公開化する計画を進めていると報じられた。日本政府が過半数の株式を維持し、外部資本も導入される見通し。提携の全体像が判明しつつあり、原子力事業の重い財務負担が背景にあるとされる。",
+      "why_it_matters_ja": "非核事業への資本提携から持株会社全体の非公開化へと話が広がったことで、日本最大の電力会社の再編はより大規模なものになる。国が原子力負債への戦略的統制と外部資本導入をどう両立させるかの先例となる。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-10-0830",
+        "index": 6
+      },
+      "key": "tepco-nonnuclear-holdco-stake",
+      "ids": [
+        "d1aec94b7ad4b8",
+        "3472f053271d57",
+        "363b34f682205c"
+      ],
+      "categories": [
+        "M&A",
+        "PE"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Energy"
+      ],
+      "links": [
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZRGN4M3B3eU5rY1A5bmpBNzJnY19VSlFjUE5uSU4zUGd5c3NaOWd0Z0VWZDJIY3hXQjBHcHdoYWRvX0pmQTNCRS1jNmc3d3NZaXhyYVBWZGM?oc=5"
+        },
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJajhRdGpFVTFuSUhZN2RVZmhvU29DZE01M3haVnJBWDdwcEFtR1FpQ3BoSVQxSWFZV1drUU5vX2pnWWlaUVExaHB3ZFl5dw?oc=5"
+        },
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FZGUyQWJnVkZ2SDZwcFotdzczT2w3WWF3di1qOWVKSk50bTluSjdGSUlybXlUU0xGRzlGOE5wSlhsNnpKTXhDNkpiRHBTN2xxU09PdkxaRm5QT3dXWkVVN3pzLTBuXzN1RWZlT3pVUUVxRzR3YWc?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Kakaku.com board formally recommends EQT's ¥3,750 tender offer, ends review of rival LINE Yahoo-Bain proposal",
+      "summary": "Kakaku.com's board withdrew its neutral stance and formally recommended shareholders tender into EQT's ¥3,750-a-share offer, ending its review of the rival proposal backed by LINE Yahoo and Bain Capital. The decision follows weeks of a competing-bid process between the two camps.",
+      "why_it_matters": "A formal board recommendation removes the main source of uncertainty in this long-running take-private battle and clears the path for EQT's tender to close near the current price, barring a late change of heart from shareholders.",
+      "summary_ja": "カカクコムの取締役会は中立の立場を撤回し、ＥＱＴによる1株3750円のＴＯＢへの応募を正式に推奨した。これにより、ＬＩＮＥヤフーとベイン・キャピタルが支援する対抗提案の検討は終了した。両陣営による買収合戦が数週間続いていた。",
+      "why_it_matters_ja": "取締役会による正式な推奨によって、長期化していた非公開化争いの主な不確実性が取り除かれ、株主の心変わりがない限り、ＥＱＴのＴＯＢが現行価格近辺で成立する道が開けた。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-10-0830",
+        "index": 5
+      },
+      "key": "kakaku-com-eqt-tob-raise",
+      "ids": [
+        "a0904361fa5023",
+        "e6c67b1d43758b"
+      ],
+      "categories": [
+        "M&A",
+        "PE"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fVTNCYWpXdVhTX3lrRmtSN3RyNEprQmpGS2V3dXAxczlLV1Rad2RmbHRiR25ybFpjVFMtSlktNmd1RzczZTVPb1B3N3FPU1BTeU9rbFlscjdQUDhPOWdhZ0lXT1V3X2hMUTNtRQ?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BelJiODhjWDgyY29OQk1rNDk4UTdmQUVZRkk4NnRUNEpEU0huQ0ZKdzZEcjBqRGY5TVBjdXdRQlYyeE5BcHpYeDdNcm5SR3dTMzFN?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Temasek's Mapletree Investments said to have filed for Singapore IPO, could list as early as Q1",
+      "summary": "Temasek-linked Mapletree Investments has filed for an initial public offering in Singapore and may list as early as the first quarter, Bloomberg reported. No pricing or size details were disclosed.",
+      "why_it_matters": "A Mapletree listing would be one of the largest Singapore IPOs in years and a test of local market appetite for a major real estate platform, with implications for how other Temasek-linked portfolio companies approach going public.",
+      "summary_ja": "テマセック系のメープルツリー・インベストメンツがシンガポールでの新規株式公開（IPO）を申請したと、ブルームバーグが報じた。早ければ来年第1四半期に上場する可能性があるという。価格や規模の詳細は明らかになっていない。",
+      "why_it_matters_ja": "メープルツリーの上場が実現すれば、近年のシンガポールにおける最大級のIPOの一つとなり、大手不動産プラットフォームに対する現地市場の需要を試す試金石となる。テマセック系の他の投資先企業が新規上場をどう検討するかにも影響しうる。",
+      "status": "new",
+      "prev": null,
+      "key": "mapletree-sg-ipo-filing",
+      "ids": [
+        "3bed6b8ef6fc91"
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Real Estate"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/property/temaseks-mapletree-investments-said-have-filed-singapore-ipo-bloomberg"
+        }
+      ]
+    },
+    {
+      "headline": "Iyogin Holdings to fully absorb Ehime Bank via share exchange, creating a ¥12tn-plus asset lender",
+      "summary": "Iyogin Holdings plans to make Ehime Bank a wholly owned subsidiary through a share exchange, creating a combined regional lender with total assets exceeding ¥12tn. The deal is part of continuing consolidation among Japan's regional banks.",
+      "why_it_matters": "The combination adds to a wave of regional bank mergers in Japan as lenders seek scale to cope with thin margins and shrinking local populations, and may put pressure on other mid-sized regional banks to pursue similar tie-ups.",
+      "summary_ja": "いよぎんホールディングスは株式交換を通じて愛媛銀行を完全子会社化する計画。統合後の総資産は12兆円を超える規模の地方銀行グループとなる。日本の地方銀行で続く統合の動きの一環。",
+      "why_it_matters_ja": "低金利と地域人口の減少に対応するため規模を追求する動きが地方銀行の間で広がっており、今回の統合はその流れを強めるものだ。他の中堅地方銀行にも同様の提携を検討する圧力となりうる。",
+      "status": "new",
+      "prev": null,
+      "key": "iyogin-ehime-bank-merger",
+      "ids": [
+        "8289871d1ff0b6"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlYWlKRW1BYVBwY0xnQjl3ZzJldkpIUUFObjNsdmlpcHhZcHQ0MzZsYUVmYWRpUEtWMUFQWWJFREYtTTJHOHUwTVVNMHpyZzltbzNydmdyelJEdU03SWc4c3FtTjllSndqb3hEdTh5ZFdoaU0?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Hokuyo Bank to take Career Bank fully private via ¥1,755-a-share tender offer",
+      "summary": "Hokuyo Bank plans to make Career Bank a wholly owned subsidiary through a tender offer at ¥1,755 per share. No other deal terms were disclosed.",
+      "why_it_matters": "The deal is a smaller-scale example of the same consolidation pressure reshaping Japan's regional and specialty banking sector, as larger players absorb smaller niche lenders.",
+      "summary_ja": "北洋銀行は1株1755円のＴＯＢを通じてキャリアバンクを完全子会社化する計画。その他の取引条件は明らかにされていない。",
+      "why_it_matters_ja": "規模の大きな銀行が小規模な専門金融機関を取り込む動きは、日本の地方・専門金融セクターを再編している統合圧力の一例であり、今回はその小規模版といえる。",
+      "status": "new",
+      "prev": null,
+      "key": "hokuyo-career-bank-tob",
+      "ids": [
+        "63370b56a55ae8"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rWkJ0TEEtZWMtdGgzLTR3R0pVLXFDc1ctR1dVb3lra1psb09tOTFZdlR2Z2ZWM1VJR2haeEZxTlRhTDJtdkF0R0pkMGo1NGRxUy1uVGNUNGtCVjV4ZHRLMFF1U0VBMF9vNlBvNEN5WVYyc1pO?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Mesh acquires Brazil's Aurex Capital to connect stablecoins directly to the Pix payment network",
+      "summary": "Stablecoin infrastructure firm Mesh has acquired Brazil's Aurex Capital in a deal aimed at connecting stablecoins directly to Brazil's Pix instant-payment network. No financial terms were disclosed.",
+      "why_it_matters": "Linking stablecoins to a major state-backed real-time payment rail like Pix would give crypto issuers a direct bridge into one of the world's largest instant-payment systems, a template other stablecoin players may try to replicate elsewhere.",
+      "summary_ja": "ステーブルコイン基盤企業のMeshは、ブラジルのAurex Capitalを買収した。ステーブルコインをブラジルの即時決済網「Pix」に直接接続することを狙った取引で、財務条件は明らかにされていない。",
+      "why_it_matters_ja": "Pixのような国家主導の大規模なリアルタイム決済網にステーブルコインを直接接続できれば、暗号資産の発行企業にとって世界最大級の即時決済システムへの直接的な入り口となる。他のステーブルコイン事業者が他市場で同様の手法を模倣する可能性もある。",
+      "status": "new",
+      "prev": null,
+      "key": "mesh-aurex-capital-pix",
+      "ids": [
+        "a74b552746f2f9"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "TMT"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94cW5BWFIxeXdEdWJOVUVWLTZzdVltSzg5QVh1NmVnQUhmZ1hUMnZsdHM1RnV4cmxkd3d0bFZmRFRvY3NnZFUwRllWWEljSjkxXzZISF85Qml2SVM1QTVWcVpnQkZPYktCWkRDajBwMVhZTERT?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Sun Pharma completes acquisition of Organon, forming a top-25 global pharmaceutical company",
+      "summary": "Sun Pharma has completed its acquisition of Organon, with the combined group now serving patients across 150 countries and ranking among the top 25 global pharmaceutical companies by the company's own description. Organon separately confirmed the deal's completion in a regulatory filing.",
+      "why_it_matters": "The deal gives Sun Pharma a stronger position in women's health and dermatology and a larger global distribution footprint, part of a broader trend of pharmaceutical consolidation aimed at scale and specialty-therapy depth.",
+      "summary_ja": "サン・ファーマがオルガノンの買収を完了した。同社の説明によれば、統合後のグループは150カ国の患者にサービスを提供し、世界の製薬会社トップ25に入る規模となる。オルガノン側も当局への開示文書で取引完了を確認した。",
+      "why_it_matters_ja": "今回の買収により、サン・ファーマは女性の健康領域や皮膚科領域での地位を強化し、グローバルな販売網を拡大する。規模と専門治療領域の深化を狙う製薬業界全体の統合トレンドの一例でもある。",
+      "status": "new",
+      "prev": null,
+      "key": "sun-pharma-organon-completion",
+      "ids": [
+        "f03c5bd69fbd92",
+        "b409762269f8a1"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Healthcare"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/sun-pharma-completes-acquisition-of-organon-creating-a-top-25-global-pharmaceutical-company-302964592.html"
+        },
+        {
+          "source": "SEC EDGAR 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1821825/000119312526493929/0001193125-26-493929-index.htm"
+        }
+      ]
+    },
+    {
+      "headline": "Line Man Wongnai acquires Health at Work, launching telehealth app Line Man Health",
+      "summary": "Thai superapp operator Line Man Wongnai has acquired Health at Work and will use it to launch a new telehealth app called Line Man Health. No deal terms were disclosed.",
+      "why_it_matters": "The deal extends Line Man Wongnai's platform beyond food delivery and local services into healthcare, a sign that Southeast Asian superapps continue to use M&A to broaden their service bundles rather than build every vertical organically.",
+      "summary_ja": "タイのスーパーアプリ運営会社ラインマン・ワンガーイは、ヘルス・アット・ワークを買収し、新たな遠隔医療アプリ「ラインマン・ヘルス」を立ち上げる。取引条件は明らかにされていない。",
+      "why_it_matters_ja": "この買収により、ラインマン・ワンガーイの事業は食品デリバリーや地域サービスからヘルスケア分野へ拡大する。東南アジアのスーパーアプリが各事業領域を自前で構築するのではなく、M&Aを通じてサービスの幅を広げ続けていることを示している。",
+      "status": "new",
+      "prev": null,
+      "key": "line-man-wongnai-health-at-work",
+      "ids": [
+        "dfcfb3aa7b49e3"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SEA"
+      ],
+      "sectors": [
+        "Healthcare"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZYlUxUW85V1dBVG0yS2w1ZnJSM2Y4Qm90SlEyVVFIbUtoUnEtal9CZW5VbHM5T3RYN3pDLVRwUHFyMlNEVk53SWFGTDhQQjJGcHlWdjJXUDJEa20wTGJ3Y1NiV0lRZ1p3WGtyV0hnZHJTSHlv?oc=5"
+        }
+      ]
+    }
+  ]
+}

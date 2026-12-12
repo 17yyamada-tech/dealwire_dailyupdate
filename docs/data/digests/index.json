@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-12-0830",
+      "label": "12 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-12T00:37:06Z",
+      "items": 9,
+      "headlines": [
+        "Altria and Japan Tobacco said to plan joint bid worth more than ¥5tn for UK's Imperial Brands",
+        "TEPCO moves toward full privatisation plan with Japanese government retaining majority stake",
+        "Kakaku.com board formally recommends EQT's ¥3,750 tender offer, ends review of rival LINE Yahoo-Bain proposal"
+      ]
+    },
+    {
       "id": "2026-12-11-1530",
       "label": "11 Dec 2026 · 15:30 SGT",
       "generated_at": "2026-12-11T07:34:31Z",
