@@ -1,0 +1,61 @@
+{
+  "edition": "2026-12-13-1530",
+  "edition_label": "13 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T07:35:13Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "AstraZeneca nears roughly $10bn deal to buy rare-disease biotech Rhythm Pharmaceuticals, FT reports",
+      "summary": "AstraZeneca is closing in on a deal worth roughly $10bn to acquire Rhythm Pharmaceuticals, a biotech focused on rare genetic diseases, the Financial Times reported. The report did not disclose a per-share price or expected timing.",
+      "why_it_matters": "A deal of this size would rank among the largest rare-disease bolt-ons of the year and extends Big Pharma's push into high-margin genetic therapies ahead of looming patent cliffs.",
+      "summary_ja": "フィナンシャル・タイムズの報道によれば、アストラゼネカは希少疾患領域のバイオテック企業リズム・ファーマシューティカルズを総額約100億ドルで買収する交渉を最終段階に進めている。1株当たり価格や想定時期など詳細は同報道でも明らかにされていない。",
+      "why_it_matters_ja": "この規模の買収が成立すれば今年最大級の希少疾患分野のボルトオン案件となり、特許切れが迫る中でビッグファーマが高収益の遺伝子関連治療へ軸足を移す動きを一段と進めるものとなる。",
+      "status": "new",
+      "prev": null,
+      "key": "astrazeneca-rhythm-pharmaceuticals",
+      "ids": ["218c2f6f66e359"],
+      "links": [
+        {"source": "The Business Times", "url": "https://www.businesstimes.com.sg/companies-markets/consumer-healthcare/astrazeneca-nears-deal-buy-rare-disease-biotech-rhythm-us10-billion-report"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["SG", "SEA"],
+      "sectors": ["Healthcare"]
+    },
+    {
+      "headline": "Young Poong and MBK renew Korea Zinc courtroom fight, allege ₩400bn paid to former Igneo shareholders",
+      "summary": "Young Poong and MBK Partners have revived their legal battle with Korea Zinc over its acquisition of Igneo, alleging the deal involved a payment of about ₩400bn to Igneo's former shareholders and accusing Korea Zinc's side of manipulating the valuation. Korea Zinc has countered that the deal avoided roughly ₩1.1tn in losses, and both sides are now exchanging breach-of-trust and embezzlement allegations, Japanese-language reports say.",
+      "why_it_matters": "The dispute is the latest flashpoint in the long-running battle for control of Korea Zinc between MBK's private-equity-backed camp and founding-family ally Young Poong, and will be watched by investors assessing governance risk in Korean chaebol-linked takeover fights.",
+      "summary_ja": "ヤンポン(永豊)とMBKパートナーズは、高麗亜鉛(コリア・ジンク)によるイグニオ(Igneo)買収をめぐる法廷闘争を再燃させ、同買収でイグニオの旧株主に約4000億ウォンが支払われたと主張し、高麗亜鉛側が評価額を操作したと非難している。これに対し高麗亜鉛側は、この買収により約1兆1000億ウォンの損失を回避したと反論しており、双方が背任・横領の疑いを互いに主張し合っていると日本語メディアが報じている。",
+      "why_it_matters_ja": "この争いは、MBK主導の陣営と創業家側に立つヤンポンとの間で長期化する高麗亜鉛の経営権争いの最新の局面であり、韓国財閥系の買収合戦におけるガバナンスリスクを見極めようとする投資家が注視する展開となる。",
+      "status": "new",
+      "prev": null,
+      "key": "korea-zinc-igneo-litigation",
+      "ids": ["c7f1136b908a5e", "a29d673da7528b"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkSVQ5SDE3UzlMTVY4Y3JsckhKX2RVR2R0SHVWS3hZTnctdGF0eFdjWEFNYk9DYXZhc1IxOGhjT295QjNIMzNVWHQ1dGlUUkdyd2NEcnhmdThaWWpyYm9vZEhUbk9yOW5vZ1BKLUhmc1R0R0gx?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FeV90cGYtSlhwY1owYkV1bW9tRHp3emVkUVZITHdGNkxVMWdWLUE4NnRScHBhb1FJUVNQaWJMWHRiekxJRndfRWJJaEhyeG9WcTgxLWRra0lHZm1DNzdfX29ZZk4wUGpOdnQxakRkWDZ5WjZP?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "SMS to sell and exit MIMS, booking a ¥22.9bn impairment",
+      "summary": "Japanese company SMS is moving to sell its stake in MIMS and withdraw from the business, booking an impairment of about ¥22.9bn, according to Japanese-language media reports. Further transaction details were not disclosed.",
+      "why_it_matters": "The writedown flags execution risk tied to SMS's earlier push into MIMS and will weigh on near-term earnings as the company retreats from the investment.",
+      "summary_ja": "日本語メディアの報道によると、エス・エム・エスはMIMSの株式を売却して同事業から撤退する方針で、約229億円の減損を計上する。取引の詳細についてはこれ以上明らかにされていない。",
+      "why_it_matters_ja": "この減損計上は、エス・エム・エスが過去に進めたMIMSへの投資の実行リスクを浮き彫りにするものであり、同社が投資から退くことで当面の業績の重荷となる。",
+      "status": "new",
+      "prev": null,
+      "key": "sms-mims-divestment-writedown",
+      "ids": ["d762701a38d0ed"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV0ZiUDBXM3VELVNCWmhDcVlEZ3dnQzNZRE9zMkpFMl96LWZHRnppUzduN3ZnaXo4SDBHODA5TEE5aUtaREZveFFqeUVwN3NqRUZxcWhMdDJSMmlWR2ViSWpUWWJIT2Q0M2lUWWV3TTdpOURtRmF1TExNbFRLSzZjWmxhZw?oc=5"}
+      ],
+      "categories": [],
+      "countries": [],
+      "sectors": ["Other"]
+    }
+  ]
+}

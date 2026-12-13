@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-13-1530",
+      "label": "13 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-13T07:35:13Z",
+      "items": 3,
+      "headlines": [
+        "AstraZeneca nears roughly $10bn deal to buy rare-disease biotech Rhythm Pharmaceuticals, FT reports",
+        "Young Poong and MBK renew Korea Zinc courtroom fight, allege ₩400bn paid to former Igneo shareholders",
+        "SMS to sell and exit MIMS, booking a ¥22.9bn impairment"
+      ]
+    },
+    {
       "id": "2026-12-13-1230",
       "label": "13 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-13T04:34:25Z",
