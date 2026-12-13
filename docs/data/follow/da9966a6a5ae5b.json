@@ -4,15 +4,15 @@
   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83TkpaTXRhYkJBUklpMUwza001a0dQbmo1RFpEaUdvQnFGb3FBZlNGNVVJQXVGbUU0dlNaci1HclBkNFNHbi1XN3pTM2xzNngtU3dDLTVwRnJQZw?oc=5",
   "source": "Japan M&A",
   "published": "2026-11-18T06:14:00Z",
-  "checked_at": "2026-12-13T00:54:08Z",
+  "checked_at": "2026-12-13T06:15:00Z",
   "status": {
-    "as_of": "2026-12-05",
-    "text": "Draft bill (Nov 24): Germany's takeover-law overhaul would add a UK-style 'put up or shut up' rule alongside new 35-50% mandatory-offer thresholds, aimed partly at UniCredit's Commerzbank stake; still unenacted, no fixed effective date.",
-    "text_ja": "独買収法改正案(11月24日判明)は英国型の意思表明強制規定を新設、35~50%の強制公開買付け義務も追加。ユニクレディットのコメルツ銀行出資を念頭に置く。未成立で施行日は未定。",
+    "as_of": "2026-12-13",
+    "text": "Still a ministry draft, unenacted: German takeover lawyers publicly criticized the planned 35-50% mandatory-offer thresholds on Dec 10, warning of fewer IPOs and more bureaucracy; no fixed effective date yet, Q1 2027 planned.",
+    "text_ja": "独買収法改正案は未成立のまま。12月10日、弁護士らが35~50%の段階的強制公開買付け案を批判、IPO減少や官僚主義助長を懸念。施行は2027年第1四半期予定。",
     "refs": [
       {
         "list": "since",
-        "url": "https://www.heuking.de/en/news-events/newsletter-articles/detail/germany-plans-stricter-rules-for-public-takeovers.html"
+        "url": "https://www.boersen-zeitung.de/unternehmen-branchen/uebernahmeanwaelte-zweifeln-an-der-lex-commerzbank"
       },
       {
         "list": "since",
@@ -63,6 +63,14 @@
     }
   ],
   "since": [
+    {
+      "date": "2026-12-10",
+      "headline": "German takeover lawyers publicly criticize draft WpÜG reform, warn of fewer IPOs",
+      "summary": "Börsen-Zeitung reported that German takeover lawyers, including Gowling WLG's Lars Lüßmann, criticized the finance ministry's draft takeover-law reform and its planned 35%/40%/45%/50% mandatory-offer thresholds, warning the changes could mean fewer IPOs, fewer investors and more bureaucracy rather than achieving the government's stated goals of boosting the financial center and cutting red tape.",
+      "summary_ja": "ベルゼン・ツァイトゥングは、ガウリングWLGのルースマン弁護士ら独買収法の実務家が、財務省の買収法改正案と35%・40%・45%・50%の段階的強制公開買付け義務案を批判し、IPO減少や投資家離れ、官僚主義の助長を招きかねないと指摘したと報じた。金融拠点強化や規制簡素化という政府の狙いとは逆行する恐れがあるとの懸念も示された。",
+      "source": "Börsen-Zeitung",
+      "url": "https://www.boersen-zeitung.de/unternehmen-branchen/uebernahmeanwaelte-zweifeln-an-der-lex-commerzbank"
+    },
     {
       "date": "2026-11-24",
       "headline": "Heuking: German takeover draft adds UK-style 'put up or shut up' rule, no fixed effective date",
