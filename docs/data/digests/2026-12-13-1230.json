@@ -1,0 +1,61 @@
+{
+  "edition": "2026-12-13-1230",
+  "edition_label": "13 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T04:34:25Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "LINE Yahoo-Bain's refusal to bid for Kakaku.com cost shareholders about ¥90bn, report says",
+      "summary": "A report says the LINE Yahoo-Bain Capital camp, which never launched a competing tender offer for Kakaku.com during its takeover battle with EQT, left shareholders roughly ¥90bn worse off as a result. Kakaku.com's board had already recommended EQT's ¥3,750-a-share tender and ended its review of the LINE Yahoo-Bain proposal.",
+      "why_it_matters": "The figure puts a price on the cost of losing a bidding war without ever making a formal offer, and will sharpen scrutiny of how boards weigh unsolicited proposals that are never backed by a tender.",
+      "summary_ja": "報道によると、EQTとの争奪戦で一度も対抗TOBを開始しなかったLINEヤフー・ベインキャピタル連合は、その結果株主に約900億円相当の不利益を生じさせた。カカクコムの取締役会はすでにEQTによる1株3750円のTOBを推奨し、LINEヤフー・ベイン案の検討を終えていた。",
+      "why_it_matters_ja": "この数字は、正式な買収提案を一度も出さずに争奪戦に敗れることのコストを具体的に示すものであり、TOBによる裏付けを欠く提案を取締役会がどう評価すべきかという議論を一段と鋭くする。",
+      "status": "update",
+      "prev": {"edition": "2026-12-12-0830", "index": 2},
+      "key": "kakaku-com-eqt-tob-raise",
+      "ids": ["b0caf6965f2108"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OX0pLOHpFbWJhcEcteS1TNmZYWGNsdW5UdzNCNVVhSVBoSFFfaVpLT1JuV0U5dHRaM3lwVzYyNkdkNktSRTVzdnFpTzRiN2M?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Reuters: Alice Huang kept directing Megaspeed via a Shanghai firm after her exit, moving Nvidia chips banned under US export rules",
+      "summary": "Reuters reports, citing sources, that Alice Huang continued directing Megaspeed's business through a Shanghai-based firm even after her formal exit. The sources say the Shanghai firm moved advanced Nvidia chips that are banned from export to China under US rules.",
+      "why_it_matters": "The finding gives substance to the ties cited in SoftBank's rapid SkyVault reversal and signals that sanctions-evasion risk around Megaspeed-linked entities runs deeper than a single executive's departure, a concern that will follow any counterparty doing diligence on the group.",
+      "summary_ja": "ロイターの報道によると、関係者の話として、アリス・ファン(黄)氏は正式に退任した後も、上海を拠点とする企業を通じてメガスピードの事業を引き続き指揮していた。関係者によれば、この上海企業は米国の輸出規制で対中輸出が禁じられている先進的なエヌビディア製半導体を動かしていたという。",
+      "why_it_matters_ja": "この事実は、ソフトバンクがSkyVaultの買収を急速に撤回した際に挙げられた関係性に実体を与えるものであり、メガスピード関連企業を巡る制裁回避リスクが一人の幹部の退任では解消しない根深いものであることを示す。これは同グループと取引するあらゆる相手先のデューデリジェンスに影響する論点となる。",
+      "status": "update",
+      "prev": {"edition": "2026-12-13-0830", "index": 1},
+      "key": "softbank-skyvault-resale",
+      "ids": ["3ef86ea112f5ad"],
+      "links": [
+        {"source": "The Business Times", "url": "https://www.businesstimes.com.sg/international/boss-huang-alice-huang-kept-directing-megaspeed-business-shanghai-firm-after-exit-reuters-finds"}
+      ],
+      "categories": [],
+      "countries": ["US", "HK/CN"],
+      "sectors": ["AI & Semis", "TMT"]
+    },
+    {
+      "headline": "Hong Kong investment fund sues Nidec founder Nagamori and other individuals, reports say",
+      "summary": "A Hong Kong-based investment fund has filed a lawsuit against Nidec founder Nagamori and other individuals, according to Japanese-language reports. The reports did not disclose the claim amount or the specific allegations.",
+      "why_it_matters": "A shareholder suit targeting Nidec's founder adds a legal front to the governance scrutiny already facing the company's board, and will be watched by minority investors assessing founder-led Japanese industrials.",
+      "summary_ja": "日本語メディアの報道によると、香港系の投資ファンドがニデック創業者の永守氏ら複数の個人を相手に訴訟を提起した。訴額や具体的な主張内容は報道では明らかにされていない。",
+      "why_it_matters_ja": "創業者を名指しした株主訴訟は、同社の取締役会がすでに受けているガバナンス上の監視に新たな法的側面を加えるものであり、創業者主導の日本の産業企業を注視する少数株主にとって注目点となる。",
+      "status": "new",
+      "prev": null,
+      "key": "nidec-nagamori-hk-fund-lawsuit",
+      "ids": ["9696be3e8cb0a4", "4f9acaeb9b72d6"],
+      "links": [
+        {"source": "Japan PE & activists", "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JQ2JSb2R4dVJHTHhwVEdNYTlRQTAyUDItRXBnUy1ySmQ5b3JaOUxHRVlFMWRKN3BnN2J4TElLN2RUU3BicXlIb2N3R1lrLS1JMldYMXJB?oc=5"},
+        {"source": "Japan PE & activists", "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94NzBEalI1bm1VdFd5RXZpYTJObVUyeW5QYlpYc3gxMXVwZlp2ODkxaG1NNGZqREotWXQ5akVDdk9nNUdQQWVaZ3dDYk5wZ0toWEQ3NGgxbmkyd0E?oc=5"}
+      ],
+      "categories": ["PE"],
+      "countries": ["HK/CN"],
+      "sectors": ["Other"]
+    }
+  ]
+}

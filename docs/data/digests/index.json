@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-13-1230",
+      "label": "13 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-13T04:34:25Z",
+      "items": 3,
+      "headlines": [
+        "LINE Yahoo-Bain's refusal to bid for Kakaku.com cost shareholders about ¥90bn, report says",
+        "Reuters: Alice Huang kept directing Megaspeed via a Shanghai firm after her exit, moving Nvidia chips banned under US export rules",
+        "Hong Kong investment fund sues Nidec founder Nagamori and other individuals, reports say"
+      ]
+    },
+    {
       "id": "2026-12-13-0830",
       "label": "13 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-13T00:35:13Z",
