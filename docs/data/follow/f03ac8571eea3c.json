@@ -4,19 +4,19 @@
   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tXzM0a0JmZHp6NWIwR202UTJHUl9jVnRXMTFsd2JtNWxwMXlxdllaQU5yZkd4NFpPXzNYYktRam5xbFJMbkU3dHBMY3JpM3NQdWx6dmthMHMwUzFqX0VoZlphd3Jad3dTRDdPRQ?oc=5",
   "source": "Japan M&A",
   "published": "2026-11-09T13:24:04Z",
-  "checked_at": "2026-12-12T07:49:13Z",
+  "checked_at": "2026-12-13T00:54:08Z",
   "status": {
-    "as_of": "2026-12-08",
-    "text": "Two-way contest: Mitsubishi (26.4%) and Mitsui (21.5%) signed Dec 4 pacts not to tender outside Company C's (Advantage Partners) bid, which would price at ¥3,101-3,200/share versus Integral's ¥2,893-3,210 TOB, running to Dec 15.",
-    "text_ja": "三菱商事(26.4%)と三井物産(21.5%)は12月4日、C社と不応募契約。C社提示3,101~3,200円、インテグラル2,893~3,210円で12月15日まで継続。",
+    "as_of": "2026-12-13",
+    "text": "Integral formally raised its Kadoya tender offer to ¥2,893/share and extended the deadline to Dec 24, 2026, as the fight with rival Company C continues.",
+    "text_ja": "インテグラルは12月10日、かどや製油TOB価格を2,893円に引き上げ、期限を12月24日まで延長した。対抗するC社との争奪戦は継続中。",
     "refs": [
       {
         "list": "since",
-        "url": "https://minkabu.jp/news/4680273"
+        "url": "https://finance.biggo.jp/news/jpx_tdnet_140120261210594874"
       },
       {
         "list": "since",
-        "url": "https://web.matrixnews.in/news/7bfmdipxz3ie4/mitsubishi-backs-aps-competing-bid-for-kadoya-sesame-mills"
+        "url": "https://minkabu.jp/news/4680273"
       }
     ]
   },
@@ -55,6 +55,14 @@
     }
   ],
   "since": [
+    {
+      "date": "2026-12-10",
+      "headline": "Integral's ITG-G Holdings formally raises Kadoya tender offer to ¥2,893/share, extends deadline to Dec 24",
+      "summary": "ITG-G Holdings, the Integral-backed bidder for Kadoya Seiyu, filed a correction to its tender offer registration statement on Dec 10, raising the offer price from ¥2,655 to ¥2,893 per share and extending the tender period to Dec 24, 2026 (67 business days in total); Kadoya's board maintained its recommendation that shareholders tender into Integral's offer.",
+      "summary_ja": "インテグラル傘下のITG-Gホールディングスは12月10日、かどや製油へのTOB届出書の訂正を提出し、買付価格を1株2,655円から2,893円に引き上げ、買付期間を2026年12月24日まで(通算67営業日)延長した。かどや製油取締役会はインテグラルのTOBへの応募推奨を維持した。",
+      "source": "BigGo Finance (TDnet disclosure)",
+      "url": "https://finance.biggo.jp/news/jpx_tdnet_140120261210594874"
+    },
     {
       "date": "2026-12-07",
       "headline": "Kadoya discloses Mitsubishi, Mitsui signed Dec 4 non-tender pacts locking them to rival bidder's offer",
