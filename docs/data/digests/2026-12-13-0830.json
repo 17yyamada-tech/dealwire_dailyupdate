@@ -1,0 +1,98 @@
+{
+  "edition": "2026-12-13-0830",
+  "edition_label": "13 Dec 2026 · 08:30 SGT",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T00:35:13Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "Muscat Group buys watch7 operator Bet for ¥1.0bn, with ¥950m of the price deferred",
+      "summary": "Muscat Group has acquired Bet, the operator of the watch7 service, for total consideration of ¥1.0bn. Of that amount, ¥950m is structured as a deferred payment to be settled later.",
+      "why_it_matters": "The heavily deferred structure lets Muscat Group limit its upfront cash outlay while shifting much of the payment risk onto Bet's future performance.",
+      "summary_ja": "ムスカット・グループは、watch7を運営するbetを総額10億円で買収した。このうち9.5億円は後払いの形で支払われる。",
+      "why_it_matters_ja": "大部分を後払いとする買収構造により、ムスカット・グループは当初の現金負担を抑えつつ、支払いの大半をbetの今後の業績に連動したリスクへと移している。",
+      "status": "new",
+      "prev": null,
+      "key": "muscat-bet-watch7",
+      "ids": [
+        "a29de03743c9a4"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzcWwxc3BEV2w4d1MyQ1Z2c1pfaV8zSXpSU090OWpRMkxrcV9IUGV0YW5FLW9nUnJwZkR4Mk1Qb0Qyamx6cDVuVFdxQnNsM3NnM2ljYW10UUJxcEY4R1BnSnd1enotN0c5aTdvdjJPQWZqNFFZUWRsWkhGVVE?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "SoftBank offloads data-centre firm SkyVault just three months after buying it, WSJ cites ties to ex-Megaspeed executive",
+      "summary": "SoftBank has sold data-centre company SkyVault, unwinding an acquisition it completed only about three months earlier, the Wall Street Journal reported. The report attributes the divestment to concerns over SkyVault's ties to Alice Fang (Huang Le), a former Megaspeed executive.",
+      "why_it_matters": "A reversal this fast on a data-centre deal, in a sector SoftBank has been aggressively building out, points to a vetting gap that surfaced only after closing and raises questions about counterparty scrutiny across its wider infrastructure push.",
+      "summary_ja": "ソフトバンクは、約3カ月前に買収を完了していたデータセンター企業SkyVaultを売却した。ウォール・ストリート・ジャーナルの報道によれば、売却の背景にはMegaspeedの元幹部アリス・ファン(黄楽)氏との関係への懸念があるとされる。",
+      "why_it_matters_ja": "データセンター事業を積極的に拡大してきたソフトバンクが買収直後にこれほど早く方針転換した事実は、クローズ後に判明した審査上の問題を示唆し、同社のインフラ戦略全体における取引相手の精査体制に疑問を投げかける。",
+      "status": "new",
+      "prev": null,
+      "key": "softbank-skyvault-resale",
+      "ids": [
+        "078d1add23a648",
+        "9dfd96ccbc5560"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb1NaWVg4SnE4cy1nTC1uRGlxekN0UFpqUmlsbjYwR2ZkUFdoMVdtWTFRUTFfVk5vWk9tb043V0JYWllkN3UtNWZuRkllX1FlaVZITHVmTWFKZzJ3Rk5aR0dtZjRsNFRab2hXblo0Q0xrQXZZWEVHZlpoY2tXSUNyRmUxNXVyQQ?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kTDlDMDlNZHVYNUk4ZlcxWEt5c3g3aERCSEtHUmtfZ0gxSURYdjhaZTJLUFRVWnk5UDVLRUg0ZlJManhtc2dTdTNiR0sxemFEZDlCbG5ONUR4ZmFnTDl3RVoxRnBWTWhvQ050NXBPeWdFVEpM?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "Infra"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Kraken parent Payward's roughly $2bn bid for FalconX collapses after rejection",
+      "summary": "Payward, the parent company of crypto exchange Kraken, had a roughly $2bn proposal to acquire FalconX rejected, stalling the talks. Those negotiations have now collapsed entirely.",
+      "why_it_matters": "The failed approach removes one path to consolidation among crypto-infrastructure players and suggests FalconX held out for a higher valuation than Payward was willing to pay.",
+      "summary_ja": "暗号資産取引所クラーケンの親会社ペイワードは、ファルコンXを買収する約20億ドルの提案を拒否され、交渉が停滞していた。その後、この交渉は完全に決裂した。",
+      "why_it_matters_ja": "この買収交渉の決裂により、暗号資産インフラ業界における統合の道筋の一つが消え、ファルコンX側がペイワードの提示額を上回る評価を求めていたことがうかがえる。",
+      "status": "new",
+      "prev": null,
+      "key": "payward-falconx-collapse",
+      "ids": [
+        "b0939a15f1e38f",
+        "4d3a6813aeb179"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJaVQ1akpRV3FkQktUX2tsd3c2QTZ0WTFTT3JVUEx6OFlUREFUSFFFOTVwZVhDOEVMdnhLSWJ4UXpCdFFWcFZFZFJOcF9zaTRMVXdjTWFyOTVpSnZka1hrT082SWtJLTRFQUVyTFF1dWdvYXEy?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaVVlSaDlPeUg3cXhZSzhpSWplUDRtaTFWMzhTeXhJbmlHYzI2RjdSQkVjSVdtX21xckNDMl9keUNEQlQwM29pTm9feVBiTngwT3Bfb1k0bndSc1k2X3Q3NHkyQ3V3bXY4eGYtRmVkRmZUQQ?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}

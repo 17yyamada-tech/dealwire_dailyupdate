@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-13-0830",
+      "label": "13 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-13T00:35:13Z",
+      "items": 3,
+      "headlines": [
+        "Muscat Group buys watch7 operator Bet for ¥1.0bn, with ¥950m of the price deferred",
+        "SoftBank offloads data-centre firm SkyVault just three months after buying it, WSJ cites ties to ex-Megaspeed executive",
+        "Kraken parent Payward's roughly $2bn bid for FalconX collapses after rejection"
+      ]
+    },
+    {
       "id": "2026-12-12-1530",
       "label": "12 Dec 2026 · 15:30 SGT",
       "generated_at": "2026-12-12T07:35:58Z",
