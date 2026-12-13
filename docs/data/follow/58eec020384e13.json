@@ -6,21 +6,17 @@
   "published": "2026-09-26T18:17:00Z",
   "checked_at": "2026-12-13T07:50:00Z",
   "status": {
-    "as_of": "2026-11-30",
-    "text": "FCC review continues after Nov 9 reply deadline; SpaceX's Nov 10 filing says it doesn't oppose the $8bn deal but faults Iridium's Ka-band gateway conduct, as Neutron's debut slips to 2027.",
-    "text_ja": "FCCの審査は11月9日の再答弁期限後も継続。スペースXは11月10日、買収に反対しないがイリジウムのゲートウェイ対応を問題視する文書を提出。ニュートロン初飛行は2027年に延期。",
+    "as_of": "2026-12-13",
+    "text": "FCC review continues: Rocket Lab's Dec 11 letter calls the $8bn deal unopposed and urges swift approval, outlining plans to boost Iridium satellite beams from 48 to over 1,000; deal still targeted for mid-2027 close.",
+    "text_ja": "FCC審査継続中。ロケットラボは12月11日、80億ドル買収は無反対とFCCに迅速承認を要請。衛星ビーム数を48から1000超に増強する計画を説明。完了は2027年半ば見込み。",
     "refs": [
       {
         "list": "since",
+        "url": "https://www.advanced-television.com/2026/12/11/rocket-lab-pushes-fcc-for-iridium-decision/"
+      },
+      {
+        "list": "since",
         "url": "https://eu.36kr.com/en/p/4066109565212550"
-      },
-      {
-        "list": "since",
-        "url": "https://docs.fcc.gov/public/attachments/DA-26-985A1.pdf"
-      },
-      {
-        "list": "since",
-        "url": "https://lightreading.com/satellite/rocket-lab-s-first-neutron-rocket-launch-delayed-to-2027"
       }
     ]
   },
@@ -75,6 +71,14 @@
     }
   ],
   "since": [
+    {
+      "date": "2026-12-11",
+      "headline": "Rocket Lab urges FCC to approve $8bn Iridium deal quickly, outlines plan to boost satellite beams from 48 to over 1,000",
+      "summary": "Rocket Lab sent the FCC a letter on Dec 11 calling its $8bn Iridium acquisition unopposed and asking for prompt approval, describing plans to expand Iridium's next-generation satellites to more than 1,000 beams each from 48 currently and to reuse frequencies four times as often.",
+      "summary_ja": "ロケットラボは12月11日、80億ドルのイリジウム買収は無反対だとしてFCCに迅速承認を求める書簡を送付。次世代衛星のビーム数を現行48から1000超に増やし、周波数再利用も4倍にする計画を説明した。",
+      "source": "Advanced Television",
+      "url": "https://www.advanced-television.com/2026/12/11/rocket-lab-pushes-fcc-for-iridium-decision/"
+    },
     {
       "date": "2026-11-10",
       "headline": "SpaceX tells FCC Iridium blocks Starlink gateways via spectrum objections, but says it does not oppose Rocket Lab's $8bn deal",
