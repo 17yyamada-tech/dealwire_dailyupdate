@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-14-1230",
+      "label": "14 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-14T04:34:50Z",
+      "items": 7,
+      "headlines": [
+        "Sembcorp to buy minority stake in Thailand's B.Grimm Power for S$441m, deal set to close H1 2027",
+        "US's Expro to acquire Baker Hughes's subsea business for $3.5bn",
+        "BP agrees $3.6bn deal to exit North Sea after 60 years"
+      ]
+    },
+    {
       "id": "2026-12-14-0830",
       "label": "14 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-14T00:35:16Z",

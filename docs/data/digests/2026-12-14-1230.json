@@ -1,0 +1,211 @@
+{
+  "edition": "2026-12-14-1230",
+  "edition_label": "14 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T04:34:50Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "Sembcorp to buy minority stake in Thailand's B.Grimm Power for S$441m, deal set to close H1 2027",
+      "summary": "Singapore's Sembcorp Industries has agreed to acquire a minority stake in Thai energy company B.Grimm Power for S$441m. The deal is expected to complete in the first half of 2027.",
+      "why_it_matters": "The deal gives Sembcorp a foothold in Thailand's power sector and signals continued Singaporean investment in Southeast Asian energy assets.",
+      "summary_ja": "シンガポールのセムコープ・インダストリーズが、タイの電力会社B.グリム・パワーの少数株主持分をS$4.41億で取得することで合意した。買収は2027年上半期の完了を見込む。",
+      "why_it_matters_ja": "この買収はセムコープにタイの電力市場での足場を与え、シンガポール資本による東南アジアのエネルギー資産への投資が続いていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "sembcorp-bgrimm-power-stake",
+      "ids": [
+        "243bc43f3147f4"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/sembcorp-acquire-minority-stake-thai-energy-company-b-grimm-power-s441-million"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SEA",
+        "SG"
+      ],
+      "sectors": [
+        "Energy"
+      ]
+    },
+    {
+      "headline": "US's Expro to acquire Baker Hughes's subsea business for $3.5bn",
+      "summary": "Oilfield-services group Expro has agreed to acquire Baker Hughes's subsea-related business for $3.5bn.",
+      "why_it_matters": "The deal lets Baker Hughes shed a non-core subsea unit while giving Expro greater scale in offshore energy services, continuing consolidation among oilfield-services providers.",
+      "summary_ja": "油田サービス大手エクスプロが、ベーカーヒューズの海底関連事業を35億ドルで取得することに合意した。",
+      "why_it_matters_ja": "ベーカーヒューズは非中核の海底事業を切り離し、エクスプロはオフショアのエネルギーサービスで規模を拡大する。油田サービス業界で統合が続いていることを映す案件だ。",
+      "status": "new",
+      "prev": null,
+      "key": "expro-baker-hughes-subsea",
+      "ids": [
+        "ac2df12a78147e"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVUR1OGx2UG50UDlDdmNCYjNKYVNqZzlQNlF6T3Y2QVRWY1RtR3BsYV9fMU1Lenozc1VYUElOWTBpM3NNQ3B3VGk1eXlYRmNkRlNVWkQ5cjJRRTFKc0xfek5FbW83VDYzNGNLMnBjSTVQMElnTDRMUnlFeGpicC1RSnJCUmx5elFoRXNyYkN3?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Energy"
+      ]
+    },
+    {
+      "headline": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "summary": "BP has agreed a $3.6bn deal to exit the North Sea, ending 60 years of operations there. The move is likely to reignite debate over Britain's energy strategy and the future of its oil and gas industry.",
+      "why_it_matters": "A major incumbent's full North Sea exit marks a structural shift in who controls ageing basin assets and will sharpen questions over UK energy security and investment.",
+      "summary_ja": "BPが北海事業からの撤退で36億ドルの売却に合意し、60年に及ぶ同地域での操業に幕を下ろす。英国のエネルギー戦略と石油・ガス産業の将来を巡る論争が再燃する可能性がある。",
+      "why_it_matters_ja": "大手事業者が北海から全面撤退することは、老朽化した海域資産の担い手が誰になるかという構造変化を意味し、英国のエネルギー安全保障や投資を巡る議論を呼ぶだろう。",
+      "status": "new",
+      "prev": null,
+      "key": "bp-north-sea-exit",
+      "ids": [
+        "86f5a7b11dcc23"
+      ],
+      "links": [
+        {
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Energy"
+      ]
+    },
+    {
+      "headline": "Singapore's Climate Impact X completes Carbonplace merger, brings eight banks on board",
+      "summary": "Singapore carbon exchange Climate Impact X has completed its merger with Carbonplace, a bank-backed carbon-credit settlement platform. Eight banks are now on board following the tie-up.",
+      "why_it_matters": "Combining a carbon exchange with a bank-backed settlement network strengthens the infrastructure underpinning voluntary carbon markets, a build-out Singapore has been pushing as a regional hub.",
+      "summary_ja": "シンガポールのカーボン取引所Climate Impact Xが、銀行支援型のカーボンクレジット決済基盤Carbonplaceとの合併を完了した。合併後は8行が参加する。",
+      "why_it_matters_ja": "カーボン取引所と銀行系決済ネットワークの統合は、シンガポールが地域のハブとして進めてきた任意カーボン市場のインフラ整備を強化するものだ。",
+      "status": "new",
+      "prev": null,
+      "key": "cix-carbonplace-merger",
+      "ids": [
+        "6a46105373d632"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR29EMy0yaEJiZ3FYOVRxUHNsS3gtZk0yQXdqbXZOQjQtbko5dUMzU2s0Q1k3ck5sMDZwT1RkeWZ1MTliR2I5cjRRYUVDSE13dHVTUXpOZE9mZ0xseVZTSEE4c0kwaEEtRTlfeUxOLWN2dFp6Nk5EMkx2d3VOT0lkb0ltV1cwVzlG?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SG"
+      ],
+      "sectors": [
+        "Financials"
+      ]
+    },
+    {
+      "headline": "Itochu becomes Air Water's top shareholder via share allotment, deepening India logistics tie-up",
+      "summary": "Itochu Corp has underwritten a third-party allotment of Air Water shares to become the industrial-gas group's top shareholder, deepening a capital alliance the two companies first announced to expand their logistics business in India.",
+      "why_it_matters": "Moving from a capital alliance to top-shareholder status gives Itochu more direct influence over Air Water's strategy, beyond the India logistics tie-up originally announced.",
+      "summary_ja": "伊藤忠商事がエア・ウォーターの第三者割当増資を引き受け、同社の筆頭株主となった。両社はこれまで、インドでの物流事業拡大を目的とした資本提携を発表していた。",
+      "why_it_matters_ja": "資本提携から筆頭株主への移行により、伊藤忠は当初発表されたインド物流提携にとどまらず、エア・ウォーターの経営戦略により直接的な影響力を持つことになる。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-14-0830",
+        "index": 4
+      },
+      "key": "itochu-airwater-india-logistics",
+      "ids": [
+        "1767fa8a31354a",
+        "74af13d260f9ee"
+      ],
+      "links": [
+        {
+          "source": "Japan disclosures",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nSVlZZzc5Q3FDTzhVUWVrNlVQdG5URnVENHNNRUxFMGVlN3JIeV9IZjIwLTVQLXljNDNnVEQ5ck9ISldEcVJBQUFUU1QtclFzYXBqX2VRWnFtTmNKQUNXaENoTDRkaXRCMGc?oc=5"
+        },
+        {
+          "source": "Japan disclosures",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FR3BPZjdDQm9BVHpGY1E0T20wMXlvTHEwR0RRY3BiZ0NFNmxEalZXeV8yLXFha2RXa1lVY05pdE5KQmtJSmU5QnJneERfQWVmMjJLcEVvMmQ4TTlQSjM3RmNtbw?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Industrials"
+      ]
+    },
+    {
+      "headline": "Oura completes Counsel Health acquisition, with no Japan launch announced for $159-a-year US telehealth service",
+      "summary": "Wearable maker Oura has completed its acquisition of telehealth provider Counsel Health. The service offers US customers doctor consultations for $159 a year, but Oura has not announced plans to bring it to Japan.",
+      "why_it_matters": "Closing the deal lets Oura move from a device maker toward bundling healthcare services, though the lack of a Japan rollout plan leaves open how it monetises that market.",
+      "summary_ja": "ウェアラブル端末メーカーのOuraが、遠隔医療企業Counsel Healthの買収を完了した。同サービスは米国で年159ドルの医師相談を提供するが、Ouraは日本での展開について発表していない。",
+      "why_it_matters_ja": "買収完了によりOuraは端末メーカーからヘルスケアサービスの統合へと歩を進めるが、日本展開の計画が示されていない点は、同市場での収益化の道筋を不透明にしている。",
+      "status": "new",
+      "prev": null,
+      "key": "oura-counsel-health-completion",
+      "ids": [
+        "4e06a5841c32a0"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pLWVSa25vUXhSQm1xMTBuOXVUc0pXLWtaN0luTUpaVDc1M1pZWHljN2hsbHVTbGxQTk5nV3NLYnROd3A4anlDclVlUHF2Zw?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US",
+        "JP"
+      ],
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "headline": "China's Minieye raises HK$65.4m via H-share placement at 17.69% discount for autonomous-driving R&D",
+      "summary": "Chinese autonomous-driving technology firm Minieye has placed new H-shares at a 17.69% discount, raising net proceeds of HK$65.4m. The company said the funds will go toward autonomous-driving research and development.",
+      "why_it_matters": "The discounted placement shows a Chinese autonomous-driving supplier still needs to tap equity markets to fund R&D even as the sector draws heavy strategic investment elsewhere.",
+      "summary_ja": "中国の自動運転技術企業Minieyeが、H株を17.69%ディスカウントで第三者割当増資し、純調達額6539万香港ドルを確保した。資金は自動運転の研究開発に充てるという。",
+      "why_it_matters_ja": "戦略投資家からの資金流入が目立つ自動運転分野でも、中国企業がディスカウント増資によって株式市場から資金を調達せざるを得ない実情を映す。",
+      "status": "new",
+      "prev": null,
+      "key": "minieye-hshare-placement",
+      "ids": [
+        "2401838ac54187"
+      ],
+      "links": [
+        {
+          "source": "Japan disclosures",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MUEVzOGdYb2VGM2tidnY0RU1mYmRuSXNKQnVrQjZHeGxXMnU5cXhSaXFjNFhyVVFGSlI0WGhtbUNMakdXSHoyZ0Y5cV9oVVdPeDdLcmhEazBXUU1uQ3lYdnMtUExTTDlNQVJCaGZSRFgwc2w3?oc=5"
+        }
+      ],
+      "categories": [],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}
