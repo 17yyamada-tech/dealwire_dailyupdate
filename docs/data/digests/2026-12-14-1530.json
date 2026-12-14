@@ -1,0 +1,257 @@
+{
+  "edition": "2026-12-14-1530",
+  "edition_label": "14 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T07:35:00Z",
+  "reading_minutes": 3,
+  "items": [
+    {
+      "headline": "TEPCO privatisation plan takes shape: government to keep majority stake as Itochu, Mitsubishi eye capital tie-up",
+      "summary": "Japanese reports say the outline of Tokyo Electric Power Holdings' privatisation plan has become clear, with the government retaining a majority stake and outside capital brought in alongside it. Sources say trading houses including Itochu and Mitsubishi Corp, both partly owned by Berkshire Hathaway, are among the parties interested in a capital tie-up with the utility. TEPCO shares rose for the first time in three sessions after the reports, according to another Japanese report.",
+      "why_it_matters": "Naming specific trading-house bidders narrows the field for one of Japan's most closely watched utility restructurings, and shows strategic investors see value in TEPCO's non-nuclear businesses even as the state keeps control.",
+      "summary_ja": "東京電力ホールディングスの非公開化計画の全体像が固まりつつあると日本メディアが報じた。政府が過半数株式を維持する一方、外部資本を導入する枠組みだという。伊藤忠商事や三菱商事など、バークシャー・ハサウェイが一部出資する商社が資本提携に関心を示していると伝えられる。この報道を受け、東電株は3日ぶりに反発したと別の報道が伝えた。",
+      "why_it_matters_ja": "具体的な商社名が挙がったことで、日本で注目度の高い電力再編の入札構図が絞り込まれた。国が統制を維持する中でも、商社各社が東電の非原子力事業に戦略的価値を見出していることを示す。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-12-0830",
+        "index": 1
+      },
+      "key": "tepco-nonnuclear-holdco-stake",
+      "ids": [
+        "f98d25474d6f12",
+        "7c7c043a27038a",
+        "a5bc0c2064f5e1"
+      ],
+      "categories": [
+        "M&A",
+        "PE"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Energy"
+      ],
+      "links": [
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4RS1FMmlqb3lXSTN1dVhKMk96bktiS1RBdHpfYjIyOVJnckcyRWVsaVVhWG16SHpUdXVfTWtvU2dzTnRDUGg3alFmYw?oc=5"
+        },
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/berkshire-backed-itochu-mitsubishi-among-trading-houses-interested-in-tepco-deal-sources-say-6714551"
+        },
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSWpMb0h1N2E0WVNHbUQxYXpieVRkcXgxUHF5RE94S2VsYUhlMWFYYU5CWkswT2xHN0pYVFduRU1aY003R3REUy1NYlJGc1JELXk1S3E4dnowbUd2NlBFSEN5bjFDMDBKakNMSjJCbV9IUUJUYzdVeFNZVFRYUW02RWpiUEFnNUk?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "LINE Yahoo and Bain weigh revised terms to revive Kakaku.com bid",
+      "summary": "LINE Yahoo is continuing its acquisition approach for Kakaku.com and is considering changing its terms, Japanese reports say. LINE Yahoo and Bain Capital are reported to be weighing a proposal to alter the conditions of a possible tender offer for the price-comparison site operator.",
+      "why_it_matters": "A revived, revised approach would reopen a takeover battle that EQT appeared to have already won with its ¥3,750-a-share tender, adding fresh uncertainty for Kakaku.com shareholders who had been told the board's review of the rival camp was over.",
+      "summary_ja": "LINEヤフーがカカクコムへの買収提案を継続しており、条件変更を検討していると報じられた。LINEヤフーとベイン・キャピタルは、TOB条件を変更する案を検討しているという。",
+      "why_it_matters_ja": "条件を変えた再提案が実現すれば、EQTが1株3750円のTOBでほぼ決着させたとみられていた争奪戦が再び不透明になる。取締役会がLINEヤフー陣営の検討を終えたと伝えられていた株主にとって、新たな不確実性が生じる。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-13-1230",
+        "index": 0
+      },
+      "key": "kakaku-com-eqt-tob-raise",
+      "ids": [
+        "e347c63899a113",
+        "a0d4da8f3b88b3"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "TMT"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aOXFhX2hRQkcwSV9oQjVIZm9IVmtRckhQbHo2NEZXQ2R3SDJkMVNWY21vZk80RVNPRi1kUW1pYmxoRjAtOFROLVVuaHJiejlOWmRESG05dEtlU0FKUjZMaUFZaEFJY3NTWDJzUw?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Wa2tBaEdETHZvYTZfa21nS2QxLS1PSTBtdDhMSm0zMGJ6bzYwektXZW56aTRkeENPV282U2lQOXRFRGx2ZlVKMDd5c2MxWGVnSEdIQ0JsMm9BZ2dMdDAxYzE5WUtJR3FvUUxaNTZFUElZRm5Z?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Maeda Road completes Subaru Kogyo buyout at ¥85bn total cost, making it a wholly owned subsidiary",
+      "summary": "Maeda Road Construction has made Subaru Kogyo a wholly owned subsidiary, with the total acquisition cost put at ¥85 billion, a Japanese report says. The move follows the ¥47.7bn tender offer Maeda Road launched for the road-maintenance firm in December.",
+      "why_it_matters": "Completion at a total cost well above the ¥47.7bn tender value shows Infroneer is spending freely to roll up road-maintenance assets, giving Maeda Road full control of the business without a minority shareholder.",
+      "summary_ja": "前田道路がスバル興業を完全子会社化したと報じられた。買収総額は850億円とされ、12月に実施した477億円規模のTOBに続く動き。",
+      "why_it_matters_ja": "TOB時点の価格を大きく上回る総額での完全子会社化は、インフロニアが道路関連資産の統合に積極的に資金を投じる姿勢を示しており、前田道路は少数株主のいない形で維持管理能力を完全に取り込む。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-11-0830",
+        "index": 2
+      },
+      "key": "maeda-road-subaru-kogyo-tob",
+      "ids": [
+        "e2e8a50c6a61f2"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Industrials"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xbXZ1UlZwd0laRV9Fa2Rycm9NZmRSOW4zamZCeGhoQmIxeDJuTVJneWFVbFZGNGVVelVGejhCandVQk04V2k0?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Global M&A rose 23% year-on-year in November to $479.7bn, LSEG data shows, lifted by Marvell's Lumentum deal",
+      "summary": "Global M&A activity in November totalled $479.7bn, up 23% from a year earlier, according to LSEG data cited in a Japanese report. The increase was aided by Marvell's acquisition of Lumentum in the US.",
+      "why_it_matters": "A double-digit rise in deal volume, with a semiconductor deal as a standout contributor, points to a dealmaking environment still strengthening heading into year-end, a useful read for sponsors and bankers gauging 2027 appetite.",
+      "summary_ja": "LSEGのデータによると、11月の世界のM&A総額は前年比23％増の4797億ドルとなった。米マーベルによるルメンタム買収が増加に寄与したという。",
+      "why_it_matters_ja": "半導体分野の大型案件が押し上げ役となり二桁増となったことは、年末にかけて案件組成の勢いがなお強まっていることを示し、2027年の需要を見極めるスポンサーやバンカーにとって有用な指標となる。",
+      "status": "new",
+      "prev": null,
+      "key": "global-ma-november-lseg",
+      "ids": [
+        "22a84a65802f1a"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Public / Macro"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRTZMbUNMcERSU3d5NXFFUUxyVnBGVTI3VEU3LVo5clpKUkdHejFObWFHNXo0S0FHMV9VUnF4OEhvSnhCRkpDbHl0X3dwWlZta1ZacnVheFJIOGZiSkw3LWlVNU5PSFlzb0R1Z0JQbWVtTjltMkhrSFhFcWNvRnVsRU5MUGp5Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Singapore's EDB and AWS sign MOU for 100MW of new data-centre capacity",
+      "summary": "Singapore's Economic Development Board and Amazon Web Services have signed a memorandum of understanding on a proposed 100 megawatts of new data-centre capacity in the city-state. The capacity is intended to serve growing demand for cloud and AI services from local businesses, public-sector agencies and firms.",
+      "why_it_matters": "A fresh 100MW commitment adds to Singapore's AI-driven data-centre pipeline at a time when power and land constraints are the binding limit on new capacity, reinforcing AWS's position as the market's biggest hyperscale tenant.",
+      "summary_ja": "シンガポール経済開発庁（EDB）とAWSが、同国内で新たに100メガワット相当のデータセンター能力を整備する覚書（MOU）を締結した。地元企業や公共機関のクラウド・AI需要の増加に対応する狙いという。",
+      "why_it_matters_ja": "電力や土地の制約が新規容量の増設を縛る中での100メガワット規模の新たなコミットメントは、シンガポールのAI主導型データセンター需要の積み上がりを裏付けるとともに、同国最大のハイパースケール顧客としてのAWSの地位を再確認させる。",
+      "status": "new",
+      "prev": null,
+      "key": "edb-aws-singapore-datacentre-mou",
+      "ids": [
+        "eb681cbddb2a71"
+      ],
+      "categories": [
+        "Infra"
+      ],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "AI & Semis",
+        "TMT"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/singapore/edb-aws-ink-mou-proposed-100-mw-new-data-centre-capacity-singapore"
+        }
+      ]
+    },
+    {
+      "headline": "NTU Singapore and Insignia launch $50m fund for deep-tech startups",
+      "summary": "Nanyang Technological University and venture firm Insignia Ventures Partners have launched a $50m fund to back deep-tech startups, according to a DealStreetAsia report.",
+      "why_it_matters": "The fund adds fresh dry powder to Singapore's deep-tech pipeline at a university level, a segment that has lagged consumer and fintech in attracting dedicated early-stage capital.",
+      "summary_ja": "南洋理工大学（NTU）とベンチャーキャピタルのインシグニア・ベンチャーズ・パートナーズが、ディープテック系スタートアップ向けに5000万ドルのファンドを立ち上げたと報じられた。",
+      "why_it_matters_ja": "大学発のファンドが新たな資金を投入することは、消費者向けやフィンテックに比べ専用の早期段階資金が乏しかったディープテック分野にとって意味を持つ。",
+      "status": "new",
+      "prev": null,
+      "key": "ntu-insignia-deeptech-fund",
+      "ids": [
+        "b829a04647c7cb"
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUTRXbEM2UFNEbFo0ZmFsdUxSbC13a21ELUxTbVd3TjFGbWo3SWJObFc1dnpTMDJ5Ri1pcmdrdHBYWDRQNXlYZG52eWsxcEkzMU8wLXlZZEp2WGw3Z2FiZGRobUptd3F5R3l1RWFLQ3V3b292ek1oWUtUa3d6SnhsZF9IaDlGV1h6Q3c?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "South Korea's Koramco buys Jeju's Maison Glad hotel for about ¥27bn, its third hotel tie-up with Paradise",
+      "summary": "South Korea's Koramco has acquired the Maison Glad hotel in Jeju for about ¥27 billion, a Japanese report says. The deal marks Koramco's third hotel partnership with casino and resort operator Paradise.",
+      "why_it_matters": "A third successive tie-up signals Koramco is building a repeatable hospitality-investment partnership with Paradise rather than a one-off purchase, a model other Korean real-estate investors may look to replicate.",
+      "summary_ja": "韓国のKoramcoが、済州島のホテル「メゾングラッド」を約270億円で買収したと報じられた。パラダイスとのホテル提携としては3件目となる。",
+      "why_it_matters_ja": "3件連続の提携は、Koramcoが単発の買収ではなく、パラダイスとの再現可能なホテル投資パートナーシップを構築していることを示しており、他の韓国系不動産投資家にとってもモデルとなり得る。",
+      "status": "new",
+      "prev": null,
+      "key": "koramco-jeju-maison-glad-hotel",
+      "ids": [
+        "0c2b210352cdd3"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Real Estate"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tMS0xeWN5Vk5FLS1YN2V2c3NCbjZrNFM1bU8xbUZSRWJ1SDFNVkFfa1JRNV9Oajd5YmZvSmZzQVNyNExWZkdqUDlzck9FdEtvLUtmVFAwSDQ1VEV2SE9WNV9QV1VKd0xFZ1dsLXpwdDB3c3dx?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Philippines' Medical City acquires a hospital in Cavite province",
+      "summary": "The Medical City, a Philippine hospital group, has acquired a hospital in Cavite province, according to a Japanese report citing NNA.",
+      "why_it_matters": "Picking up a provincial hospital extends a major Philippine hospital operator's bed network beyond metro Manila, part of a broader consolidation of healthcare providers under way across Southeast Asia.",
+      "summary_ja": "フィリピンの病院グループ、メディカルシティーがカビテ州の病院を買収したと、NNAを引用した報道が伝えた。",
+      "why_it_matters_ja": "地方病院の取り込みは、フィリピンの大手病院グループが首都マニラ圏外へ病床網を広げていることを示し、東南アジア全域で進む医療サービス事業者の統合の一端を映す。",
+      "status": "new",
+      "prev": null,
+      "key": "medical-city-cavite-hospital",
+      "ids": [
+        "afe7f7ba9e2c1c"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SEA"
+      ],
+      "sectors": [
+        "Healthcare"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYaXdDZTRoOG9yeXVjYXBGd2RpQ1RzdmFTRGN3eml1SnZrVjJOQjFtdHVSbFlHbHNGeU5QdU5DdHVWcnRRN1FBVW1CYlRQWmZRU2EzWHc4dkZnNHMxcFh5RDI2SGM3NVUzUFE1c2ttNXFNaEpDRkpJaEJ2Mll3Wms?oc=5"
+        }
+      ]
+    }
+  ]
+}

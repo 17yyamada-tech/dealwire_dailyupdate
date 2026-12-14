@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-14-1530",
+      "label": "14 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-14T07:35:00Z",
+      "items": 8,
+      "headlines": [
+        "TEPCO privatisation plan takes shape: government to keep majority stake as Itochu, Mitsubishi eye capital tie-up",
+        "LINE Yahoo and Bain weigh revised terms to revive Kakaku.com bid",
+        "Maeda Road completes Subaru Kogyo buyout at ¥85bn total cost, making it a wholly owned subsidiary"
+      ]
+    },
+    {
       "id": "2026-12-14-1230",
       "label": "14 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-14T04:34:50Z",
