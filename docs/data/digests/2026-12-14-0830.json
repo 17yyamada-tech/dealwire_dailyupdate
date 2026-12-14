@@ -1,0 +1,232 @@
+{
+  "edition": "2026-12-14-0830",
+  "edition_label": "14 Dec 2026 · 08:30 SGT",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T00:35:16Z",
+  "reading_minutes": 3,
+  "items": [
+    {
+      "headline": "China's T-Capital closes $890m renminbi fund, with JD.com as a key LP",
+      "summary": "China-focused private equity firm T-Capital has closed a renminbi-denominated fund at $890m. E-commerce group JD.com and several of T-Capital's existing portfolio companies committed capital as limited partners.",
+      "why_it_matters": "A $890m RMB close shows strategic corporates like JD.com still backing China PE funds even as many global LPs stay cautious on the market.",
+      "summary_ja": "中国のPEファームT-Capitalが人民元建てファンドを8.9億ドルで組成完了した。JD.comと同社の既存ポートフォリオ企業数社がLPとして出資した。",
+      "why_it_matters_ja": "JD.comのような事業会社がLPとして人民元ファンドに資金を投じ続けている点は、海外LPの多くが中国市場に慎重な中でも戦略投資家の下支えが残ることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "t-capital-rmb-fund-close",
+      "ids": [
+        "0f0ecbaa3e5370"
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeVJPT1p4aW1fZE93cHdZMHZTOGoxeW5EWEdjSEdZOTVWMGxSUVVFQnVkVmZXTXBnZWdQRTRJYmhCUHNKOE1yaWxIQTBvOW5iRFJrS2FTOFpWelBBY3hkX1RxeEVhNUJJM2c3TVdhUFNtRUxMbHVHeklzdUlhalB4UEVyMA?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "South Korea's STIC Investments launches ₩13,000-a-share tender to take Yoosu Holdings fully private",
+      "summary": "Private equity firm STIC Investments is pushing ahead with a full buyout of South Korea's Yoosu Holdings, launching a tender offer at ₩13,000 a share aimed at taking the company to 100% ownership and delisting it.",
+      "why_it_matters": "A full delisting buyout, rather than a partial stake purchase, points to STIC's conviction in restructuring Yoosu away from public-market scrutiny.",
+      "summary_ja": "韓国のPEファームSTIC Investmentsが、韓国のユス・ホールディングスの完全買収を推進している。1株1.3万ウォンの公開買付けを実施し、持株比率100%化と上場廃止を目指す。",
+      "why_it_matters_ja": "一部出資ではなく100%取得・上場廃止という形を選んだことは、STICが上場企業としての制約を外した上でユスの再建に取り組む強い意志を示している。",
+      "status": "new",
+      "prev": null,
+      "key": "stic-yoosu-holdings-delisting",
+      "ids": [
+        "dae80e5c4d8c74",
+        "42f57ed00fd6bc"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mRUJGMlcyaEtxeUh2aHp2Xy1vMHFSSUVpOHl3WXhFVEVBbWJneWpNV2J1MFoyTGRkM0pHMzdmWlhGZl9JLXJvUW9LU2kwZ0dDeWt1SE9HSW5mM29Vd0xCRVZ3NW1oQi1UUS1ZeVdybzdybHBl?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QcXBaTkVpTS0zTlFUbTJ6c25IaU5oT0NkczduLUNfbXYyMTZMWVlsQWlvUlVIeUFULVZpbFN5SkRxcU1MbmRzVlNxQnpLYTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Valor Holdings to buy Domy via ¥1,917-a-share tender, aligning supermarket chain with Kohnan and Arenza",
+      "summary": "Valor Holdings is making supermarket operator Domy a subsidiary through a tender offer priced at ¥1,917 a share. The company plans to run Domy alongside its Kohnan and Arenza home-centre businesses.",
+      "why_it_matters": "The deal adds another format to Valor's multi-banner retail group, as Japanese food retailers keep consolidating store networks to defend margins.",
+      "summary_ja": "バローホールディングスが1株1,917円のTOBでスーパー運営のドミーを子会社化する。ドミーは今後、同社傘下のホームセンター「コーナン」「アレンザ」と連携して運営される見通し。",
+      "why_it_matters_ja": "バローの多業態小売グループに新たな業態が加わる動きで、日本の食品小売各社が採算防衛のため店舗網の統合を進めている流れを映す。",
+      "status": "new",
+      "prev": null,
+      "key": "valor-domy-tob",
+      "ids": [
+        "d8a8ff5e6df63b"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40WmhLQjIzS3hrWk5rTTJPb19yRVQ0U0JrUXUzUUJNa2FGak1RMjhETndxLVFIX2hwb2hjdllnQ1ZCN3BqZmh6YXpHc1pMWTA2MGw5QTVfdjZzaGNPZTdEMHFnOTBxSl9xbjQ0NW1ESC0?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Mitsubishi Electric to merge five sales subsidiaries into two, completing integration by April 2027",
+      "summary": "Mitsubishi Electric will reorganise five of its domestic sales subsidiaries into two companies, with the integration set to be completed by April 2027.",
+      "why_it_matters": "Consolidating overlapping sales units is a low-risk way for Mitsubishi Electric to cut costs and simplify its domestic distribution structure.",
+      "summary_ja": "三菱電機が国内の販売子会社5社を2社に再編する。経営統合は2027年4月の完了を予定している。",
+      "why_it_matters_ja": "重複する販売会社の統合はリスクの小さい効率化策であり、三菱電機が国内の販売体制の簡素化とコスト削減を進めていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "mitsubishi-electric-sales-subsidiary-merger",
+      "ids": [
+        "49fcc34b3ba343"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SUVNpOGtSSVd2Q0VNdW1XQkY5N2tHYlpXQXBhUzUxbHpTNzBOdE53SmpndHJtOHRud180ZmlXMkJ2Q1dzZFNjdExvRjhzdU5QT3NtVXVuYzZZY3diX21qNVFjQkdtZW9S?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Itochu and Air Water form capital alliance to expand logistics business in India",
+      "summary": "Itochu Corp and Air Water have agreed a capital alliance aimed at expanding their logistics operations in India.",
+      "why_it_matters": "The tie-up gives both Japanese trading and industrial-gas groups a joint platform to scale up in India's fast-growing logistics market without each shouldering the investment alone.",
+      "summary_ja": "伊藤忠商事とエア・ウォーターが資本提携を締結し、インドでの物流事業拡充を目指す。",
+      "why_it_matters_ja": "両社が単独で投資を抱えるのではなく共同プラットフォームを持つことで、成長著しいインドの物流市場での事業拡大を図れる点が意味を持つ。",
+      "status": "new",
+      "prev": null,
+      "key": "itochu-airwater-india-logistics",
+      "ids": [
+        "1767fa8a31354a"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Industrials"
+      ],
+      "links": [
+        {
+          "source": "Japan disclosures",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nSVlZZzc5Q3FDTzhVUWVrNlVQdG5URnVENHNNRUxFMGVlN3JIeV9IZjIwLTVQLXljNDNnVEQ5ck9ISldEcVJBQUFUU1QtclFzYXBqX2VRWnFtTmNKQUNXaENoTDRkaXRCMGc?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "China's Huasheng Co scraps Rmb662m acquisition, abandons intelligent-computing push",
+      "summary": "China's Huasheng Co has called off a planned Rmb662m acquisition, abandoning its attempt to enter the intelligent-computing sector.",
+      "why_it_matters": "The collapse is a reminder that smaller Chinese firms chasing AI-infrastructure exposure through M&A are still running into deals that don't close.",
+      "summary_ja": "中国の華升股份が6.62億元の買収計画を撤回し、智算(インテリジェントコンピューティング)分野への参入を断念した。",
+      "why_it_matters_ja": "AIインフラへの関与をM&Aで狙う中国の中小企業にとって、案件が成立しないケースが依然として多いことを改めて示す事例だ。",
+      "status": "new",
+      "prev": null,
+      "key": "huasheng-intelligent-computing-collapse",
+      "ids": [
+        "76502a617ac8d2"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWM2ZxdlZUN3hRVk9HMWZDTWc0cm5Ha3hEUEYybE5GT21zQ3NNamRBTjNId25ZWmtFYVBMY2xQc0ktN29UUUxsLUpzNWZ1d1hjZXlvTXdXTV94NXZCOEdWemZZTFF0azFlU0hNd2ZFZ2ZwOGs3?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Global investors reported circling GIC-backed Philippine geothermal producer EDC",
+      "summary": "Global investors are reported to be circling Energy Development Corp, the Philippine geothermal producer backed by Singapore's GIC, signalling possible interest in a stake.",
+      "why_it_matters": "Interest in a GIC-backed geothermal asset would extend the region's infrastructure and energy-transition dealmaking beyond the data-centre and AI-power deals that have dominated recent months.",
+      "summary_ja": "シンガポールのGICが出資するフィリピンの地熱発電会社EDC(エナジー・ディベロップメント・コーポレーション)に対し、海外投資家が関心を示していると報じられた。",
+      "why_it_matters_ja": "GIC出資先の地熱資産への関心は、足元ではデータセンターやAI向け電源案件に偏りがちな同地域のインフラ・エネルギー転換案件の裾野が広がりうることを示唆する。",
+      "status": "new",
+      "prev": null,
+      "key": "edc-philippines-investor-interest",
+      "ids": [
+        "95424766d48829"
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [
+        "SEA",
+        "SG"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSGtoUnJZWllxLTdoRTZxTjNWN2tBOFZGWUd1SWJmMExvZ0dCSDJZRG1iNU5CMGhsR1VXbHJIUU1KSGhJMWgzYzdFenhFWWVWdzU3bXdRQS13Y2dSanpyNDNBY2xINElqZTFSV2RqZUNyendBeHRHZmI5WHpGMW1Ldi1ZT05wTUkzQWEtTG0tTDhhdVhlMFRlWGcydjI0UQ?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Singapore's Vertex Ventures turns to cash returns after exit spree, as AI-boom scrutiny grows",
+      "summary": "Singapore-based venture firm Vertex Ventures is shifting its focus toward returning cash to investors after a run of portfolio exits, as scrutiny of the AI investment boom intensifies.",
+      "why_it_matters": "A pivot toward distributions suggests Vertex is banking gains now rather than waiting out a potential AI-valuation pullback.",
+      "summary_ja": "シンガポールのベンチャーファンドVertex Venturesが、一連のポートフォリオ売却（エグジット）を経て、投資家への現金還元を重視する方針へと軸足を移している。背景にはAI投資ブームへの警戒が強まっていることがある。",
+      "why_it_matters_ja": "分配重視への転換は、AI関連評価額の調整リスクを見据え、Vertexが今のうちに利益を確定させようとしている姿勢を示す。",
+      "status": "new",
+      "prev": null,
+      "key": "vertex-ventures-exit-cash-returns",
+      "ids": [
+        "965e20a9ac19fb"
+      ],
+      "categories": [],
+      "countries": [],
+      "sectors": [
+        "AI & Semis",
+        "TMT"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OSzAzLXI3amFxS2NxbmJaX0lWXzgwWjlCcWxYTlVuU3V5THhPTGlaNXNaWHp4ZTNuLTVPRi15YTZ1VW9vSFhwWHk1dHMtank1OEJfSlhONUFzNjVyZVdXRWZJVnhoMXpjWmwtek1yUmhrMnpN?oc=5"
+        }
+      ]
+    }
+  ]
+}

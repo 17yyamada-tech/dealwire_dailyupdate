@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-14-0830",
+      "label": "14 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-14T00:35:16Z",
+      "items": 8,
+      "headlines": [
+        "China's T-Capital closes $890m renminbi fund, with JD.com as a key LP",
+        "South Korea's STIC Investments launches ₩13,000-a-share tender to take Yoosu Holdings fully private",
+        "Valor Holdings to buy Domy via ¥1,917-a-share tender, aligning supermarket chain with Kohnan and Arenza"
+      ]
+    },
+    {
       "id": "2026-12-13-1530",
       "label": "13 Dec 2026 · 15:30 SGT",
       "generated_at": "2026-12-13T07:35:13Z",
