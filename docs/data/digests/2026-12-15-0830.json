@@ -1,0 +1,304 @@
+{
+ "edition": "2026-12-15-0830",
+ "edition_label": "15 Dec 2026 · 08:30 SGT",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T00:37:22Z",
+ "reading_minutes": 5,
+ "items": [
+  {
+   "headline": "Kakaku.com board again recommends EQT's ¥3,750 tender offer, shutting down revived LINE Yahoo-Bain counter-bid",
+   "summary": "Kakaku.com's board has again recommended that shareholders tender into EQT's ¥3,750-a-share offer and has ended its review of a rival proposal. The move follows reports that LINE Yahoo and Bain Capital were weighing revised terms to revive their counter-bid, closing out that renewed challenge to EQT's tender for the price-comparison site operator.",
+   "why_it_matters": "The board's second rejection of a LINE Yahoo-Bain counter-bid removes the last visible threat to EQT's offer, likely clearing the way for EQT to complete its buyout of Kakaku.com.",
+   "summary_ja": "カカクコムの取締役会は、EQTによる1株3750円のTOBへの応募を改めて推奨し、対抗提案の検討を終了した。LINEヤフーとベイン・キャピタルが条件を変更して対抗提案を復活させる可能性が報じられていたが、今回の決定でその動きに決着をつけた形だ。",
+   "why_it_matters_ja": "取締役会がLINEヤフー・ベイン陣営の対抗提案を再び退けたことで、EQTの提案を阮む材料はほぼ消え、カカクコム買収完了への道筋が固まったとみられる。",
+   "status": "update",
+   "prev": {
+    "edition": "2026-12-14-1530",
+    "index": 1
+   },
+   "key": "kakaku-com-eqt-tob-raise",
+   "ids": [
+    "f22a960c00e195"
+   ],
+   "categories": [
+    "M&A"
+   ],
+   "countries": [
+    "JP"
+   ],
+   "sectors": [
+    "TMT"
+   ],
+   "links": [
+    {
+     "source": "Japan M&A",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcHdFVlQ4V3V6OVVDWm9GSzloYjNlM3dzQ09iSEJWMHY1OWtvYzBVdHBYeDlFZmRiQ2J6NDU2MzVrUXRKcUl5Uk5RdFozQjRwWWlyeFpnSzRrZWJkak5xejBTV3dadHZ5dVFUTlk0ZTJra2pnY3c5emdEYU5oQUVQdUVyZnVOMFc3cEtiRUFoRFgwLWRSN1IyRmstYw?oc=5"
+    }
+   ]
+  },
+  {
+   "headline": "Panasonic Holdings scraps IPO plan for Blue Yonder, the ¥863.3bn supply-chain software unit, as profitability lags",
+   "summary": "Panasonic Holdings has withdrawn its plan to list Blue Yonder, the supply-chain management software company it acquired for ¥863.3bn, citing slow progress on profitability. Panasonic will instead deepen coordination between Blue Yonder and the rest of the group as it works to recover the value of its investment.",
+   "why_it_matters": "Abandoning the IPO marks a reversal of Panasonic's stated exit strategy for one of its largest-ever acquisitions and signals the group now expects to hold and integrate Blue Yonder rather than monetize it through a public listing.",
+   "summary_ja": "パナソニックホールディングスは、8633億円で買収したサプライチェーン管理ソフト企業ブルーヨンダーの上場計画を撤回した。理由は収益化が進んでいないことで、今後はブルーヨンダーとグループ内の連携を強化し、投資回収を図る方針だ。",
+   "why_it_matters_ja": "IPO撤回は、同社が過去最大級の買収案件の一つで挖げていた出口戦略の転換を意味する。今後は上場による資金回収ではなく、グループ内での保有・統合を軸に据えることになる。",
+   "status": "new",
+   "prev": null,
+   "key": "panasonic-blue-yonder-ipo-withdrawal",
+   "ids": [
+    "eb39cc50005022",
+    "aa10a381d73100"
+   ],
+   "categories": [
+    "M&A"
+   ],
+   "countries": [
+    "JP"
+   ],
+   "sectors": [
+    "TMT"
+   ],
+   "links": [
+    {
+     "source": "Japan M&A",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeEVkVmczUDB2bkcyaE5oZUNOekFXMUNIbkY5SjA5Y1lFNVFlcHhwNjhvNm0zOFExZVZDdkJVaTJkWEZMTzBLdlgxNEIzR3prU0RTZ2t6ZzBlYnZjTzZMS05SN1RtOFpjejY0UG9YZFo4MU9IS3ItUXUzOHl0YW0xSHFSaVFvRXB1SDV4aFFFQ1dXVUc5MU9XYTU4ZHdTYWJfMXlFQk1IYUItbnfSAbABQVVfeXFMT2tRNWMzQ2tHM3k0dW5OTU5LN2YzRXdjckM0U3N6N3FGM2tWRGpYUEFRYjNYRFdBOE9uWHk0aTJCcVh2aUdBZmM2aVliaTQzWlNCWVFvdGdrQlRjeW0wQWFnVEZJTWJhQ1haMkpMdjNhQkZzd001Mk41V3l1a2JsdTFpeVZ5bWZKbVYyLUI4UHo3dU55b1lkblRNZzE3dkUyZy1EakhFd243dkt5WDdXeWM?oc=5"
+    },
+    {
+     "source": "Japan M&A",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yczltd1R3aEJIRTlkQ1VXV1ZCa3lmNUlzd01yLUNYV0dDUmFNRUNudUF2dnZNcDBtS3RIOUJsNXh6NUhYdHV2VU1TTlhjbDlubW8w?oc=5"
+    }
+   ]
+  },
+  {
+   "headline": "Takara Holdings' ¥54bn tender offer draws shareholder pushback as ValueAct demands outside-director overhaul",
+   "summary": "Shareholders have raised concerns over a ¥54bn tender offer involving Takara Holdings. Activist investor ValueAct is demanding a renewal of the company's outside directors.",
+   "why_it_matters": "Activist pressure on board composition alongside a live tender offer raises the prospect of a governance fight that could affect the deal's terms or timeline.",
+   "summary_ja": "宝ホールディングスを巡る540億円規模のTOBに対し、株主から懸念の声が上がっている。アクティビストのバリューアクトは、同社に社外取締役の刷新を要求している。",
+   "why_it_matters_ja": "TOBが進行中の段階でアクティビストが取締役構成に圧力をかけていることで、ガバナンスを巡る対立が案件の条件や実行時期に影響を及ぼす可能性が出てきた。",
+   "status": "new",
+   "prev": null,
+   "key": "takara-holdings-valueact-tob",
+   "ids": [
+    "0b208aee53d69b"
+   ],
+   "categories": [
+    "M&A",
+    "PE"
+   ],
+   "countries": [
+    "JP"
+   ],
+   "sectors": [
+    "Other"
+   ],
+   "links": [
+    {
+     "source": "Japan M&A",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPYmtWZDZzRDh0OGw4bDBnbW1wd0o3UUEwb2tySEFTYTVZWkhrdF8xdzNxV0ZJbV9VWW5jYVpRYXVqOFRsaXRSTmdzMFd3NVIzdm1FYlVRYnRkQmR4OWRleWJRcXdvRVU?oc=5"
+    }
+   ]
+  },
+  {
+   "headline": "Singapore's GIC joins Monzo's $500m funding round, lifting UK digital bank's valuation over 60% to $9.4bn",
+   "summary": "Singapore's GIC is among the investors in a $500m funding round for Monzo, the UK digital bank. The round lifts Monzo's valuation by more than 60% to $9.4bn.",
+   "why_it_matters": "The sharp valuation jump underscores renewed investor appetite for scaled digital banks and adds a marquee fintech to GIC's portfolio of financial-services bets.",
+   "summary_ja": "シンガポール政府投資公社（GIC）が、英デジタル銀行モンゾの5億ドルの資金調達ラウンドに投資家として参加した。今回のラウンドによりモンゾの企業価値は60％超上昇し、94億ドルとなった。",
+   "why_it_matters_ja": "企業価値の大幅な上昇は、規模を拡大したデジタル銀行への投資家の関心が再び高まっていることを示す。GICにとっても、金融分野での有力な投資案件が一つ加わった形だ。",
+   "status": "new",
+   "prev": null,
+   "key": "gic-monzo-funding-round",
+   "ids": [
+    "6c9acd40d537c4"
+   ],
+   "categories": [
+    "PE"
+   ],
+   "countries": [
+    "SG",
+    "SEA"
+   ],
+   "sectors": [
+    "Financials"
+   ],
+   "links": [
+    {
+     "source": "The Business Times",
+     "url": "https://www.businesstimes.com.sg/startups-tech/startups/singapores-gic-among-investors-monzos-us500-million-funding-round"
+    }
+   ]
+  },
+  {
+   "headline": "US banks gain ¥9tn of capital headroom from deregulation, push back into acquisition financing against private-credit funds",
+   "summary": "Deregulation has freed up about ¥9tn in capital capacity for US banks, according to a Japanese report. Banks are using that headroom to compete more aggressively with private-credit funds in financing acquisitions.",
+   "why_it_matters": "A return of bank balance-sheet capacity to the leveraged-finance market could pressure the pricing and terms private-credit funds have been able to command since banks pulled back after 2008.",
+   "summary_ja": "規制緩和により米銀各行には合計で約9兆円規模の資本の余裕が生まれたと報じられた。米銀各行はこの余力を活用し、買収案件向け融資でプライベートクレジットファンドとの競争を強めている。",
+   "why_it_matters_ja": "銀行の資本余力がレバレッジドファイナンス市場に戻ってくれば、リーマンショック後に銀行が後退して以降プライベートクレジットファンドが享受してきた価格・条件面での優位が崩れかねない。",
+   "status": "new",
+   "prev": null,
+   "key": "us-banks-capital-relief-acquisition-financing",
+   "ids": [
+    "874de3f0c4165c"
+   ],
+   "categories": [
+    "Credit",
+    "M&A"
+   ],
+   "countries": [
+    "US"
+   ],
+   "sectors": [
+    "Public / Macro"
+   ],
+   "links": [
+    {
+     "source": "Japan M&A",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1URjBLSFREN25aN1VVNG10UlZRb3c1M29tbW05WEYtQ2V4bFAtclpOSUFtVFFjbHZJY082YmFpMXJoNWNZOWVwVzFsd2RYLWFNRWYzMzA4cjd5S1N0YXhWZVFRWlJiZEhQelJEUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "headline": "Marubeni completes acquisition of US haircare brand Kitsch, confirming the deal reported at over ¥100bn",
+   "summary": "Marubeni has completed its acquisition of US haircare and styling-tools brand Kitsch, making it a subsidiary. Marubeni said the deal strengthens its US consumer business, after the transaction was earlier reported at over ¥100bn.",
+   "why_it_matters": "Closing the deal confirms Marubeni's move into a sizeable branded consumer business and gives the trading house a platform it can use for the planned Japan-US-South Korea expansion of the brand.",
+   "summary_ja": "丸紅は、米ヘアケア・スタイリングツールブランド「Kitsch」の買収を完了し、子会社化した。丸紅は、米国のコンシューマー事業を強化するとしており、同案件は以前1000億円超と報じられていた。",
+   "why_it_matters_ja": "買収完了により、丸紅は規模のあるブランド消費財事業への参入を確定させた。日本・米国・韓国で予定するブランド展開の基盤を手に入れたことになる。",
+   "status": "update",
+   "prev": {
+    "edition": "2026-12-08-1530",
+    "index": 0
+   },
+   "key": "marubeni-kitsch-haircare",
+   "ids": [
+    "c7485e82ad0695"
+   ],
+   "categories": [
+    "M&A"
+   ],
+   "countries": [
+    "US"
+   ],
+   "sectors": [
+    "Other"
+   ],
+   "links": [
+    {
+     "source": "Japan M&A",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfTEI3VDFMZUdudWtHRFZzWkRJb3NzV1NQdXdwMmI3SktQYTg3SkpTaWdoTDhEWV9wZ3J2bi1JNGZ5em05b0U3OTBQdjVvUEhIVHp4NUpLdEU2LTgxU0VpQ1hua2dMSGFxeWp0QXlNUHdQTlZlYktabHE2QnNIbWc?oc=5"
+    }
+   ]
+  },
+  {
+   "headline": "UK regulator blocks Nexfibre's £2bn acquisition of Netomnia on competition grounds",
+   "summary": "UK regulators have blocked Nexfibre's proposed £2bn acquisition of fibre broadband provider Netomnia, citing competition risk.",
+   "why_it_matters": "The block signals continued regulatory scrutiny of broadband-infrastructure consolidation and leaves Netomnia searching for an alternative path, whether a new buyer or standalone funding.",
+   "summary_ja": "英国の規制当局は、ネクスファイバーによる光ファイバー通信事業者ネトムニアの20億ポンド規模の買収案を、競争上のリスクを理由に阻止した。",
+   "why_it_matters_ja": "今回の阻止は、ブロードバンドインフラの再編に対する規制当局の警戒が続いていることを示す。ネトムニア側は、別の買い手を探すか単独での資金調達を模索するか、代替策を迫られる。",
+   "status": "new",
+   "prev": null,
+   "key": "nexfibre-netomnia-block",
+   "ids": [
+    "f257788695bf19"
+   ],
+   "categories": [
+    "M&A"
+   ],
+   "countries": [],
+   "sectors": [
+    "Public / Macro"
+   ],
+   "links": [
+    {
+     "source": "Japan M&A",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91ZVdsS2gxMG1SVHhXd3ZYdzdrMW5VWnZvUzJkTDAwWngyWWltWFY2d053ZmU4X0ZRY2RmZWtnSDBzd1VPZDdvY05UdGlqWXBYUXI2ZThxTEhPb3RqbmdVckcycy1FUFB6VnRnNDd6Y1VPaDZT?oc=5"
+    }
+   ]
+  },
+  {
+   "headline": "BYD enters exclusive talks to acquire a French car plant, aiming to boost local production",
+   "summary": "China's BYD has entered exclusive negotiations to acquire an automobile factory in France, aiming to strengthen local production in the country.",
+   "why_it_matters": "A direct manufacturing foothold in France would mark a deepening of BYD's European push beyond imports and local assembly deals, and could ease the tariff and localisation pressures facing Chinese EV makers in the EU.",
+   "summary_ja": "中国のBYDは、フランス国内の自動車工場の買収に向けて独占交渉に入った。狙いは現地生産体制の強化にある。",
+   "why_it_matters_ja": "フランスでの直接的な生産拠点の確保は、輸入や現地組立提携にとどまらないBYDの欧州戦略の深化を意味し、EU内で中国系EVメーカーが直面する関税や現地化圧力を和らげる可能性がある。",
+   "status": "new",
+   "prev": null,
+   "key": "byd-france-auto-plant",
+   "ids": [
+    "bb046bd5280ef8"
+   ],
+   "categories": [
+    "M&A"
+   ],
+   "countries": [
+    "HK/CN"
+   ],
+   "sectors": [
+    "Industrials"
+   ],
+   "links": [
+    {
+     "source": "Japan M&A",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9EUlNON0lhZzVvRTd1cEVDUFN5VERKZThiaUk3UklTUjhRbzV2OEZMMHFOazhhd3cwTnJ3?oc=5"
+    }
+   ]
+  },
+  {
+   "headline": "Ho Bee Land buys two Australian development sites for US$43.2m, expected to yield 529 lots",
+   "summary": "Singapore-listed property developer Ho Bee Land has bought two residential development sites in Australia for US$43.2m. The sites are expected to yield 529 lots.",
+   "why_it_matters": "The purchase extends Ho Bee Land's push into Australian residential development at a time when several Singapore developers are seeking growth outside a tightly regulated home market.",
+   "summary_ja": "シンガポール上場の不動産開発会社ホービー・ランドは、豪州の住宅開発用地を2カ所、4320万米ドルで取得した。両用地からは合計529区画の分譲が見込まれている。",
+   "why_it_matters_ja": "今回の取得は、規制が厳しい地元市場の外で成長機会を求めるシンガポール勢の動きの一環であり、ホービー・ランドの豪州住宅開発事業拡大を裏付けるものだ。",
+   "status": "new",
+   "prev": null,
+   "key": "ho-bee-land-australia-sites",
+   "ids": [
+    "ad5139aec987a3"
+   ],
+   "categories": [
+    "M&A"
+   ],
+   "countries": [
+    "SG",
+    "SEA"
+   ],
+   "sectors": [
+    "Real Estate"
+   ],
+   "links": [
+    {
+     "source": "The Business Times",
+     "url": "https://www.businesstimes.com.sg/companies-markets/units-singapore-property-developer-ho-bee-land-buy-2-australia-sites-us43-2-million"
+    }
+   ]
+  },
+  {
+   "headline": "Private-equity liquidity pressure seen persisting into 2027, with infrastructure a key investment theme",
+   "summary": "Pressure on private equity firms to return capital to investors is expected to persist into 2027, according to a market report. Infrastructure is highlighted as a key investment theme amid that backdrop.",
+   "why_it_matters": "Continued liquidity pressure points to a slower exit environment for PE-backed assets and helps explain the sustained investor rotation toward infrastructure strategies that offer more predictable cash flows.",
+   "summary_ja": "投資家への資金還元を求める圧力は2027年にかけても続く見通しだと、市場リポートは指摘する。こうした環境下で、インフラは引き続き主要な投資テーマとして位置付けられている。",
+   "why_it_matters_ja": "流動性への圧力が続くことは、PE保有資産のイグジット環境が引き続き厳しいことを示唆する。より安定したキャッシュフローを生むインフラ戦略への投資家シフトが続いている背景も説明する。",
+   "status": "new",
+   "prev": null,
+   "key": "pe-liquidity-infra-theme-2027",
+   "ids": [
+    "a5593903f8c164"
+   ],
+   "categories": [
+    "PE",
+    "Infra"
+   ],
+   "countries": [
+    "SG",
+    "SEA"
+   ],
+   "sectors": [
+    "Infrastructure"
+   ],
+   "links": [
+    {
+     "source": "The Business Times",
+     "url": "https://www.businesstimes.com.sg/companies-markets/private-equity-liquidity-woes-persist-2027-infrastructure-key-investment-theme"
+    }
+   ]
+  }
+ ]
+}
