@@ -4,19 +4,23 @@
  "link": "https://www.businesstimes.com.sg/companies-markets/blackstone-reit-buys-amazon-data-centres-us5-billion-deal",
  "source": "The Business Times",
  "published": "2026-11-16T13:11:42Z",
- "checked_at": "2026-12-15T00:49:40Z",
+ "checked_at": "2026-12-15T04:55:00Z",
  "status": {
-  "as_of": "2026-12-10",
-  "text": "Blackstone's BXDC is seeking ~$720m in CMBS financing via Morgan Stanley to help fund its $5bn AWS data-centre stake deal, agreed Nov 16 and still expected to close by end-2026.",
-  "text_ja": "BXDCは11月合意の50億ドルAWS買収資金の一部として、モルガン・スタンレー主導で約7.2億ドルのCMBS発行を検討中。2026年末完了目標。",
+  "as_of": "2026-12-15",
+  "text": "Agreed Nov 16: BXDC's $5bn AWS data-centre stake deal advances. KBRA assigned preliminary ratings Dec 11 to $720m CMBS backed by the Mississippi campus, funding part of the purchase; closing still targeted by end-2026.",
+  "text_ja": "11月16日合意のBXDCのAWS権益取得(50億ドル)が進展。KBRAは12月11日、ミシシッピ州拠点担保の7.2億ドルCMBSに予備格付けを付与。年内完了目標は維持。",
   "refs": [
    {
     "list": "since",
-    "url": "https://www.rttnews.com/3719673/blackstone-reportedly-plans-720-mln-cmbs-for-amazon-leased-data-center.aspx"
+    "url": "https://www.morningstar.com/news/business-wire/20261211244620/kbra-assigns-preliminary-ratings-to-bxdct-2026-jan"
    },
    {
     "list": "since",
     "url": "https://www.sec.gov/Archives/edgar/data/0002100161/000119312526461954/d115778dex991.htm"
+   },
+   {
+    "list": "since",
+    "url": "https://www.rttnews.com/3719673/blackstone-reportedly-plans-720-mln-cmbs-for-amazon-leased-data-center.aspx"
    }
   ]
  },
@@ -63,6 +67,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-11",
+   "headline": "KBRA assigns preliminary ratings to $720m CMBS backed by Blackstone's AWS-leased Mississippi data-centre campus",
+   "summary": "KBRA assigned preliminary ratings to BXDCT 2026-JAN, a single-borrower CMBS backed by a $720.0 million floating-rate first-lien mortgage on a four-building, 199.2-megawatt data-centre campus in Canton, Mississippi that is 100% leased to Amazon Data Services through December 2038. The loan has an initial two-year term with three one-year extension options at an estimated spread of SOFR plus 1.75%, financing part of Blackstone Digital Infrastructure Trust's $5 billion AWS data-centre acquisition.",
+   "summary_ja": "KBRAは、ブラックストーンのAWSリース済みデータセンター取得資金の一部を賄う単一借り手CMBS「BXDCT 2026-JAN」に予備格付けを付与した。裏付けはミシシッピ州キャントンにある4棟・199.2メガワットのデータセンターキャンパスを担保とする7億2000万ドルの変動金利ファーストリーン・ローンで、テナントのアマゾン・データ・サービスとのリースは2038年12月まで続く。当初期間は2年、1年延長オプションが3回付き、スプレッドはSOFR+1.75%程度と見込まれる。",
+   "source": "KBRA (via Morningstar/Business Wire)",
+   "url": "https://www.morningstar.com/news/business-wire/20261211244620/kbra-assigns-preliminary-ratings-to-bxdct-2026-jan"
+  },
   {
    "date": "2026-12-02",
    "headline": "Blackstone's BXDC reportedly plans ~$720m CMBS offering led by Morgan Stanley to help fund AWS data-centre stake purchase",

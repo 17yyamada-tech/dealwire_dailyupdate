@@ -4,19 +4,19 @@
  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83TkpaTXRhYkJBUklpMUwza001a0dQbmo1RFpEaUdvQnFGb3FBZlNGNVVJQXVGbUU0dlNaci1HclBkNFNHbi1XN3pTM2xzNngtU3dDLTVwRnJQZw?oc=5",
  "source": "Japan M&A",
  "published": "2026-11-18T06:14:00Z",
- "checked_at": "2026-12-15T00:51:06Z",
+ "checked_at": "2026-12-15T04:55:00Z",
  "status": {
-  "as_of": "2026-12-13",
-  "text": "Still a ministry draft, unenacted: German takeover lawyers publicly criticized the planned 35-50% mandatory-offer thresholds on Dec 10, warning of fewer IPOs and more bureaucracy; no fixed effective date yet, Q1 2027 planned.",
-  "text_ja": "独買収法改正案は未成立のまま。12月10日、弁護士らが35~50%の段階的強制公開買付け案を批判、IPO減少や官僚主義助長を懸念。施行は2027年第1四半期予定。",
+  "as_of": "2026-12-15",
+  "text": "Still an unenacted ministry draft (Nov 19): the German Banking Industry Committee formally urged changes on Dec 10, while takeover lawyers separately warned the 35-50% thresholds could cut IPOs; Q1 2027 target unchanged.",
+  "text_ja": "独買収法改正案は未成立。12月10日、独銀行業界団体が省令案に修正を要望、弁護士らもIPO減少を懸念。施行は2027年第1四半期予定。",
   "refs": [
    {
     "list": "since",
-    "url": "https://www.boersen-zeitung.de/unternehmen-branchen/uebernahmeanwaelte-zweifeln-an-der-lex-commerzbank"
+    "url": "https://www.lobbyregister.bundestag.de/media/cb/b5/886100/Stellungnahme-Gutachten-SG2612110032.pdf"
    },
    {
     "list": "since",
-    "url": "https://live.euronext.com/en/financial-news/exclusive-germany-plans-takeover-law-overhaul-curb-low-ball-bids-draft-law-shows"
+    "url": "https://www.boersen-zeitung.de/unternehmen-branchen/uebernahmeanwaelte-zweifeln-an-der-lex-commerzbank"
    }
   ]
  },
@@ -63,6 +63,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-10",
+   "headline": "German Banking Industry Committee files formal comments on Nov 19 takeover-law draft, seeks changes",
+   "summary": "The Deutsche Kreditwirtschaft (German Banking Industry Committee) submitted a position paper dated Dec 10, 2026, registered in the Bundestag's lobby register, responding to the finance ministry's Nov 19, 2026 draft bill reforming takeover law; it welcomed the ministry's deregulation aims but called for amendments to individual proposals.",
+   "summary_ja": "ドイツ銀行業界団体(Deutsche Kreditwirtschaft)は2026年12月10日付で、連邦議会ロビー登録を通じ、財務省が11月19日に公表した買収法改正の省令案に関する意見書を提出した。規制緩和という省の方針自体は歓迎したが、個別の提案については修正を求めた。",
+   "source": "Deutsche Kreditwirtschaft (Bundestag Lobbyregister)",
+   "url": "https://www.lobbyregister.bundestag.de/media/cb/b5/886100/Stellungnahme-Gutachten-SG2612110032.pdf"
+  },
   {
    "date": "2026-12-10",
    "headline": "German takeover lawyers publicly criticize draft WpÜG reform, warn of fewer IPOs",
