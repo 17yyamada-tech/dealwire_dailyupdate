@@ -1,0 +1,184 @@
+{
+  "edition": "2026-12-15-1530",
+  "edition_label": "15 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T07:35:21Z",
+  "reading_minutes": 5,
+  "items": [
+    {
+      "headline": "Macquarie Technology shares jump after signing $710m, 15-year Anthropic data-centre lease",
+      "summary": "Australia's Macquarie Technology has signed a 15-year lease with Anthropic to host AI infrastructure in a new data centre, a deal reported at about $709.5m. Shares in Macquarie Technology jumped on the news.",
+      "why_it_matters": "The lease underscores how AI labs are locking in long-dated capacity commitments directly with regional data-centre operators, a financing model reshaping infrastructure investment economics across Asia-Pacific and a theme set to run through 2027 as hyperscalers and model developers both compete for scarce power and land.",
+      "summary_ja": "豪マMacquarie TechnologyはAnthropicとデータセンターの15年リース契約を締結した。契約規模は約7.095億ドルと報じられており、発表を受けMacquarie Technology株は急伸した。",
+      "why_it_matters_ja": "AI企業が地域のデータセンター事業者と直接长期の容量契約を結ぶ動きが広がっており、アジア太平洋地域のインフラ投資の収益構造を変えつつある。",
+      "status": "new",
+      "prev": null,
+      "key": "macquarie-anthropic-datacentre-lease",
+      "ids": ["a0f81905800a94", "fa74379c7cd3c7"],
+      "links": [
+        {"source": "CNA Business", "url": "https://www.channelnewsasia.com/business/macquarie-technology-signs-anthropic-lease-7095-million-data-centre-shares-jump-6716441"},
+        {"source": "CNA Business", "url": "https://www.channelnewsasia.com/business/anthropic-signs-15-year-lease-another-australian-data-centre-6716441"}
+      ],
+      "categories": ["Infra"],
+      "countries": [],
+      "sectors": ["AI & Semis", "TMT"]
+    },
+    {
+      "headline": "Iyogin Holdings and Ehime Bank reach final agreement on management integration",
+      "summary": "Iyogin Holdings and Ehime Bank have signed a final agreement on their management integration, advancing the tie-up agreed earlier this month that would create a lender with more than ¥12tn in combined assets. Iyogin HD's current president will remain in the top role at the combined group, signalling continuity in leadership through the integration process.",
+      "why_it_matters": "The signed agreement removes a key source of execution risk in Shikoku's largest regional-bank consolidation in years, clearing the way for the companies to finalise integration timing and terms, and adds to a broader wave of Japanese regional-bank tie-ups driven by shrinking local deposit bases.",
+      "summary_ja": "いよぎんホールディングスと愛媛銀行は経営統合について最終合意に至った。今月すでに合意していた合算資産¥12兆円超の銀行グループ創設に向けた統合が前進する形となり、いよぎんHD現社長が統合後も社長職を続投する。",
+      "why_it_matters_ja": "最終合意により四国地銀再編における主要な実行リスクが解消し、両社は統合時期と条件の確定作業に移る。",
+      "status": "update",
+      "prev": {"edition": "2026-12-12-0830", "index": 4},
+      "key": "iyogin-ehime-bank-merger",
+      "ids": ["d9787896616c2c", "c79ee46b516055"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oQi1mN0VOVE9vRjBvQ2d0eDY4VTdhakdXcmRwNHVYMHpvbXJ3VmxIS3dUVThUWGVEUTVMblFYbnZjYW5rUUl3akYtQ1dqMkZoVFJzNlBR?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObW9Ua2kxTlpTZ2k1MWw5d3BRaDl0cG9VTHp4a0x0TktUOEhRd2RLWWpxdTJfZ0tEaGNQZlk1d1E1b0tTTEc0ZUNJeURUQnoxVTZibjY1enpINjd2ZVdEWnZQT0xHc0FqR3lSYmFyNzZEQjFQb2E0MkxCYlNlRUZnWWVqTDdBVzg?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other", "Financials"]
+    },
+    {
+      "headline": "Renesas to acquire Sharp's Kameyama No. 2 plant for ¥85bn, targeting power-semiconductor output",
+      "summary": "Renesas Electronics has agreed to acquire Sharp's Kameyama No. 2 plant for about ¥85bn, with the deal expected to close around April 2027. Renesas plans to convert the site into a production base for power semiconductors.",
+      "why_it_matters": "The deal gives Renesas a ready-made fabrication site to expand power-chip capacity as Japan's chipmakers race to secure manufacturing footprint for AI- and EV-related demand, without the multi-year lead time of building from scratch, and extends a pattern of chipmakers absorbing underused electronics plants rather than greenfield construction.",
+      "summary_ja": "ルネサスエレクトロニクスはシャープの亀山第2工場を約850億円で取得することで合意した。買収完了は2027年4月頃を予定しており、ルネサスは同拠点をパワー半導体の生産拠点に転換する計画。",
+      "why_it_matters_ja": "完成済みの工場を取得することで、ゼロから建設するリードタイムをかけずにパワー半導体の生産能力を拡大できる。AIやEV向け需要の確保を急ぐ日系半導体各社の動きを象徴する案件。",
+      "status": "new",
+      "prev": null,
+      "key": "renesas-sharp-kameyama-plant",
+      "ids": ["67662ee0b36696", "f44857304732ad"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IcUIyQlREZWE1TExMSldfSkVfdWVKVmJzQTItV3k3UEhrTHd0ZmJsNjcwYnQ0MVJoOHR3ZkZsaFkxOW92WGZqek8zZFduSVYyS2oyT21KV3c?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tUjQ4aW9vcE1JcVpVeG9RRnFqMjJuRFdfQlh2cnJnWWlmYThzNE1paUEtZmp3S2lzRFZoZHhUZzA3Ymx3YXcyRkZKWGUtTGY2Z1hsQ1l1RDRlTHhlMHJLYTVFM1Q3dWIwQTJQakYxSQ?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other", "AI & Semis"]
+    },
+    {
+      "headline": "State Street said to be in early talks to acquire a UBS division",
+      "summary": "State Street is in early-stage discussions to acquire a division of UBS, according to a report. No terms, price or scope of the unit have been disclosed.",
+      "why_it_matters": "Even at a preliminary stage, the talks point to continued consolidation appetite among global custody and asset-servicing banks, which are looking to add scale through bolt-on unit acquisitions rather than full mergers, a pattern that has repeated across the sector as margins on plain custody business compress.",
+      "summary_ja": "ステート・ストリートはUBSの一部門の買収に向け、初期段階の協議を行っていると報じられた。対象部門の範囲や金額、条件は明らかになっていない。",
+      "why_it_matters_ja": "初期段階ではあるが、グローバルなカストディ・資産管理銀行の間で、全面合併ではなく部門単位の買い増しによる規模拡大意欲が根強く残っていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "state-street-ubs-unit-talks",
+      "ids": ["c309487cce281c"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNMkV3ZlU3YmJEOEE0aC1yY0ZlZEMzdTlVakh1aERZTWxya09VQmZSeXFxMTc1eUpEYndrb2RaTnE0OTgxd2hRQmJfTVdGU3R1dWtORE1ZZW9SbGNBTU90VDNiNGZ0ZU1SM2tPTXp2MjJVNXpia3pF?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Real Estate"]
+    },
+    {
+      "headline": "Vista Land faces Dec 15 deadline on Philippine peso bond as bigger debt test looms",
+      "summary": "Philippine developer Vista Land faces a Dec 15 deadline tied to its debt obligations. Even if it avoids default on a ₱3.17bn retail bond, the company faces a bigger financing challenge ahead, according to reporting.",
+      "why_it_matters": "A stumble at one of the Philippines' largest listed developers would test appetite among regional credit investors already wary of property-sector leverage across Southeast Asia, and would be closely watched as a bellwether for other tycoon-controlled conglomerates carrying similar bond loads.",
+      "summary_ja": "フィリピンの大手デベロッパー、ビスタ・ランドは12月15日に債務関連の期限を迎える。綺31.7億ペソのリテール債のデフォルトを回避できたとしても、さらに大きな資金調達上の課題に直面すると報じられている。",
+      "why_it_matters_ja": "フィリピン最大級の上場デベロッパーがつまずけば、不動産セクターのレバレッジを警戒する東南アジアの信用投資家の投資意欲が試されることになる。",
+      "status": "new",
+      "prev": null,
+      "key": "vista-land-philippines-debt-deadline",
+      "ids": ["05b02e4bb561bd"],
+      "links": [
+        {"source": "The Business Times", "url": "https://www.businesstimes.com.sg/international/asean/philippine-tycoons-vista-land-faces-make-or-break-debt-deadline"}
+      ],
+      "categories": ["Credit"],
+      "countries": ["SEA"],
+      "sectors": ["Consumer"]
+    },
+    {
+      "headline": "Ixigo to acquire 55.59% of Yatra at ₹110 a share, strengthening corporate-travel business",
+      "summary": "Travel platform ixigo has agreed to acquire a 55.59% stake in Yatra at ₹110 per share. The deal is aimed at strengthening ixigo's position in the corporate-travel segment.",
+      "why_it_matters": "The acquisition consolidates India's increasingly crowded online-travel sector, giving ixigo a stronger corporate-booking franchise as competition for business travellers intensifies and as larger players push deeper into adjacent travel verticals.",
+      "summary_ja": "旅行プラットフォームixigoはYatraの株式55.59%を1株110ルピーで取得することに合意した。狙いは法人旅行事業の強化。",
+      "why_it_matters_ja": "競争が激化するインドのオンライン旅行市場で集約が一段と進み、ixigoは出張予約面での地盤を強化することになる。",
+      "status": "new",
+      "prev": null,
+      "key": "ixigo-yatra-acquisition",
+      "ids": ["cb69445819c0a6"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zWUNvV0V3MkFsUnZ1QUpYQjg0a0JWeFY0UmZrNVp4V2dEYjR1T3dhS1V4anJWTGZ0OE9KVWZuY2Y2dU9OMkhlYVZsbDlVTGRJbGxObllLUjg0cjIyMlhGTzE5WWZFRklSTm9XdHc5cWM0OGFE?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Tender offer backed by former Murakami Fund affiliate succeeds for Sankei Real Estate",
+      "summary": "A tender offer for Sankei Real Estate backed by a group affiliated with the former Murakami Fund has succeeded, according to Japanese reports. Terms of the completed offer were not detailed in the reports.",
+      "why_it_matters": "The successful TOB adds to a string of activist-linked tender offers in Japan this year, as investor groups tied to the Murakami network continue to press for ownership changes at smaller listed companies amid broader governance-reform pressure on the Tokyo market.",
+      "summary_ja": "旧村上ファンド系のグループが実施していたサンケイ不動産に対するTOBが成立したと日系報道が伝えた。成立した買付の具体的な条件は報道では明らかにされていない。",
+      "why_it_matters_ja": "村上系投資グループによる中小型上場企業への株主提案型TOBが今年も続いており、今回の成立はその流れに連なる事例となる。",
+      "status": "new",
+      "prev": null,
+      "key": "murakami-sankei-re-tob",
+      "ids": ["0bebaa8e691a5c", "8d3762a763d21b"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxVkNFSDUyUWlDY0tWNi1sMmpwUm1mMW0yYkNJYW5xRTJfTENJU1ZwQ0Z2SnFVVG5qNW80b0ZuNjRwTmgyTEpHYmNBaE5ScU96M2VzYkZPaEYwNndIV0Rkc0kzZndEVVZmNW11MjhwNUZ6R2ZmdkJwaUROdS00NW8?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNEl5dTZmVDNFczVqT0lURXI4R3pVMzBGaUdDMTRnZzJBZTJlSTFoU1pkbjUxOXhvSlJRcHpreW5VR0Ntb3NmNExNM0tQUnpUSWEtSTNYOGJFZmt1bHFaemtwNmJHdGpncnk5bU53UTVfc3ZPRDhrR1BRRklBM18wbkhyWmtoRjJ0c2c?oc=5"}
+      ],
+      "categories": [],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Kirin Holdings to acquire a major Canadian supplement maker, opening a new growth pillar",
+      "summary": "Kirin Holdings has agreed to acquire a major Canadian supplement manufacturer. The move opens a new business pillar for Kirin beyond its existing alcohol and pharmaceutical operations, as it looks to expand globally.",
+      "why_it_matters": "The deal signals Kirin's continued diversification away from its core beverages business into health and wellness, following a pattern of Japanese consumer groups seeking growth abroad as the domestic market shrinks and population ages.",
+      "summary_ja": "キリンホールディングスはカナダの大手サプリメントメーカーを買収することで合意した。酒類・医薬に続く新たな事業の柱と位置づけ、グローバル展開を狙う。",
+      "why_it_matters_ja": "主力の飲料事業からの多角化を一段と進める動きであり、国内市場の縮小を背景に海外での成長を模索する日本の消費財大手に共通する傾向を示す。",
+      "status": "new",
+      "prev": null,
+      "key": "kirin-canada-supplement-acquisition",
+      "ids": ["ac3ee714eca218"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VX3o3N3JXY3J6NWVBR2FTSWJqSkxaYzFhbTdXZGw5Wml4b0Z6ZDR0Y201cGdMQzhoa0FBcnpWQnRtSGE5RnBadmNpa216ZDZmc2ZkbGE0NV9oalk4MmNoS3BnYlNHMFYz?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Toyokumo to make cloud software firm Verk a subsidiary",
+      "summary": "Toyokumo has agreed to acquire shares in Verk, a cloud-based business and management systems provider, making it a subsidiary. Toyokumo shares extended gains following the announcement.",
+      "why_it_matters": "The bolt-on lets Toyokumo broaden its SaaS product line as Japan's software vendors consolidate niche cloud tools to compete with larger platform players and build out fuller workflow suites for small and midsize corporate customers.",
+      "summary_ja": "トヨクモはクラウド型業務・経営管理システムを手がけるヴェルクの株式を取得し、子会社化することで合意した。発表を受けトヨクモ株は上げ幅を拡大した。",
+      "why_it_matters_ja": "SaaS製品ラインの拡充につながる買収であり、日本のソフトウエア各社が大手プラットフォーマーに対抗するため、ニッチなクラウドツールの取り込みを進める動きを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "toyokumo-verk-subsidiary",
+      "ids": ["60b9be1904f504", "76445dfb915aba"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE45S25TOFh3bjN5Njd3WDNrT1NzNHlmRHdhMG1jMGtzVUhJaUI2MzJXbkRuMTFGRDRYaDF1WDRoQkg2VGx3WGc?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHbExEU0kxajdpdWVDVXVoWGIzR2dpd2V4Y2hyZHM4N2VpQmpkX002a25ZYkVmVmJVeE5JalpXaWRWS3NNVlloTmpwcTVwU1VJdTh6ejBWVFNITDl6UDdSNWJaZlBtRUpZeWc?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["JP"],
+      "sectors": ["TMT", "Other"]
+    },
+    {
+      "headline": "Wemade to overhaul board at Dec 30 meeting after Chinese capital completes acquisition",
+      "summary": "Wemade will fully overhaul its board of directors at an extraordinary shareholder meeting on Dec 30, following the completion of an acquisition by Chinese capital. Local reports described the move as a watershed moment for the South Korean gaming company.",
+      "why_it_matters": "A full board replacement at Wemade would mark one of the clearer instances yet of Chinese ownership gaining direct control over a listed South Korean gaming company, a sensitive precedent given scrutiny of Chinese capital in Korean technology and entertainment assets.",
+      "summary_ja": "Wemadeは中国資本による買収完了を受け、12月30日の臨時株主総会で取締役会を全面的に入れ替える。現地報道はこの動きを韓国ゲーム企業にとっての一つの分水岭と位置づけている。",
+      "why_it_matters_ja": "取締役会の全面刷新が実現すれば、中国資本が韓国上場ゲーム企業に対して直接的な経営支配を極める、これまでで最も明確な事例の一つとなる。",
+      "status": "new",
+      "prev": null,
+      "key": "wemade-board-overhaul-china-capital",
+      "ids": ["76fc320ebfcac8"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jS3RSQTFjSno0Mm1oNjN4X0xROVRKRTFHNWZGc2xOamI3dmd3bHlDWXdsU1pQVmpWSUN2UW9CcWQxTWZxWUNuWnRUcVFNR0tFUnVPd3NBdl8zSXdLWUUwOU1UemZ5VFlnRWRKUEdwZXNHOFVZ?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["HK/CN"],
+      "sectors": ["Other"]
+    }
+  ]
+}

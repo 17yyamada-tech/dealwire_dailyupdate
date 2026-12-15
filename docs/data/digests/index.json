@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-15-1530",
+      "label": "15 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-15T07:35:21Z",
+      "items": 10,
+      "headlines": [
+        "Macquarie Technology shares jump after signing $710m, 15-year Anthropic data-centre lease",
+        "Iyogin Holdings and Ehime Bank reach final agreement on management integration",
+        "Renesas to acquire Sharp's Kameyama No. 2 plant for ¥85bn, targeting power-semiconductor output"
+      ]
+    },
+    {
       "id": "2026-12-15-1230",
       "label": "15 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-15T04:40:00Z",
