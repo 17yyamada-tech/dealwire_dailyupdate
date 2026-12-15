@@ -4,19 +4,19 @@
  "link": "https://www.businesstimes.com.sg/companies-markets/us-dollar-dips-oil-eases-yen-jumps-japan-remarks",
  "source": "The Business Times",
  "published": "2026-09-27T13:31:03Z",
- "checked_at": "2026-12-15T04:55:00Z",
+ "checked_at": "2026-12-15T07:53:00Z",
  "status": {
-  "as_of": "2026-12-11",
-  "text": "USD/JPY hit 161.75 on Dec 10 on a hot US CPI print, then eased below 161.00 on Dec 11 as Tokyo renewed intervention warnings; BOJ seen hiking to 1.5% on Dec 17-18.",
-  "text_ja": "ドル円は12月10日、米CPI高騰を受け161.75円まで上昇。11日は当局の介入警戒発言で161.00円を割った。日銀は12月17~18日に1.5%利上げが有力視される。",
+  "as_of": "2026-12-15",
+  "text": "USD/JPY holds near 161.60 despite Katayama's Dec 11 vow of 'decisive' action against yen weakness and Kihara's Dec 9 'high urgency' warning; BOJ still seen hiking to 1.5% on Dec 17-18.",
+  "text_ja": "片山財務相は12月11日に断固たる対応を表明、木原官房長官も9日に高い緊張感を示したが、ドル円は161.60円近辺で高止まり。日銀は17~18日に1.5%利上げが有力視される。",
   "refs": [
    {
     "list": "since",
-    "url": "https://www.fxstreet.com/news/japanese-yen-gains-ground-amid-tokyo-intervention-warnings-boj-rate-hike-expectations-202612110546"
+    "url": "https://investinglive.com/forex/japan-says-us-agrees-a-weak-yen-is-undesirable-but-usd-jpy-shrugs-near-161-60"
    },
    {
     "list": "since",
-    "url": "https://piqmarkets.com/story/yen-hits-four-month-low-near-161-7-per-dollar-after-fed-raises-rates"
+    "url": "https://www.fxstreet.com/news/japanese-yen-gains-ground-amid-tokyo-intervention-warnings-boj-rate-hike-expectations-202612110546"
    }
   ]
  },
@@ -88,6 +88,14 @@
  ],
  "since": [
   {
+   "date": "2026-12-11",
+   "headline": "Katayama vows 'decisive' action on weak yen, says US agrees undervalued currency is undesirable, but USD/JPY barely moves, holding near 161.60",
+   "summary": "Japan's Vice Finance Minister Atsushi Mimura said on Dec 11 that recent currency moves, including those of the past few days, were too rapid, and Finance Minister Satsuki Katayama said Tokyo would take decisive action against yen weakness without hesitation and that the US agrees an undervalued currency is undesirable; USD/JPY held little-changed near 161.60, close to its highest level since late July, largely unmoved by the warnings.",
+   "summary_ja": "日本の三村財務官は12月11日、ここ数日の為替の動きを含め急速すぎると述べ、片山さつき財務相は円安に対しためらわず断固たる対応を取るとした上で、過小評価された通貨は望ましくないとの認識を米国と共有していると述べた。ドル円は161.60円近辺で小動きとなり、7月末以来の高値圏にとどまったまま、当局の警告への反応は限定的だった。",
+   "source": "InvestingLive",
+   "url": "https://investinglive.com/forex/japan-says-us-agrees-a-weak-yen-is-undesirable-but-usd-jpy-shrugs-near-161-60"
+  },
+  {
    "date": "2026-12-10",
    "headline": "Hot US CPI print lifts dollar to 21-month high, pushing USD/JPY to fresh high of 161.75 before Tokyo intervention warnings pull it back below 161.00",
    "summary": "A stronger-than-expected US inflation reading released Dec 10, 2026 lifted the dollar to a 21-month high and pushed USD/JPY to an intraday high of 161.75, before the pair eased back below the 161.00 level on Dec 11 as Japanese officials renewed warnings against excessive, one-sided currency moves, with markets still pricing a BOJ rate hike to 1.5% at the Dec 17-18 meeting.",
@@ -102,6 +110,14 @@
    "summary_ja": "FRBは2026年12月9日、政策金利を0.25%引き上げ4.00~4.25%とすることを全会一致で決定した。年内2回目の利上げで、2027年にさらに2回の利上げを見込むとした。発表を受けドルが上昇し、ドル円は7月30日以来の安値となる161.7円近辺まで下落(円安)したが、ウォーシュ議長の記者会見で上げ幅をいくらか縮小。12月17~18日の日銀会合を前に、過去に介入を招いた水域に再び近づいた。",
    "source": "PiQ",
    "url": "https://piqmarkets.com/story/yen-hits-four-month-low-near-161-7-per-dollar-after-fed-raises-rates"
+  },
+  {
+   "date": "2026-12-09",
+   "headline": "Chief Cabinet Secretary Kihara says Tokyo watching FX moves with 'high sense of urgency' as USD/JPY holds near 161",
+   "summary": "Japan's top government spokesman, Chief Cabinet Secretary Minoru Kihara, said on Dec 9 that the government is watching currency moves with a high sense of urgency while reiterating that BOJ policy does not target exchange rates, as USD/JPY defended minor bids below 161.00 following the verbal intervention, inside the zone that preceded Japan's 2024 intervention.",
+   "summary_ja": "日本の政府報道官である木原稔官房長官は12月9日、日銀の金融政策は為替を目標にしないとしつつ、政府は為替の動きを高い緊張感を持って注視していると述べた。この口先介入を受け、ドル円は2024年の介入水準に近い161円を下回る水準で小幅の下げ渋りとなった。",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/news/japans-kihara-closely-watching-fx-moves-with-a-high-sense-of-urgency-202612090146"
   },
   {
    "date": "2026-12-08",
