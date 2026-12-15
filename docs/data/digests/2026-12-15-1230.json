@@ -1,0 +1,202 @@
+{
+  "edition": "2026-12-15-1230",
+  "edition_label": "15 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:40:00Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "Takara Holdings sets Dec 16 vote to oust three outside directors as ValueAct standoff escalates",
+      "summary": "Takara Holdings has called an extraordinary shareholders' meeting for 16 December to vote on dismissing three outside directors, as its standoff with US fund ValueAct over the company's ¥54bn tender offer deepens. The vote will decide whether ValueAct succeeds in forcing the board overhaul it has been pushing for.",
+      "why_it_matters": "A shareholder vote to remove directors mid-dispute marks an escalation from public pressure to a direct contest for board control, a rare move in a Japanese activist campaign.",
+      "summary_ja": "宝ホールディングスは12月16日に臨時株主総会を招集し、社外取締役3人の解任を諮る。540億円規模のTOBを巡り対立してきた米投資ファンド、バリューアクトとの攻防が深まる中での採決となる。可決されれば、バリューアクトが求めてきた取締役会刷新が実現する。",
+      "why_it_matters_ja": "対立の最中に取締役の解任を株主総会に諮るのは、日本のアクティビスト案件としては異例の踏み込みであり、TOB成立後も少数株主が取締役会構成をどこまで動かせるかを占う材料となる。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-15-0830",
+        "index": 2
+      },
+      "key": "takara-holdings-valueact-tob",
+      "ids": [
+        "51b91c33e693c1"
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LMkpJdFR6WnhUNWpIZmt2X28wMEoxLUNEYnJ1M0k4UWxRSUIwMFkzZXM3OEp2NldVT3FLMnhrUU56N2V6MG5GUHJRSFJKM0x0dkx2ZmQ3NDV2TnJhcVItbFpUYktTQncxWDZaV1g0cXh0dw?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Hillhouse reports $2.5bn first close on its newest buyout fund",
+      "summary": "Hillhouse Capital has raised $2.5bn in the first close of its latest buyout fund, according to a report. The close marks an early fundraising milestone for one of Asia's largest private equity firms.",
+      "why_it_matters": "A large first close shows continued limited-partner appetite for established Asia-focused buyout managers even as the broader private-equity fundraising environment stays difficult.",
+      "summary_ja": "Hillhouseは最新のバイアウトファンドのファーストクローズで25億ドルを調達したと報じられている。アジア有数の規模を持つPEファームにとって、早い段階での資金調達の節目となる。",
+      "why_it_matters_ja": "大型のファーストクローズは、PEファンドレイズ全体の環境が厳しい中でも、実績あるアジア特化バイアウト運用会社へのLP需要が続いていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "hillhouse-buyout-fund-first-close",
+      "ids": [
+        "c518a89df93b79"
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11ZmZCWmxNZFM3RXItMUtmUW5nUndIVlYwdzVqb0hrenBZRlM3ZHh5cUowajEzUkk3RVBFd2FBcUoyRE02YUhXLWVHeS1tRGlJTTFyT0k5LUh4Y09Nc0hsYjlEc285SHhSY0x2UnZJcTBIcUlBVFE?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "China's Xingye Technology fined 9.3m yuan over false disclosure in indium phosphide cross-border acquisition",
+      "summary": "Chinese regulators have proposed fines totalling 9.3m yuan against Xingye Technology and its chairman and board secretary for false disclosure related to a cross-border acquisition of an indium phosphide business. The penalty targets both the company and its senior officers.",
+      "why_it_matters": "Fining named individuals as well as the company signals regulators are pushing personal accountability for disclosure failures in Chinese cross-border M&A.",
+      "summary_ja": "中国の興業科技は、リン化インジウム事業のクロスボーダー買収を巡る情報開示の虚偽により、会社と会長・取締役会秘書に対し総額930万元の罰金案が示された。会社と経営幹部の双方が処分対象となる。",
+      "why_it_matters_ja": "会社だけでなく個人にも罰金を科す構えは、中国当局がクロスボーダーM&Aにおける開示違反について経営陣個人の責任追及を強めていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "xingye-technology-inp-disclosure-fine",
+      "ids": [
+        "d5141fc489a5e8"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xVEJ2amd1Q0NkWHl0YTlDZWlJUlFTWVB2VVJwbzlocURLVU83eHdOTVB2VlpSdmsycURYazZMUENmVExHeHlXNjZuNWVITVZhTzFjRnZUZWJWak1pdWlHc250M2FKSnloYjU5VVJXLVNEeGpC?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Komatsu acquires two US road machinery makers, entering the business in earnest",
+      "summary": "Komatsu has acquired two US makers of road machinery, marking the Japanese construction-equipment group's first full-scale entry into the road machinery business.",
+      "why_it_matters": "The deal marks Komatsu's move into a construction-equipment adjacency outside its core earthmoving business, adding a US manufacturing footprint in road machinery.",
+      "summary_ja": "コマツは米国の道路機械メーカー2社を買収し、道路機械事業に本格参入した。建設機械大手による新たな製品分野への進出となる。",
+      "why_it_matters_ja": "今回の買収はコマツの主力である土木機械事業の隣接分野への展開であり、米国における道路機械分野での製造拠点を新たに確保する動きとなる。",
+      "status": "new",
+      "prev": null,
+      "key": "komatsu-us-road-machinery-acquisition",
+      "ids": [
+        "ff7401a3c10189"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Industrials"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9WUXNfZ1g0RTdNQTdrWkt1b2xuWXMyOGJaaHBwREpWV1U3aUpzbVkxM2x1NE1EMC1WZVRiTENqeHhxdWFlUHRFc2F3?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Akatsuki launches tender offer for PR firm Sunnyside Up, targeting a group with over ¥100bn market cap",
+      "summary": "Entertainment company Akatsuki has launched a tender offer for PR firm Sunnyside Up. Akatsuki is aiming to build a combined corporate group with a market capitalisation of more than ¥100bn.",
+      "why_it_matters": "The tie-up would combine content and PR capabilities under one roof, and the stated ¥100bn market-cap target signals an ambition to scale through consolidation rather than organic growth alone.",
+      "summary_ja": "エンターテインメント企業のアカツキは、PR会社サニーサイドアップに対しTOBを実施する。時価総額1000億円超の企業グループ構築を目指す。",
+      "why_it_matters_ja": "コンテンツとPRの機能を一体化する動きであり、1000億円超という時価総額目標は、有機的成長だけでなく再編を通じた規模拡大を志向していることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "akatsuki-sunnyside-up-tob",
+      "ids": [
+        "741203b287a368"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91VGNIZ1hOLW9lUnUxY1Z6aGFXVmt6UFlmdk93N3BXek1oNDVnX0h5STRNSENnc0t0aFB0UG5rUzV6VjlyREhIUUtoakFpM3hZMS05RVlPaUdyRlhoZjU4dHVhSE9Edkdx?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Haji Isam-linked Indonesian company buys two nickel miners for Rp7.13 trillion",
+      "summary": "A listed Indonesian company linked to businessman Haji Isam has acquired two nickel companies for a combined Rp7.13 trillion. The deal adds nickel mining assets to the group's portfolio.",
+      "why_it_matters": "The deal adds to a string of nickel-sector acquisitions by diversified Indonesian conglomerates, as the battery-metals supply chain continues to consolidate.",
+      "summary_ja": "インドネシアの実業家ハジ・イサム系列の上場企業が、ニッケル関連企業2社を総額7兆1300億ルピアで買収した。同グループのポートフォリオにニッケル鉱山資産が加わる。",
+      "why_it_matters_ja": "電池金属のサプライチェーン再編が続くなか、インドネシアの複合企業によるニッケル関連の買収がまた一件加わった形となる。",
+      "status": "new",
+      "prev": null,
+      "key": "haji-isam-nickel-acquisition",
+      "ids": [
+        "b020ac3b8f2523"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SEA"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUUFsUlFWcnloNHZ5OU1kRkFyMkV1LTk0UU1relFBeUgyX3I3aWhlQjI4TzFSdlhRaWYzSmZIOGU1RDFGR2JVU3hRb1lESktUMnFsSXMxdTN4azBRUXZpMnM2clQxOWhSNUVoZThrMXhIR1J6VUZBVDM4LW92bDNrZGpXOGdyckFXZzg3OFlKYlYxcXg2SkZyZ0VCTW10Y0taSDNSaFpnVkhrSE41N0E?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Civista Bankshares to acquire Farmers Financial for $33.75m",
+      "summary": "Civista Bankshares has agreed to acquire Farmers Financial for $33.75m.",
+      "why_it_matters": "The deal adds to the steady run of small US community-bank mergers, a trend credit and financial-sector investors continue to track.",
+      "summary_ja": "Civista Bankshares（シビスタ・バンクシェアーズ）はFarmers Financial（ファーマーズ・ファイナンシャル）を3375万ドルで買収することに合意した。",
+      "why_it_matters_ja": "米国の中小銀行再編が続く中での一件であり、信用・金融セクターの投資家が引き続き注目する動きとなる。",
+      "status": "new",
+      "prev": null,
+      "key": "civista-bankshares-farmers-financial-acquisition",
+      "ids": [
+        "0c7a82f16d59fb"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BTFdkVHN4ZzdIOUd6LVI5NC1IcnZfblV4MHdCV2tpSW9QaG8xT3hJV3ZNaTc0NWZqdVRVdlNwb3RHTVpDX2lvdlRpYTdScFBKZEx2NTMyWXFCbWhxNDUyZVRKU3pvZDBoeXExZ2tqS1c?oc=5"
+        }
+      ]
+    }
+  ]
+}
