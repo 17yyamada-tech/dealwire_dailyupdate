@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-16-1530",
+      "label": "16 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-16T07:36:00Z",
+      "items": 10,
+      "headlines": [
+        "Takara Holdings shareholders dismiss one of three outside directors in ValueAct-linked vote",
+        "STMicroelectronics signs multibillion-dollar deal to supply Amazon with AI data-centre laser chips",
+        "India's Motherson Group launches tender offer to bring Akebono Brake under its control"
+      ]
+    },
+    {
       "id": "2026-12-16-1230",
       "label": "16 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-16T04:40:00Z",
