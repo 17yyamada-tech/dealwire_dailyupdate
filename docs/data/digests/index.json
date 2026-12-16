@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-16-0830",
+      "label": "16 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-16T00:33:48Z",
+      "items": 10,
+      "headlines": [
+        "AstraZeneca confirms up to $11.2bn deal to buy Rhythm Pharmaceuticals",
+        "Imperial Brands rejects Altria-Japan Tobacco takeover approach, FT reports",
+        "TISI launches ¥3,623-a-share tender for Intelligent Wave in ¥46.5bn take-private"
+      ]
+    },
+    {
       "id": "2026-12-15-1530",
       "label": "15 Dec 2026 · 15:30 SGT",
       "generated_at": "2026-12-15T07:35:21Z",
