@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-16-1230",
+      "label": "16 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-16T04:40:00Z",
+      "items": 4,
+      "headlines": [
+        "RBC closes purchase of Australian asset manager Yarra Capital Management",
+        "Estec's go-private tender draws just 0.02% acceptance as Turton Capital demands third-party sale option",
+        "Kargo secures $15m debt facility from Swiss impact investor responsAbility"
+      ]
+    },
+    {
       "id": "2026-12-16-0830",
       "label": "16 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-16T00:33:48Z",

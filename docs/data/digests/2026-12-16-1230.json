@@ -1,0 +1,78 @@
+{
+  "edition": "2026-12-16-1230",
+  "edition_label": "16 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T04:40:00Z",
+  "reading_minutes": 3,
+  "items": [
+    {
+      "headline": "RBC closes purchase of Australian asset manager Yarra Capital Management",
+      "summary": "Royal Bank of Canada has completed its acquisition of Yarra Capital Management, expanding RBC Global Asset Management's presence in Australia and the Asia-Pacific region. The transaction value was not disclosed.",
+      "why_it_matters": "The deal gives RBC a deeper onshore asset-management platform in Asia-Pacific, a region global banks have been targeting for fee-income growth outside their home markets.",
+      "summary_ja": "ロイヤル・バンク・オブ・カナダ（RBC）はYarra Capital Managementの買収を完了し、RBCグローバル・アセット・マネジメントのオーストラリア・アジア太平洋地域における事業基盤を拡大する。取引金額は開示されていない。",
+      "why_it_matters_ja": "今回の買収により、RBCはアジア太平洋地域で運用資産プラットフォームをより強固にする。グローバル銀行が本国市場以外での手数料収入拡大を狙い、同地域を重点ターゲットとする動きの一例といえる。",
+      "status": "new",
+      "prev": null,
+      "key": "rbc-yarra-capital-management",
+      "ids": ["3c7f6546b8f47e", "d7cfc60be72bf3"],
+      "links": [
+        {"source": "PR Newswire M&A", "url": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-completes-acquisition-of-yarra-capital-management-831350342.html"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wY3hzNWlvakRoZjFPdUZIeVA5VFh5U0NFWWxTNHp5RTB1X3JwRWk0WktWVDVPTzlDcUd4YTgzYW5fMWU4Uy13akYyWUc4RFN3TXNmVVFVcmZWeEk?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["US"],
+      "sectors": ["Financials"]
+    },
+    {
+      "headline": "Estec's go-private tender draws just 0.02% acceptance as Turton Capital demands third-party sale option",
+      "summary": "A tender offer aimed at taking Japanese firm Estec private drew acceptance from only about 0.02% of shares, leaving the buyout effectively stalled. US investor Turton Capital is demanding Estec be given the opportunity to seek a sale to a third-party buyer instead.",
+      "why_it_matters": "The near-total rejection shows minority shareholders are willing to block unattractive go-private offers in Japan, adding to a string of contested buyouts where foreign investors are pushing for competitive sale processes rather than accepting management-backed deals.",
+      "summary_ja": "エステックの非公開化を目指すTOB（株式公開買付け）への応募は全体の約0.02%にとどまり、買収は事実上行き詰まった。米投資会社Turton Capitalは、エステックに第三者への売却機会を与えるよう求めている。",
+      "why_it_matters_ja": "ほぼ全ての少数株主が応募を見送ったことは、日本市場で魅力に欠ける非公開化案件に対し株主が拒否権を行使しうることを示す。海外投資家が経営陣主導の買収案を単に受け入れるのではなく、競争的な売却プロセスを求める動きが続いている一例でもある。",
+      "status": "new",
+      "prev": null,
+      "key": "estec-delisting-tender-flop",
+      "ids": ["6c85887c0cd2bc"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tWV83R3EwbTVpTU1GOFhfSjF1dU9nT3gwdWpBLTRUVC1PYjhTVHc1TEd2WXozRmVCM0hUU29WOU9oQ1l1RFJ0Ymxwd1VueUZBblRSNFhJNmdKdC1GbTNEMzVGYU1MUVNnR2xwbG1NSTA4UVFf?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["JP"],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Kargo secures $15m debt facility from Swiss impact investor responsAbility",
+      "summary": "Kargo has secured $15m in debt financing from Swiss investor responsAbility.",
+      "why_it_matters": "The debt facility gives Kargo non-dilutive funding to keep scaling without issuing more equity, at a time when startups are leaning more on debt capital as equity rounds grow harder to close.",
+      "summary_ja": "カルゴ（Kargo）はスイスの投資会社responsAbilityから1,500万ドルの負債性資金を調達した。",
+      "why_it_matters_ja": "負債による資金調達は、株式の希薄化を伴わずに事業を拡大する手段となる。株式による資金調達が難しくなる中、スタートアップがデットファイナンスへの依存を強めている傾向を映す動きだ。",
+      "status": "new",
+      "prev": null,
+      "key": "kargo-responsability-debt",
+      "ids": ["b6856002b131d3"],
+      "links": [
+        {"source": "DealStreetAsia", "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeE5hR0VwVU5kVl9jNGJ6NFB3UG5iY1VjOGVxLTY1VlVfalRqVUVBRTlBc2tFYkxvZkQwejNVeW5jc3FYY1p4djlqRUVnZXhuclM5MTR1X1RKeGNnTmNGNGN5dUY3S2FwTk5wbDB3R3pDV29EM1ZDdmtxYm5odE91S1lXcnBTMHpERFNoaVhuWl9aUUNTRVpSRzB3?oc=5"}
+      ],
+      "categories": ["Credit"],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Couche-Tard closes purchase of Irving Oil's Quebec and Ontario retail fuel and cardlock assets",
+      "summary": "Alimentation Couche-Tard has completed its acquisition of Irving Oil's retail fuel and cardlock assets in Quebec and Ontario. Financial terms were not disclosed.",
+      "why_it_matters": "Completion locks in Couche-Tard's expansion of its fuel-retail footprint in eastern Canada, consolidating further at a time when convenience-retail operators are competing hard for scale in fuel distribution.",
+      "summary_ja": "アリマンタシォン・クシュタール（Couche-Tard）は、アーヴィング・オイル（Irving Oil）のケベック州・オンタリオ州における小売燃料・カードロック資産の買収を完了した。取引金額は開示されていない。",
+      "why_it_matters_ja": "買収完了により、クシュタールはカナダ東部での燃料小売事業の拡大を確定させる。コンビニエンス小売各社が燃料流通における規模拡大をめぐり激しく競う中での動きだ。",
+      "status": "new",
+      "prev": null,
+      "key": "couche-tard-irving-oil-retail-fuel",
+      "ids": ["a1bebba2731048"],
+      "links": [
+        {"source": "PR Newswire M&A", "url": "https://www.prnewswire.com/news-releases/alimentation-couche-tard-announces-the-closing-of-its-acquisition-of-irving-oils-retail-fuel-and-cardlock-assets-in-quebec-and-ontario-302968451.html"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Energy", "Consumer"]
+    }
+  ]
+}
