@@ -4,19 +4,19 @@
  "link": "https://www.businesstimes.com.sg/companies-markets/us-dollar-dips-oil-eases-yen-jumps-japan-remarks",
  "source": "The Business Times",
  "published": "2026-09-27T13:31:03Z",
- "checked_at": "2026-12-15T07:53:00Z",
+ "checked_at": "2026-12-16T00:53:51Z",
  "status": {
-  "as_of": "2026-12-15",
-  "text": "USD/JPY holds near 161.60 despite Katayama's Dec 11 vow of 'decisive' action against yen weakness and Kihara's Dec 9 'high urgency' warning; BOJ still seen hiking to 1.5% on Dec 17-18.",
-  "text_ja": "片山財務相は12月11日に断固たる対応を表明、木原官房長官も9日に高い緊張感を示したが、ドル円は161.60円近辺で高止まり。日銀は17~18日に1.5%利上げが有力視される。",
+  "as_of": "2026-12-16",
+  "text": "USD/JPY hit a fresh high of 162.14 on Dec 15, the weakest yen level since July's intervention, before easing to 161.79 ahead of the BOJ's expected Dec 17-18 hike to 1.5%.",
+  "text_ja": "ドル円は12月15日に162.14円まで上昇し7月介入以来の円安水準を記録、その後161.79円まで戻した。17〜18日の日銀会合では1.5%への利上げが有力視される。",
   "refs": [
    {
     "list": "since",
-    "url": "https://investinglive.com/forex/japan-says-us-agrees-a-weak-yen-is-undesirable-but-usd-jpy-shrugs-near-161-60"
+    "url": "https://www.oanda.jp/lab-education/market_news/report_usdjpy_20261216/"
    },
    {
     "list": "since",
-    "url": "https://www.fxstreet.com/news/japanese-yen-gains-ground-amid-tokyo-intervention-warnings-boj-rate-hike-expectations-202612110546"
+    "url": "https://investinglive.com/forex/japan-says-us-agrees-a-weak-yen-is-undesirable-but-usd-jpy-shrugs-near-161-60"
    }
   ]
  },
@@ -87,6 +87,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-15",
+   "headline": "USD/JPY touches fresh high of 162.14, highest since July intervention, before easing to 161.79",
+   "summary": "USD/JPY rose to an intraday high of 162.14 in overseas trading on Dec 15, 2026, its highest level since Japan's July 31 joint intervention with the US, before easing back to around 161.79 as investors grew wary of a renewed yen-buying intervention near that level and booked profits, two days ahead of the BOJ's Dec 17-18 policy meeting.",
+   "summary_ja": "ドル円は2026年12月15日の海外市場で一時162.14円まで上昇し、7月31日の日米協調介入以来の高値を付けた後、161.79円近辺まで値を戻した。節目を超えた水準で円買い介入への警戒感が強まり利益確定売りが出たとみられ、17〜18日の日銀会合を2日後に控えている。",
+   "source": "OANDA Japan (market report)",
+   "url": "https://www.oanda.jp/lab-education/market_news/report_usdjpy_20261216/"
+  },
   {
    "date": "2026-12-11",
    "headline": "Katayama vows 'decisive' action on weak yen, says US agrees undervalued currency is undesirable, but USD/JPY barely moves, holding near 161.60",
