@@ -4,19 +4,19 @@
  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tXzM0a0JmZHp6NWIwR202UTJHUl9jVnRXMTFsd2JtNWxwMXlxdllaQU5yZkd4NFpPXzNYYktRam5xbFJMbkU3dHBMY3JpM3NQdWx6dmthMHMwUzFqX0VoZlphd3Jad3dTRDdPRQ?oc=5",
  "source": "Japan M&A",
  "published": "2026-11-09T13:24:04Z",
- "checked_at": "2026-12-17T00:51:32Z",
+ "checked_at": "2026-12-17T04:46:00Z",
  "status": {
-  "as_of": "2026-12-13",
-  "text": "Integral formally raised its Kadoya tender offer to ¥2,893/share and extended the deadline to Dec 24, 2026, as the fight with rival Company C continues.",
-  "text_ja": "インテグラルは12月10日、かどや製油TOB価格を2,893円に引き上げ、期限を12月24日まで延長した。対抗するC社との争奪戦は継続中。",
+  "as_of": "2026-12-17",
+  "text": "Integral raised its Kadoya tender offer again, to ¥3,045/share, as the fight with rival Company C continues; Integral's Dec 24, 2026 deadline stands.",
+  "text_ja": "インテグラルはかどや製油へのTOB価格を1株3,045円に再び引き上げた。対抗するC社との争奪戦は続く。期限の12月24日は据え置き。",
   "refs": [
    {
     "list": "since",
-    "url": "https://finance.biggo.jp/news/jpx_tdnet_140120261210594874"
+    "url": "https://www.nikkei.com/article/DGXZQOUC16B8U0W6A211C2000000/"
    },
    {
     "list": "since",
-    "url": "https://minkabu.jp/news/4680273"
+    "url": "https://finance.biggo.jp/news/jpx_tdnet_140120261210594874"
    }
   ]
  },
@@ -55,6 +55,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12",
+   "headline": "Integral raises Kadoya tender offer price again, to ¥3,045/share",
+   "summary": "Nikkei reported that Integral raised its tender offer price for Kadoya Seiyu again, to ¥3,045 per share, as the takeover contest with rival bidder Company C continues.",
+   "summary_ja": "インテグラルはかどや製油へのTOB価格を1株3,045円に再び引き上げたと日本経済新聞が報じた。対抗するC社との争奪戦は続いている。",
+   "source": "Nikkei",
+   "url": "https://www.nikkei.com/article/DGXZQOUC16B8U0W6A211C2000000/"
+  },
   {
    "date": "2026-12-10",
    "headline": "Integral's ITG-G Holdings formally raises Kadoya tender offer to ¥2,893/share, extends deadline to Dec 24",

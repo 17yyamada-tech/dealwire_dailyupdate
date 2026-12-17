@@ -4,19 +4,19 @@
  "link": "https://www.businesstimes.com.sg/companies-markets/us-dollar-dips-oil-eases-yen-jumps-japan-remarks",
  "source": "The Business Times",
  "published": "2026-09-27T13:31:03Z",
- "checked_at": "2026-12-17T00:52:01Z",
+ "checked_at": "2026-12-17T04:46:00Z",
  "status": {
-  "as_of": "2026-12-16",
-  "text": "USD/JPY hit a fresh high of 162.14 on Dec 15, the weakest yen level since July's intervention, before easing to 161.79 ahead of the BOJ's expected Dec 17-18 hike to 1.5%.",
-  "text_ja": "ドル円は12月15日に162.14円まで上昇し7月介入以来の円安水準を記録、その後161.79円まで戻した。17〜18日の日銀会合では1.5%への利上げが有力視される。",
+  "as_of": "2026-12-17",
+  "text": "USD/JPY eased to 162.15 on Dec 17 ahead of the BOJ's Dec 18 decision, where all 70 economists in a Reuters poll expect a 25bp hike to 1.5%.",
+  "text_ja": "ドル円は12月17日、18日の日銀決定会合を控え162.15円まで軟化。ロイター調査のエコノミスト70人全員が0.25%利上げで1.5%になると予想。",
   "refs": [
    {
     "list": "since",
-    "url": "https://www.oanda.jp/lab-education/market_news/report_usdjpy_20261216/"
+    "url": "https://finscans.com/news/2026/12/17/usdjpy-slips-to-16215-as-intervention-fears-mount-ahead-of"
    },
    {
     "list": "since",
-    "url": "https://investinglive.com/forex/japan-says-us-agrees-a-weak-yen-is-undesirable-but-usd-jpy-shrugs-near-161-60"
+    "url": "https://www.oanda.jp/lab-education/market_news/report_usdjpy_20261216/"
    }
   ]
  },
@@ -87,6 +87,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-17",
+   "headline": "USD/JPY slips to 162.15 as intervention fears mount; Reuters poll finds all 70 economists expect BOJ hike to 1.5% at Dec 18 meeting",
+   "summary": "USD/JPY eased to around 162.15 on Dec 17, 2026 as fears of a US-Japan currency intervention mounted ahead of the Bank of Japan's Dec 18 policy decision; a Reuters poll of 70 economists found all of them expecting a 25-basis-point hike to 1.5%.",
+   "summary_ja": "2026年12月17日、ドル円は日米による為替介入への警戒感が強まる中、日銀の12月18日の政策決定を控え162.15円近辺まで軟化した。ロイターが実施したエコノミスト70人への調査では、全員が0.25%の利上げで1.5%になると予想した。",
+   "source": "FinScans",
+   "url": "https://finscans.com/news/2026/12/17/usdjpy-slips-to-16215-as-intervention-fears-mount-ahead-of"
+  },
   {
    "date": "2026-12-15",
    "headline": "USD/JPY touches fresh high of 162.14, highest since July intervention, before easing to 161.79",
