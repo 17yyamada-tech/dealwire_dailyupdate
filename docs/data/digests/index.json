@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-17-1530",
+      "label": "17 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-17T07:39:51Z",
+      "items": 6,
+      "headlines": [
+        "Altria and JT's raised Imperial Brands bid gets a 24 December deadline",
+        "France's Aubay agrees all-cash tender offer from Canada's CGI",
+        "Cellebrite buys web intelligence firm Vetric"
+      ]
+    },
+    {
       "id": "2026-12-17-1230",
       "label": "17 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-17T04:36:22Z",

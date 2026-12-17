@@ -1,0 +1,184 @@
+{
+  "edition": "2026-12-17-1530",
+  "edition_label": "17 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T07:39:51Z",
+  "reading_minutes": 3,
+  "items": [
+    {
+      "headline": "Altria and JT's raised Imperial Brands bid gets a 24 December deadline",
+      "summary": "Altria and Japan Tobacco's third takeover proposal for Imperial Brands, previously reported at £38 a share and about ¥5.9tn ($36.4bn), now carries a 24 December deadline, according to a new report that puts the value at roughly ¥6tn. Imperial has twice rejected earlier approaches from the pair.",
+      "why_it_matters": "A fixed deadline raises the pressure on Imperial's board to respond to the raised bid within days rather than leaving the approach open-ended. It also narrows the window for a rival bidder to emerge before the Altria-JT proposal lapses or is converted into a formal offer.",
+      "summary_ja": "アルトリアと日本たばこ産業（JT）によるインペリアル・ブランズへの3度目の買収提案は、従来1株38ポンド・総額約5.9兆円（364億ドル）と報じられていたが、新たな報道では総額が約6兆円とされ、12月24日という期限が付されたという。インペリアル側はこれまでに両社の提案を2度拒否している。",
+      "why_it_matters_ja": "期限が明示されたことで、インペリアルの取締役会は引き上げられた提案への回答を数日以内に迫られることになり、提案を無期限のまま放置できなくなる。これにより、アルトリア・JT案が失効するか正式な買収提案に移行する前に、対抗買収者が現れる余地も狭まる。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-17-0830",
+        "index": 1
+      },
+      "key": "altria-jt-imperial-brands-bid",
+      "ids": [
+        "7ea4b969c3e48a",
+        "83be5307aa5f6a"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HTjlBeFVVdGs4SWJPQ2ZodW5FMmZDMnRKX05JUVBtQU9FeHNIOVNFOGdmRjB6cVl4NnBzejU0YTBqYTczMEpaRlhXeWVIQ1k2U2pJaGF6NXRjZlhmZW1xNXJaTVRvZXNxakNyazBPdm9rQ0hiMjZmZUlDWklnNnc?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NdWc4X3p2amowMGNodUVsZFY3UnNDZjVsYlVfZHFYTjNqOTNDM0duSEctbFdYekowNjRNS0ZSUXY4Z2ljdkV4VXhaeE9JNy1nSzdzdTlFaEpmc2xWTzlNdDBUWFluTld4azFpalJvTFY4dW01cVdnQzB3?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "France's Aubay agrees all-cash tender offer from Canada's CGI",
+      "summary": "Aubay and CGI said they have entered into a tender offer agreement under which CGI would launch an all-cash voluntary tender offer, under the normal procedure, for Aubay. The companies did not disclose a per-share price in the announcement.",
+      "why_it_matters": "A direct tender rather than a negotiated merger lets CGI move quickly to fold in Aubay's IT-services business and client base, continuing its run of European bolt-on acquisitions. The absence of a disclosed price leaves the deal's final economics, and Aubay shareholders' reaction, to be tested once the formal offer document is filed.",
+      "summary_ja": "Aubayとカナダ系IT大手CGIは、CGIが通常手続きによる全額現金の自発的TOBをAubayに対して実施することで合意する公開買付契約を締結したと発表した。発表では1株当たりの買付価格は開示されていない。",
+      "why_it_matters_ja": "交渉による合併ではなく直接のTOBという形を取ることで、CGIはAubayのITサービス事業と顧客基盤を迅速に取り込むことができ、欧州でのボルトオン型買収を積み重ねる流れを続けることになる。買付価格が開示されていないため、最終的な経済条件やAubay株主の反応は、正式な公開買付届出書が提出されるまで判断がつかない。",
+      "status": "new",
+      "prev": null,
+      "key": "cgi-aubay-tender-offer",
+      "ids": [
+        "418d4e31eb02ba",
+        "eefad55f2d3f2a"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/aubay-and-cgi-announce-a-proposal-to-combine-aubay-operations-with-cgi-302970287.html"
+        },
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/aubay-et-cgi-annoncent-un-projet-de-rapprochement-des-activites-daubay-avec-cgi-302970300.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Cellebrite buys web intelligence firm Vetric",
+      "summary": "Cellebrite (Nasdaq: CLBT) has acquired web intelligence company Vetric, the companies said, extending Cellebrite's reach to earlier online threat signals, including video, and opening new enterprise markets in threat intelligence and digital risk protection. Financial terms were not disclosed.",
+      "why_it_matters": "The deal pushes Cellebrite further from its forensics roots into proactive threat intelligence, a higher-growth category than its traditional device-extraction business. For enterprise security buyers, it signals continued consolidation among web-intelligence vendors as demand grows for earlier warning of online threats.",
+      "summary_ja": "Cellebrite（ナスダック:CLBT）はウェブインテリジェンス企業のVetricを買収したと発表した。この買収により、動画を含むオンライン上の脅威の早期シグナルへの対応範囲が広がり、脅威インテリジェンスやデジタルリスク防御の新たな企業向け市場にも進出する。買収金額は開示されていない。",
+      "why_it_matters_ja": "この買収により、Cellebriteはフォレンジック（デジタル証拠解析）という本業から、より成長性の高いプロアクティブな脅威インテリジェンス領域へとさらに軸足を移すことになる。企業向けセキュリティ製品の購入者にとっては、オンライン上の脅威をより早く察知する需要の高まりを背景に、ウェブインテリジェンス業界での再編が続いていることを示す動きとなる。",
+      "status": "new",
+      "prev": null,
+      "key": "cellebrite-vetric-acquisition",
+      "ids": [
+        "6e863cb25f98a8"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/cellebrite-acquires-leading-web-intelligence-firm-vetric-302969082.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Indonesia's Erablue raises $4.3m from CDH Investments in a 10% stake sale",
+      "summary": "CDH Investments subscribed to a $4.3m share issuance that gives it a 10% stake in Indonesia's Erablue, according to a report.",
+      "why_it_matters": "The modest size of the stake and price points to selective, early-stage sponsor interest rather than a control transaction. It is a small but visible data point on how foreign private capital is positioning in Indonesia ahead of any scale-up by the business.",
+      "summary_ja": "CDHインベストメンツはインドネシアのErablueが実施した430万ドル規模の第三者割当増資に応じ、同社の10％株式を取得したと報じられた。",
+      "why_it_matters_ja": "出資規模と株式比率の小ささから、支配権の取得を狙った取引ではなく、選別的かつ早い段階でのスポンサー出資であることがうかがえる。インドネシアにおいて海外のプライベートキャピタルが、事業の今後の拡大を見越してどのように布石を打っているかを示す、小粒ながら注目すべき事例だ。",
+      "status": "new",
+      "prev": null,
+      "key": "cdh-erablue-stake",
+      "ids": [
+        "4aa0f389470a90"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzS3dadHBjRVhtbUFzbXVjVnd4SGtXMUZyVlZ1M24tZ2NaaDNFbUdRLWp6M2JycDhMd2hWRUNyckpwZ05INVVTRmE5SW9kS01iTDI2Y05aUlRSbG93alBiR29pcl9rNkh2dlctd3RtQzhRRUlodmx5NQ?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SEA"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Korea's KakaoBank buys Masten Capital for ₩24.1bn, plans new instalment-finance unit",
+      "summary": "KakaoBank has acquired Masten Capital for ₩24.1bn and plans to establish an instalment-finance subsidiary next year, according to a report.",
+      "why_it_matters": "The deal gives KakaoBank a licensed platform to move into instalment finance rather than building one from scratch, extending the digital lender's push beyond retail banking into adjacent consumer credit. The size of the transaction points to a bolt-on addition rather than a transformative acquisition.",
+      "summary_ja": "カカオバンクはMasten Capitalを241億ウォンで買収し、来年には割賦金融子会社を設立する計画だと報じられた。",
+      "why_it_matters_ja": "この買収により、カカオバンクはゼロから事業を立ち上げるのではなく、免許を持つ割賦金融基盤を取り込むことになり、リテール銀行業務から隣接する消費者向け与信分野へと事業領域を広げる動きとなる。買収規模からは、抜本的な事業転換というより小粒な補完的買収であることがうかがえる。",
+      "status": "new",
+      "prev": null,
+      "key": "kakaobank-masten-capital",
+      "ids": [
+        "bedee2e2907c25"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0ybTcwaTZxUFc1Y3I5XzBDei1HQWt0bUhjZmJINEZlNjMtVWtsUDd5VGFCWFBkd3lmRTdWd3JlOUh6ZV82a3QxR2xWdzdOUDlQSnRqa0dCd3pxZ2MzVWRqT2MxOW8wTndiRl91YzFxaUJXMV80?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Financials"
+      ]
+    },
+    {
+      "headline": "Integrated Korean Air begins operating six years after Asiana takeover vote, with 232-aircraft fleet",
+      "summary": "Korean Air has begun operating as a fully integrated carrier with former rival Asiana Airlines, six years after shareholders approved the acquisition, bringing the combined fleet to 232 aircraft, according to a report.",
+      "why_it_matters": "The integration closes one of the longest-running airline consolidations in Asia, and a 232-aircraft combined fleet makes Korean Air one of the region's largest carriers by scale. The multi-year timeline underscores how protracted integration can be for major airline mergers, even once a deal wins approval.",
+      "summary_ja": "大韓航空は、株主がアシアナ航空の買収を承認してから6年を経て、かつての競合アシアナ航空との完全統合運航を開始したと報じられた。統合後の機材数は232機規模になるという。",
+      "why_it_matters_ja": "今回の統合は、アジアで最も長期化した航空会社再編の一つに区切りをつけるものであり、232機規模の統合後の機隊は大韓航空をこの地域で有数の規模を持つ航空会社に押し上げる。買収承認からここまでの長い道のりは、たとえ買収が承認された後でも、大型航空会社の統合がいかに時間を要するプロセスであり得るかを示している。",
+      "status": "new",
+      "prev": null,
+      "key": "korean-air-asiana-integration",
+      "ids": [
+        "1de7dfa27da6a3"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rS1NNWXFaT3lSY0V4V1piX054VTZGTG1QdzR3bGJOU2tRSWZxeUFUNl9sUEpNN0E2Y2ItbFIxOHdPUTgteU5vQi1QX2tKb1R0OG40WjZB?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}
