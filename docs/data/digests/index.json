@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-17-1230",
+      "label": "17 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-17T04:36:22Z",
+      "items": 6,
+      "headlines": [
+        "Asian investors are the largest backers of Pantheon's $10.1bn infrastructure secondaries fund",
+        "AppLovin makes binding $1.5bn takeover offer for Criteo, shares jump to 16-month high",
+        "Nippon Steel converts Indian forging joint venture SMAC into a subsidiary, acquiring 90% stake to build crankshaft output"
+      ]
+    },
+    {
       "id": "2026-12-17-0830",
       "label": "17 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-17T00:40:00Z",

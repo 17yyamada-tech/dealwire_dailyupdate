@@ -1,0 +1,187 @@
+{
+  "edition": "2026-12-17-1230",
+  "edition_label": "17 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T04:36:22Z",
+  "reading_minutes": 3,
+  "items": [
+    {
+      "headline": "Asian investors are the largest backers of Pantheon's $10.1bn infrastructure secondaries fund",
+      "summary": "Asian investors have become the largest source of capital for Pantheon Global Infrastructure Fund V, a US$10.1bn infrastructure secondaries vehicle and one of the largest such funds raised, according to a report.",
+      "why_it_matters": "The fund's size and Asian-investor tilt point to deepening regional appetite for infrastructure secondaries as an asset class, giving Pantheon a larger pool of capital to buy stakes in existing infrastructure assets. It also signals that Asian LPs are shaping the terms of one of the year's largest secondaries vehicles rather than simply participating in funds designed elsewhere.",
+      "summary_ja": "アジアの投資家が、インフラセカンダリーファンドとして最大級となるPantheon Global Infrastructure Fund V（運用総額101億ドル）の最大の出資者となっていると報じられた。",
+      "why_it_matters_ja": "ファンドの規模とアジア投資家の比重の大きさは、インフラセカンダリーという資産クラスへの域内需要の高まりを映す。アジアのLPが、他地域で組成されたファンドに資金を出すだけでなく、今年最大級のセカンダリーファンドの条件形成にも関与しつつあることを示している。",
+      "status": "new",
+      "prev": null,
+      "key": "pantheon-infra-secondaries-asia",
+      "ids": [
+        "b068f2803ef63b"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/asian-investors-are-largest-source-capital-pantheons-us10-1-billion-infrastructure-secondaries-fund"
+        }
+      ],
+      "categories": [
+        "PE",
+        "Infra"
+      ],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Infrastructure"
+      ]
+    },
+    {
+      "headline": "AppLovin makes binding $1.5bn takeover offer for Criteo, shares jump to 16-month high",
+      "summary": "AppLovin has made a binding offer of about $1.5bn to acquire French adtech company Criteo, according to reports. Criteo's shares jumped to a 16-month high on the news.",
+      "why_it_matters": "A binding, rather than preliminary, bid signals AppLovin is moving quickly to add scale in digital advertising, and the share-price jump shows investors see the offer as credible. If completed, it would mark a notable consolidation move in adtech as mobile-first platforms absorb legacy web-advertising businesses.",
+      "summary_ja": "アップラビンは、フランスの広告テック企業クライテオに対して約15億ドルの拘束力ある買収提案を行ったと報じられた。この報道を受けてクライテオ株は16カ月ぶりの高値まで急騰した。",
+      "why_it_matters_ja": "予備的な打診ではなく拘束力のある提案である点は、アップラビンがデジタル広告分野での規模拡大を急いでいることを示し、株価の急騰は投資家がこの提案を実現性の高いものと受け止めていることを示唆する。実現すれば、モバイル中心のプラットフォームが従来型のウェブ広告事業を取り込む形で、アドテック業界の再編を印象付ける一件となる。",
+      "status": "new",
+      "prev": null,
+      "key": "applovin-criteo-bid",
+      "ids": [
+        "8f35cd680f7195",
+        "6273a13d014a9e"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PWnhReXdhWlpJVmZJNzc5dDk2YUJLalgtSjJhejFLdF80WFkwa2JGbl9OTXBzRTZLcVYxWlo1aTBXQmpvYXdfTW1lcEtCQQ?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DU01tWHlTdFlQSFd5NzZZQUdUbjJ5U0lkUldaZklzZlVpYW5BYmVKOUNRVG9DODhqTTFWeHJ6QVgxaF80bFRjb0xwdHNmdlFGb283M2pyN1B0QWpmbE1jT2pHblZYcG5kX1RZdVdrOXJyZi1F?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Nippon Steel converts Indian forging joint venture SMAC into a subsidiary, acquiring 90% stake to build crankshaft output",
+      "summary": "Nippon Steel has made Indian auto-parts maker SMAC, a forging joint venture, a subsidiary by acquiring a 90% stake, according to reports. The move is aimed at capturing growth in crankshaft production for the automotive market.",
+      "why_it_matters": "Converting a joint venture into a majority-controlled subsidiary gives Nippon Steel direct control over capacity in India's growing auto-parts supply chain, rather than relying on a partner structure. It reflects how Japanese steelmakers are pushing deeper into downstream, higher-margin components as domestic demand growth slows.",
+      "summary_ja": "日本製鉄は、インドの鍛造合弁会社SMACの株式90%を取得し、子会社化したと報じられた。自動車用クランク軸の生産拡大を通じて成長市場を捕捉する狙いがある。",
+      "why_it_matters_ja": "合弁から過半出資の子会社へと形態を変えることで、日本製鉄はパートナーとの合弁構造に頼らず、インドの拡大する自動車部品サプライチェーンにおける生産能力を直接管理できるようになる。国内需要の伸びが鈍化する中、日本の鉄鋼各社が川下のより高付加価値な部品分野へ進出を強めていることも映す。",
+      "status": "new",
+      "prev": null,
+      "key": "nippon-steel-smac-india",
+      "ids": [
+        "132f58f8d1e418",
+        "c563984c55fb56"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DcnBMZ0lJUFRMZWljSjZzY0FtS3YzTk9kNnEwLUkzQnJiMjUzS0JtemtzUEFBYVZVMGZQSkowM3pNYWM5a2daSG5TMXVJMjNTaVBYaHoxRzBoVHFUN1R0VmUyaUZUa0oyQmFKd1NKaXdmN3RNa3htSVJqQUlaMDg?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43ZjBnd3lMeENYRXpoeVBPOG1xcGpWdUVfdmJtRHZOYmNDbkNvVXN1OEtLWmZBMlpEVFdsX2M3aUVjZEJPZ2l3SUF4SFd6cnhEN3VVLW1B?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Industrials",
+        "Other"
+      ]
+    },
+    {
+      "headline": "NSSK's tender offer for Broadmedia succeeds with 90.55% acceptance, setting up delisting",
+      "summary": "Investment fund NSSK's tender offer for Broadmedia has succeeded, with NSSK acquiring 90.55% of voting rights, according to a report. AVI's managed fund sold its entire stake in the offer, and Broadmedia is set to be delisted.",
+      "why_it_matters": "A near-complete acceptance rate clears the way for NSSK to restructure Broadmedia away from public-market scrutiny, and the exit by AVI's fund removes a long-standing activist-linked shareholder from the register. It adds to a run of Japanese take-privates completing this month.",
+      "summary_ja": "投資ファンドNSSKによるブロードメディアへのTOBが成立し、NSSKは議決権の90.55％を取得したと報じられた。AVI運用ファンドは保有株式を全て売却し、ブロードメディアは上場廃止となる見通し。",
+      "why_it_matters_ja": "応募比率がほぼ満額に近い水準となったことで、NSSKは上場企業としての監視を離れてブロードメディアを再編しやすくなる。AVI運用ファンドの退出は、物言う株主と関係が深いとされてきた株主が株主名簿から外れることも意味する。今月は日本企業の非公開化案件の成立が相次いでおり、その流れに連なる一件である。",
+      "status": "new",
+      "prev": null,
+      "key": "nssk-broadmedia-tob",
+      "ids": [
+        "1e25bde82a56af"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5udVJTYkxGdnB0N0FPRGM4SnRqUXpKSlU3R1dzeHJZRW5LRTdGTHpadTZUdjZVR1hMdUtseWYxYmJGcnRkV3F0eGJ4dXpoX01RLUp0c3F4TlVpUGNaS3A0TXdJVTFmdnRRR1E?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "PE"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "TMT"
+      ]
+    },
+    {
+      "headline": "UK government approves BT's rescue takeover of TalkTalk, overriding competition concerns",
+      "summary": "The UK government has approved BT's rescue acquisition of TalkTalk, overriding competition concerns that had been raised about the deal, according to a report.",
+      "why_it_matters": "Government intervention to clear a competition hurdle suggests ministers judged TalkTalk's financial distress a bigger risk than reduced competition in UK broadband, a trade-off regulators rarely make explicit. The approval also removes uncertainty for BT as it absorbs a struggling rival's subscriber base.",
+      "summary_ja": "英国政府は、BTによるトークトークの救済買収を承認したと報じられた。この買収をめぐって出されていた競争上の懸念は覆された形となる。",
+      "why_it_matters_ja": "競争上の懸念を政府が覆してまで承認したことは、英国のブロードバンド市場における競争低下よりもトークトークの財務危機の方が大きなリスクだと当局が判断したことを示唆し、規制当局がこうした判断を明示することは珍しい。この承認により、経営不振の同業の顧客基盤を取り込むBTにとっての不確実性も解消される。",
+      "status": "new",
+      "prev": null,
+      "key": "bt-talktalk-rescue-approval",
+      "ids": [
+        "f9291000cdecef"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PZThwRjdBR3ZzOEFIY0RsN3pudmwwOVJuMm5RUDcydDdfajNseW5OV3dfRm5UOGtQeGZRXzZLTTZzZnVTc3llbEZhVWE5T0R1VExieWw0RENwOVpaQWJidFloMHhsSFNVSDBGNXh0eVZTUmlE?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Public / Macro"
+      ]
+    },
+    {
+      "headline": "China's Guodian Power buys six power-generation assets for Rmb2.47bn, adding 12.54GW of controlling capacity",
+      "summary": "China's Guodian Power has acquired six power-generation assets in an all-cash deal worth Rmb2.47bn, adding about 12.54m kilowatts of controlling generating capacity, according to a report.",
+      "why_it_matters": "The purchase extends Guodian's push to consolidate generating capacity through acquisitions rather than only greenfield build-out, adding scale at a lower upfront cost than new construction. It also points to continued consolidation among Chinese state-backed power generators.",
+      "summary_ja": "中国の国電電力は、発電資産6件を現金で買収したと報じられた。買収総額は24.7億元で、支配権付きの発電設備容量として約1254万キロワットが追加される。",
+      "why_it_matters_ja": "新規建設だけでなく買収を通じて発電容量を積み増す動きを示すもので、新設に比べて初期コストを抑えながら規模を拡大できる。中国の国有系発電会社の間で統合が続いていることも裏付ける一件だ。",
+      "status": "new",
+      "prev": null,
+      "key": "guodian-power-six-assets",
+      "ids": [
+        "0b0b8c08c6ded8"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10YWF1bGF3QzYtVkYyRkE2VjZURk1VcHpaM2xLM2RjRzdxMVFxZUh4aEFsQmFtd1VJY0ZzYXRqMDJDUHhFLVluTV96RFpSb3lldjVaVGNXSm95TVZsMG1GR0cwaVhZLWlENTdXTDJXOFppbUgw?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Energy"
+      ]
+    }
+  ]
+}
