@@ -4,11 +4,11 @@
  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d0podHFDaFcydVBiWUt1c0FiektXWWYxdVJaZ244cjNsVDhRT3o3aFlmcWN1QUVKUUhKRUNjVUVXYjdQbTJITlVsZVNScGF1NDN0Si1yWWxMUmplN3NTY0toNVphNGsyYjdDVHd1TFVHcVhV?oc=5",
  "source": "Japan M&A",
  "published": "2026-09-26T18:17:00Z",
- "checked_at": "2026-12-16T07:50:36Z",
+ "checked_at": "2026-12-17T00:52:17Z",
  "status": {
-  "as_of": "2026-12-16",
-  "text": "FCC approved Rocket Lab's $8bn Iridium acquisition on Dec 15, 2026; deal expected to close around Dec 17, far ahead of the prior mid-2027 target.",
-  "text_ja": "FCCは12月15日、ロケットラボによる80億ドルのイリジウム買収を承認。完了は12月17日頃を予定し、従来目標の2027年半ばから大幅に前倒しされた。",
+  "as_of": "2026-12-17",
+  "text": "FCC approved Rocket Lab's $8bn Iridium deal on Dec 15; close targeted for Dec 17. Shares fell 5.66% to $53.79 on Dec 16 as the price drop triggered the deal's maximum dilutive stock exchange ratio.",
+  "text_ja": "FCCは12月15日に80億ドルのイリジウム買収を承認、完了は12月17日目標。16日に株価は5.66%安の53.79ドルへ下落、カラー下限割れで希薄化が最大化した。",
   "refs": [
    {
     "list": "since",
@@ -16,7 +16,7 @@
    },
    {
     "list": "since",
-    "url": "https://www.advanced-television.com/2026/12/11/rocket-lab-pushes-fcc-for-iridium-decision/"
+    "url": "https://www.streetinsider.com/Investing/Rocket+Lab+shares+fall+as+Iridium+deal+dilution+weighs/27483244.html"
    }
   ]
  },
@@ -71,6 +71,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-16",
+   "headline": "Rocket Lab shares close down 5.66% at $53.79 as price drop below collar floor maximizes Iridium deal dilution",
+   "summary": "Rocket Lab shares fell 5.66% to close at $53.79 on December 16, 2026, the day after the FCC approved the Iridium acquisition, as the stock's drop below the $67.50 lower bound of the deal's pricing collar triggered the maximum stock-for-stock exchange ratio owed to Iridium shareholders, increasing dilution for existing Rocket Lab shareholders.",
+   "summary_ja": "ロケットラボ株は2026年12月16日、FCCによるイリジウム買収承認の翌日に5.66%安の53.79ドルで引けた。株価が買収条件の価格カラーの下限67.50ドルを割り込んだことで、イリジウム株主への株式交換比率が上限に達し、既存株主の希薄化が最大化した。",
+   "source": "StreetInsider",
+   "url": "https://www.streetinsider.com/Investing/Rocket+Lab+shares+fall+as+Iridium+deal+dilution+weighs/27483244.html"
+  },
   {
    "date": "2026-12-15",
    "headline": "FCC approves Rocket Lab's $8bn acquisition of Iridium; companies target Dec 17 close, over a year ahead of original mid-2027 plan",
