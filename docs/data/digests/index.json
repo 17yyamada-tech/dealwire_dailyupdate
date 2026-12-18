@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-18-1530",
+      "label": "18 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-18T07:34:33Z",
+      "items": 3,
+      "headlines": [
+        "Kioxia to acquire Toshiba's Philippines plant for over ¥30bn, insourcing SSD assembly",
+        "Rayson shares jump 44% in Hong Kong trading debut after $128m IPO",
+        "UK M&A deal value hits five-year high as US acquirers drive more than half of activity"
+      ]
+    },
+    {
       "id": "2026-12-18-1230",
       "label": "18 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-18T04:35:00Z",
