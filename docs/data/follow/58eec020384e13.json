@@ -4,19 +4,19 @@
  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d0podHFDaFcydVBiWUt1c0FiektXWWYxdVJaZ244cjNsVDhRT3o3aFlmcWN1QUVKUUhKRUNjVUVXYjdQbTJITlVsZVNScGF1NDN0Si1yWWxMUmplN3NTY0toNVphNGsyYjdDVHd1TFVHcVhV?oc=5",
  "source": "Japan M&A",
  "published": "2026-09-26T18:17:00Z",
- "checked_at": "2026-12-18T00:47:46Z",
+ "checked_at": "2026-12-18T04:52:23Z",
  "status": {
-  "as_of": "2026-12-17",
-  "text": "FCC approved Rocket Lab's $8bn Iridium deal on Dec 15; close targeted for Dec 17. Shares fell 5.66% to $53.79 on Dec 16 as the price drop triggered the deal's maximum dilutive stock exchange ratio.",
-  "text_ja": "FCCは12月15日に80億ドルのイリジウム買収を承認、完了は12月17日目標。16日に株価は5.66%安の53.79ドルへ下落、カラー下限割れで希薄化が最大化した。",
+  "as_of": "2026-12-18",
+  "text": "Rocket Lab closed its roughly $8bn acquisition of Iridium on Dec 17, 2026, nearly six months early; each Iridium share converted to $27 cash plus 0.4000 Rocket Lab shares, and Iridium delisted from Nasdaq.",
+  "text_ja": "ロケットラボは2026年12月17日、約80億ドルのイリジウム買収を半年近く前倒しで完了。1株につき現金27ドルとロケットラボ株0.4000株に転換され、ナスダック上場廃止。",
   "refs": [
    {
     "list": "since",
-    "url": "https://www.globenewswire.com/news-release/2026/12/15/3422149/0/en/fcc-approves-rocket-lab-s-acquisition-of-iridium-communications.html"
+    "url": "https://www.sec.gov/Archives/edgar/data/0001819994/000175392626002444/g086077_ex99-1.htm"
    },
    {
     "list": "since",
-    "url": "https://www.streetinsider.com/Investing/Rocket+Lab+shares+fall+as+Iridium+deal+dilution+weighs/27483244.html"
+    "url": "https://www.globenewswire.com/news-release/2026/12/15/3422149/0/en/fcc-approves-rocket-lab-s-acquisition-of-iridium-communications.html"
    }
   ]
  },
@@ -71,6 +71,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-17",
+   "headline": "Rocket Lab completes $8bn acquisition of Iridium, nearly six months ahead of mid-2027 target; Iridium delisted from Nasdaq",
+   "summary": "Rocket Lab completed its acquisition of Iridium Communications on December 17, 2026, nearly six months ahead of the mid-2027 target, with each Iridium share converted into $27.00 in cash plus 0.4000 shares of Rocket Lab common stock; Iridium delisted from Nasdaq and continues operating as a subsidiary, \"Iridium, a Rocket Lab Company,\" with $1.775 billion of its term loan debt remaining outstanding.",
+   "summary_ja": "ロケットラボは2026年12月17日、イリジウム・コミュニケーションズの買収を完了した。当初目標の2027年半ばから半年近く前倒しとなり、イリジウム株1株につき現金27.00ドルとロケットラボ株式0.4000株が交付された。イリジウムはナスダック上場を廃止し、「イリジウム・ア・ロケットラボ・カンパニー」として子会社の形で事業を継続し、既存のターム・ローン17.75億ドルは残存する。",
+   "source": "SEC filing (Rocket Lab 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001819994/000175392626002444/g086077_ex99-1.htm"
+  },
   {
    "date": "2026-12-16",
    "headline": "Rocket Lab shares close down 5.66% at $53.79 as price drop below collar floor maximizes Iridium deal dilution",

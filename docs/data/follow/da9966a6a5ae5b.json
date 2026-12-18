@@ -4,15 +4,19 @@
  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83TkpaTXRhYkJBUklpMUwza001a0dQbmo1RFpEaUdvQnFGb3FBZlNGNVVJQXVGbUU0dlNaci1HclBkNFNHbi1XN3pTM2xzNngtU3dDLTVwRnJQZw?oc=5",
  "source": "Japan M&A",
  "published": "2026-11-18T06:14:00Z",
- "checked_at": "2026-12-18T00:47:46Z",
+ "checked_at": "2026-12-18T04:52:49Z",
  "status": {
-  "as_of": "2026-12-15",
-  "text": "Still an unenacted ministry draft (Nov 19): the German Banking Industry Committee formally urged changes on Dec 10, while takeover lawyers separately warned the 35-50% thresholds could cut IPOs; Q1 2027 target unchanged.",
-  "text_ja": "独買収法改正案は未成立。12月10日、独銀行業界団体が省令案に修正を要望、弁護士らもIPO減少を懸念。施行は2027年第1四半期予定。",
+  "as_of": "2026-12-18",
+  "text": "Still an unenacted ministry draft: banking lobby and lawyers want changes (Dec 10) over new 35-50% thresholds, but Goldman Sachs welcomed it as catching Germany up with other jurisdictions; Q1 2027 target unchanged.",
+  "text_ja": "独買収法改正案は未成立。銀行団体と弁護士は12月10日、新基準の修正を要望。一方でゴールドマン・サックスは他国水準への「キャッチアップ」と歓迎。施行は27年Q1予定のまま。",
   "refs": [
    {
     "list": "since",
     "url": "https://www.lobbyregister.bundestag.de/media/cb/b5/886100/Stellungnahme-Gutachten-SG2612110032.pdf"
+   },
+   {
+    "list": "since",
+    "url": "https://www.boersen-zeitung.de/unternehmen-branchen/goldman-sachs-begruesst-ma-reformgesetz-fuer-deutschland"
    },
    {
     "list": "since",
@@ -78,6 +82,14 @@
    "summary_ja": "ベルゼン・ツァイトゥングは、ガウリングWLGのルースマン弁護士ら独買収法の実務家が、財務省の買収法改正案と35%・40%・45%・50%の段階的強制公開買付け義務案を批判し、IPO減少や投資家離れ、官僚主義の助長を招きかねないと指摘したと報じた。金融拠点強化や規制簡素化という政府の狙いとは逆行する恐れがあるとの懸念も示された。",
    "source": "Börsen-Zeitung",
    "url": "https://www.boersen-zeitung.de/unternehmen-branchen/uebernahmeanwaelte-zweifeln-an-der-lex-commerzbank"
+  },
+  {
+   "date": "2026-12",
+   "headline": "Goldman Sachs Germany co-head Kossa welcomes takeover-law draft as a 'catch-up' with other jurisdictions",
+   "summary": "Börsen-Zeitung reported that Goldman Sachs' German investment-banking co-head, Tibor Kossa, welcomed the government's draft reform of the WpÜG, saying it would bring Germany's takeover rules into closer alignment with other jurisdictions and add transparency for target companies; he argued German takeovers are currently too easy to start but too complicated once control, squeeze-out and delisting are at stake, a notably more positive reaction than the criticism voiced by takeover lawyers over the same draft.",
+   "summary_ja": "ベルゼン・ツァイトゥングの報道によると、ゴールドマン・サックスの独投資銀行部門共同責任者ティボール・コッサ氏は、政府が示したWpÜG改正案について、他国の規制水準への「キャッチアップ」であり対象会社の透明性向上にもつながると評価した。独の買収は着手段階は容易な半面、支配権取得後のスクイーズアウトや上場廃止の局面で複雑になりすぎているとも指摘し、同じ改正案を批判する買収専門弁護士らとは対照的な前向きな反応を示した。",
+   "source": "Börsen-Zeitung",
+   "url": "https://www.boersen-zeitung.de/unternehmen-branchen/goldman-sachs-begruesst-ma-reformgesetz-fuer-deutschland"
   },
   {
    "date": "2026-11-24",

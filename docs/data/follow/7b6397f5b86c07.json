@@ -4,19 +4,19 @@
  "link": "https://www.businesstimes.com.sg/companies-markets/us-dollar-dips-oil-eases-yen-jumps-japan-remarks",
  "source": "The Business Times",
  "published": "2026-09-27T13:31:03Z",
- "checked_at": "2026-12-18T00:47:46Z",
+ "checked_at": "2026-12-18T04:54:54Z",
  "status": {
-  "as_of": "2026-12-17",
-  "text": "USD/JPY topped 162 on Dec 16, erasing most of July's ~$96bn intervention gains, before easing to 162.15 on Dec 17 ahead of the BOJ's Dec 18 meeting, where a 25bp hike to 1.5% is expected.",
-  "text_ja": "ドル円は12月16日に162円台に乗せ、7月の為替介入効果の大半を失った。17日は162.15円に落ち着き、18日のBOJ会合では1.5%への利上げが有力視される。",
+  "as_of": "2026-12-18",
+  "text": "BOJ raised its policy rate 25bp to 1.5% on Dec 18, 2026, a 31-year high, in a 7-2 vote, as USD/JPY had topped 162 this week on intervention-fear trading.",
+  "text_ja": "日銀は2026年12月18日、政策金利を0.25%引き上げ1.5%とした。7対2の賛成多数で1995年以来の高水準。直前にドル円は162円台に乗せていた。",
   "refs": [
    {
     "list": "since",
-    "url": "https://finscans.com/news/2026/12/17/usdjpy-slips-to-16215-as-intervention-fears-mount-ahead-of"
+    "url": "https://nippon.com/en/articles/-/59168"
    },
    {
     "list": "since",
-    "url": "https://www.fxstreet.com/news/japanese-yen-loses-most-of-julys-intervention-gain-ahead-of-the-boj-202612162300"
+    "url": "https://finscans.com/news/2026/12/17/usdjpy-slips-to-16215-as-intervention-fears-mount-ahead-of"
    }
   ]
  },
@@ -87,6 +87,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-18",
+   "headline": "BOJ raises policy rate 25bp to 1.5%, highest since 1995, in 7-2 vote; third hike of 2026",
+   "summary": "The Bank of Japan raised its policy rate by 25 basis points to around 1.5% on Dec 18, 2026, its highest level since 1995, in a 7-2 vote with two board members dissenting in favour of holding; it was the BOJ's third rate hike of 2026.",
+   "summary_ja": "日銀は2026年12月18日、政策金利を0.25%引き上げ1.5%程度とすることを7対2の賛成多数で決定した。1995年以来の高水準で、2026年に入り3回目の利上げとなった。反対した2委員は据え置きを主張した。",
+   "source": "nippon.com (Jiji Press)",
+   "url": "https://nippon.com/en/articles/-/59168"
+  },
   {
    "date": "2026-12-17",
    "headline": "USD/JPY slips to 162.15 as intervention fears mount; Reuters poll finds all 70 economists expect BOJ hike to 1.5% at Dec 18 meeting",
