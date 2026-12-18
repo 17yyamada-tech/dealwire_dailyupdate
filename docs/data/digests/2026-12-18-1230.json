@@ -1,0 +1,209 @@
+{
+  "edition": "2026-12-18-1230",
+  "edition_label": "18 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T04:35:00Z",
+  "reading_minutes": 5,
+  "items": [
+    {
+      "headline": "Renesas to buy US software maker Aras from GI Partners for $2.25bn",
+      "summary": "Renesas Electronics has signed a definitive agreement to acquire Aras, a US provider of product-lifecycle-management and engineering-AI software, from private equity owner GI Partners for $2.25bn (about ¥364.5bn). The deal takes Renesas beyond chips into software for managing product data across a product's lifecycle.",
+      "why_it_matters": "The purchase gives Renesas a direct line into engineering-AI software tools well beyond its chip business, and is a clean exit for GI Partners from the PLM specialist it has owned.",
+      "summary_ja": "ルネサスエレクトロニクスは、製品ライフサイクル管理（PLM）とエンジニアリングAIソフトウェアを手がける米Arasを、PE投資会社GI Partnersから22.5億ドル（約3645億円）で買収する最終契約を締結した。半導体事業に加え、製品データ管理ソフトウェア領域へ事業を広げる。",
+      "why_it_matters_ja": "エンジニアリングAIソフトウェアへの足掘かりを、半導体事業の枠を越えて得る。GI Partnersにとっては、保有していたPLM専業企業からの明快なエグジットとなる。",
+      "status": "new",
+      "prev": null,
+      "key": "renesas-aras-acquisition",
+      "ids": [
+        "ae0ca731a1beab",
+        "6769042bef5582"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "AI & Semis",
+        "TMT",
+        "Industrials",
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/gi-partners-to-sell-aras-to-renesas-for-2-25-billion-302971420.html"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wak9GOEl2QmlEQ0NVVWZTV1BZS3RzUzRrREpIeHhWazZTRjFNSVNjU1Jubl9VQ1R4eFM3bUxwU3NvMGFfcUVlU2NETUcwNjBIZTlWX3AxbHJJMDNxTmVkMVBCZUJybk1CNHc?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "F&F drops ₩3.8tn TaylorMade bid as new buyer Entrada steps in",
+      "summary": "South Korea's F&F has decided not to exercise its right of first refusal on TaylorMade's planned ₩3.8tn sale, ending its own attempt to acquire the golf brand. A new buyer, Entrada, has emerged for the deal.",
+      "why_it_matters": "The resolution ends weeks of uncertainty over who controls TaylorMade and clears the way for Entrada to complete the sale process F&F had held up. It also marks F&F's retreat from the overseas golf-brand push it had pursued through that right of first refusal.",
+      "summary_ja": "韓国のF&Fは、TaylorMadeの3.8兆ウォン規模の売却をめぐる優先買取権を行使しない方針を固め、自社による買収試みを終える。同案件の新たな買い手としてEntradaが浮上した。",
+      "why_it_matters_ja": "TaylorMadeの支配権をめぐる数週間の不透明感に決着がつき、F&Fが滞らせていた売却プロセスをEntradaが完了させる道が開ける。あわせて、F&Fが優先買取権を通じて追求していた海外ゴルフブランド事業拡大からの撃退を意味する。",
+      "status": "new",
+      "prev": null,
+      "key": "taylormade-korea-sale-ff-rofr",
+      "ids": [
+        "ef9839055cf37f"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtTXQ2aU9vWmxGcldDdEtPRGVJeUpGSUNpbERFNktKMTRmUVJSNENXdWQzU2JPOGhWRFF5Q3E5NVRuYjJBdEhSdXpsYmJsWnZJclJxeXVKSXBWdEQ0czFRUnVfZl9QeE5lS2VIZFByeHFINk9r?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Nvidia to acquire Hugging Face for $12.9bn, pledges to keep platform open",
+      "summary": "Nvidia has agreed to acquire AI platform Hugging Face for $12.9bn. The deal faces antitrust review in both the US and the EU, and Nvidia has pledged to keep the platform neutral and open to competitors.",
+      "why_it_matters": "The acquisition would hand Nvidia direct control of one of the AI industry's most widely used model-sharing platforms, intensifying scrutiny of its grip on the AI stack. Nvidia's neutrality pledge signals it expects regulators to focus on whether it could favour its own hardware and models on the platform.",
+      "summary_ja": "エヌビディアはAIプラットフォームHugging Faceを12.9億ドルで買収することで合意した。案件は米欧双方で独禁審査の対象となっており、エヌビディアはプラットフォームの中立性と開放性を維持すると約束している。",
+      "why_it_matters_ja": "実現すればAI業界で最も広く使われるモデル共有プラットフォームの一つをエヌビディアが直接掌握することになり、AIスタック全体への同社の支配力への監視が一段と強まる。中立性を維持するという約束は、自社のハードウェアやモデルを優遇しないかどうかに当局が着目するとエヌビディア自身が見込んでいることを示唆する。",
+      "status": "new",
+      "prev": null,
+      "key": "nvidia-hugging-face-acquisition",
+      "ids": [
+        "3a4ea7d506c877"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsdGJ3UVd3ZW1BSTFKNWVnSFUxZFR3TEVKYkdTT09QM3NIMFo4ZXlHX3M4NWZhSmhPOFFGVUEwZlNRWk1zQ2ZGNUdCVkotWEFLWmZhNmNFWDJBZnhaVl9RTzAtU0JRc1U3X19xV19iWEJ4emk2?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Mitsui Chemicals to buy JSR for ¥1.84tn with Japan's policy bank",
+      "summary": "Mitsui Chemicals plans to acquire semiconductor-materials maker JSR for ¥1.84tn, financed jointly with Japan's state-backed policy bank. Shares fell on the announcement.",
+      "why_it_matters": "A combination would consolidate two of Japan's largest semiconductor-materials suppliers at a moment when chip-materials demand is central to the AI buildout. The share-price fall suggests investors are weighing integration and funding risk in a deal of this size.",
+      "summary_ja": "三井化学は、政府系の政策金融機関と共同で、半導体材料大手JSRを01.84兆円で買収する計画だ。発表を受け株価は下落した。",
+      "why_it_matters_ja": "実現すれば日本最大級の半導体材料メーカー2社が統合することになり、AI関連需要が半導体材料の行方を左右する局面での再編となる。株価下落は、この規模の案件における統合リスクや資金調達リスクを投資家が慈重に見極めていることを示唆する。",
+      "status": "new",
+      "prev": null,
+      "key": "mitsui-chemicals-jsr-acquisition",
+      "ids": [
+        "e30ba49603a1f2"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis",
+        "Materials"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84ejRlSzFGc2JOenc0enVGVFBHakI3V1lzSU03U05iSF9pRTNVbFpiYjhGNVZrVW8tSmYwNnpTTy1YVGdGbWw4bk1EVmRyYnpXZ0dyRmZYTENobG9nbkVkWXBYTFlpalg2YlZSVG9WZGplMjIxdXJwbjVyRDc?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Hitachi Construction Machinery takes DeepX as subsidiary to push autonomous machinery",
+      "summary": "Hitachi Construction Machinery is making DeepX a consolidated subsidiary, aiming to accelerate automated and autonomous operation of construction equipment through physical AI.",
+      "why_it_matters": "The deal signals heavy-equipment makers racing to embed AI directly into machinery control, rather than buying it in from outside software vendors. Bringing DeepX fully in-house gives Hitachi tighter control over the autonomy technology it is relying on.",
+      "summary_ja": "日立建機はDeepXを連結子会社化し、フィジカルAIを通じて建設機械の自動化・自律施工化を加速させる。",
+      "why_it_matters_ja": "建機メーカーが外部ソフトウェアに頼るのではなく、AIを機械の制御そのものに直接組み込む競争に動いていることを示す動きだ。DeepXを完全に子会社化することで、日立建機は依存する自律技術への支配を強める。",
+      "status": "new",
+      "prev": null,
+      "key": "hitachi-construction-deepx-subsidiary",
+      "ids": [
+        "5ba9211da6734f"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis",
+        "TMT"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT3AxckE3ZVJZRndlTkZVQlJSbU5hMWFIVjIxZ3VUUnVUdENkLWktdXBzOGFHZE9rZnBsUkI0VjgyZTlvYWpJQ1ozaUlVRlNvaklVR0lDOWk1eS1iaVVVd2J6VVRCMUN4U3o3Qkl6UWtka0tQS3hnb0I3Zlc5QmxNNVJuUHVHdw?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Henry Group shares double as trading resumes ahead of Lap Yip's 18%-discount buyout",
+      "summary": "Shares in Henry Group doubled when trading resumed, as the company moves toward a full acquisition by Hong Kong's Lap Yip Group. The offer values Henry Group at an 18% discount.",
+      "why_it_matters": "A takeover priced at a discount, yet still met with a doubling of the shares on resumption, points to how far the stock had been marked down during the trading halt. It leaves minority holders weighing a lower-priced exit against staying on once ordinary trading resumes.",
+      "summary_ja": "ヘンリー・グループは売買再開により株価が倍増した。同社は香港の立業集団による全面買収に向け手続きを進めており、買収価格は18％のディスカウントとなっている。",
+      "why_it_matters_ja": "ディスカウント価格での買収提案にもかかわらず再開後に株価が倍増したことは、停止期間中に株価がいかに大きく売り込まれていたかを物語っている。少数株主は、安い価格で応じるか、通常取引再開後も保有を続けるかの判断を辫られる。",
+      "status": "new",
+      "prev": null,
+      "key": "henry-group-lap-yip-buyout",
+      "ids": [
+        "9fc4766ccb3fea"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DMUstMVBhWEFQdG5LRndvZG4zRHhfT083MlBnQ0xaWjhvRjhkUjl4alB6cTBtOGVJZHowZm4xd0ZLYU52aUxCX1NpMHJsMDZ2VWJ0anlpZHY4VkJ2QngwNFNaWU1XR3RXb1l0MXJKUUFxVFdR?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Techcombank lands $1.45bn loan as MB Bank opens Singapore office",
+      "summary": "Vietnam's Techcombank has secured a $1.45bn loan. Separately, compatriot lender MB Bank has opened an office in Singapore.",
+      "why_it_matters": "The loan underscores continued offshore funding appetite for Vietnamese banks, while MB Bank's Singapore presence points to Vietnamese lenders building a regional footprint. Singapore remains the natural hub for that expansion given its role as Southeast Asia's financial centre.",
+      "summary_ja": "ベトナムのTechcombankは14.5億ドルの融資を獲得した。別件では、同じくベトナムのMB Bankがシンガポールに事務所を開設した。",
+      "why_it_matters_ja": "この融資はベトナム系銀行に対する海外からの資金調達意欲が根強いことを示す一方、MB Bankのシンガポール進出はベトナム系金融機関が地域展開を広げつつあることを映している。東南アジアの金融ハブという地位から、シンガポールはそのような展開にとって自然な拠点であり続けている。",
+      "status": "new",
+      "prev": null,
+      "key": "vietnam-techcombank-loan-mb-bank-singapore",
+      "ids": [
+        "c5b2771ba568fc"
+      ],
+      "categories": [
+        "Credit"
+      ],
+      "countries": [
+        "SEA",
+        "SG"
+      ],
+      "sectors": [
+        "Financials",
+        "Real Estate"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaTRERHhtczBJZW4xQjJmWk5HRmN2a2ZBWHlPMzRxM2s5NlNZMU03WmZ4WTRKeEVILWpHOHhEZi1pc2Z0QjJLa3QzMERGYVhIdWN5Z0Y3Ty1ydGd2eXFFdGp3b0N1dXhqOURIYVp1RjhocEVUZEpxb3VON1VGN2dPQmw5TUsxN0k?oc=5"
+        }
+      ]
+    }
+  ]
+}
