@@ -1,0 +1,277 @@
+{
+  "edition": "2026-12-18-0830",
+  "edition_label": "18 Dec 2026 · 08:30 SGT",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T00:34:39Z",
+  "reading_minutes": 5,
+  "items": [
+    {
+      "headline": "Imperial Brands board unanimously rejects Altria-JT's raised $37bn bid as 'significantly undervalued'",
+      "summary": "Imperial Brands' board unanimously rejected Altria and Japan Tobacco's raised takeover proposal, valued at roughly £28.8bn ($37bn), calling it significantly undervalued. It is the pair's third rejected approach for the UK tobacco group, days after they raised the offer to £38 a share with a 24 December deadline.",
+      "why_it_matters": "A unanimous rejection of the raised bid signals Imperial's board believes it can extract a materially higher price, raising the odds Altria and JT must choose between walking away or returning with a costlier fourth proposal before the deadline lapses.",
+      "summary_ja": "インペリアル・ブランズの取締役会は、アルトリアとJTが引き上げた約288億ポンド（370億ドル）規模の買収提案を全会一致で拒否し、「著しく過小評価」していると表明した。1株38ポンド、12月24日を期限とする提案の引き上げからわずか数日後、両社にとって3度目の拒否となる。",
+      "why_it_matters_ja": "引き上げられた提案を取締役会が全会一致で拒否したことは、インペリアル側がさらに高い価格を引き出せると見ていることを示す。アルトリアとJTは期限までに撤退するか、一段と高い4度目の提案を提示するかの判断を迫られる公算が大きい。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-17-1530",
+        "index": 0
+      },
+      "key": "altria-jt-imperial-brands-bid",
+      "ids": [
+        "19a44509bf005a",
+        "f00d7feb3e51fc",
+        "a3629938f03a3f"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "TMT",
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/imperial-brands-rejects-latest-37-billion-takeover-bid-6722671"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSVZTSDBDMTdWY2hNb0FYOTF1Sm1DbW1VbFRzU01nZ1pYUm5kT3lUSGRXajZPTl9Fc2NMMEZHd1RpdFprTWRFTDhPZ1lIbEVmNVVyTk95QmE2bjlDQnI5UzdZUjhPOEZqOGZCVFJvU2JXb0ZTeWNhazdqZnBGNktfdnhlQUNmSGcxN09kV01B?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQVR2anZ6akF4Ri1MVWszSUVpOWh0WG0xSmlOd3YwTTllZy1DeFZ5bXJzMmdaNHpveXE1cWpnSGVCTmNIMURzQlRUMjUxdjJra252SDh5OXQ5Qjlad0ZOQjNqNXdJVGwyOFhvZU5yaXdwNFVPUmotWV9CcC0zRjYzZ2JMQkU2dXZfb0xkb2IwM0VNdw?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Japanet Holdings moves to acquire England's Watford FC, Pozzo family's 14-year ownership in question",
+      "summary": "Japanet Holdings, owner of J1 League club V-Varen Nagasaki, is moving to acquire England's Championship club Watford FC, Japanese media reported. Watford's manager commented for the first time on the reports, calling the Japanese consortium's buyout \"a matter of time\" and suggesting the club would soon issue an official statement, with reports raising the question of whether owner Gino Pozzo's 14-year reign is ending.",
+      "why_it_matters": "A completed deal would rank among the largest Japanese acquisitions of an English football club, extending Japanese ownership interest in European sport and giving Japanet a second professional-football platform alongside its J-League holding.",
+      "summary_ja": "J1リーグのV・ファーレン長崎を保有するジャパネットホールディングスが、イングランド2部（チャンピオンシップ）のワトフォードFC買収に動いているもようだと日本メディアが報じた。ワトフォードの監督は日本企業連合による買収報道について初めて「時間の問題」とコメントし、クラブが近く公式声明を出す可能性を示唆した。オーナーのジーノ・ポッツォ氏による14年間の経営が終わるのかどうかも焦点となっている。",
+      "why_it_matters_ja": "実現すれば日本企業によるイングランドサッカークラブ買収として最大級の案件となり、欧州スポーツへの日本勢の関心の広がりを示す。ジャパネットにとってはJリーグ保有クラブに続く2つ目のプロサッカークラブ運営基盤となる。",
+      "status": "new",
+      "prev": null,
+      "key": "watford-japanet-holdings-acquisition",
+      "ids": [
+        "6f4422d3a791d7",
+        "1a59e0f3fb62c6",
+        "cbbdddb0d47186"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "TMT",
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWldKNm9GWno0VGtZbzY5LXdCTktMLUpMUXoxUzJPVXhDUFRWN2JUblF1aC1xV3ZURlFkaGVRcGpVUm5uM2o0ZWMxNTZaanNNYzVfbnpZMFdDYlp5cEhtSjlVTHJPUjBudzlPRGN5NEZiMEZRR3c1Q2oweUgzQV92ZWZWcVFZcmU4T3JJRQ?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiowZBVV95cUxQNWVqakFELXNpS3hJaloybFJ0S1k4X1V0OXdFbUxhX0dlSEhtdzFuUmFhTHM0cVhVUk1EVGlQbjRmZjcyTm1CM2lRaFZuMnpOT1J1VGVhV3F0OU1Iby1WUE9nOFp0QzdvaHZzTGFHY1FXSkRud2dzWmZoNnZ0LUgzb1RmVy1oaURyZGdZVVp4d1UyWVR1YzZBWEZkMjJzaTJCcEs4R3N0amRRb1pNSXNEVjVmbEpKa2Vxc2FOMi12WHVRZFFUdXh6UDhXcU9BNVh6Mkp5VlQ5NFQ3VmxXd0VXd1Vocndhck1KYTBqRUR4eExKcEhRbFZDbUlKYWlUeFlKTFJRX1JxT3Bpb3RPNExTNkgzZjREQUlDYzVnTHJMa0Y4eGYzdTQ3WHctZXg4OHZKbkJncVBaN1RLckc3Q0VGVUFod2owZDhMMXk0bVVfanF5V2Q4dXg0Z1JQWTVndDBZUlJxZGF0Y0RfanFIODh0MDBKdC1fZDRCaVg2azVmTnVPUlVFTFZXd0d6a00wVVBobWNSZ1JrLVAwWmxYOGcxemZLYlpCTGVPSXVtMWl4cmtSNkxFdEExa2ZIVWFWTHVGSlFfeUxMTGZkV3JyWldiODF0Q3d4T0FGQUNqc25vRXlJVWpLemlNc2dGd0lkQWxFZHduczVpZ3cxR2J0MFJzVHJCQXJmZ21zY25raGxGLWlNNk55eEpmNWNoMFZxd3VJSHNXcmxxeWJYcFlkYzJrUTNVeW04N3RSY2QwbHhmdldKUEcwSm9tano1WGI2MFMwV3Q5VHd2QTFQNFRwU2QtMlN1ck9Cams4emZrNjBxNl94b2t0T3ZwMWQxZHFXaU1DLXY2RW14bmEzMmFjQnlEYm5HUlF1UTQ0U3NRcE5EdllKTmItVmIzZU9hRzUtS2sxelhDb2FkUzFOVWdqaVBjcnhjOXJ5RnZNMGVlS1V4c0JwX1hhMzlVMDM3blNnZl9melpOaHhxaXNLbUV3WG9iV0M5OVUxLXVzUWtZMVRUdzg4Mll3S3ExcXJtZHRTUjduaDNkTDNzY0lpcVNrQlNVWE9UVQ?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeDd5RmgyUjgzb3dZbTAxZU1veENNZVRRQ09RLVJ6eDNpQXhhWWhwM2dmVmFpUkZRd2piNUJpRTYxRHRrS0RyZGxRak9UTmU2ZXE1MnV1MjVrUzR4TnNMdlVhRHA0ZGk5YnZmZFcwSWVGWjNYSkNaV2dNQW9UV2RPYTBscXFxNUFna09lRDlRSdIBlAFBVV95cUxNalN4SmYzR3h4OUg2c0Jyc1FCeC1qTXEwQ0l0M0gxaV83ZXNId1c5dExMM3J6SEVSQy1yU3VadkRTTTlRS2tmZjYyYmd2cXBzcXJVZll4cURrX1Y0T2JhRXpHTUZuMVQ1TDVOTlgzd3dBS2stcWNja01Vc1FiQUx5djYxZi1yZUllbUlrcTViSUdUZWZ5?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Rocket Lab completes $8bn Iridium acquisition after FCC approval, creating end-to-end space company",
+      "summary": "Rocket Lab completed its roughly $8bn acquisition of satellite operator Iridium Communications after the FCC approved the deal, combining Rocket Lab's satellite manufacturing and launch business with Iridium's cash-generating satellite constellation and global L-band spectrum rights. Iridium disclosed the completion in an SEC filing, and the combined group says it can build, launch and operate satellite constellations end to end.",
+      "why_it_matters": "The deal vertically integrates Rocket Lab across the space value chain, pairing a capital-intensive launch business with Iridium's recurring subscriber revenue, and signals continued consolidation in commercial satellite communications.",
+      "summary_ja": "ロケット・ラボは、米連邦通信委員会（FCC）の承認を受け、衛星通信大手イリジウム・コミュニケーションズの約80億ドル規模の買収を完了した。同社の衛星製造・打ち上げ事業と、イリジウムの収益性の高い衛星コンステレーションおよび世界的なLバンド周波数権を統合する。完了はイリジウムのSEC向け開示でも明らかにされ、統合後の企業は衛星コンステレーションの構築から打ち上げ、運用までを一貫して手掛けられるとしている。",
+      "why_it_matters_ja": "この買収によりロケット・ラボは宇宙事業のバリューチェーンを垂直統合し、資本集約的な打ち上げ事業にイリジウムの安定した加入者収入を組み合わせることになる。商業衛星通信分野での業界再編が続いていることも示している。",
+      "status": "new",
+      "prev": null,
+      "key": "rocket-lab-iridium-completion",
+      "ids": [
+        "e916de9267a6f0",
+        "8014af274f0c33",
+        "50134f6990a853"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other",
+        "Industrials"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbHR1OEdDTXdxQzVoMEZ3OVZXNS02UFYzQ3ljVnJiVVFMWExFX3lWbHJydXc5WFZXbTZFWjNmRnQ5VDh4eHMxRTA0YTFmYy1SZkNWNTJoZUdUV1lsMlZvaC1hck9mWTR1dDB3N1RlOWd2X1czMi1zVEF5NDZPMVlDUjhiNA?oc=5"
+        },
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations-302970826.html"
+        },
+        {
+          "source": "SEC EDGAR 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/0000950103-26-019386-index.htm"
+        }
+      ]
+    },
+    {
+      "headline": "Billionaire Patrick Drahi set to lose control of Optimum Communications in bankruptcy",
+      "summary": "Billionaire Patrick Drahi is set to lose control of Optimum Communications through a bankruptcy process, according to a report. Optimum Communications separately disclosed in an SEC filing that it has entered a material definitive agreement alongside a bankruptcy-related filing and leadership changes.",
+      "why_it_matters": "The loss of control marks a debt-driven ownership change at a Drahi-linked telecom asset, and creditors taking charge through the restructuring could reshape the company's strategy and future deal activity.",
+      "summary_ja": "大富豪パトリック・ドラヒ氏が、破産手続きを通じてオプティマム・コミュニケーションズの経営権を失う見通しだと報じられた。同社は別途、SEC向け開示で重要な契約の締結および破産関連の届出、経営陣の異動を明らかにした。",
+      "why_it_matters_ja": "経営権の喪失は、ドラヒ氏に関連する通信資産で負債主導の所有権変更が生じる事例であり、再建を主導する債権者側が今後の戦略やディール活動を左右する可能性がある。",
+      "status": "new",
+      "prev": null,
+      "key": "drahi-optimum-communications-bankruptcy",
+      "ids": [
+        "cfa9a45c0e1e3f",
+        "80777481b71cfb"
+      ],
+      "categories": [
+        "Credit"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/billionaire-patrick-drahi-lose-control-optimum-communications-in-bankruptcy-6724101"
+        },
+        {
+          "source": "SEC EDGAR 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/0001213900-26-130300-index.htm"
+        }
+      ]
+    },
+    {
+      "headline": "Kadoya Seiyu names rival bidder AP95, proposing ¥3,045-3,380 a share against Integral's tender",
+      "summary": "Kadoya Seiyu disclosed that a competing proposer, named AP95, has offered ¥3,045 a share with an upper limit of ¥3,380, surfacing a named rival to Integral's tender offer for the Japanese sesame-oil maker. The disclosure adds a concrete competing price to a bidding contest that has run for months.",
+      "why_it_matters": "A publicly identified rival bidder with a concrete price range raises the odds that Kadoya Seiyu's board and shareholders face a genuine competing tender, adding pressure to resolve one of Japan's longest-running takeover battles before the extended deadline.",
+      "summary_ja": "かどや製油は、対抗提案者を「AP95」と公表し、1株3,045円、上限3,380円を提示していることを明らかにした。インテグラルによるTOBをめぐり数カ月続く争奪戦に、具体的な価格を伴う名指しの対抗勢力が浮上した形だ。",
+      "why_it_matters_ja": "具体的な価格帯を示す対抗買収者が公になったことで、正式な対抗TOBに発展する可能性が高まり、延長された期限までに決着をつける圧力が強まる。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-11-0830",
+        "index": 9
+      },
+      "key": "kadoya-seiyu-tob-bidding-war",
+      "ids": [
+        "39cdaba31a4e2e"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRWRpWGZOVnU2b2lnVjlfUHlOOHVzWkJreFpoTW1fN1NrbkJYdHp4dEdodDVXTHFhRm5ENmdpdXU0cWVndHB4RHA0a0JWU2Z5c1JBMTc5V3hnOEk2RlRBeUk1MmdXREFnODhYTlg0UDBOSXNGcDA5NWxOaFIyVHBaSWJhb3J1cm1CMXg3aElGMzNTMGRsSVE?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Cerberus completes purchase of Airbus' US Space Systems business, rebrands it Republic Space",
+      "summary": "Cerberus Capital Management completed its acquisition of Airbus' US Space Systems business, rebranding the unit Republic Space. The new company named Mark Sirangelo executive chairman, Paul Wloszek chief executive and Craig Collins chief financial officer.",
+      "why_it_matters": "The deal hands a private-equity owner a US-based satellite and space-systems platform carved out of a European aerospace major, adding to the wave of ownership changes reshaping the commercial space sector this year.",
+      "summary_ja": "サーベラス・キャピタル・マネジメントは、エアバスの米国宇宙システム事業の買収を完了し、新会社を「リパブリック・スペース」に改称した。新会社はマーク・シランジェロ氏を会長、ポール・ウォシェク氏をCEO、クレイグ・コリンズ氏をCFOに任命した。",
+      "why_it_matters_ja": "この買収により、プライベートエクイティの運営主体が欧州の航空宇宙大手から切り出された米国拠点の衛星・宇宙システム事業を手にすることになり、今年商業宇宙分野で続く所有権再編の波に新たな一例を加える。",
+      "status": "new",
+      "prev": null,
+      "key": "cerberus-airbus-us-space-systems",
+      "ids": [
+        "24f74aa5345fe9"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/cerberus-completes-acquisition-of-airbus-us-space-systems-business-and-becomes-republic-space-302970747.html"
+        }
+      ]
+    },
+    {
+      "headline": "Sim Lian's lone S$208m bid for Singapore's Admiralty Walk EC site comes in 48% below October record",
+      "summary": "Sim Lian was the sole bidder for the Admiralty Walk executive-condominium site in Singapore, offering S$428 per square foot per plot ratio for a total of S$208m. The bid came in well below market expectations and roughly 48% under the record price set by a Canberra Drive site tendered in October.",
+      "why_it_matters": "A lone, sharply discounted bid signals developers are turning more cautious on Singapore's executive-condo segment after a run of aggressive land pricing, and may prompt the government to reassess how it releases future EC sites.",
+      "summary_ja": "シンガポールのエグゼクティブ・コンドミニアム用地「アドミラルティ・ウォーク」の入札で、応札したのはシムリアン1社のみで、1平方フィート・容積率あたり428シンガポールドル、総額2億800万シンガポールドルを提示した。この価格は市場予想を大きく下回り、10月に入札されたキャンベラ・ドライブの用地が付けた最高値を約48％下回る水準となった。",
+      "why_it_matters_ja": "単独かつ大幅に割安な入札は、積極的な地価上昇が続いていたシンガポールのエグゼクティブ・コンドミニアム用地市場でデベロッパーが慎重姿勢を強めていることを示しており、政府が今後の用地供給方法を見直す契機となる可能性がある。",
+      "status": "new",
+      "prev": null,
+      "key": "sim-lian-admiralty-walk-ec-site",
+      "ids": [
+        "fb5ceba253068e"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/property/sim-lian-jolts-ec-market-low-s428-psf-ppr-sole-bid-admiralty-walk-site-s208-million"
+        }
+      ]
+    },
+    {
+      "headline": "Temasek-backed UST Global weighs $1bn India IPO that could value it above $10bn",
+      "summary": "Temasek-backed IT services firm UST Global is said to be weighing a roughly $1bn initial public offering in India, a listing that could value the business at more than $10bn.",
+      "why_it_matters": "A listing of this size would be among the largest India IPOs tied to a Temasek portfolio company, giving the Singapore sovereign fund a partial exit route and testing investor appetite for IT-services listings in India's active IPO market.",
+      "summary_ja": "テマセク出資のITサービス企業UST Globalが、インドで約10億ドル規模の新規株式公開（IPO）を検討していると報じられた。この上場が実現すれば、同社の評価額は100億ドルを超える可能性があるという。",
+      "why_it_matters_ja": "この規模の上場が実現すれば、テマセク関連企業によるインドIPOとして最大級の案件となり、シンガポール政府系ファンドに部分的なイグジットの道を開くとともに、活況のインドIPO市場におけるITサービス企業への投資家需要を試すことになる。",
+      "status": "new",
+      "prev": null,
+      "key": "ust-global-india-ipo",
+      "ids": [
+        "35be8995b87a89"
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/temasek-backed-ust-global-said-weigh-us1-billion-india-ipo"
+        }
+      ]
+    }
+  ]
+}
