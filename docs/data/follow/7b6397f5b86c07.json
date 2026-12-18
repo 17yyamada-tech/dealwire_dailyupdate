@@ -4,19 +4,23 @@
  "link": "https://www.businesstimes.com.sg/companies-markets/us-dollar-dips-oil-eases-yen-jumps-japan-remarks",
  "source": "The Business Times",
  "published": "2026-09-27T13:31:03Z",
- "checked_at": "2026-12-18T04:54:54Z",
+ "checked_at": "2026-12-18T07:53:14Z",
  "status": {
   "as_of": "2026-12-18",
-  "text": "BOJ raised its policy rate 25bp to 1.5% on Dec 18, 2026, a 31-year high, in a 7-2 vote, as USD/JPY had topped 162 this week on intervention-fear trading.",
-  "text_ja": "日銀は2026年12月18日、政策金利を0.25%引き上げ1.5%とした。7対2の賛成多数で1995年以来の高水準。直前にドル円は162円台に乗せていた。",
+  "text": "BOJ raised rates 25bp to 1.5% on Dec 18, a 31-year high (7-2 vote); Ueda signalled no fixed pace for further hikes, and USD/JPY whipsawed from 161.3 to 160.8 before recovering above 161.",
+  "text_ja": "日銀は12月18日、政策金利を1.5%へ引き上げ（7対2、31年ぶり高水準）。植田総裁は利上げペースを固定せずと示唆。ドル円は161.3円から160.8円へ急落後、回復した。",
   "refs": [
    {
     "list": "since",
-    "url": "https://nippon.com/en/articles/-/59168"
+    "url": "https://investing.com/news/economy-news/boj-governor-uedas-comments-at-news-conference-3828782"
    },
    {
     "list": "since",
-    "url": "https://finscans.com/news/2026/12/17/usdjpy-slips-to-16215-as-intervention-fears-mount-ahead-of"
+    "url": "https://actionforex.com/action-insight/market-overview/664567-three-reasons-usd-jpy-may-have-already-topped-at-162-25"
+   },
+   {
+    "list": "since",
+    "url": "https://nippon.com/en/articles/-/59168"
    }
   ]
  },
@@ -87,6 +91,22 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-18",
+   "headline": "BOJ's Ueda signals no preset pace for further rate hikes after 1.5% move",
+   "summary": "At his post-decision press conference, BOJ Governor Kazuo Ueda said the bank would keep raising rates without a fixed pace, deciding meeting by meeting, and would assess upside inflation risks before the January policy meeting.",
+   "summary_ja": "日銀の植田総裁は利上げ決定後の記者会見で、今後の利上げペースはあらかじめ定めず会合ごとに判断する考えを示し、1月会合に向けて物価の上振れリスクを見極める方針を述べた。",
+   "source": "Investing.com",
+   "url": "https://investing.com/news/economy-news/boj-governor-uedas-comments-at-news-conference-3828782"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "USD/JPY whipsaws after BOJ hike, dipping near 160.8 before recovering above 161",
+   "summary": "USD/JPY fell from around 161.34 to about 160.82-160.84 immediately after the BOJ's 1.5% rate decision, then recovered back above 161.00 as the yen gave back gains following Ueda's press conference.",
+   "summary_ja": "ドル円は日銀の1.5%利上げ決定直後に161.34円近辺から160.82〜160.84円程度まで下落したが、植田総裁の記者会見を経て円の上げ幅が縮小し、161円台を回復した。",
+   "source": "ActionForex",
+   "url": "https://actionforex.com/action-insight/market-overview/664567-three-reasons-usd-jpy-may-have-already-topped-at-162-25"
+  },
   {
    "date": "2026-12-18",
    "headline": "BOJ raises policy rate 25bp to 1.5%, highest since 1995, in 7-2 vote; third hike of 2026",
