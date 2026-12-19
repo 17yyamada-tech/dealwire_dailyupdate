@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-19-1530",
+      "label": "19 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-19T07:36:01Z",
+      "items": 8,
+      "headlines": [
+        "Marubeni moves to acquire cosmetics maker Etvos as beauty investment accelerates",
+        "Loadstar Capital makes office-building owner AK2 Property a subsidiary",
+        "Kochi's Fukuya Construction buys two housing builders in Gifu and Hyogo, targets ¥10bn revenue by 2034"
+      ]
+    },
+    {
       "id": "2026-12-19-1230",
       "label": "19 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-19T04:36:00Z",
