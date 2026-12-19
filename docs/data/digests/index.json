@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-19-0830",
+      "label": "19 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-19T00:38:12Z",
+      "items": 8,
+      "headlines": [
+        "Kadoya Seiyu bidding war escalates as rival camp matches ¥3,045 floor, extends deadline to Jan 7",
+        "Stonepeak and Bernhard Capital complete acquisition of Louisiana utility Cleco",
+        "China approves Meituan's acquisition of 麦芽田, with five-year independent-operation and data-isolation conditions"
+      ]
+    },
+    {
       "id": "2026-12-18-1530",
       "label": "18 Dec 2026 · 15:30 SGT",
       "generated_at": "2026-12-18T07:34:33Z",

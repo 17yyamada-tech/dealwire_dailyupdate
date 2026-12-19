@@ -1,0 +1,254 @@
+{
+  "edition": "2026-12-19-0830",
+  "edition_label": "19 Dec 2026 · 08:30 SGT",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T00:37:44Z",
+  "reading_minutes": 5,
+  "items": [
+    {
+      "headline": "Kadoya Seiyu bidding war escalates as rival camp matches ¥3,045 floor, extends deadline to Jan 7",
+      "summary": "The rival bidder for Kadoya Seiyu, identified in filings as ITG-G, raised its proposal to match Integral's ¥3,045-a-share tender price and pushed the contest's deadline to January 7, with the previously disclosed ¥3,380 ceiling now described as contingent on two trading houses joining. Integral separately confirmed it is extending its own tender offer to the same January 7 date.",
+      "why_it_matters": "The matched deadline shows both camps still negotiating rather than walking away, keeping Kadoya Seiyu's board under pressure to pick a side in one of Japan's longest-running takeover battles before the extension runs out.",
+      "summary_ja": "かどや製油の争奪戦で、ITG-Gとして開示された対抗勢力がインテグラルの1株3,045円という提示価格に合わせ、争奪戦の期限を1月7日まで延長した。従来示されていた上限3,380円は商社2社の参加が条件になるという。インテグラル側も自らのTOB期間を同じ1月7日まで延長すると確認した。",
+      "why_it_matters_ja": "両陣営が期限を合わせて延長したことは、撤退ではなくなお交渉が続いていることを示す。日本で最も長引く買収合戦の一つで、延長期限が切れるまでにかどや製油の取締役会はどちらを選ぶか判断を迫られる。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-18-0830",
+        "index": 4
+      },
+      "key": "kadoya-seiyu-tob-bidding-war",
+      "ids": [
+        "5d0e3079f65d2a",
+        "46bc5c8cee860f"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Industrials",
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTEFaQzd0LXJCaGwwNHNPVTJmS01WTEtqNlA1RDR2MUZ0WGtjUlIyWWtjZGZ1dmNXYzFhUXdrRnVncEFTT053aURXOUtwdmNyYU1pSGVvZkQ3V0NmWElGR2tJSTNhM0FQa0VuZjAzczNMbElzWVdzUk9HV3RNbEU0UmI0TjR4RTF5aXc?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZWlRxZmZKdnlxUmZQS2VRbkkzSVBuU3JzMEFiU19uT2dMQzZTelB0dndtRExybGVEbjU1RWFZaWpPZGxhd3Yta05ZWkk3SXlHbUE1V1JyWlB2R25aenMtSzNUNVNOcnVTREtHLQ?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Stonepeak and Bernhard Capital complete acquisition of Louisiana utility Cleco",
+      "summary": "Stonepeak and Bernhard Capital Partners said they have completed the acquisition of Cleco Group, the Louisiana-based utility holding company, from its previous ownership consortium. The announcement confirms the deal has closed.",
+      "why_it_matters": "Closing hands a regulated Gulf Coast utility to two infrastructure-focused buyers just as data-centre-driven power demand is lifting valuations for regulated grid assets, and sets up early scrutiny of how the new owners run the business.",
+      "summary_ja": "ストーンピークとバーンハード・キャピタル・パートナーズは、ルイジアナ州の持ち株会社クレコの買収を完了したと発表した。従来の株主連合からの取得であり、取引の完了が確認された。",
+      "why_it_matters_ja": "データセンター需要の拡大が規制対象の送電インフラの評価を押し上げる局面で、規制対象の公益事業会社がインフラ特化の買い手2社の手に渡ることになる。新しい所有者が事業運営をどう変えるかが早期の注目点となる。",
+      "status": "new",
+      "prev": null,
+      "key": "stonepeak-bernhard-cleco-completion",
+      "ids": [
+        "c5087a6e24a59a"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/stonepeak-and-bernhard-complete-acquisition-of-cleco-302971809.html"
+        }
+      ]
+    },
+    {
+      "headline": "China approves Meituan's acquisition of 麦芽田, with five-year independent-operation and data-isolation conditions",
+      "summary": "China's State Administration for Market Regulation has approved Meituan's acquisition of 麦芽田, attaching conditions that require the target to operate independently for five years and keep its data separated from Meituan's systems. The approval clears a regulatory hurdle for the deal to proceed.",
+      "why_it_matters": "Behavioural remedies rather than an outright block show Beijing's continuing approach to platform-economy M&A, a template other Chinese internet acquirers pursuing consolidation are likely to face.",
+      "summary_ja": "中国市場監督管理総局は、美団による麦芽田買収を承認した。承認には、買収対象が5年間独立運営を続けること、データを美団のシステムと隔離することという条件が付されている。これにより案件は規制上のハードルを一つ越えた。",
+      "why_it_matters_ja": "全面的な差し止めではなく行動是正的な条件を課す当局の姿勢は、プラットフォーム経済のM&Aに対する当局の一貫した対応を示す。統合を進める他の中国インターネット企業も同様の条件を課される可能性が高い。",
+      "status": "new",
+      "prev": null,
+      "key": "meituan-maiyatian-approval",
+      "ids": [
+        "f23ee714641710"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vZG5UeDJublphWW5JOVFrUW5hWU5aQUNOQWNoVkFibHRySGl5c0UzeklQNzBaUlhNNm9TMFdJVkEzRUxwaFJKU3RxNVBCUzExcEIyU0E1bjZZekJuZVpxa093dlZ3N2I0R01tdUdENTV3dU5k?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "OUE buys 27.4% stake in Healthway Medical for S$53.4m, lifting stake to 54%",
+      "summary": "OUE is acquiring a 27.4% stake in Healthway Medical for S$53.4 million, a deal that will raise its total interest in the private healthcare provider to 54%.",
+      "why_it_matters": "Crossing the 50% threshold gives OUE consolidation control of a Singapore private healthcare platform, extending the group's diversification beyond its property and hospitality base.",
+      "summary_ja": "OUEはヘルスウェイ・メディカルの株式27.4%を5,340万シンガポールドルで取得する。これにより、同社に対する保有比率は合計54%に引き上げられる。",
+      "why_it_matters_ja": "持ち株比率が50%を超えることで、OUEはシンガポールの民間医療プラットフォームを連結支配下に置くことになる。不動産やホスピタリティ事業に続く多角化の広がりを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "oue-healthway-medical-stake",
+      "ids": [
+        "e46cf191dc12e4"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Healthcare"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/oue-buys-27-4-stake-healthway-medical-s53-4-million"
+        }
+      ]
+    },
+    {
+      "headline": "8M Real Estate buys 43 Singapore shophouses from Arcc Holdings for S$500m, backed by a US pension fund",
+      "summary": "8M Real Estate is acquiring 43 shophouse assets in Singapore from Arcc Holdings for S$500 million, a deal that raises a US pension fund's exposure to the Singapore property market.",
+      "why_it_matters": "A deal of this size in the niche shophouse segment signals continued institutional appetite for Singapore heritage commercial property even as rate and macro uncertainty weighs on broader real estate allocations.",
+      "summary_ja": "8Mリアルエステートは、Arccホールディングスからシンガポールのショップハウス資産43件を5億シンガポールドルで取得する。この取引により、ある米国年金基金のシンガポール不動産への投資エクスポージャーが拡大する。",
+      "why_it_matters_ja": "ショップハウスというニッチな分野でこの規模の取引が成立したことは、金利やマクロ不透明感が広範な不動産投資を圧迫する中でも、シンガポールの歴史的商業不動産に対する機関投資家の需要が根強いことを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "8m-realestate-arcc-shophouses",
+      "ids": [
+        "2f392cd79c5f57"
+      ],
+      "categories": [],
+      "countries": [
+        "US",
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Real Estate"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/reits-property/us-pension-fund-raises-singapore-bet-s500-million-shophouse-deal"
+        }
+      ]
+    },
+    {
+      "headline": "Nisshin OilliO to buy US refiner Boyd Station for ¥21.7bn, adds new Italy plant",
+      "summary": "Nisshin OilliO Group is acquiring US oil refining company Boyd Station and consolidating it as a subsidiary, in a deal valued at ¥21.7 billion. The Japanese food group is separately building a new plant in Italy.",
+      "why_it_matters": "The purchase extends a major Japanese edible-oil producer's push into US refining capacity and points to continued outbound M&A by Japanese food manufacturers seeking scale outside a shrinking domestic market.",
+      "summary_ja": "日清オイリオグループは、米国の製油会社ボイド・ステーションを217億円で買収し、子会社化する。これとは別に、イタリアに新工場を建設する。",
+      "why_it_matters_ja": "大手食用油メーカーが米国の製油能力への進出を広げる動きであり、縮小する国内市場の外に規模を求める日本の食品メーカーによる対外M&Aが続いていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "nisshin-oillio-boyd-station",
+      "ids": [
+        "e4082a3b984f57",
+        "070f88522f08bf"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US",
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5GajVabk44TjRGdXJjUzlDUzVDN3RIQW1Ja1hfWmFmS3VDWnV2RXhRR2F5c20xamxESWhZYl9PX1R4TjQ?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrSGt2aHdxMDBSd0FaelVsVXZwUkJ0WUJXanlBa201MGFTaVJBX0R2N1FRX2VQT24xOUhSajZHdXFyY1QwbzJjWlN6dk1Fak9uRHdaZ2E5VGY2ZGlDOW5PNk1zcTJoSkFFd0J2Vg?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Olin and Huntsman clear all approvals, set January 4 close for chemicals merger",
+      "summary": "Olin Corporation and Huntsman Corporation said they have received all required regulatory approvals and expect their merger to close on Monday, January 4, 2027. The companies have named a ten-member combined board ahead of closing.",
+      "why_it_matters": "Regulatory clearance removes the last major hurdle for one of the chemicals sector's largest pending combinations, and the new board's composition will be an early signal of how integration and capital-allocation priorities are split between the two legacy companies.",
+      "summary_ja": "オーリン・コーポレーションとハンツマン・コーポレーションは、必要な規制当局の承認をすべて取得したと発表し、2027年1月4日（月）の合併完了を見込むとした。両社は合併後の取締役会メンバー10名も発表済みである。",
+      "why_it_matters_ja": "規制当局の承認取得により、化学業界で最大級の係属中の統合案件が最後のハードルを越えたことになる。新取締役会の構成は、統合や資本配分の優先順位を両社がどう分け合うかを示す早期のシグナルとなる。",
+      "status": "new",
+      "prev": null,
+      "key": "olin-huntsman-merger-closing",
+      "ids": [
+        "11b3be65a7b419"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/olin-and-huntsman-announce-expected-january-4-closing-date-for-merger-302971697.html"
+        }
+      ]
+    },
+    {
+      "headline": "Flō Networks raises competing bid for Mexican telecom Axtel to MXN 4.65 a share, a 67.2% premium",
+      "summary": "Flō Networks increased its competing all-cash offer for Axtel's CPOs to MXN 4.65 per share, a 67.2% premium to Axtel's 30-day volume-weighted average price before any offer was announced. The revised bid is backed by binding financing commitments, topping a rival offer.",
+      "why_it_matters": "A financing-backed, premium-raising counter-bid puts pressure on Axtel's board to engage rather than wait out the contest, and points to continued consolidation appetite in Mexican telecom infrastructure.",
+      "summary_ja": "Flōネットワークスは、Axtelの株式（CPO）に対する対抗現金公開買付価格をMXN4.65に引き上げた。これは、買収提案前のAxtelの30日間出来高加重平均株価に対して67.2%のプレミアムとなる。改定後の提案は拘束力のある資金調達確約に裏付けられており、競合提案を上回る水準となった。",
+      "why_it_matters_ja": "資金調達の裏付けを伴うプレミアム引き上げ型の対抗提案は、Axtel取締役会に対し、争いを静観するのではなく交渉に応じるよう圧力をかける。メキシコの通信インフラ業界で再編意欲が根強いことも示している。",
+      "status": "new",
+      "prev": null,
+      "key": "flo-networks-axtel-bid",
+      "ids": [
+        "ac5855b9c4e144",
+        "34ea0794b6ddd5"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/fl-networks-tops-competing-axtel-offer-with-mxn-4-65-per-cpo-302971924.html"
+        },
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/flo-networks-supera-la-oferta-competidora-por-axtel-con-mxn-4-65-por-cpo-811962140.html"
+        }
+      ]
+    }
+  ]
+}
