@@ -4,12 +4,16 @@
  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tXzM0a0JmZHp6NWIwR202UTJHUl9jVnRXMTFsd2JtNWxwMXlxdllaQU5yZkd4NFpPXzNYYktRam5xbFJMbkU3dHBMY3JpM3NQdWx6dmthMHMwUzFqX0VoZlphd3Jad3dTRDdPRQ?oc=5",
  "source": "Japan M&A",
  "published": "2026-11-09T13:24:04Z",
- "checked_at": "2026-12-19T04:49:42Z",
+ "checked_at": "2026-12-19T07:48:21Z",
  "status": {
-  "as_of": "2026-12-17",
-  "text": "Integral raised its Kadoya tender offer again, to ¥3,045/share, as the fight with rival Company C continues; Integral's Dec 24, 2026 deadline stands.",
-  "text_ja": "インテグラルはかどや製油へのTOB価格を1株3,045円に再び引き上げた。対抗するC社との争奪戦は続く。期限の12月24日は据え置き。",
+  "as_of": "2026-12-19",
+  "text": "Integral raised its maximum Kadoya tender offer (with full shareholder cooperation) to ¥3,380/share, topping rival Advantage Partners' ¥3,200 cap; Integral's base offer stands at ¥3,045, with the contest's Dec 24, 2026 deadline unchanged.",
+  "text_ja": "インテグラルは全株主協力時の最高TOB価格を3,380円に引き上げ、アドバンテッジの3,200円を上回った。基本価格は3,045円、期限12月24日は据え置き。",
   "refs": [
+   {
+    "list": "since",
+    "url": "https://minkabu.jp/news/4687061"
+   },
    {
     "list": "since",
     "url": "https://www.nikkei.com/article/DGXZQOUC16B8U0W6A211C2000000/"
@@ -55,6 +59,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-16",
+   "headline": "Integral raises maximum conditional Kadoya offer to ¥3,380/share, topping Advantage Partners' ¥3,200 cap",
+   "summary": "Minkabu reported that after the Dec 16 market close, the Integral-affiliated bidder raised the maximum Kadoya Seiyu tender price payable with full major-shareholder cooperation to ¥3,380 per share, above rival Advantage Partners' maximum offer of ¥3,200; Mitsubishi Corp and Mitsui & Co. continued to back Advantage Partners' proposal while Kadoya's founding family continued to back Integral.",
+   "summary_ja": "ミンカブによると、インテグラル系ファンドは12月16日の取引終了後、大株主全員の協力を前提とした最高TOB価格を1株3,380円に引き上げ、対抗するアドバンテッジパートナーズの最高額3,200円を上回った。三菱商事と三井物産はアドバンテッジ案への賛同を続け、かどや製油の創業家はインテグラル案を支持し続けている。",
+   "source": "Minkabu",
+   "url": "https://minkabu.jp/news/4687061"
+  },
   {
    "date": "2026-12",
    "headline": "Integral raises Kadoya tender offer price again, to ¥3,045/share",
