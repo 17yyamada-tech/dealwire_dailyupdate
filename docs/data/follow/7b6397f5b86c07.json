@@ -4,23 +4,19 @@
  "link": "https://www.businesstimes.com.sg/companies-markets/us-dollar-dips-oil-eases-yen-jumps-japan-remarks",
  "source": "The Business Times",
  "published": "2026-09-27T13:31:03Z",
- "checked_at": "2026-12-18T07:53:14Z",
+ "checked_at": "2026-12-19T00:55:57Z",
  "status": {
-  "as_of": "2026-12-18",
-  "text": "BOJ raised rates 25bp to 1.5% on Dec 18, a 31-year high (7-2 vote); Ueda signalled no fixed pace for further hikes, and USD/JPY whipsawed from 161.3 to 160.8 before recovering above 161.",
-  "text_ja": "日銀は12月18日、政策金利を1.5%へ引き上げ（7対2、31年ぶり高水準）。植田総裁は利上げペースを固定せずと示唆。ドル円は161.3円から160.8円へ急落後、回復した。",
+  "as_of": "2026-12-19",
+  "text": "BOJ raised rates 25bp to 1.5% on Dec 18, its third 2026 hike; USD/JPY moved just 63 pips as markets had priced it in, while yen nears a fourth weekly loss.",
+  "text_ja": "日銀は12月18日、0.25%利上げし政策金利を1.5%に、2026年で3回目の利上げとなった。利上げは織り込み済みでドル円の値動きは63pipsにとどまり、円は4週連続安目前。",
   "refs": [
    {
     "list": "since",
-    "url": "https://investing.com/news/economy-news/boj-governor-uedas-comments-at-news-conference-3828782"
+    "url": "https://www.fxstreet.com/analysis/the-boj-hiked-to-15-and-usd-jpy-moved-just-63-pips-heres-why-the-yen-didnt-rally-202612181403"
    },
    {
     "list": "since",
-    "url": "https://actionforex.com/action-insight/market-overview/664567-three-reasons-usd-jpy-may-have-already-topped-at-162-25"
-   },
-   {
-    "list": "since",
-    "url": "https://nippon.com/en/articles/-/59168"
+    "url": "https://investing.com/news/economy-news/instant-view-investors-react-to-bojs-interest-rate-hike-3545031"
    }
   ]
  },
@@ -91,6 +87,22 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-18",
+   "headline": "BOJ's third 2026 hike to 1.5% leaves USD/JPY barely moved, just 63 pips on the day",
+   "summary": "The BOJ's Dec 18 rate hike to 1.5% was its third increase in 2026, the first time in 37 years it has raised rates three times in one year; USD/JPY moved only 63 pips on the day as the move was fully priced in, leaving the yen on course for a fourth straight weekly loss as the dollar eyes an eighth weekly gain.",
+   "summary_ja": "日銀の12月18日の利上げで政策金利は1.5%となり、2026年で3回目、37年ぶりに年3回の利上げとなった。利上げは織り込み済みでドル円の値動きはわずか63pipsにとどまり、円は4週連続安、ドルは8週連続高の公算。",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/analysis/the-boj-hiked-to-15-and-usd-jpy-moved-just-63-pips-heres-why-the-yen-didnt-rally-202612181403"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "ING sees BOJ's next hike in March 2027; DBS flags yen swing as intervention-risk sensitivity",
+   "summary": "Reacting to the Dec 18 BOJ decision, ING said it expects the central bank to keep hiking on a quarterly cycle with the next 25bp move due March 18, 2027, while DBS's Chang Wei Liang said USD/JPY's sharp swing toward 161 reflected market sensitivity to yen-intervention risk, despite no official action.",
+   "summary_ja": "12月18日の日銀決定を受け、INGは四半期ごとの利上げペースが続き次回利上げは2027年3月18日になるとの見方を示した。DBSのチャン・ウェイ・リャン氏は、公式介入はなかったもののドル円が161円方向へ急変動したのは介入警戒感の強さを映すと指摘した。",
+   "source": "Investing.com",
+   "url": "https://investing.com/news/economy-news/instant-view-investors-react-to-bojs-interest-rate-hike-3545031"
+  },
   {
    "date": "2026-12-18",
    "headline": "BOJ's Ueda signals no preset pace for further rate hikes after 1.5% move",

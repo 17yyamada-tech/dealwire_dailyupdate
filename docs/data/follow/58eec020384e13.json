@@ -4,19 +4,19 @@
  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d0podHFDaFcydVBiWUt1c0FiektXWWYxdVJaZ244cjNsVDhRT3o3aFlmcWN1QUVKUUhKRUNjVUVXYjdQbTJITlVsZVNScGF1NDN0Si1yWWxMUmplN3NTY0toNVphNGsyYjdDVHd1TFVHcVhV?oc=5",
  "source": "Japan M&A",
  "published": "2026-09-26T18:17:00Z",
- "checked_at": "2026-12-18T07:53:14Z",
+ "checked_at": "2026-12-19T00:55:57Z",
  "status": {
-  "as_of": "2026-12-18",
-  "text": "Rocket Lab closed its roughly $8bn acquisition of Iridium on Dec 17, 2026, nearly six months early; each Iridium share converted to $27 cash plus 0.4000 Rocket Lab shares, and Iridium delisted from Nasdaq.",
-  "text_ja": "ロケットラボは2026年12月17日、約80億ドルのイリジウム買収を半年近く前倒しで完了。1株につき現金27ドルとロケットラボ株0.4000株に転換され、ナスダック上場廃止。",
+  "as_of": "2026-12-19",
+  "text": "Rocket Lab closed its $8bn Iridium acquisition Dec 17, delisting Iridium from Nasdaq; CEO Matt Desch stays through transition. Shares dipped in Friday pre-market trading as an analyst said the deal could nearly double revenue.",
+  "text_ja": "ロケットラボは12月17日、80億ドルのイリジウム買収を完了、同社はナスダック上場廃止。デッシュCEOは続投。18日の寄り前に株価下落、アナリストは買収で売上倍増の可能性と指摘。",
   "refs": [
    {
     "list": "since",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001819994/000175392626002444/g086077_ex99-1.htm"
+    "url": "https://www.axios.com/pro/merger-deals/2026/12/18/iridium-matt-desch-rocket-lab"
    },
    {
     "list": "since",
-    "url": "https://www.globenewswire.com/news-release/2026/12/15/3422149/0/en/fcc-approves-rocket-lab-s-acquisition-of-iridium-communications.html"
+    "url": "https://benzinga.com/analyst-stock-ratings/analyst-color/26/12/64288800/rocket-labs-iridium-takeover-could-nearly-double-revenue-and-its-stock-price-analyst-says"
    }
   ]
  },
@@ -71,6 +71,22 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-18",
+   "headline": "Post-close: Rocket Lab discloses Iridium's $871.7m 2025 revenue, $495m EBITDA; CEO Desch to stay",
+   "summary": "Following the Dec 17 close of the $8 billion Iridium acquisition, Rocket Lab disclosed Iridium's 2025 results of $871.7 million revenue and $495 million operational EBITDA. Iridium CEO Matt Desch will remain for a transition period, and $1.775 billion of Iridium's existing term loans remain outstanding.",
+   "summary_ja": "12月17日に完了した80億ドル規模のイリジウム買収を受け、ロケットラボはイリジウムの2025年実績（売上8億7170万ドル、営業EBITDA4億9500万ドル）を開示した。イリジウムのデッシュCEOは移行期間中続投し、既存のターム・ローン17億7500万ドルはそのまま残る。",
+   "source": "Axios",
+   "url": "https://www.axios.com/pro/merger-deals/2026/12/18/iridium-matt-desch-rocket-lab"
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "RKLB shares dip in Friday pre-market as analyst says Iridium deal could nearly double revenue",
+   "summary": "Rocket Lab stock fell in Friday pre-market trading, giving back some of Thursday's gains, after an analyst said the newly closed Iridium acquisition could nearly double the company's revenue and stock price.",
+   "summary_ja": "ロケットラボ株は金曜の寄り付き前に下落し、前日木曜の上昇分の一部を失った。あるアナリストは、完了したばかりのイリジウム買収により同社の売上高と株価がほぼ倍増し得ると指摘した。",
+   "source": "Benzinga",
+   "url": "https://benzinga.com/analyst-stock-ratings/analyst-color/26/12/64288800/rocket-labs-iridium-takeover-could-nearly-double-revenue-and-its-stock-price-analyst-says"
+  },
   {
    "date": "2026-12-17",
    "headline": "Rocket Lab completes $8bn acquisition of Iridium, nearly six months ahead of mid-2027 target; Iridium delisted from Nasdaq",
