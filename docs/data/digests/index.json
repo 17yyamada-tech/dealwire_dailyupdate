@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-19-1230",
+      "label": "19 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-19T04:36:00Z",
+      "items": 5,
+      "headlines": [
+        "Watami launches ¥32bn management buyout, accelerating retreat from izakaya pubs",
+        "ENEOS to rename itself, buy back up to ¥150bn in shares; combined buybacks with Mitsui & Co. reach ¥650bn",
+        "CATL-backed eVTOL maker AutoFlight plans restructuring, weighs China listing"
+      ]
+    },
+    {
       "id": "2026-12-19-0830",
       "label": "19 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-19T00:38:12Z",

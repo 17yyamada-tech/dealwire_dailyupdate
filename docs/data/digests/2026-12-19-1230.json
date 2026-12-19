@@ -1,0 +1,157 @@
+{
+  "edition": "2026-12-19-1230",
+  "edition_label": "19 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T04:36:00Z",
+  "reading_minutes": 3,
+  "items": [
+    {
+      "headline": "Watami launches ¥32bn management buyout, accelerating retreat from izakaya pubs",
+      "summary": "Watami is carrying out a ¥32bn management buyout (MBO), with the move accelerating the company's shift away from its izakaya (Japanese pub-restaurant) format, according to Japanese trade press.",
+      "why_it_matters": "The take-private move adds to a steady run of Japanese MBOs this year and signals further contraction of the country's traditional izakaya sector as operators restructure around changing consumer habits.",
+      "summary_ja": "ワタミは320億円規模のMBO（経営陣による買収）を実施する。居酒屋業態からの転換を加速させる動きだと日本の業界紙が報じた。",
+      "why_it_matters_ja": "今回の非公開化は今年相次ぐ日本企業のMBOの一例であり、消費者行動の変化を受けて事業を再編する中で、伝統的な居酒屋業態の縮小が一段と進むことを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "watami-mbo-izakaya",
+      "ids": [
+        "e3ed88087aa604",
+        "277e87b88069d4"
+      ],
+      "categories": [
+        "M&A",
+        "PE"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yTThJYzE0NGRGS0N5T3lNY3c2YWJZbEdibnNrSXQ3RkxIbkxYMEhkS0pIb2pNVExtU3pGX2hka1dzYjdubFdBOTh0ZXZpandqY0NLanZWd19yS2NBT2c4S1I0bVZGMmJtYTVRdA?oc=5"
+        },
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSGJfWXZPdFJ1OGZiYVcxbHg0TkNVaFBOUkRuYzNDWDRjYkR6QmxCS28zSVhWX1RkX19QbHEzejVCSExoaWJxSHdveVR5R3d0Y3NXN3lHazYxa1V0YXN1YkVEUXZMREFKdG5xd3A1Qm9MZGxqUWcyZUJOVGRzaUNHSU15X2V6VnNV?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "ENEOS to rename itself, buy back up to ¥150bn in shares; combined buybacks with Mitsui & Co. reach ¥650bn",
+      "summary": "ENEOS Holdings has resolved to rename itself ENEOS and to buy back up to ¥150bn of its own shares. Together with a fresh buyback from Mitsui & Co., the two companies have unveiled a combined ¥650bn in new share buybacks, Japanese market commentary reported.",
+      "why_it_matters": "The scale of the buybacks underscores intensifying investor pressure on Japan's trading houses and energy majors to lift capital efficiency and shareholder returns.",
+      "summary_ja": "エネオスホールディングスは社名を「エネオス」に変更し、最大1500億円の自社株買いを決議した。三井物産による新たな自社株買いと合わせ、両社合計で6500億円規模の新規自社株買いを打ち出したと伝えられる。",
+      "why_it_matters_ja": "大規模な自社株買いは、商社や資源・エネルギー大手に対して資本効率と株主還元の強化を求める投資家の圧力が一段と強まっていることを映す。",
+      "status": "new",
+      "prev": null,
+      "key": "eneos-mitsui-buybacks",
+      "ids": [
+        "c8325fbdb0da97",
+        "d37f6033390030"
+      ],
+      "categories": [],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan disclosures",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mckpwclg3d21RNnA5Y1dJZlNtN3Jibmt6M2h1WF9aeGhvRHNHNWNFX3p1RkRjbU9vakZSR3FieWg0MkQyc0JrSVNOVUtZYVFoWG0ycDdfb0JaQnFhVElmSi1rcDNKc3hFWDVRQlJtdzhRZ0FI?oc=5"
+        },
+        {
+          "source": "Japan disclosures",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fbDUtdkpyU2xzWk9KNVhzMWNzc216MUhZTVNMM0FjVnRsTV92OWVjOUVNNFdKNFpQNjhnYXROcTF6c2diaDN5ZjBUVHQ3cng4MHVrbQ?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "CATL-backed eVTOL maker AutoFlight plans restructuring, weighs China listing",
+      "summary": "AutoFlight, the Chinese electric vertical take-off and landing (eVTOL) aircraft maker backed by battery group CATL, is planning a corporate restructuring that could pave the way for a listing in China, DealStreetAsia reported.",
+      "why_it_matters": "A domestic listing would let AutoFlight tap mainland capital markets directly, as advanced air mobility becomes an increasingly contested segment among Chinese manufacturers and their investors.",
+      "summary_ja": "バッテリー大手CATLが出資するeVTOL（電動垂直離着陸機）メーカーのAutoFlightは、中国本土上場への布石となりうる組織再編を計画しているとDealStreetAsiaが報じた。",
+      "why_it_matters_ja": "本土上場が実現すればAutoFlightは中国国内の資本市場に直接アクセスできるようになり、先進的な空の移動手段をめぐる中国メーカーと投資家の競争が一段と激しくなっていることを映す。",
+      "status": "new",
+      "prev": null,
+      "key": "autoflight-restructuring-china-ipo",
+      "ids": [
+        "4dbe62573373bc"
+      ],
+      "categories": [
+        "Credit"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUEJTa0I1NC1Gbllwb0FNSTBSVWpGQjM5WDJrTWw2LWo2cDd1eEJnOWJrQ0FYRHBwR0ktV0luYXZNR1lBS21wSUt0NGJFZ01zODhGeXpkUTZUbV9GUmhtd0pwV0JzZXdMak9qRWxxdUNTcXVLdWVUY05telk0VWVrT1lycHFTQS1mUkVKeTlKVC0xbERhQTk4MHFoTDdkdXV1Z05BTGRQSTN1MmVLZ1N5V3hibmJRX3B5cVRXTmE2RQ?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Bumble weighs take-private deal, arranges $300m loan, Bloomberg reports",
+      "summary": "Dating app operator Bumble is considering taking itself private and has arranged to borrow $300m to help finance the move, Bloomberg reported.",
+      "why_it_matters": "A take-private would let Bumble pursue a restructuring away from public-market scrutiny, adding to a wider run of going-private moves among listed consumer-technology companies under valuation pressure.",
+      "summary_ja": "出会い系アプリ運営のBumbleは非公開化を検討しており、その資金とし3億ドルの借入れを手配したとブルームバーグが報じた。",
+      "why_it_matters_ja": "非公開化が実現すれば、Bumbleは上場企業としての市場の監視から離れて再建に取り組めるようになる。評価額の低迷に直面する上場消費者向けテクノロジー企業の非公開化の流れの一例でもある。",
+      "status": "new",
+      "prev": null,
+      "key": "bumble-take-private",
+      "ids": [
+        "3af54f11b09053"
+      ],
+      "categories": [
+        "M&A",
+        "PE"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zaDBFdlVBT0VyTUx2TmY0M25BWlBSQ2Y4d0lxd2R4QVNOeHVkeFBJTXJoRGVDbXJzM1dGSnhuU0NHUmY5NFVZNVpJQ1RVYW93YlJUeFFCT1hXaERzYVg0bl81ek9aSXEzZWd0R2VhLWFLbF9EV3ZlTQ?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Unitree to park $525m of unused IPO proceeds in short-term cash products",
+      "summary": "Chinese robotics maker Unitree plans to place $525m of still-unallocated IPO proceeds into temporary cash management products, DealStreetAsia reported.",
+      "why_it_matters": "The move is a routine treasury step, but the size of the unused balance highlights how much IPO capital Unitree still has to deploy at a time when investors are closely watching humanoid-robotics valuations.",
+      "summary_ja": "中国のロボットメーカーUnitreeは、IPOで調達した資金のうちまだ使途が決まっていない5億2500万ドルを、短期の資金運用商品に振り向ける計画だとDealStreetAsiaが報じた。",
+      "why_it_matters_ja": "これ自体は通常の資金管理にすぎないが、未使用資金の規模の大きさは、ヒューマノイドロボットの評価額に投資家の注目が集まる中、UnitreeがIPO資金をまだ十分に投じきられていないことを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "unitree-ipo-cash-management",
+      "ids": [
+        "16c4b7f864dfab"
+      ],
+      "categories": [],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wdXJfZ1JGanhuVWxDWHZESkRKVGFxd2NQQlFHb1NUTEdzVWppOTB3WjhHWmI3cjl5NzJLWnlIc3d0b2kwRHd2XzBiclJMUE5UdlFFUXVTY1FPTnQ2OTVKeUZnZ0Njc3E5SFdtbVp5ZngwTW90eExzTw?oc=5"
+        }
+      ]
+    }
+  ]
+}
