@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-20-1230",
+      "label": "20 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-20T04:33:45Z",
+      "items": 3,
+      "headlines": [
+        "Orange, Bouygues and Free agree to buy SFR for €20.35bn, reshaping France's mobile market",
+        "Palo Alto Networks to acquire non-human identity security startup Clutch Security",
+        "Nidec launches tender offer for Makino Milling Machine at ¥11,000 a share"
+      ]
+    },
+    {
       "id": "2026-12-19-1530",
       "label": "19 Dec 2026 · 15:30 SGT",
       "generated_at": "2026-12-19T07:36:01Z",

@@ -1,0 +1,61 @@
+{
+  "edition": "2026-12-20-1230",
+  "edition_label": "20 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T04:33:45Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "Orange, Bouygues and Free agree to buy SFR for €20.35bn, reshaping France's mobile market",
+      "summary": "Orange, Bouygues and Free have agreed to acquire SFR for €20.35bn, according to Japanese trade press. The deal would consolidate France's mobile market to three major operators from four.",
+      "why_it_matters": "The transaction would end years of four-way competition in French telecoms, concentrating network assets and subscribers among the three remaining operators as European carriers consolidate to defend margins.",
+      "summary_ja": "オランジュ、ブイグ、フリーの3社がSFR買収で合意した。買収総額は203.5億ユーロ。日本の業界紙が報じた。この合意により、フランスの携帯通信市場は主要事業者が4社から3社に再編される見通し。",
+      "why_it_matters_ja": "欧州の通信事業者がマージン防衛のため再編を進める中、同取引が実現すればフランス市場で続いてきた4社間の競争に終止符が打たれ、ネットワーク資産と契約者基盤が残る3社に集約されることになる。",
+      "status": "new",
+      "prev": null,
+      "key": "orange-bouygues-free-sfr",
+      "ids": ["f3aab52545b679"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UNUEzSDZNem80Slpqdm50bUU4TDhyb3VUOG9VdlcyWnRnbFRYQnpLNndyWk5UcjNHUWdXMDR4UGZvN2ptZUxHZUl0UnhxYXUwd1pZbkpTMVZPRWkwS0VMQUtUdHNDdU5UdzBJY1k5VkhKRVFQ?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Palo Alto Networks to acquire non-human identity security startup Clutch Security",
+      "summary": "Palo Alto Networks has agreed to acquire Clutch Security, a startup that manages the 'non-human identities' used by AI agents, according to Japanese trade press. Palo Alto plans to fold Clutch's technology into its Prisma AIRS platform.",
+      "why_it_matters": "The deal adds identity-management capability for autonomous AI agents to Palo Alto's security stack, addressing a fast-growing risk area as enterprises deploy more agentic AI systems that act and authenticate without direct human oversight.",
+      "summary_ja": "パロアルトネットワークスは、AIエージェントが用いる「非人間ID」の管理を手がける新興企業クラッチ・セキュリティを買収することで合意した。日本の業界紙が報じた。買収後はクラッチの技術を自社のPrisma AIRSに統合する計画。",
+      "why_it_matters_ja": "人の直接的な監視を介さずに動作・認証するエージェント型AIの導入が企業で広がる中、こうした非人間IDの管理能力を自社のセキュリティ製品群に取り込む動きであり、急速に拡大するリスク領域への対応を示す。",
+      "status": "new",
+      "prev": null,
+      "key": "palo-alto-clutch-security",
+      "ids": ["fc8aa275766d37", "2ba19ff966b215"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CZkRMWTI2R2FBNmNoVlRFYk9RSE5ocXp0YVJJZ3dXVmctdHFldVY1STFOeTd0ZkNXc29VN19QcTloLURDdXZSWGlUVXZoN3JDTC0w?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PMFp0dGRnZ1ViMDVWM2RrUXF6bzhMOWswY2NiX1N4OWZKZERiTG5nNnRnYlJfYU5HTTdBeXE5V0xBX0dhRFZTNGJ1OGx6ZkVwSUFJRks1TDh5blNrT05RbGJGZXlvSTVEcjU0VTlwcEVyTUlF?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["AI & Semis", "TMT"]
+    },
+    {
+      "headline": "Nidec launches tender offer for Makino Milling Machine at ¥11,000 a share",
+      "summary": "Nidec is launching a tender offer for Makino Milling Machine at ¥11,000 a share, according to Japanese trade press.",
+      "why_it_matters": "The tender offer extends Nidec's acquisition strategy into machine tools, adding manufacturing-equipment capability as the company diversifies beyond its core motor business.",
+      "summary_ja": "ニデックは牧野フライス精機に対し、1株1万1000円でTOB（株式公開買付け）を実施する。日本の業界紙が報じた。",
+      "why_it_matters_ja": "工作機械分野への買収戦略の広がりを示す動きであり、主力のモーター事業にとどまらない事業多角化の一環として製造装置分野の能力を取り込む狙いがある。",
+      "status": "new",
+      "prev": null,
+      "key": "nidec-makino-tob",
+      "ids": ["aed62312817da5"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVURweTZfTmMzdnptMkRjUFdFa2JJYXBWdFdtSncyYURUbXJTWUh0aXhiZWtNcURvb2xzbkFoMzBkcU1sMlhxN3k5bFhhUEhJUDh5VGJrb0VtUncxSTNwVkszOElLWG1tdkVIN09VYU9JMERQMEpDTXJMckc1REFqRS1SdE5QSHM?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["JP"],
+      "sectors": ["Industrials"]
+    }
+  ]
+}
