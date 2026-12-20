@@ -4,23 +4,19 @@
  "link": "https://www.channelnewsasia.com/business/spacex-tesla-merger-talks-progress-bloomberg-news-reports-6547466",
  "source": "CNA Business",
  "published": "2026-11-12T20:42:41Z",
- "checked_at": "2026-12-19T07:48:21Z",
+ "checked_at": "2026-12-20T00:47:43Z",
  "status": {
-  "as_of": "2026-12-09",
-  "text": "Collapsed: Tesla and SpaceX terminated merger talks Dec 7 over valuation; shares fell ~10.4%. Dec 8: Baird, JPMorgan cut Tesla targets to $375, $380; analysts split on whether a deal happens later.",
-  "text_ja": "破談：テスラとスペースXは12月7日、合意できず経営統合協議を終了、株価は約10.4%下落。12月8日、ベアードとJPモルガンが目標株価を引き下げ、統合実現はアナリストで分かれる。",
+  "as_of": "2026-12-20",
+  "text": "Merger talks remain collapsed; Morgan Stanley's Dec 10 note says reviving them may require a $1 trillion SpaceX-Tesla valuation gap, versus roughly $490bn as of Dec 9, citing political risk into 2028.",
+  "text_ja": "合併協議は破談のまま。モルガン・スタンレーは12月10日、再開には時価総額差が最大1兆ドル必要と指摘(9日時点で約4900億ドル)、2028年大統領選まで長期化するリスクも示唆。",
   "refs": [
    {
     "list": "since",
+    "url": "https://www.benzinga.com/node/64021727"
+   },
+   {
+    "list": "since",
     "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm"
-   },
-   {
-    "list": "since",
-    "url": "https://eletric-vehicles.com/tesla/tesla-gets-baird-downgrade-jpmorgan-target-cut-after-spacex-talks-end/"
-   },
-   {
-    "list": "since",
-    "url": "https://stocktwits.com/news-articles/markets/equity/gene-munster-believes-a-deal-can-still-happen-after-tsla-spcx-merger-talks-collapse-but-glj-says-the-bid-that-carried-this-stock-is-gone/cN5Wqe9R9Mx"
    }
   ]
  },
@@ -67,6 +63,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-10",
+   "headline": "Morgan Stanley's Jonas says reviving Tesla-SpaceX merger may need $1 trillion valuation gap, flags 2028 election risk",
+   "summary": "Morgan Stanley analyst Adam Jonas said in a note that revisiting Tesla-SpaceX merger talks may require SpaceX's market value to exceed Tesla's by as much as $1 trillion, versus a gap of roughly $490 billion as of the Dec 9 close; Jonas cited valuation and political headwinds, including the risk that the issue drags into the 2028 US election cycle, and said the delay could help Musk's joint SpaceX-Tesla chip project, Terafab.",
+   "summary_ja": "モルガン・スタンレーのアダム・ジョナス氏は、テスラとスペースXの合併協議再開には両社の時価総額差が最大1兆ドルに達する必要があるとの見方をノートで示した。12月9日終値時点の差は約4900億ドル。同氏はバリュエーションや政治的逆風、協議が2028年の米大統領選サイクルに持ち越されるリスクを指摘し、先送りがマスク氏の両社共同のチップ製造計画「Terafab」を後押しし得るとも述べた。",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/node/64021727"
+  },
   {
    "date": "2026-12-08",
    "headline": "Baird cuts Tesla to Neutral with $375 target, JPMorgan lowers target to $380, after SpaceX merger talks end",
