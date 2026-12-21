@@ -1,0 +1,94 @@
+{
+  "edition": "2026-12-21-1530",
+  "edition_label": "21 Dec 2026 \u00b7 15:30 SGT",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T07:45:00Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "Altria and Japan Tobacco raise Imperial Brands bid to $38bn after board's rejection",
+      "summary": "Altria and Japan Tobacco have submitted a sweetened $38bn bid for Imperial Brands, according to CNA Business, days after the UK tobacco group's board unanimously rejected their earlier $37bn offer as undervalued. It is the pair's fourth approach for Imperial Brands since talks became public.",
+      "why_it_matters": "A fourth bid within weeks shows Altria and JT are intent on winning Imperial Brands rather than walking away, and forces the board to decide whether $38bn now clears the bar it set when it rejected $37bn as significantly undervalued.",
+      "summary_ja": "アルトリアと日本たばこ（JT）は、インペリアル・ブランズの取締役会が370億ドルの提案を過小評価だとして全会一致で拒否してから数日後、380億ドルに引き上げた買収提案を提出したとCNAビジネスが報じた。両社によるインペリアル・ブランズへの接触は今回で4度目となる。",
+      "why_it_matters_ja": "数週間のうちに4度目の提案を出したことは、アルトリアとJTが撤退ではなく買収成立を狙っていることを示す。インペリアル側は370億ドルを「著しく過小評価」として拒否しており、380億ドルがその基準を満たすかどうかの判断を迫られる。",
+      "status": "update",
+      "prev": {"edition": "2026-12-18-0830", "index": 0},
+      "key": "altria-jt-imperial-brands-bid",
+      "ids": ["a3927eb4827a4e"],
+      "links": [
+        {"source": "CNA Business", "url": "https://www.channelnewsasia.com/business/altria-japan-tobacco-submit-sweetened-38-billion-bid-uks-imperial-brands-6729216"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["JP"],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Nscale's Anthropic data centre suffered partial collapse before work was halted, FT reports",
+      "summary": "Nscale's data centre being built for Anthropic suffered a partial collapse in the days before construction work was halted, according to the Financial Times, as reported by CNA Business. No cause or injuries were disclosed in the report.",
+      "why_it_matters": "The incident adds a construction-safety dimension to the financing and delivery risk already facing Anthropic's rapid data-centre build-out, at a time when AI infrastructure spending is under growing scrutiny.",
+      "summary_ja": "Nscaleがアンスロピック向けに建設していたデータセンターで、工事中断の数日前に一部崩落が発生していたと英フィナンシャル・タイムズが報じ、CNAビジネスが伝えた。原因や負傷者の有無は報道で明らかにされていない。",
+      "why_it_matters_ja": "この事故は、すでに資金調達や建設遅延のリスクにさらされているアンスロピックの急速なデータセンター拡張に、施工安全という新たな論点を加えるものであり、AIインフラ投資への懸念が強まる局面で起きている。",
+      "status": "new",
+      "prev": null,
+      "key": "nscale-anthropic-data-centre-collapse",
+      "ids": ["341adf85c08e47"],
+      "links": [
+        {"source": "CNA Business", "url": "https://www.channelnewsasia.com/business/nscales-data-centre-anthropic-suffered-partial-collapse-days-work-halt-ft-reports-6729076"}
+      ],
+      "categories": ["Infra"],
+      "countries": [],
+      "sectors": ["AI & Semis", "TMT"]
+    },
+    {
+      "headline": "Investors sue Australian data-centre developer NextDC over 42% share-price crash",
+      "summary": "Investors have filed suit against Australian data-centre developer NextDC following a 42% crash in its share price, according to CNA Business. The report did not specify the plaintiffs or the claims.",
+      "why_it_matters": "A shareholder suit over a share-price collapse at a listed data-centre operator highlights the downside risk now facing AI-infrastructure investors after a run-up in valuations across the sector.",
+      "summary_ja": "オーストラリアのデータセンター開発会社NextDCの株価が42％急落したことを受け、投資家が同社を提訴したとCNAビジネスが報じた。原告や請求内容の詳細は報道で明らかにされていない。",
+      "why_it_matters_ja": "上場データセンター運営会社の株価急落をめぐる株主訴訟は、同セクターの評価額が急騰した後にAIインフラ投資家が直面する下振れリスクを浮き彫りにしている。",
+      "status": "new",
+      "prev": null,
+      "key": "nextdc-investor-lawsuit",
+      "ids": ["81f567e6b5bae3"],
+      "links": [
+        {"source": "CNA Business", "url": "https://www.channelnewsasia.com/business/investors-sue-australian-data-centre-developer-nextdc-over-42-share-price-crash-6729231"}
+      ],
+      "categories": ["Infra"],
+      "countries": [],
+      "sectors": ["TMT"]
+    },
+    {
+      "headline": "Activist fund Palliser calls Hirose Electric undervalued, proposes $1.24bn buyback",
+      "summary": "Activist fund Palliser has told Hirose Electric its shares are undervalued and proposed a $1.24bn share buyback, according to CNA Business. The report did not specify a timeline or how the company has responded.",
+      "why_it_matters": "A $1.24bn buyback demand at a mid-cap Japanese connector maker adds to the wave of activist pressure on undervalued Japanese balance sheets, testing how far boards will go on capital returns this cycle.",
+      "summary_ja": "アクティビストファンドのPalliserは、Hirose Electricの株価が過小評価されているとして、12億4000万ドル規模の自社株買いを提案したとCNAビジネスが報じた。実施時期や同社の対応については報道で明らかにされていない。",
+      "why_it_matters_ja": "中堅の日本のコネクタメーカーに対する12億4000万ドル規模の自社株買い要求は、過小評価された日本企業のバランスシートへのアクティビスト圧力の高まりに連なるものであり、取締役会が今回の局面で資本還元にどこまで応じるかを試すことになる。",
+      "status": "new",
+      "prev": null,
+      "key": "palliser-hirose-electric-buyback",
+      "ids": ["5c78973cac6b83"],
+      "links": [
+        {"source": "CNA Business", "url": "https://www.channelnewsasia.com/business/activist-palliser-says-hirose-electric-shares-undervalued-proposes-124-billion-buyback-6728636"}
+      ],
+      "categories": ["PE"],
+      "countries": [],
+      "sectors": ["Other"]
+    },
+    {
+      "headline": "Nikkei to acquire governance adviser Board Advisors, backing succession-planning push",
+      "summary": "Nikkei is acquiring Board Advisors, a Japanese corporate-governance advisory firm, to support clients' succession planning, according to Japan M&A. Financial terms were not disclosed in the report.",
+      "why_it_matters": "The deal extends Nikkei's push beyond media into advisory services for Japanese boards, at a time when succession and governance overhauls remain a persistent theme across corporate Japan.",
+      "summary_ja": "日本経済新聞社は、企業統治の助言を手がけるボードアドバイザーズを買収し、顧客企業の後継者育成支援を強化すると日本M&Aが報じた。買収金額など財務条件は報道で明らかにされていない。",
+      "why_it_matters_ja": "この買収により、日経はメディア事業にとどまらず日本企業向けのガバナンス助言サービスへと事業領域を広げることになる。後継者問題やガバナンス改革は日本企業全体で引き続き重要なテーマとなっている。",
+      "status": "new",
+      "prev": null,
+      "key": "nikkei-board-advisors-acquisition",
+      "ids": ["2236d071b62c6e"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pRG9KaE1PWHhLZDd0V3JEZ1dNRTZVeFVoUlo3WThZYXR4bWpyZXNaWERyVmFRSFZPMi1rUE5WTlR2VWNFeHJ3TlBxa0JSNmh2eDV2eVExNHV3WF8xTFFkSWp3U0lNTmRZajJNaA?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": ["JP"],
+      "sectors": ["Other"]
+    }
+  ]
+}
