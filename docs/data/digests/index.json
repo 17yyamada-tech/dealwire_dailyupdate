@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-21-0830",
+      "label": "21 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-21T00:40:00Z",
+      "items": 7,
+      "headlines": [
+        "DoorDash's ¥2.7tn acquisition of Instacart drawn into scrutiny over its rationale and results",
+        "Universal Music to acquire Chinese-language music catalogue through new venture with Singapore state fund, $800m earmarked",
+        "Innovent Biologics to acquire Puhe Biopharma, adding small-molecule R&D capability"
+      ]
+    },
+    {
       "id": "2026-12-20-1230",
       "label": "20 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-20T04:33:45Z",
