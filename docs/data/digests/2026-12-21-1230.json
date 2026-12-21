@@ -1,0 +1,111 @@
+{
+  "edition": "2026-12-21-1230",
+  "edition_label": "21 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T04:36:00Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "Geely moves to acquire Volvo's Chengdu plant",
+      "summary": "Geely Auto is moving to acquire a Chengdu manufacturing plant from Volvo, according to Japanese trade press. Further terms of the transaction were not disclosed.",
+      "why_it_matters": "The deal would bring another Volvo production asset under its Chinese parent's direct control, continuing Geely's consolidation of manufacturing capacity across its stable of European and Chinese auto brands.",
+      "summary_ja": "吉利汽車（ジーリー）がボルボの成都工場を買収する方向で動いている。日本の業界紙が報じた。取引の詳細条件は明らかにされていない。",
+      "why_it_matters_ja": "この案件が成立すれば、ボルボの生産拠点の一つが中国側の親会社である吉利の直接統治下に入ることになる。欧州・中国両ブランドにまたがる生産能力の統合を進める吉利の動きの一環だ。",
+      "status": "new",
+      "prev": null,
+      "key": "geely-volvo-chengdu-plant",
+      "ids": ["668f5d9513b030"],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBkTjFoZWJpdnhkT3paazl2MVFfazUyaWp2MEI2RXFkcGhlOUdDWmFwaWtJQlByOVdOTV9zdWF5SmdWYS1OLWc?oc=5"}
+      ]
+    },
+    {
+      "headline": "VIG pauses Air Premia takeover talks as won swings into focus",
+      "summary": "VIG has temporarily suspended its talks to acquire Korean budget carrier Air Premia, according to Japanese trade press, which linked the pause to a won appreciation it said produced a \u20a973bn currency-translation gain. No revised timeline was given.",
+      "why_it_matters": "A buyer stepping back from an airline deal over a currency swing shows how FX volatility is complicating cross-border aviation dealmaking in Asia, leaving Air Premia's ownership outlook unsettled.",
+      "summary_ja": "VIGが、韓国の格安航空会社エアプレミアの買収交渉を一時中断した。日本の業界紙によると、ウォン高により730億ウォンの為替換算益が生じたことと関連付けて報じられている。新たな交渉再開の時期は示されていない。",
+      "why_it_matters_ja": "為替変動を理由に買い手が航空会社の買収交渉から一歩引く格好となっており、アジアの航空業界のクロスボーダー案件が為替の振れに左右されやすい実態を映す。エアプレミアの資本構成の行方は依然として不透明なままだ。",
+      "status": "new",
+      "prev": null,
+      "key": "vig-air-premia-pause",
+      "ids": ["e8ca91ce5b8cc7"],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ONUNPeWRmTzB5RlNURWZUWUFEQy1HN0hiRVhvSUJqemtrZ0h1bkR3NlRMRHpfZGpYY0x5WHN0NGxoT0otTy1KalNFZmxoY3RnRzQ4MXZpS3g2ckZROThiR013eDNNNmVyajZDd0VlaXJabzNR?oc=5"}
+      ]
+    },
+    {
+      "headline": "NANOHD fund to invest \u00a51bn in diagnostic-data start-up serving university hospitals",
+      "summary": "An investment fund managed by NANOHD is moving to invest \u00a51bn in a start-up that works with clinical diagnostic data, with a strength in university-hospital relationships, according to Japanese trade press. Further terms were not disclosed.",
+      "why_it_matters": "The investment channels growth capital into a healthcare-data niche tied to Japan's university-hospital network, an area sponsors are targeting as hospitals digitise records and seek outside capital for data platforms.",
+      "summary_ja": "NANOHDが運営する投資ファンドが、大学病院との関係に強みを持つ診療データ活用スタートアップに10億円を出資する方向だ。日本の業界紙が報じた。その他の条件は明らかにされていない。",
+      "why_it_matters_ja": "大学病院ネットワークに紐づく医療データ分野への成長資金の投入だ。病院のカルテ電子化が進み、データ基盤構築のための外部資金ニーズが高まる中、スポンサー系資金がこの領域を狙う動きの一例といえる。",
+      "status": "new",
+      "prev": null,
+      "key": "nanohd-diagnostic-data-investment",
+      "ids": ["f09d478d645846"],
+      "categories": ["PE"],
+      "countries": [],
+      "sectors": ["Healthcare"],
+      "links": [
+        {"source": "Japan PE & activists", "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWk5KXy1rOTFuMC1mX096VElUcUxybXJuTWVKZkwxNGlFUkRpTFhiaGhMOEM1aDB1RmFiLTVDaVJvWUcwSlg3c2pKU2dKNndmakhlUw?oc=5"}
+      ]
+    },
+    {
+      "headline": "Roblox acquires AI start-ups Customuse and Flowstate to expand 3D-generation tools",
+      "summary": "Roblox has acquired AI start-ups Customuse and Flowstate, according to Japanese trade press. The deal adds AI-driven 3D content-generation capability to Roblox's platform; financial terms were not disclosed.",
+      "why_it_matters": "The bolt-ons deepen Roblox's push into AI-assisted content creation, a capability gaming and social platforms are racing to add as generative tools reshape how user-generated 3D worlds get built.",
+      "summary_ja": "ロブロックスがAIスタートアップの「Customuse」と「Flowstate」を買収した。日本の業界紙が報じた。プラットフォームにAIによる3D生成機能を追加する狙いで、財務条件は明らかにされていない。",
+      "why_it_matters_ja": "ゲームやソーシャルプラットフォームがAI主導のコンテンツ生成機能の獲得を競う中、今回のボルトオン買収はロブロックスのAI活用戦略を一段と深化させるものだ。生成AIツールがユーザー制作の3Dワールドの作り方を変えつつある。",
+      "status": "new",
+      "prev": null,
+      "key": "roblox-customuse-flowstate",
+      "ids": ["e8150c07e7865f"],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["AI & Semis", "TMT"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yVDRhQ0x6NHk0eUJPVVJ5ZHZvRXpUQV9ZWmxaZV80OVlyelpDNzlORkxmcGNIVkd1Q3p2YzNfYUxZRXEzc3d4MFBxX2Y2WmdNYVp3VVlaNThjZHJ1ODk2aVBuOS00eDB4SWk2R3c1d3dhQQ?oc=5"}
+      ]
+    },
+    {
+      "headline": "Nikkei acquires governance advisory firm Board Advisors to build out succession-support services",
+      "summary": "Nikkei has acquired Board Advisors, a governance-advisory firm, according to Japanese trade press. The deal is aimed at building up support services for corporate leadership succession.",
+      "why_it_matters": "The purchase extends a media company's push into advisory services adjacent to its core publishing and data business, as Japanese companies increasingly seek outside help navigating leadership transitions.",
+      "summary_ja": "日本経済新聞社がガバナンス助言会社のボードアドバイザーズを買収した。日本の業界紙が報じた。企業の後継者育成支援サービスの強化が狙いだ。",
+      "why_it_matters_ja": "メディア企業が本業の出版・データ事業に隣接する助言サービス領域へ進出する動きであり、日本企業の間で経営承継を外部の助言に頼る需要が高まっていることを映している。",
+      "status": "new",
+      "prev": null,
+      "key": "nikkei-board-advisors-acquisition",
+      "ids": ["2236d071b62c6e"],
+      "categories": ["M&A"],
+      "countries": ["JP"],
+      "sectors": ["Other"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pRG9KaE1PWHhLZDd0V3JEZ1dNRTZVeFVoUlo3WThZYXR4bWpyZXNaWERyVmFRSFZPMi1rUE5WTlR2VWNFeHJ3TlBxa0JSNmh2eDV2eVExNHV3WF8xTFFkSWp3U0lNTmRZajJNaA?oc=5"}
+      ]
+    },
+    {
+      "headline": "Like Co launches \u00a51,005-a-share tender for Like Kids, moving to squeeze out remaining holders",
+      "summary": "Like Co has launched a tender offer for subsidiary Like Kids at \u00a51,005 a share, according to Japanese trade press, and will follow with a share-sale demand to bring in remaining shareholders and make it a wholly owned subsidiary.",
+      "why_it_matters": "The squeeze-out completes Like Co's consolidation of an already-controlled subsidiary, a standard clean-up step companies take to simplify group structure and remove minority-shareholder frictions ahead of further integration.",
+      "summary_ja": "ライクが子会社のライクキッズに対し、1株1,005円でのTOBを開始した。日本の業界紙が報じた。残る株主には売渡請求を行い、完全子会社化する方針だ。",
+      "why_it_matters_ja": "既に支配下にある子会社を完全子会社化する、いわゆるスクイーズアウトの手続きだ。グループ構造の簡素化や少数株主との摩擦解消を目的に企業がよく取る対応であり、今後のさらなる統合を見据えた動きといえる。",
+      "status": "new",
+      "prev": null,
+      "key": "like-co-like-kids-squeeze-out",
+      "ids": ["d86e648805a128"],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sSmdOeDY3cTdtQlBVMERNQURxSl92cXp3SkNBYUE1TUJwVGxOSVRKcHFSM1pkaXZpbTZLZVd4bUlNTDhOLUJPSmVScU9nd2oyQ25RSHBkMWc0N2t1U2xMbmVNUVF6Wnk5VU5J?oc=5"}
+      ]
+    }
+  ]
+}
