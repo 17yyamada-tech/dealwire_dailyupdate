@@ -1,8 +1,19 @@
 {
   "editions": [
     {
+      "id": "2026-12-22-0830",
+      "label": "22 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-22T00:35:06Z",
+      "items": 10,
+      "headlines": [
+        "Imperial Brands board rejects Altria-JT's fourth bid, raised to £38.50 a share",
+        "Trane Technologies agrees to buy data-centre cooling maker Baltimore Aircoil for $6.75bn",
+        "Centroid agrees to sell TaylorMade to investor group led by Cynosure Capital"
+      ]
+    },
+    {
       "id": "2026-12-21-1530",
-      "label": "21 Dec 2026 \u00b7 15:30 SGT",
+      "label": "21 Dec 2026 · 15:30 SGT",
       "generated_at": "2026-12-21T07:45:00Z",
       "items": 5,
       "headlines": [

@@ -1,0 +1,334 @@
+{
+  "edition": "2026-12-22-0830",
+  "edition_label": "22 Dec 2026 · 08:30 SGT",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T00:35:06Z",
+  "reading_minutes": 5,
+  "items": [
+    {
+      "headline": "Imperial Brands board rejects Altria-JT's fourth bid, raised to £38.50 a share",
+      "summary": "Altria and Japan Tobacco raised their bid for Imperial Brands to £38.50 a share, valuing the UK tobacco group at roughly $38bn, after their earlier $37bn approach was rejected. Imperial's board turned down this fourth proposal too, telling the pair it still undervalues the company.",
+      "why_it_matters": "A fourth rejection in weeks shows Imperial's board holding firm on price even as Altria and JT keep sweetening the offer, leaving both sides at an impasse over what the UK group is worth.",
+      "summary_ja": "アルトリアと日本たばこ（JT）は、インペリアル・ブランズへの買収提案価格を1株38.50ポンド（総額約380億ドル）に引き上げたが、インペリアルの取締役会はこの4度目の提案も拒否し、依然として過小評価だと伝えた。370億ドルだった前回提案も拒否されていた。",
+      "why_it_matters_ja": "数週間で4度目の拒否は、アルトリアとJT側が提示額を引き上げ続ける一方で、インペリアルの取締役会が価格面で譲らない姿勢を崩していないことを示す。両者は企業価値の評価をめぐって行き詰まっている。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-21-1530",
+        "index": 0
+      },
+      "key": "altria-jt-imperial-brands-bid",
+      "ids": [
+        "9b672022362f86",
+        "57b9e567aeb87b",
+        "d8693354d5edb0"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lZmpqYXlDM0szbEV5UWtIN2V5MXd1Y1lPWklab2R3TTktNDFDdVFCY2h0NTZ0aFZyVlFrdWZBa3ZnVFZYek1nVE1Kd1F5c24xdmpBZERMemY4UkpfeTNqMzNycW1XXzRTUnNYdnMxNG1oU2RT?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWG52R0xQRzBxVURmTU9ieHZlUGt1RUpORngtZ1NTd1VCWGJMcERRck1fTWtkNkF4Y3dZME5KMS11UDZ4RFMwT3dmUnJRRW90QUtmNHk2RUwtZ0NmekJ5VTNkRHRZX3hVXzRORzhDcVYySmdJbzVPbWRsMVQyOE1vNEdpSVRpaEx3Mnp3ZGhreUIxUQ?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42cVFsWVg4U2ZCRnpMNVlEejFwRnJBV3FLQlhOYlBpZzc0WFc3WHFmRkxmaEdQS3k4WlNNcHJzR09mbEZIU3JyMk9ZSzhoUGdUS1BZQg?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Trane Technologies agrees to buy data-centre cooling maker Baltimore Aircoil for $6.75bn",
+      "summary": "Trane Technologies has agreed to acquire Baltimore Aircoil Company (BAC) for $6.75bn, equivalent to about ¥1.1tn, to expand its data-centre cooling business. The air-conditioning group cited rising demand for cooling capacity from AI data centres as the driver of the deal.",
+      "why_it_matters": "The price tag shows how much AI-driven data-centre buildout is now worth to industrial suppliers, with Trane paying up for direct exposure to cooling infrastructure rather than just chips or servers. It also puts Trane in more direct competition with other industrial cooling and HVAC suppliers chasing the same AI infrastructure spending.",
+      "summary_ja": "トレイン・テクノロジーズは、データセンター冷却機器大手ボルチモア・エアコイル（BAC）を67.5億ドル（約1.1兆円）で買収することで合意した。AIデータセンターの拡大に伴う冷却需要の増加を買収の背景として挙げている。",
+      "why_it_matters_ja": "この買収額は、AI主導のデータセンター拡張が空調機器メーカーにとってどれほどの価値を持つに至ったかを物語る。トレインは半導体やサーバーではなく、冷却インフラそのものへの直接的な事業拡大に大枚を投じた形だ。あわせて、同じくAIインフラ投資を狙う他の産業用冷却・空調サプライヤーとの競合も、これまで以上に直接的なものとなる。",
+      "status": "new",
+      "prev": null,
+      "key": "trane-baltimore-aircoil-acquisition",
+      "ids": [
+        "33eb545e7534e3",
+        "b5b367fff10321"
+      ],
+      "categories": [
+        "M&A",
+        "Infra"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "AI & Semis",
+        "TMT",
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wb0M4REtQZmE2cFZmXzJnMFNhX1k0bnFrVXNNdFJyT3JZNExPbGFoMW44X2FCNGNHWlU0OENhek9xLThBYjQya2IxcjlWcXBaVER5UmMxSmplR2RsdHpWV29EbDhJcnBHWVRkcFNURDA0aWlt?oc=5"
+        },
+        {
+          "source": "SEC EDGAR 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/0001628280-26-080525-index.htm"
+        }
+      ]
+    },
+    {
+      "headline": "Centroid agrees to sell TaylorMade to investor group led by Cynosure Capital",
+      "summary": "South Korea's Centroid Investment Partners has signed a definitive agreement to sell TaylorMade Golf Company to an investor group led by Cynosure Capital, alongside Checketts Sports Capital, Entrada Legacy Partners, Main Street Advisors and Bolt Ventures. The deal follows F&F's decision to drop its right of first refusal on TaylorMade's planned ₩3.8tn sale, which had cleared the way for a new buyer.",
+      "why_it_matters": "The signed agreement finally resolves months of uncertainty over who ends up controlling TaylorMade, replacing Entrada as the lead buyer with a wider consortium fronted by Cynosure.",
+      "summary_ja": "韓国のセントロイド・インベストメント・パートナーズは、TaylorMade Golf Companyを、Cynosure Capitalを中心にChecketts Sports Capital、Entrada Legacy Partners、Main Street Advisors、Bolt Venturesで構成する投資家グループへ売却する最終契約を締結した。この案件は、F&Fが3.8兆ウォン規模のTaylorMade売却をめぐる優先買取権の行使を見送ったことで、新たな買い手への道が開けた流れを受けたものだ。",
+      "why_it_matters_ja": "最終契約の締結により、TaylorMadeの支配権の行方をめぐる数カ月にわたる不透明感にようやく決着がつく。主導する買い手はEntradaから、Cynosureを中心とするより広範な投資家連合へと替わった。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-18-1230",
+        "index": 1
+      },
+      "key": "taylormade-korea-sale-ff-rofr",
+      "ids": [
+        "50da2d11c8aa78"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/centroid-to-sell-taylormade-to-group-led-by-cynosure--checketts-sports-capital-entrada-legacy-partners-main-street-advisors-and-bolt-ventures-302973045.html"
+        }
+      ]
+    },
+    {
+      "headline": "Senator Warren urges DOJ to scrutinise Nvidia's Hugging Face deal",
+      "summary": "US Senator Elizabeth Warren has urged the Department of Justice to scrutinise Nvidia's roughly $13bn acquisition of AI platform Hugging Face. Nvidia's deal for Hugging Face, first agreed at $12.9bn, already faces antitrust review in the US and EU.",
+      "why_it_matters": "A sitting senator publicly pushing the DOJ to examine the deal adds political pressure on top of the existing antitrust review, raising the odds regulators dig further into Nvidia's reach across the AI stack before clearing it.",
+      "summary_ja": "米上院議員のエリザベス・ウォーレン氏は、エヌビディアによるAIプラットフォームHugging Faceの約130億ドル規模の買収について、司法省に精査するよう求めた。エヌビディアのHugging Face買収は当初129億ドルで合意されており、米欧で既に独禁審査の対象となっている。",
+      "why_it_matters_ja": "現職上院議員が司法省に公然と審査を求めたことで、既存の独禁審査に加えて政治的圧力が強まり、AIスタック全体に及ぶエヌビディアの支配力について当局がさらに踏み込んで調べる公算が高まる。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-18-1230",
+        "index": 2
+      },
+      "key": "nvidia-hugging-face-acquisition",
+      "ids": [
+        "60691fbdbc0c88"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "AI & Semis"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/us-senator-warren-urges-doj-scrutiny-nvidias-13-billion-hugging-face-acquisition-6730741"
+        }
+      ]
+    },
+    {
+      "headline": "Sony withdraws takeover proposal for lens maker Tamron",
+      "summary": "Sony has withdrawn its takeover proposal for Japanese lens maker Tamron, Nikkei reported. Japan M&A reported that Sony pulled the bid after the talks dragged on, prompting a revision of its strategy.",
+      "why_it_matters": "The withdrawal removes a would-be consolidation of two Japanese optics suppliers, and the stated reason, that prolonged negotiations forced a rethink, suggests the two sides could not agree on terms. It also leaves Tamron to continue as a standalone company, at least for now.",
+      "summary_ja": "ソニーは、日本のレンズメーカー、タムロンへの買収提案を取り下げた。日経の報道によるもので、日本M&Aによると、協議が長期化したことを受けてソニーが提案を撤回し、戦略を見直したという。",
+      "why_it_matters_ja": "この撤回により、日本の光学機器メーカー2社の経営統合の可能性が消えた。協議の長期化が戦略見直しの理由とされている点は、両社が条件面で折り合えなかったことを示唆する。タムロンは、少なくとも当面は単独企業としての道を歩み続けることになる。",
+      "status": "new",
+      "prev": null,
+      "key": "sony-tamron-bid-withdrawal",
+      "ids": [
+        "399f48aab666b6",
+        "7d6bf1353631c7"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/sony-pulls-bid-japanese-lens-maker-tamron-nikkei-reports-6730311"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZZ2ZwWXVOSmw3WlhNNnppNi1PUGs4MXQyVlhZamlGd05FZ1ZFTklsSGtsYmxtM1FWMTFvbC1HOWxaVFNBT3l6RWlOQWdFUk1ZdkFkOWRqQXpkNmhKYkVOMkkxbHZxU2JWM3p6bw?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Capital One agrees to buy Cars.com for $993m in cash, at $17 a share",
+      "summary": "Capital One has agreed to acquire Cars.com in an all-cash deal worth $993m, at $17 a share, sending Cars.com shares up 31%. Cars.com confirmed the agreement in a regulatory filing.",
+      "why_it_matters": "The 31% jump shows the premium was enough to win shareholder approval, and gives Capital One a consumer auto-marketplace business well outside its core card and banking operations. The move also adds another large consumer-data platform to Capital One's business beyond lending.",
+      "summary_ja": "キャピタル・ワンは、Cars.comを1株17ドル、総額9億9300万ドルの全額現金で買収することで合意し、Cars.com株は31％急騰した。Cars.comは当局への届出でこの合意を確認した。",
+      "why_it_matters_ja": "31％の株価上昇は、提示されたプレミアムが株主の支持を得るのに十分だったことを示す。キャピタル・ワンにとっては、カード・銀行事業の中核から大きく外れた消費者向け自動車マーケットプレイス事業を手に入れる案件となる。融資事業の枠を超えた大規模な消費者向けデータ基盤を、キャピタル・ワンの事業に新たに加えることにもなる。",
+      "status": "new",
+      "prev": null,
+      "key": "capital-one-cars-com-acquisition",
+      "ids": [
+        "0e06a6cec79944",
+        "0156ae840069a8",
+        "4a53d985d17c85"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IOVYxY19xbU5JaEtxYXVybzRob1dVc080LU5SdjF0dXFWcHpnNHVHRkZsdlRyeXdna2RwbVpjRXBYcFg2clVTeEFzUE1PdW9fMEx5ZlB5UjV0dm83WEtReGY5d3JXT1V6RUU4by1landKYzNl?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSDF0ckltVUFBSHBib2l3M2o5dG8zc1dHRktiSHJEOXRPdkw4bUNaLUJvVDN6UjdRWmVIOHJkVERzZjk2VzJRamZvdlBBVl91N0I5VVp0b241Y2UzYzZfV01XeHpQZ2ViZWV3eWFOUWhGOURScmt1MnpSSEhmVDlUN0lMX0pvMzA?oc=5"
+        },
+        {
+          "source": "SEC EDGAR 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/0001193125-26-504359-index.htm"
+        }
+      ]
+    },
+    {
+      "headline": "DuPont agrees to buy Nelipak Healthcare Packaging for $1.63bn",
+      "summary": "DuPont has agreed to acquire Nelipak Healthcare Packaging for $1.63bn. DuPont said the deal strengthens its position in medical packaging and medical-device offerings as part of its push into higher-growth healthcare end markets.",
+      "why_it_matters": "The purchase adds a specific, higher-margin healthcare-packaging business to DuPont's portfolio, continuing its shift away from more commoditised materials lines. It also gives Nelipak's existing medical-device and packaging customers a larger, better-capitalised supplier to work with.",
+      "summary_ja": "デュポンは、医療用包装材のNelipak Healthcare Packagingを16.3億ドルで買収することで合意した。デュポンは、医療包装および医療機器関連の製品展開を強化し、より成長性の高いヘルスケア分野への事業シフトを進める一環と説明している。",
+      "why_it_matters_ja": "この買収により、デュポンはより利幅の大きい医療包装事業を具体的に取り込むことになり、汎用性の高い素材事業からの転換を一段と進めることになる。Nelipakの既存の医療機器・包装顧客にとっても、より規模が大きく資金力のある供給元を得ることになる。",
+      "status": "new",
+      "prev": null,
+      "key": "dupont-nelipak-acquisition",
+      "ids": [
+        "c589d7efbd2e6e",
+        "0154807fbda1c4"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Healthcare"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/dupont-to-acquire-nelipak-healthcare-packaging-302972350.html"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6SE9RNzFGdTNuZlRNYm9NQTEtcXdfYnVnUUNjQ2JISTJuU1JaMzAzMFhYTi1yMzk0WFJNYjlEN3pVUUpYX0s2THU2SE9HX0EtXzNqYTZZUFBPUG1rdl9hVjNFN2s3Q2NHdjkzT1NUY01DSHQ4?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Kioxia sets $185.5m price for Toshiba's Philippines SSD assembly plant",
+      "summary": "Kioxia has agreed to acquire Toshiba's SSD-assembly subsidiary in the Philippines for $185.5m. The deal brings SSD assembly fully in-house for Kioxia, a step first reported without a disclosed price.",
+      "why_it_matters": "Putting a precise figure on the deal shows the companies have finalised terms, and underscores how memory-chip makers keep paying to secure their own assembly capacity as AI-driven demand keeps it tight. It also signals how far memory makers will go to lock in assembly capacity even for a single, relatively modest-sized plant, rather than wait out a tight market.",
+      "summary_ja": "キオクシアは、東芝が保有するフィリピンのSSD組立子会社を1億8550万ドルで買収することで合意した。これにより、価格が明らかにされていなかったSSD組立の完全内製化が、具体的な金額とともに確定した。",
+      "why_it_matters_ja": "具体的な金額が示されたことは両社が条件を固めたことを意味し、AI主導の需要で組立能力が逼迫する中、メモリーメーカーが自社の組立能力確保に資金を投じ続けている実態を裏付ける。規模としては比較的小さな工場1拠点のためにここまで踏み込むこと自体が、需給逼迫が解消されるのを待つのではなく、組立能力を今のうちに囲い込もうとするメモリーメーカーの姿勢の強さを物語る。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-18-1530",
+        "index": 0
+      },
+      "key": "kioxia-toshiba-philippines-plant",
+      "ids": [
+        "92718c48ed95eb"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SEA",
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kcTI5Wks1REdrTmpfb2N4TDJYdktQNkN1c05uTFFuT0I5NGt6ZVkzaWp0TDMwbEpSWGc4N1lIVnI3c09GVHhHV0VJM09xYTJmdW1KNHdkY1VMVFB6cWw2a1MwblBvRVpycmstX2RCbS14ZjQ2?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "GIC-backed Bandhan Financial Services weighs 2027 IPO after shelving stake sale",
+      "summary": "Bandhan Financial Services, backed by Singapore's GIC, is weighing an IPO in 2027 after shelving earlier plans to sell a stake, according to sources cited by the Business Times. The listing could be among India's biggest financial-services IPOs next year.",
+      "why_it_matters": "Switching from a stake sale to a public listing suggests GIC and the company see a better exit through the IPO market than through a private deal, a read-through for how other India-focused financial sponsors may time their own exits.",
+      "summary_ja": "シンガポールのGICが出資するBandhan Financial Servicesは、株式売却計画を棚上げし、2027年のIPOを検討していると、ビジネス・タイムズが関係者の話として報じた。上場が実現すれば、来年のインドの金融サービス関連IPOとして最大級になり得るという。",
+      "why_it_matters_ja": "株式売却からIPOへと方針を転換したことは、GICと同社が相対取引よりも株式市場での上場の方がより良いエグジットになると見ていることを示唆し、インド関連の他の金融スポンサーがエグジットの時期をどう判断するかを占う材料となる。",
+      "status": "new",
+      "prev": null,
+      "key": "bandhan-financial-services-ipo",
+      "ids": [
+        "7fb4c9e5300162"
+      ],
+      "categories": [
+        "M&A",
+        "PE"
+      ],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/gic-backed-bandhan-financial-services-eyes-2027-ipo-after-shelving-stake-sale-plans-sources"
+        }
+      ]
+    },
+    {
+      "headline": "China's Silicon Innovation raises close to $300m ahead of planned IPO",
+      "summary": "Chipmaker Silicon Innovation has raised nearly $300m ahead of a planned initial public offering in China, according to DealStreetAsia.",
+      "why_it_matters": "The raise gives Silicon Innovation a larger capital cushion heading into its listing, at a moment when investors remain highly selective about which chipmakers get funded ahead of an IPO.",
+      "summary_ja": "半導体メーカーのSilicon Innovationは、中国でのIPOを控え、総額約3億ドル弱を調達したと、DealStreetAsiaが報じた。",
+      "why_it_matters_ja": "この調達により、同社は上場を前にしてより大きな資金的な余裕を確保することになる。投資家が、IPOを控えた半導体メーカーのどこに資金を投じるかについて依然として極めて選別的な局面でのことだ。",
+      "status": "new",
+      "prev": null,
+      "key": "silicon-innovation-pre-ipo-raise",
+      "ids": [
+        "39be929da161c6"
+      ],
+      "categories": [],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "AI & Semis"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMjVsM25YdEowVEhoMTFGaUh3ZndaMWxINGJhdnFyN3Y2UGo0Z0lSenU2eWtrOWRwOGE5Q0Qxcks3andERnpaQnE2dUhsSUxvTDRRcnN4ZkNYRDUwZldSc05aSnZXSGo0alhkamRwbDJPbE1iNEZhZ2RKWjNwaEV5RnlUNWZyY1E?oc=5"
+        }
+      ]
+    }
+  ]
+}
