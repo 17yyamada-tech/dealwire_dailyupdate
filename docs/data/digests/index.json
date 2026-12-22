@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-22-1530",
+      "label": "22 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-22T07:34:55Z",
+      "items": 4,
+      "headlines": [
+        "ANA Holdings delays final contract to take AirDo-Solaseed holding company fully private, keeps April 2027 target",
+        "Sumitomo Metal Mining to take Philippine nickel-smelting unit fully private, buying 25% from Mitsui & Co affiliate",
+        "Copenhagen Infrastructure Partners buys 50% of SSE's 1.4GW Scottish offshore wind project ahead of 2027 investment decision"
+      ]
+    },
+    {
       "id": "2026-12-22-1230",
       "label": "22 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-22T04:35:00Z",
