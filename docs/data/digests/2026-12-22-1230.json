@@ -1,0 +1,198 @@
+{
+  "edition": "2026-12-22-1230",
+  "edition_label": "22 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T04:35:00Z",
+  "reading_minutes": 3,
+  "items": [
+    {
+      "headline": "Oasis-linked entity launches ¥270bn-plus tender offers for three J-REITs, targets up to 49% stake",
+      "summary": "An Oasis Management-linked entity has launched simultaneous tender offers for three Japanese REITs, including Tokyu Real Estate Investment Corp, in a package worth more than ¥270bn. The bidder is targeting a stake of up to 49% rather than a full buyout. Tokyu Real Estate's offer is priced at ¥203,000 a unit; trading in the REIT has been halted while its listing is maintained.",
+      "why_it_matters": "A minority-stake tender across three REITs at once marks an unusually aggressive push by an activist investor into Japan's listed real-estate trusts, and could pressure other J-REIT managers to reassess sponsor relationships and payout policy.",
+      "summary_ja": "オアシス・マネジメント系の投資主体が、東急リアル・エステート投資法人を含む国内REIT3銘柄に対して同時にTOBを実施した。総額は2700億円超に上る。完全子会社化ではなく、最大49%の取得を狙う。東急リアル・エステートに対するTOB価格は1口20万3000円で、同REITは売買停止となったが上場は維持される。",
+      "why_it_matters_ja": "REIT3銘柄を対象に同時に少数持分の取得を狙うのは、アクティビストによる上場REITへの異例の強気な仕掛けであり、他のJ-REIT運用会社にもスポンサー関係や分配方針の見直しを迫る可能性がある。",
+      "status": "new",
+      "prev": null,
+      "key": "oasis-reit-tob",
+      "ids": [
+        "32186a6399af72",
+        "a98e9d9cdba3cd",
+        "df32c0d48bf7c0"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vRVhVQ0w5LVpuS0gyM2ZORlphWUdrLU5uLTUzejl6NC1UQ1o4aTladHNYZTBPRnVoUU1mX1EybVBKLWJLVEowdlFWSGNzcW9jZWVULTJGVFJqSEZsQm5oMU5wRHo0WHpJaTdKZw?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpZ1BwX2xJMG1RZnJ1Uk5oNUhjZGVpQlNtTEZ0bDBKS2xYcExtTDRwYkVyeDlob3BseG5xd3U2Y1ExRXMtVW41N2p2UzFUX1FZS2p1T1FLcW1hTkhmVlM2Q1Z4bjVPWjItVUFnLVdkNENtRjFiNzh6X0Q3WGxGQlE?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUHU2Wm5zYnNKR21pc0dtWVNTTmpUNGhwZTBiOUFZbFlpTFhaS1hxbFd2S2tmcnlXLUZKOG1ERFdBVnBCbElkX1lCTFlDRW43X01VZld3SmZGRE1WV1hna0R3ajRJTUIxSTF4enlvdUdEaTdWMFA5dGFUOU9vVWFwSExwSlJ3Y00?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Real Estate",
+        "Other"
+      ]
+    },
+    {
+      "headline": "HSBC absorbs Hang Seng Bank's asset-management arm in first integration since take-private",
+      "summary": "HSBC is absorbing Hang Seng Bank's asset-management division, marking the first business integration since HSBC took the Hong Kong lender private. No financial terms were disclosed.",
+      "why_it_matters": "The move signals HSBC is moving quickly to fold Hang Seng's operations into its own platform now that minority shareholders are out of the way, a step that was harder to execute while Hang Seng remained publicly listed.",
+      "summary_ja": "HSBCが恒生銀行の資産運用部門を吸収する。恒生銀行の非公開化後、初の事業統合となる。金額などの条件は開示されていない。",
+      "why_it_matters_ja": "少数株主が外れた今、HSBCが恒生銀行の業務を自社プラットフォームに迅速に取り込みにかかっていることを示す動きであり、同行が上場を維持していた間は実行が難しかった一手だ。",
+      "status": "new",
+      "prev": null,
+      "key": "hsbc-hang-seng-asset-management",
+      "ids": [
+        "593fb4a1c32616"
+      ],
+      "links": [
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR01fSjlrZDNfZ0pzNEZpRHpscE5RTk54OVN6UnpxbWpqbzJHRGEyNEpHWUNDRnNPckU0Y0JNcGVBZl9jdmJ4Smw3QUh2SWUzRGRnN3VQTEFXalNnUGthVmpwU29pTmxnWlJPbVBCNjhVdkh0UlJFeHVsNHBVSzdDUzRqZHV5UQ?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "PE"
+      ],
+      "countries": [],
+      "sectors": [
+        "Financials"
+      ]
+    },
+    {
+      "headline": "Galaxy Digital ordered to pay $100m after unilaterally scrapping $1.2bn BitGo deal, ruled a breach",
+      "summary": "Galaxy Digital's termination of its $1.2bn acquisition of crypto custodian BitGo has been ruled a breach of contract. Galaxy Digital has been ordered to pay BitGo a $100m settlement.",
+      "why_it_matters": "The ruling sets a costly precedent for acquirers that walk away from signed crypto deals, and could make counterparties more cautious about accepting termination rights in digital-asset M&A.",
+      "summary_ja": "ギャラクシー・デジタルによる暗号資産カストディ企業BitGoの12億ドル買収の一方的な解消が、契約違反と判断された。ギャラクシー・デジタルはBitGoに1億ドルの和解金を支払うよう命じられた。",
+      "why_it_matters_ja": "この判断は、締結済みの暗号資産案件から離脱する買い手にとって高くつく前例となり、デジタル資産M&Aにおける解除条項の受け入れに取引相手がより慎重になる可能性がある。",
+      "status": "new",
+      "prev": null,
+      "key": "galaxy-digital-bitgo-termination",
+      "ids": [
+        "58358197b90032"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02RWl0VnVPRWd5V0xERk96SnN3bmpKaXBoUjgwNElNMWVUOG5WVnBmZ2hOdGlrMGF2WnRvRWpUdHZjVmZxbVEyZENRM1lmeTM2Z1lMbXhxMExwWkRqU0R4a2lBTkp5VE1SOHNYQkYwaHYxRzdn?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "ResInvest pays $100.5m for 6.7% of Geo Energy's Indonesian unit MBJ, implying $1.5bn valuation",
+      "summary": "Geo Energy has sold a 6.7% stake in its Indonesian logistics and infrastructure unit MBJ to ResInvest for $100.5m, a consideration that values MBJ at $1.5bn.",
+      "why_it_matters": "The partial stake sale crystallises a sizeable valuation for an unlisted Indonesian infrastructure asset and gives Geo Energy fresh capital while retaining control.",
+      "summary_ja": "ジオ・エナジーは、インドネシアの物流・インフラ子会社MBJの株式6.7%を1億50万ドルでResInvestに売却した。この対価はMBJの企業価値を15億ドルと評価するものだ。",
+      "why_it_matters_ja": "一部株式の売却により、非上場のインドネシア・インフラ資産に高めの評価額が確定し、ジオ・エナジーは支配権を維持したまま新たな資金を得る。",
+      "status": "new",
+      "prev": null,
+      "key": "geo-energy-resinvest-stake-sale",
+      "ids": [
+        "e34f9ec5457081",
+        "7d239a0d47a199"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/geo-energy-sells-6-7-stake-indo-infrastructure-unit-resinvest"
+        },
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uLWk4SjRzekFQcXR0eERRYXlJd2x4V1htS3g0WGpaWjdNTUtISzRfcDNvX01jQUU1dlhHSkpFdDJnZnl1OGhlZEszMHQ1QTdxc1ZlUlp3RXlFcjRIRi1YZVFRZVMzRU1xTUY1RTFSREdCc2xL?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "Infra"
+      ],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Energy",
+        "Industrials",
+        "Infrastructure"
+      ]
+    },
+    {
+      "headline": "OUE unit bids for China Merchants' 50% stake in Shenzhen's Prince Bay Hospital",
+      "summary": "An OUE unit has bid to acquire China Merchants' 50% stake in Prince Bay Hospital in Shenzhen. A successful buyout would give OUE full ownership of the hospital and its underlying property.",
+      "why_it_matters": "Full ownership would let OUE consolidate control over a healthcare-linked property asset in the Greater Bay Area, a sector Singapore-listed developers have been expanding into as a hedge against softer office and retail demand.",
+      "summary_ja": "OUE傘下企業が、深センのプリンス・ベイ・ホスピタルに対する招商局(チャイナ・マーチャンツ)の50%持分の買収に応札した。買収が成立すれば、OUEは同病院とその不動産を完全所有することになる。",
+      "why_it_matters_ja": "完全所有となれば、OUEは大湾区(グレーター・ベイエリア)における医療関連不動産資産への支配を強めることになる。シンガポール上場デベロッパーは、オフィスや商業施設の需要軟化に対するヘッジとして同分野への投資を拡大してきた。",
+      "status": "new",
+      "prev": null,
+      "key": "oue-china-merchants-shenzhen-hospital",
+      "ids": [
+        "ee7655791483a0"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/oue-unit-bids-acquire-china-merchants-50-stake-shenzhen-hospital"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Real Estate",
+        "Healthcare"
+      ]
+    },
+    {
+      "headline": "Alfresa Holdings buys seven Asian units from Tanabe Pharma to build out regional drug-supply network",
+      "summary": "Alfresa Holdings is acquiring seven Asian subsidiaries from Tanabe Pharma, strengthening pharmaceutical supply networks across six countries and regions. One report put the deal in the tens of billions of yen.",
+      "why_it_matters": "The deal gives Japan's largest drug distributor a readymade regional footprint, rather than building country-by-country distribution from scratch, as Japanese pharma supply chains keep consolidating.",
+      "summary_ja": "アルフレッサホールディングスは、田辺製薬のアジア子会社7社を買収し、6か国・地域にまたがる医薬品供給網を強化する。一部報道は取引規模を数百億円としている。",
+      "why_it_matters_ja": "この買収により、日本最大の医薬品卸は国・地域ごとに流通網をゼロから構築する代わりに、出来上がった地域展開を手に入れる。日本の医薬品サプライチェーンの再編は続いている。",
+      "status": "new",
+      "prev": null,
+      "key": "alfresa-tanabe-asia-subsidiaries",
+      "ids": [
+        "5c78ed2201f4eb",
+        "7c7bee2d50627a"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43ajF6SFd1RElvajR4Z0F4S2x3S2JxNjBubVp6a2hTc2tiVWY2TExBVE5WTmo4N2M5OGxzb3Fzc1BaZ3ZXZ3JtRERwTmY1dEltcDlFLQ?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE84SVV1MEZVWmJxaUNiWG1SajNTenZ3SmtyN0pyejRjSnVZVDI3a21QVU8zTlhtTTU3dkJnSjE0cmtlSXpCbXNIaQ?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Healthcare"
+      ]
+    }
+  ]
+}

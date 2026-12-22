@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-22-1230",
+      "label": "22 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-22T04:35:00Z",
+      "items": 6,
+      "headlines": [
+        "Oasis-linked entity launches ¥270bn-plus tender offers for three J-REITs, targets up to 49% stake",
+        "HSBC absorbs Hang Seng Bank's asset-management arm in first integration since take-private",
+        "Galaxy Digital ordered to pay $100m after unilaterally scrapping $1.2bn BitGo deal, ruled a breach"
+      ]
+    },
+    {
       "id": "2026-12-22-0830",
       "label": "22 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-22T00:35:06Z",
