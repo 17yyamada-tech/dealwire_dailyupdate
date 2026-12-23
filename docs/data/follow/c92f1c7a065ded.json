@@ -4,23 +4,19 @@
  "link": "https://www.businesstimes.com.sg/companies-markets/blackstone-reit-buys-amazon-data-centres-us5-billion-deal",
  "source": "The Business Times",
  "published": "2026-11-16T13:11:42Z",
- "checked_at": "2026-12-23T04:48:05Z",
+ "checked_at": "2026-12-23T07:48:27Z",
  "status": {
-  "as_of": "2026-12-15",
-  "text": "Agreed Nov 16: BXDC's $5bn AWS data-centre stake deal advances. KBRA assigned preliminary ratings Dec 11 to $720m CMBS backed by the Mississippi campus, funding part of the purchase; closing still targeted by end-2026.",
-  "text_ja": "11月16日合意のBXDCのAWS権益取得(50億ドル)が進展。KBRAは12月11日、ミシシッピ州拠点担保の7.2億ドルCMBSに予備格付けを付与。年内完了目標は維持。",
+  "as_of": "2026-12-23",
+  "text": "Completed Dec 21: BXDC closed its $5bn purchase of a 75% stake in two AWS data-centre joint ventures, its first investment since May's IPO, after a $720m CMBS financed part of the purchase.",
+  "text_ja": "BXDCは12月21日、AWSとの合弁2件の75%権益取得(50億ドル)を完了。5月上場後初の投資案件。購入資金の一部は7.2億ドルCMBSで調達した。",
   "refs": [
    {
     "list": "since",
+    "url": "https://finance.yahoo.com/real-estate/articles/blackstone-digital-infrastructure-trust-completes-120000802.html"
+   },
+   {
+    "list": "since",
     "url": "https://www.morningstar.com/news/business-wire/20261211244620/kbra-assigns-preliminary-ratings-to-bxdct-2026-jan"
-   },
-   {
-    "list": "since",
-    "url": "https://www.sec.gov/Archives/edgar/data/0002100161/000119312526461954/d115778dex991.htm"
-   },
-   {
-    "list": "since",
-    "url": "https://www.rttnews.com/3719673/blackstone-reportedly-plans-720-mln-cmbs-for-amazon-leased-data-center.aspx"
    }
   ]
  },
@@ -67,6 +63,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-21",
+   "headline": "Blackstone's BXDC completes $5bn acquisition of 75% stake in AWS data-centre joint ventures",
+   "summary": "Blackstone Digital Infrastructure Trust announced it had completed its previously announced acquisition of a 75% majority interest in two joint ventures with Amazon Web Services, covering 13 newly constructed powered shells across data-centre campuses in northern Indiana and Mississippi, valued at about $5 billion at an initial 7.0% capitalization rate; it is BXDC's first investment since its May 2026 IPO.",
+   "summary_ja": "ブラックストーン・デジタル・インフラストラクチャー・トラスト(BXDC)は、アマゾン・ウェブ・サービス(AWS)との2つの合弁事業における75%の過半数権益取得を完了したと発表した。対象はインディアナ州北部とミシシッピ州のデータセンターキャンパスにある新築パワードシェル13棟で、取引価額は初期キャップレート7.0%で約50億ドル。2026年5月のIPO以来、BXDC初の投資案件となる。",
+   "source": "Blackstone Digital Infrastructure Trust",
+   "url": "https://finance.yahoo.com/real-estate/articles/blackstone-digital-infrastructure-trust-completes-120000802.html"
+  },
   {
    "date": "2026-12-11",
    "headline": "KBRA assigns preliminary ratings to $720m CMBS backed by Blackstone's AWS-leased Mississippi data-centre campus",
