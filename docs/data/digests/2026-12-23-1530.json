@@ -1,0 +1,144 @@
+{
+  "edition": "2026-12-23-1530",
+  "edition_label": "23 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T07:35:00Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "TaylorMade's sale to its new owner estimated at about ¥460bn, five years after Centroid's buyout",
+      "summary": "Japanese media reported that the sale of TaylorMade Golf Company to its new ownership group is valued at roughly ¥460bn, coming five years after Centroid Investment Partners' original buyout of the company. The figure gives the first market estimate of what the current change-of-control deal is worth.",
+      "why_it_matters": "A disclosed price tag finally quantifies a sale process that dragged on for months after F&F dropped its right of first refusal, giving dealmakers a concrete benchmark for how the golf-equipment maker was valued this time.",
+      "summary_ja": "日本メディアの報道によれば、TaylorMade Golf Companyの新たな買収グループへの売却額は約¥460bnと見積もられており、Centroid Investment Partnersによる当初の買収から5年を経ての取引となる。この数字は、今回の経営権移転案件の評価額について初めての市場推計となる。",
+      "why_it_matters_ja": "買収額の開示により、F&FがTaylorMadeの優先買取権（ROFR）行使を見送って以降、数カ月にわたり難航していた売却プロセスにようやく具体的な評価基準が示された。これにより、今回の持分変更でこのゴルフ用品メーカーがどのように評価されたか、取引関係者に明確な指標が与えられる。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-22-0830",
+        "index": 2
+      },
+      "key": "taylormade-korea-sale-ff-rofr",
+      "ids": [
+        "102e8d42cdf57f"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1oa2cxQVMtLVJ5LXBlVFZhSzJIbUtaRWtSbkhoX3pQWGhzY2lNR0JmeEhtV1lIRVpXVXJxUU9wZURPVnM?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Munters signs deal to sell FoodTech unit Speria to Big Dutchman for SEK2.7bn",
+      "summary": "Sweden's Munters Group has signed a binding agreement to divest its FoodTech business area, known as Speria, to Germany's Big Dutchman AG. The enterprise value is SEK2.7bn on a cash-and-debt-free basis.",
+      "why_it_matters": "The divestment lets Munters narrow its focus to its core climate-control and cooling technology business, while giving privately held Big Dutchman a sizeable new asset in its own area of operation.",
+      "summary_ja": "スウェーデンのMunters Groupは、FoodTech事業部門（Speria）をドイツのBig Dutchman AGへ売却する拘束力のある契約を締結した。企業価値はキャッシュ・デットフリーベースでSEK2.7bnとなる。",
+      "why_it_matters_ja": "今回の売却により、Muntersは中核である気候制御・冷却技術事業への集中を強めることになる。一方、非上場企業のBig Dutchmanにとっては、自社の事業領域における大型の追加資産の獲得となる。",
+      "status": "new",
+      "prev": null,
+      "key": "munters-speria-divestiture",
+      "ids": [
+        "9907ae9854e107"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/munters-signs-an-agreement-to-divest-its-foodtech-business-area-speria-302974217.html"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "Credit"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "P&G to acquire US direct-to-consumer dermatology company with about ¥32.2bn in sales",
+      "summary": "Procter & Gamble is acquiring a US direct-to-consumer dermatology company to strengthen its skin-care business, according to Japanese media. The target was founded eight years ago and generates sales of around ¥32.2bn.",
+      "why_it_matters": "The deal adds a founder-built DTC skincare brand to P&G's stable, another sign that large consumer groups are buying their way into digitally native beauty niches rather than building them from scratch.",
+      "summary_ja": "日本メディアの報道によれば、P&Gはスキンケア事業の強化を目的に、米国のD2C発の皮膚科学関連企業を買収する。買収対象企業は創業8年で、売上高は約¥32.2bn規模とされる。",
+      "why_it_matters_ja": "今回の買収は、創業者主導で築かれたD2Cスキンケアブランドを傘下に加えるものであり、大手消費財企業がデジタルネイティブな美容ニッチ領域を自前で育てるのではなく、買収によって取り込もうとする動きを示す一例といえる。",
+      "status": "new",
+      "prev": null,
+      "key": "pg-dermatology-brand-acquisition",
+      "ids": [
+        "d05dcd21c9c3fa"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zeldGWldUT3hpdzNVT2lNZTkyWC1wS0N4LTIyZXF0SVc0T3Itc05reVMxVzNqbFNaZU94Umw5ei1NQy01V0s0U040UW8ySE00RXpEMGs4a1NDVkFCM2RpSXlTNTRsekVvbEVBV29RSUlRMmZYcVFsSlRmQ3hWalk?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Korea's Itec raises ₩90bn capital increase to fund Nexflex acquisition, taps credit lines for timing gap",
+      "summary": "South Korea's Itec is raising ₩90bn through a capital increase to help finance its acquisition of Nexflex, according to Japanese media. The company is also drawing on credit lines to bridge the gap between payment and the deal's closing.",
+      "why_it_matters": "The mix of equity and bridge financing shows how Korean acquirers are structuring deal funding around timing mismatches between signing and closing, a dynamic credit investors will want to watch.",
+      "summary_ja": "日本メディアの報道によれば、韓国のアイテックはNexflex買収資金の一部として900億ウォンの増資を実施する。あわせて、払込とクロージングの時差を埋めるため、借入枠も動員する。",
+      "why_it_matters_ja": "エクイティとブリッジファイナンスを組み合わせた資金調達手法は、契約締結からクロージングまでの時差という事情のもと、韓国の買収主体がどのように資金を組成しているかを示しており、クレジット投資家にとって注視すべき動きとなる。",
+      "status": "new",
+      "prev": null,
+      "key": "itec-nexflex-acquisition-financing",
+      "ids": [
+        "92dc5fca7a8091"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yV1pRdjNyZVJSaUUzNkNmdjZXTTQ2a1UwU0t2dU1XQ1lKazZ3SHZ1U19YbkF6c3ZJV2U1MzNhLWlJemZCUk8ydllYZlpTSm1OeUh3bXdORThOd0VkeVNLZHptVzJOY1duNkZRTVVKdy1PdEVX?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "Credit"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Eurazeo agrees to acquire majority stake in Denmark's Secomea, with founder reinvesting",
+      "summary": "French private equity firm Eurazeo has signed an agreement to acquire a majority stake in Danish company Secomea. Co-founder and chief executive Michael Ferdinandsen will reinvest in the business alongside Eurazeo.",
+      "why_it_matters": "The founder's reinvestment signals continuity through the ownership change, a structure sponsors increasingly use to keep founder-led teams in place after a buyout.",
+      "summary_ja": "フランスのプライベートエクイティ大手Eurazeoは、デンマークのSecomeaの過半数株式を取得する契約を締結した。共同創業者で最高経営責任者のMichael Ferdinandsenは、Eurazeoとともに同社へ再出資する。",
+      "why_it_matters_ja": "創業者の再出資は、経営権移行後も事業の継続性を示すシグナルであり、バイアウト後も創業者主導のチームを維持するためにスポンサーが近年採用することの多い手法である。",
+      "status": "new",
+      "prev": null,
+      "key": "secomea-eurazeo-majority-stake",
+      "ids": [
+        "b3198e39c0fe33"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/secomea-begruWt-eurazeo-als-neuen-wachstumspartner-302974219.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}

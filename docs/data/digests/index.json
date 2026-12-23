@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-23-1530",
+      "label": "23 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-23T07:35:00Z",
+      "items": 5,
+      "headlines": [
+        "TaylorMade's sale to its new owner estimated at about ¥460bn, five years after Centroid's buyout",
+        "Munters signs deal to sell FoodTech unit Speria to Big Dutchman for SEK2.7bn",
+        "P&G to acquire US direct-to-consumer dermatology company with about ¥32.2bn in sales"
+      ]
+    },
+    {
       "id": "2026-12-23-1230",
       "label": "23 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-23T04:39:35Z",
