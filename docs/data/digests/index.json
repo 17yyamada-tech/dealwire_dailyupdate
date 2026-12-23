@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-23-1230",
+      "label": "23 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-23T04:39:35Z",
+      "items": 7,
+      "headlines": [
+        "SAP reaches agreement to acquire Pigment for an estimated ¥485bn, US media report says",
+        "Motherson and Akebono Brake sign capital and business alliance agreement, sealing takeover",
+        "Mizuho weighs over ¥1tn buyout-loan fund that would be Japan's largest"
+      ]
+    },
+    {
       "id": "2026-12-23-0830",
       "label": "23 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-23T00:34:33Z",

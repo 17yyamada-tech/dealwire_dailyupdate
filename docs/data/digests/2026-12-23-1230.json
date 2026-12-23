@@ -1,0 +1,208 @@
+{
+  "edition": "2026-12-23-1230",
+  "edition_label": "23 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T04:39:35Z",
+  "reading_minutes": 3,
+  "items": [
+    {
+      "headline": "SAP reaches agreement to acquire Pigment for an estimated ¥485bn, US media report says",
+      "summary": "SAP has agreed to acquire Paris-based AI planning software maker Pigment, with the deal estimated at about ¥485bn ($3.1bn), according to US media reports. The move follows earlier reports that the German enterprise-software group was in exclusive talks to buy the French startup for roughly €3bn.",
+      "why_it_matters": "A signed agreement converts what was reported as exclusive talks into a firm commitment, and the scale puts SAP's AI-planning push on par with its largest recent bolt-on acquisitions.",
+      "summary_ja": "独SAPが仏パリ拠点のAI企画ソフト新興ピグメントの買収で合意したと米メディアが報じた。買収額は推定4850億円（約31億ドル）とされる。従来報じられていた推定30億ユーロでの独占交渉という段階から、合意に至ったことになる。",
+      "why_it_matters_ja": "独占交渉との報道から正式合意への移行は、SAPのAI企画分野への布石を確実なコミットメントへと切り替えるものであり、その規模はSAPの近年のボルトオン買収の中でも最大級となる。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-23-0830",
+        "index": 1
+      },
+      "key": "sap-pigment-acquisition",
+      "ids": [
+        "6078861c19de27"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTVJLaFU1dWU1em1SSlFtWnktc01aMzczek1sYjhaR1lkWUdQQVRuSnNaN04tTHlnUXJJYURuUWcwRFZleTlZR19iU1c2VUg3bFNYaTd3OWJuZ0VTNFBSM0pCSW9Db09zQzVHT29WSmlpanExdkdFUVZSTXBNOGVKZGQtei1Mb00?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "TMT"
+      ]
+    },
+    {
+      "headline": "Motherson and Akebono Brake sign capital and business alliance agreement, sealing takeover",
+      "summary": "India's Motherson Group and Akebono Brake have signed a capital and business alliance agreement, moving to finalize Motherson's acquisition of the Japanese brake maker. The agreement follows Akebono's board recommendation of Motherson's tender offer at ¥64 a share, below the market price.",
+      "why_it_matters": "Formalizing the tie-up with a signed agreement, rather than just a board endorsement, locks in Motherson's push to become Akebono's controlling shareholder and sets the stage for closer operational integration between the two auto-parts makers.",
+      "summary_ja": "インドのマザーサングループと曙ブレーキ工業が資本業務提携契約を締結し、マザーサンによる買収手続きが最終段階に入った。この契約は、曙ブレーキの取締役会が市場価格を下回る1株64円でのTOBに賛同を表明した後に結ばれた。",
+      "why_it_matters_ja": "取締役会による賛同表明にとどまらず正式契約を締結したことで、マザーサンが曙ブレーキの支配株主となる計画が確定し、両社の事業面での統合が今後さらに進む土台が整った。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-17-0830",
+        "index": 5
+      },
+      "key": "motherson-akebono-brake-tob",
+      "ids": [
+        "e5f5678e3561ef"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qdGdRYk9XYjhQSG5BRWxlMUdVdHdJSHBmSVZVNWg2alpWXzlweHVWampqSExmaUJIN1U3a21TRmpSVTlldmVOZ3UyR0tuZk9aSUozX0lZT3oxNEthdVlR?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Mizuho weighs over ¥1tn buyout-loan fund that would be Japan's largest",
+      "summary": "Mizuho Financial Group is considering launching a buyout-loan fund of more than ¥1tn, which would become Japan's largest such vehicle, according to people familiar with the matter.",
+      "why_it_matters": "A fund of that size would meaningfully deepen the pool of acquisition financing available to Japanese buyout sponsors, at a moment when large take-private and carve-out deals are becoming more common in Japan.",
+      "summary_ja": "みずほフィナンシャルグループが、1兆円超の買収融資ファンドの組成を検討していることが関係者の話で分かった。実現すれば国内最大規模のファンドとなる。",
+      "why_it_matters_ja": "このような規模のファンドは、日本のバイアウト・スポンサー向けの買収資金の供給を大きく厚くするものであり、大型の非公開化やカーブアウト案件が増えつつある局面でその意義は大きい。",
+      "status": "new",
+      "prev": null,
+      "key": "mizuho-buyout-loan-fund",
+      "ids": [
+        "58626ef4ea4fbc"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTE02QVFGNVN1VzdPN2dVcTVFeEZsUm1RdWx0RHN0QktmSFE1VUxhTHVsdTRlMHNzRk9iajI2Zjd3ak5VMDBDeE9EdmFtMEgzV2tmN2ZJVUc5bWh2SE1weWw2bUZhMUZudGU2ZEUzME9zdVQzRnFMSVFTZGZYVmJaYU5HUFhFb3pWMHpVcTF3?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "Credit"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "AAR to acquire controlling interest in MRO Holdings for $1.7bn",
+      "summary": "AAR Corp has agreed to acquire a controlling interest in MRO Holdings, a global aircraft maintenance, repair and overhaul provider, in a deal valued at $1.7bn. Law firm Greenberg Traurig advised MRO Holdings on the transaction.",
+      "why_it_matters": "The deal gives AAR a bigger foothold in third-party MRO services at a time of tight aftermarket capacity in commercial aviation, and its size marks one of the larger aerospace-services acquisitions of the year.",
+      "summary_ja": "AARコープが、航空機の整備・修理・オーバーホール（MRO）を手掛けるMROホールディングスの支配的持分を17億ドルで取得することで合意した。この取引ではGreenberg Traurig法律事務所がMROホールディングス側のアドバイザーを務めた。",
+      "why_it_matters_ja": "商用航空のアフターマーケット能力が逼迫する中、AARはサードパーティMROサービスでの足場を拡大することになり、その規模は今年の航空サービス関連買収の中でも大型の部類に入る。",
+      "status": "new",
+      "prev": null,
+      "key": "aar-mro-holdings-acquisition",
+      "ids": [
+        "c7e52cc0ba3693"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/greenberg-traurig-represents-mro-holdings-in-aars-1-7b-controlling-interest-acquisition-302974026.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Hoochiki to acquire Germany's NSC Sicherheitstechnik, making it a subsidiary",
+      "summary": "Japanese fire-safety equipment maker Hoochiki has disclosed plans to acquire an equity stake in Germany's NSC Sicherheitstechnik GmbH, making the company a subsidiary, according to a regulatory filing. Terms of the deal were not disclosed.",
+      "why_it_matters": "The acquisition gives Hoochiki a direct foothold in the German fire-safety market, extending its overseas manufacturing and distribution footprint beyond Japan.",
+      "summary_ja": "火災報知設備大手のホーチキは、ドイツのNSC Sicherheitstechnik GmbHの持分を取得し子会社化すると適時開示で明らかにした。取引条件は開示されていない。",
+      "why_it_matters_ja": "この買収により、ホーチキはドイツの火災安全機器市場に直接の拠点を得ることになり、日本国内にとどまらない海外での製造・販売網の拡大につながる。",
+      "status": "new",
+      "prev": null,
+      "key": "hoochiki-nsc-sicherheitstechnik-acquisition",
+      "ids": [
+        "8ce27e326dee51"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzd0pNT0NGWENWdnNrTVFkQjhkOGtZcExtSGstSjl2M0hleGRUbFZqZjBzM2VMUnE3WldnbE1KLVVZUkpGdGdUMHNaWGNNMDdmWnV5UlpaemFrQWhXbTZGUGlBVTRyRGN1RlE?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Asahi delays $3bn Diageo East Africa acquisition by six months amid Kenyan court injunction",
+      "summary": "Asahi Group Holdings has pushed back its roughly $3bn acquisition of Diageo's East Africa business by about six months, as a Kenyan court injunction tied to litigation in the country remains in place. The delay follows ongoing legal proceedings in Kenya that have stalled the deal's closing.",
+      "why_it_matters": "A half-year delay on a $3bn cross-border deal underscores the legal and political risk of acquiring consumer assets in East Africa, and will push out the timeline for Asahi to add Diageo's regional beer and spirits operations to its portfolio.",
+      "summary_ja": "アサヒグループホールディングスは、ディアジオの東アフリカ事業の買収（総額約30億ドル）を約半年延期した。ケニアの裁判所が同国での訴訟に関連して出した差し止め命令が継続していることが理由。",
+      "why_it_matters_ja": "30億ドル規模の国境を越えた買収が半年延期されたことは、東アフリカの消費財事業を取得する際の法的・政治的リスクの大きさを示しており、アサヒがディアジオの同地域のビール・スピリッツ事業を傘下に収める時期は後ろ倒しとなる。",
+      "status": "new",
+      "prev": null,
+      "key": "asahi-diageo-east-africa-delay",
+      "ids": [
+        "af948703a2d662",
+        "7ed6bd28a0c58e"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12TzdNTjVxbk1YcVlQTXVIeFI3Y2kwb0wyZmFhMHlKUEVjOFlqVnctNHRfNmxJa21wNXo3Q1A4X2IwVTJMcTh4UVRYOHFKUDNWS1drZ2xNMzM5V3NENl9IRXp3SDNkdXE4QUMxZDBiQ1JWR1N1?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CN0xBeE4xRkRrdHNxMVc1NmxrYXUzdUtwdVBoVy1FUko4UkJRaXgwMnFJbERESUhITmNtTlpBcVc4TkxRdFJqekF1SDFDTEk?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Sembcorp signs five-year S$660m gas sales deal with Aster Power",
+      "summary": "Sembcorp has signed a five-year gas sales agreement worth S$660m with Aster Power, following Sembcorp's purchase of a 20% stake in Aster's clean power unit in July.",
+      "why_it_matters": "The agreement deepens the commercial ties created by Sembcorp's earlier minority stake purchase, giving it a recurring gas-supply revenue stream tied to Aster's power generation and underscoring how Singapore energy groups are combining equity stakes with long-term offtake contracts.",
+      "summary_ja": "センブコープは、アスター・パワーとの間で総額6億6000万シンガポールドル、期間5年のガス売買契約を締結した。センブコープは7月にアスターのクリーン電力事業の20%株式を取得しており、今回の契約はその後続となる。",
+      "why_it_matters_ja": "この契約は、7月の少数株式取得によって築かれた商業上のつながりをさらに深めるものであり、センブコープにアスターの発電事業に連動した安定的なガス供給収入をもたらす。シンガポールのエネルギー企業が株式取得と長期オフテイク契約を組み合わせている動きを示す事例でもある。",
+      "status": "new",
+      "prev": null,
+      "key": "sembcorp-aster-power-gas-agreement",
+      "ids": [
+        "2f1c9633039124"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/sembcorp-inks-5-year-s660-million-gas-sales-agreement-aster-power"
+        }
+      ],
+      "categories": [],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Energy"
+      ]
+    }
+  ]
+}
