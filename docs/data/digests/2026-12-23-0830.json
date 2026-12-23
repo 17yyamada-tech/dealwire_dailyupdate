@@ -1,0 +1,313 @@
+{
+  "edition": "2026-12-23-0830",
+  "edition_label": "23 Dec 2026 · 08:30 SGT",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T00:34:33Z",
+  "reading_minutes": 5,
+  "items": [
+    {
+      "headline": "ArcLight and North Carolina pension fund buy 65% of $3.4bn US hydro portfolio",
+      "summary": "ArcLight Capital and the North Carolina Investment Authority have acquired a 65% interest in a 714MW US hydroelectric portfolio valued at $3.4bn. The assets are backed by 20-year power agreements with a hyperscale data-centre operator, giving the buyers exposure to long-lived, weather-resilient generation capacity positioned to benefit from growing demand for reliable electricity.",
+      "why_it_matters": "Long-dated contracts with a hyperscaler show how data-centre power demand is pulling infrastructure investors toward scarce hydro assets, and the scale of the valuation highlights growing competition for contracted US power capacity. Expect more infrastructure capital to chase similarly contracted generation as institutional investors hunt for income-generating hard assets.",
+      "summary_ja": "アーククライト・キャピタルと米ノースカロライナ州投資公社が、出力714メガワットの米水力発電ポートフォリオ（評価額34億ドル）の65％権益を取得した。同資産はハイパースケーラーとの20年契約に裏付けられており、長期で天候に左右されにくい発電能力への投資機会となる。安定した電力需要の拡大の恩恵を受けやすい資産とされる。",
+      "why_it_matters_ja": "ハイパースケーラーとの長期契約付き案件であることは、データセンター向け電力需要がインフラ投資家を希少な水力資産へ向かわせている実態を示す。34億ドルという評価額の大きさも、契約済みの米国電源を巡る競争の激しさを物語る。今後も機関投資家が同様の契約済み発電資産を追い求める流れが強まりそうだ。",
+      "status": "new",
+      "prev": null,
+      "key": "arclight-nc-hydro-portfolio",
+      "ids": [
+        "dd4f5b7e2b4e08"
+      ],
+      "categories": [
+        "M&A",
+        "Infra"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Energy",
+        "Infrastructure"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/arclight-and-north-carolina-investment-authority-acquire-65-interest-in-3-4-billion-us-hydroelectric-portfolio-302973896.html"
+        }
+      ]
+    },
+    {
+      "headline": "SAP in exclusive talks to buy Paris AI-planning platform Pigment for reported €3bn",
+      "summary": "SAP has entered exclusive negotiations to acquire Pigment, a Paris-founded AI-native enterprise-planning platform, as it looks to strengthen its AI-driven corporate-planning tools. The deal is reportedly valued at about €3bn, with completion expected in the first half of 2027.",
+      "why_it_matters": "A near-€3bn price tag would rank among SAP's largest software acquisitions in this cycle, underscoring how much incumbents are paying to buy AI-native planning capability rather than build it. Rivals in corporate performance management should expect further consolidation if the deal closes at this valuation.",
+      "summary_ja": "SAPがAI企業計画プラットフォームのPigment（パリ発）買収に向け独占交渉に入った。AI主導の企業計画機能の強化が狙いで、取引評価額は約30億ユーロと報じられている。完了は2027年上期を見込む。",
+      "why_it_matters_ja": "約30億ユーロ規模となればSAPにとって今サイクル最大級のソフトウェア買収となる。既存ベンダーが自社開発でなく買収でAIネイティブの計画機能を取り込もうとする姿勢の表れだ。この評価額で成立すれば、企業業績管理分野の競合各社にも再編圧力が強まるだろう。",
+      "status": "new",
+      "prev": null,
+      "key": "sap-pigment-acquisition",
+      "ids": [
+        "3dd6bc5c3f68ca",
+        "cbbefc79c940d9",
+        "0f633a1b9599fb"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis",
+        "TMT"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CTWQ4WnVWWmMwQy0tYm9pZWhRYVc5dEpqc1dGUUFfSjlFTm1aRWtmcEJSa2pOOFBkU2VLSjRtak1sSTNUam5hTTdqMXRwWlZkb2RONFgyLUx0T3JHbThiUWIxMHlqcGx3OUFoVGFlNy15ZFJW?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByVW41VVB5OWpvQUlfQldtbkk4bEc4YnNMMUN3VnVvWnp5TjduWTk5ODdzOWNiY0NpanpmQjJWR3hjaUNRdWlsdE82NWoyNk05VUtZSDR5dkp4VEYtMFo5N1EwRHVZd2F5QUliemQyWXlzdVJz?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvUTVsQVE4Ylg5MVBuNXdWbk9NZ3pYT0R4ZzNyZmMzNXNFRXpPZWtsaUdOT0hINlZnMGZzbnNSdmJuZHdjMWNzRmFWajdFRFBwNkEw?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Shell sells full stake in solar developer Silicon Ranch to Apollo funds for $1.46bn",
+      "summary": "Shell has agreed to sell its entire shareholding in US solar developer Silicon Ranch Corporation to funds managed by Apollo for $1.46bn, describing the move as active portfolio management that captures attractive value from the asset.",
+      "why_it_matters": "The exit shows an oil major continuing to prune renewables holdings in favour of core businesses, while Apollo adds a scaled solar-development platform to its infrastructure strategy. It is a further sign that private capital, not oil majors, is becoming the primary owner of US utility-scale solar.",
+      "summary_ja": "シェルが、米太陽光発電開発会社シリコン・ランチの保有株式全てをアポロ運用ファンドに14億6000万ドルで売却することで合意した。同社はこれを、資産価値を顕在化させるアクティブなポートフォリオ管理の一環と説明している。",
+      "why_it_matters_ja": "大手石油メジャーが再生可能エネルギー資産の整理を続け、コア事業に経営資源を集中させる姿勢を示す売却だ。一方のアポロにとっては、インフラ戦略に規模のある太陽光開発プラットフォームを加える取引となる。米国の大規模太陽光発電の担い手が、石油メジャーからプライベート資本へと一段と移っている証左でもある。",
+      "status": "new",
+      "prev": null,
+      "key": "shell-silicon-ranch-apollo",
+      "ids": [
+        "4be6ac4e1e6230"
+      ],
+      "categories": [
+        "Infra",
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Energy"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/shell-signs-agreement-to-sell-shareholding-in-solar-developer-silicon-ranch-corporation-302973349.html"
+        }
+      ]
+    },
+    {
+      "headline": "DoorDash's $17bn Instacart deal hit with DOJ second request, risking months-long delay",
+      "summary": "US antitrust authorities have issued a second request for information on DoorDash's roughly $17bn acquisition of Instacart, a step that can extend the regulatory review by several months. The request follows trade-press scrutiny of the deal's rationale and results reported earlier this week.",
+      "why_it_matters": "A formal second request moves the deal into deeper antitrust review and raises the odds of required remedies or a materially longer timeline, adding uncertainty for integration planning at both companies. The outcome will be watched by other large platform mergers still awaiting regulatory sign-off.",
+      "summary_ja": "米司法省がドアダッシュによる約170億ドル規模のインスタカート買収について「セカンド・リクエスト」（追加情報要求）を発出した。これにより審査期間が数カ月延びる可能性がある。同買収を巡っては今週、その狙いと実際の成果を検証する業界紙報道が先行していた。",
+      "why_it_matters_ja": "正式なセカンド・リクエストにより審査はより踏み込んだ段階に入り、是正措置の要求や期間の大幅な長期化の可能性が高まる。両社にとって統合計画の不確実性が増す展開だ。規制当局の承認待ちとなっている他の大型プラットフォーム統合案件にとっても、今回の結末は注視材料となる。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-21-0830",
+        "index": 0
+      },
+      "key": "doordash-instacart-acquisition",
+      "ids": [
+        "5e2399e2d02290"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42aUxMYV9jWDJGU3pjSDdxczlpTS0xT0gxOThDamlCQzgxX3lzZXlZV1dsQ1dmRnRoZ0N1WFI3UWd6UGUybDEyQl9iTnBpVVVxRzhMZlJib0xTZmIzYUROYkY2aFpvMDNiTzVvTmJwZTZ6VDdj?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Chubb to buy Panama's top private insurer ASSA Seguros for $1.2bn",
+      "summary": "Chubb has agreed to acquire ASSA Seguros, Grupo ASSA's insurance business and the largest privately held insurer in Central America, for $1.2bn. The nearly 90-year-old group holds leading positions in Panama and Costa Rica.",
+      "why_it_matters": "The deal extends Chubb's Latin American footprint across geography, distribution and product, adding a scaled, profitable regional platform rather than building one organically. It continues a pattern of global insurers using M&A, not organic growth, to gain scale in profitable emerging markets.",
+      "summary_ja": "チャブがグルポ・ASSAの保険事業ASSAセグロスを12億ドルで買収する。同社は中米最大の民間保険グループで、創業約90年、パナマとコスタリカで首位級の地位を持つ。",
+      "why_it_matters_ja": "今回の買収により、チャブはラテンアメリカ事業を地域・販売チャネル・商品の面で一段と多角化する。自前で築くのではなく、すでに規模と収益性を備えた地域プラットフォームを買収で取り込む動きだ。収益性の高い新興国市場での規模拡大を、自力成長ではなくM&Aで実現しようとする世界的な保険会社の傾向とも重なる。",
+      "status": "new",
+      "prev": null,
+      "key": "chubb-assa-seguros",
+      "ids": [
+        "51d444fc43f13a"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html"
+        }
+      ]
+    },
+    {
+      "headline": "PAG becomes China's top property manager after two acquisitions in two months",
+      "summary": "Hong Kong-based alternative investor PAG has acquired two large Chinese property-management companies within two months, pushing its managed floor area toward 1.2bn square metres and putting it on track to become the industry's largest operator.",
+      "why_it_matters": "The rapid roll-up shows a global alternatives manager building scale in Chinese property services even as the broader property sector remains under stress, betting on recurring management fees rather than development risk. The pace of the two deals also suggests PAG sees a narrowing window to consolidate the fragmented sector cheaply.",
+      "summary_ja": "香港拠点のオルタナティブ投資会社PAG（太盟投資）が、わずか2カ月で中国の大手不動産管理会社2社を相次いで買収した。管理延べ床面積は12億平方メートルに迫り、業界最大手入りが視野に入っている。",
+      "why_it_matters_ja": "不動産セクター全体がなお調整局面にある中、グローバル・オルタナティブ投資家が中国の不動産管理事業で規模拡大を急ぐ動きだ。開発リスクではなく、安定した管理手数料収入を狙う戦略とみられる。2カ月で2件という速さは、断片化した業界を割安に統合できる好機が狭まりつつあるとPAGが見ていることも示唆する。",
+      "status": "new",
+      "prev": null,
+      "key": "pag-china-property-management",
+      "ids": [
+        "83fdd4aea54248"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwRThwZURxWDZKeHRYOEhKdG9JdW4tcHBERGlYYmpBNWNpOFctNjdYODFqUlRhZzRQdFJRQ2VTcktKaHVYNkJFVm1oMVh4TVV3UXpCQW9VZmtaVkthbDJSb2Zfc28ya0VQQ2ttUmhNWlBhYTJD?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Ship Healthcare to secure 88% of nursing operator Charm Care via ¥37.9bn tender",
+      "summary": "Ship Healthcare Holdings is moving to secure an 88% stake in nursing-care operator Charm Care through a tender offer valued at ¥37.9bn. Ship Healthcare has since raised its earnings guidance to reflect the planned subsidiary addition.",
+      "why_it_matters": "The deal adds meaningful scale in elderly care to a medical-equipment distributor, reflecting continued consolidation in Japan's fragmented nursing-care sector as operators seek scale to manage rising costs. The upgraded earnings guidance suggests management expects the acquisition to be accretive from the outset.",
+      "summary_ja": "医療機器卸のシップヘルスケアホールディングスが、介護事業のチャーム・ケアに対して379億円規模のTOBを実施し、88％の株式確保を目指す。同社は子会社化を織り込み、業績予想を上方修正した。",
+      "why_it_matters_ja": "医療機器卸売会社が高齢者介護事業で一定の規模を獲得する案件であり、コスト上昇に対応するため規模を求める動きが続く、日本の分散した介護業界の再編を象徴する。業績予想の上方修正は、経営陣が当初から増益効果を見込んでいることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "ship-healthcare-charm-care-tob",
+      "ids": [
+        "10d8705f0d7a39",
+        "115e8099660368"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Healthcare"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWWkyU2FneC1UeU5HZHdQUWVYNUZRU3VjT1FSOU5kT1Zza1l3Nzg2c0tXdGNCN3NqRFFDV2lQUmw2WG5FWUZVWHFNRFZHRzR4N01ZVHlfVDFpM1BmeXFGN2RteHM3QzB0RVVrZ2hzZG9aUFkydF9iZlZqTmt6UjAyVHR6aU5uQ1Bw?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMFlEVDNQQnliRzVTNGhNZVFseGZLblQzTEwyRnc3TWZlVHRoVjljQlloLWZ0WERFRXNkYjVKQ3J0dzV6QVlIRGxFc0M3N09kSTJlSm0tMm1GSDl3aW1jc1ZHTDl1WlRUbGxTa1FiU1lTX2xVYkZvckRZS0MwU3NzWFhsVTV5ZlE?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Uwagumi launches ¥19.2bn tender for logistics firm Sanritsu at 2.7x last close",
+      "summary": "Japanese port and logistics operator Uwagumi has launched a tender offer to take full control of packaging and freight company Sanritsu, offering ¥3,300 a share — 2.7 times the stock's last closing price — in a deal valued at ¥19.2bn. The offer makes Sanritsu a wholly owned subsidiary.",
+      "why_it_matters": "The steep premium signals how much strategic buyers are willing to pay for logistics scale in Japan even for a small-cap target, and points to continued consolidation among mid-size freight and warehousing operators. Expect more such premium take-privates as buyers move on Japan's long tail of family-run logistics firms.",
+      "summary_ja": "日本の港湾・物流事業者である上組が、梱包・物流会社サンリツの完全子会社化に向けてTOBを開始した。直前終値の2.7倍にあたる1株3,300円を提示し、取引額は192億円規模となる。",
+      "why_it_matters_ja": "小型株が対象であっても、日本の物流事業の規模拡大のためにここまでの高いプレミアムを払う事業会社がいることを示す案件だ。中堅の貨物・倉庫事業者の間で再編が続いていることも裏付ける。同族経営が多い日本の物流業界では、今後も同様の高プレミアムでの非公開化が増えそうだ。",
+      "status": "new",
+      "prev": null,
+      "key": "uwagumi-sanritsu-tob",
+      "ids": [
+        "0484cb9043fefd",
+        "82d7569e543272"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other",
+        "Industrials"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TbkR0M2luZElwaVpTbWlMNkV5T1pHd0V6a1JNWDgxYjkwcHBQWHgwY2QtMzdPQU9ld1EycDh3QmYwakZaelZkWXhpX0ZzNTljN25F?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMGRLSWRDejdlSXduWU1BcUhPSGMxMnA4SEtCT3VzZEgyTGlnUmJ1TlZia0ZQZzJKVlNKTWpQbVJoVlVxMkMtZklIY1hTWVMwV0ptZXV1ckExUmhuRWowdEdVWFRNVklLRUpvMnpKOGg4VE43SmFjVThnOGVlQ1ZIUDN2MjRTVknSAYcBQVVfeXFMUDBkS0lkQ3o3ZUl3bllNQXFIT0hjMTJwOEhLQk91c2RIMkxpZ1JidU5WYmtGUGcySlZTSk1qUG1SaFZVcTJDLWZJSGNYU1lTMFdKbWV1dXJBMVJobkVqMHRHVVhUTVZJS0VKbzJ6SjhoOFRON0phY1U4ZzhlZUNWSFAzdjI0U1ZJ?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "JPX becomes top shareholder of money broker Tokyo Tanshi, buying stake from Daiwa Securities Group",
+      "summary": "Japan Exchange Group has become the largest shareholder of interbank money broker Tokyo Tanshi, acquiring shares including a stake sold by Daiwa Securities Group.",
+      "why_it_matters": "A stock-exchange operator taking a lead stake in a money-market broker points to JPX pushing deeper into short-term funding infrastructure beyond its core trading and clearing businesses. The move also diversifies JPX's revenue away from trading volumes that swing with market sentiment.",
+      "summary_ja": "日本取引所グループ（JPX）が、大和証券グループ本社などから株式を取得し、短期金融仲介大手の東京短資の筆頭株主となった。",
+      "why_it_matters_ja": "取引所運営会社が短期金融市場の仲介会社の主要株主になる動きは、JPXが本業の取引・清算業務を超えて短期資金調達インフラへの関与を深めていることを示す。相場の変動に左右されやすい売買高依存の収益構造を分散させる狙いもうかがえる。",
+      "status": "new",
+      "prev": null,
+      "key": "jpx-tokyo-tanshi-stake",
+      "ids": [
+        "17e8e9048bc1b3"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Financials"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPejRfNXhCZktWSUwzTENQckt2aVFaa1VXNThsblZrdmUxR1hHd0hETzl4T0ZaOGZmZGpFNXAxZlZIUkg5S2lBNjcyUnZFbXVodXNPeWZybjdLNGQ0U3hpZjZUVkZxVWJ2ZVl6Z1B0WV9EVWhLeFh6WVlRSUxVRTJvRzg2SzBSUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "JG Summit to buy 49% of DHL Supply Chain's Philippine unit",
+      "summary": "Philippine conglomerate JG Summit Holdings is moving to acquire a 49% stake in DHL Supply Chain Philippines, taking a significant minority position in the logistics provider's local operations.",
+      "why_it_matters": "The tie-up gives a leading Philippine conglomerate direct exposure to contract-logistics growth as Southeast Asian supply chains expand, while giving DHL a well-connected local partner. It also fits a broader pattern of global logistics groups bringing in local conglomerate partners rather than operating wholly owned units across Southeast Asia.",
+      "summary_ja": "フィリピンの財閥JGサミット・ホールディングスが、DHLサプライチェーンのフィリピン現地法人の49％株式を取得する方向で動いている。物流事業における大型の少数株主持分取得となる。",
+      "why_it_matters_ja": "東南アジアのサプライチェーンが拡大する中、フィリピン有数の財閥が契約物流事業への直接的なエクスポージャーを得る一方、DHLにとっては現地に強い人脈を持つパートナーを得る取引だ。東南アジア各国でグローバル物流企業が完全子会社ではなく現地財閥との提携を選ぶ傾向とも合致する。",
+      "status": "new",
+      "prev": null,
+      "key": "jgsummit-dhl-supply-chain-philippines",
+      "ids": [
+        "ec23674a2cb83f"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SEA"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZQXhxUlZOS1NERnI4TTc1NWF6UlZGVnZiSmYzRFM5V2VGZmdiMFNMR25ZSW9EZFRsOE13T1ZZU1E3RjRjem5NR3ctazZjd0ZQWFYzRVpHODFKaGlVTGg2ZEYtcnVhZFFpeExzZkdlNVUydUl6?oc=5"
+        }
+      ]
+    }
+  ]
+}

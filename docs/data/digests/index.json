@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-23-0830",
+      "label": "23 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-23T00:34:33Z",
+      "items": 10,
+      "headlines": [
+        "ArcLight and North Carolina pension fund buy 65% of $3.4bn US hydro portfolio",
+        "SAP in exclusive talks to buy Paris AI-planning platform Pigment for reported €3bn",
+        "Shell sells full stake in solar developer Silicon Ranch to Apollo funds for $1.46bn"
+      ]
+    },
+    {
       "id": "2026-12-22-1530",
       "label": "22 Dec 2026 · 15:30 SGT",
       "generated_at": "2026-12-22T07:34:55Z",
