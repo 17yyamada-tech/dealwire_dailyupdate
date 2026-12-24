@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-24-0830",
+      "label": "24 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-24T00:34:42Z",
+      "items": 10,
+      "headlines": [
+        "Nissan and Honda resume merger integration talks, FT reports, sending Nissan's ADR sharply higher",
+        "Altria and JT raise 'final' Imperial Brands bid to about $40bn, set 24 December deadline",
+        "LINE Yahoo camp raises Kakaku.com bid to about ¥3,900 a share, topping EQT's offer"
+      ]
+    },
+    {
       "id": "2026-12-23-1530",
       "label": "23 Dec 2026 · 15:30 SGT",
       "generated_at": "2026-12-23T07:35:00Z",

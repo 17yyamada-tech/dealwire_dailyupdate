@@ -1,0 +1,326 @@
+{
+  "edition": "2026-12-24-0830",
+  "edition_label": "24 Dec 2026 · 08:30 SGT",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T00:34:42Z",
+  "reading_minutes": 5,
+  "items": [
+    {
+      "headline": "Nissan and Honda resume merger integration talks, FT reports, sending Nissan's ADR sharply higher",
+      "summary": "The Financial Times reported that Nissan and Honda have resumed talks on a management integration, according to Japanese media citing the report, months after the two carmakers' earlier talks stalled. Nissan's US-listed ADR jumped sharply following the report.",
+      "why_it_matters": "A revived integration push between Nissan and Honda would rank among the most significant moves in the global auto industry this year, as both companies weigh how to share the enormous capital costs of the shift to electric vehicles, pool platforms and supply chains, and keep pace with Chinese and other EV rivals eating into their home and export markets. The sharp ADR reaction also shows how closely investors are watching for any sign the deal could be revived.",
+      "summary_ja": "フィナンシャル・タイムズ（FT）の報道として、日産自動車とホンダが経営統合に向けた協議を再開したと日本のメディアが伝えた。両社の統合協議は一時停滞していたとみられる。この報道を受け、日産の米国預託証券（ADR）は大幅に上昇した。",
+      "why_it_matters_ja": "日産とホンダの統合協議再開は、今年の世界自動車業界で最も重大な動きの一つとなり得る。両社は電気自動車（EV）シフトに伴う巨額の投資負担やプラットフォーム・サプライチェーンの共有をどう進めるか、そして国内外の市場を侵食する中国勢をはじめとするEV競合にどう対抗するかが問われることになる。ADRが急騰したことは、投資家がこの統合協議の復活の兆しをいかに注視しているかも示している。",
+      "status": "new",
+      "prev": null,
+      "key": "nissan-honda-merger-talks-resume",
+      "ids": [
+        "f22b9b673835ad",
+        "4424c2da898611"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oa2ZhS0dFbnhrT2JlUC1uUGV0VkprT0RrS2pzY3A2aFZfdkgyVmFpMGpJdWVyTWM2VFNLa2ZZZFdNb1p6dVpJVVUydjJrRllONGxNM1ZnYktQdGxvN2pJUVZhcDhEZzQ?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUVVFdE40Yk5GRlpwb19aWW5wUGNUdGx3MUlLZkdZWE5wYU5GRjJyUk1sc1RwYUJ5N0xKUW4yZEhLVUx1aWdINlRGd3JvR05HX2lEY19UOGF0UWptV2c0Y0JsYUlncUsxeWpKa2VOMDdkcUoxRkcwUC1rajJBR0gwWnpCSUJyclk?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Industrials",
+        "Other"
+      ]
+    },
+    {
+      "headline": "Altria and JT raise 'final' Imperial Brands bid to about $40bn, set 24 December deadline",
+      "summary": "Altria and Japan Tobacco lifted their proposal for Imperial Brands again, to about $40bn in aggregate, and called it their final offer ahead of a 24 December deadline. It is the fifth increase in the bid, with Japanese media noting the pair has raised the price each time Imperial's board has rejected it, most recently the £38.50-a-share offer.",
+      "why_it_matters": "A same-day deadline forces Imperial's board to accept, reject or seek a rival bidder within hours, and the repeated escalation shows how much strategic value Altria and JT place on consolidating global tobacco distribution. A deal of this size, jointly pursued by a US and a Japanese group for a UK target, would also be one of the largest cross-border consumer deals to close this year.",
+      "summary_ja": "アルトリアと日本たばこ（JT）は、インペリアル・ブランズへの買収提案を再び引き上げ、総額約400億ドル規模とし、12月24日を期限とする「最終」提案と位置付けた。今回で5度目の引き上げとなり、日本のメディアは、直近の1株38.50ポンドの提案を含め、取締役会に拒否されるたびに金額を引き上げてきたと伝えている。",
+      "why_it_matters_ja": "提案期限が本号と同じ12月24日に設定されたことで、インペリアルの取締役会は数時間以内に受諾・拒否・対抗提案探しのいずれかを迫られる。繰り返される引き上げは、アルトリアとJTがたばこ流通網の統合にどれほど戦略的価値を置いているかを示す。米国企業と日本企業が共同で英国企業を狙うこの規模の案件は、今年最大級のクロスボーダー消費財ディールの一つにもなる。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-22-0830",
+        "index": 0
+      },
+      "key": "altria-jt-imperial-brands-bid",
+      "ids": [
+        "70b51da667eef6",
+        "ff16b41ba8c573",
+        "ad4f7013727c2f"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/altria-japan-tobacco-launch-final-bid-imperial-brands-takeover-deadline-looms-6734361"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTdvajVrMGJrY1ZsUHNKcWpYUXhjbGxnQ0k3ajVSc0RTV2loelhwS0pfXzZ6Wl9mcEdNSkFrckJRRWtNYUFnVWZ6QkJfSi1HdHVLZVNCbWVWU0hJdzF6VGlsMjZ6M3gzWTYxQkY0V0RNbDlGbFQ2c3NFUklmemhac2kzdEwwZw?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOTlnSmlwSDdmNVhzRG1UejRQWExSRWMyakN5NVdsMGo0QmFTaE1KT1NNTUY2X2dCclJnUnBzdnRSS1A5dDFBblluclItUmFOc2dpaWQ1OGdSQnE0c09xX3BvcEJPTURfak5LMkNQR2N2Xzl1OXdtN1pja1g5aHcyYmFTNzhibmRDdy0tZllR?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "LINE Yahoo camp raises Kakaku.com bid to about ¥3,900 a share, topping EQT's offer",
+      "summary": "The LINE Yahoo-led group raised its acquisition proposal for Kakaku.com to roughly ¥3,900 a share, putting it above a rival bid from EQT, Japanese media reported. The move positions the strategic buyer ahead of the private equity sponsor in the contest for the price-comparison site.",
+      "why_it_matters": "A bidding war between a strategic buyer and a private equity sponsor for one of Japan's best-known price-comparison and review platforms could push the final price well above initial levels, and tests how far EQT is willing to go to stay competitive against a rival with obvious synergies to offer.",
+      "summary_ja": "LINEヤフー陣営がカカクコムへの買収提案価格を1株約3900円に引き上げ、EQTによる対抗案を上回る水準としたと日本のメディアが報じた。これにより、事業会社側がPEファンド側を上回る提案額を提示した形となる。",
+      "why_it_matters_ja": "大手事業会社とPEファンドが日本を代表する価格比較・口コミサイトの買収で競り合う展開は、最終的な買収価格を当初想定より大きく押し上げる可能性がある。シナジーを打ち出せる事業会社に対し、EQTがどこまで対抗姿勢を維持するかが焦点となる。",
+      "status": "new",
+      "prev": null,
+      "key": "lineyahoo-eqt-kakaku-bidding-war",
+      "ids": [
+        "d961ac9b6e75e4"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80QnBSS0poUlhzbDRhbHpyWVdrOEJ0bWIydl9PMlYxeUM3YUJKNGJnVGl6Z244Skp1cVhHY0hJYWVabW5QVXU5cXBWLVFlRDZBNlpmUFlDZEVuem54SzVTcGFqSE9zdjF3UkNtcA?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "PE"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Mizuho now targets ¥3tn buyout-loan fund, tripling earlier plan, Jiji reports",
+      "summary": "Mizuho Financial Group is now planning a specialized fund that lends acquisition financing to companies at a size of about ¥3tn, up sharply from the roughly ¥1tn-plus size reported earlier this week, which would still be Japan's largest such vehicle and is targeted for as early as 2027, Jiji reported.",
+      "why_it_matters": "Tripling the planned fund size within days signals Mizuho's confidence in sustained acquisition-finance demand from Japanese dealmakers, and a fund of this scale would give it significantly more firepower to compete for the largest buyout-loan mandates against domestic and foreign banks alike.",
+      "summary_ja": "みずほフィナンシャルグループは、企業に買収資金を融資する専門ファンドの規模を、週内に報じられていた1兆円超から約3兆円に拡大する計画だと時事通信が報じた。実現すれば国内最大級となり、設立時期は早ければ2027年を見込む。",
+      "why_it_matters_ja": "計画規模を短期間で3倍に引き上げたことは、みずほが国内企業の買収資金需要の持続に自信を持っていることを示す。この規模のファンドが実現すれば、国内外の銀行を相手に大型の買収融資案件を獲得する上での競争力が大きく高まる。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-23-1230",
+        "index": 2
+      },
+      "key": "mizuho-buyout-loan-fund",
+      "ids": [
+        "7e9aa0b8f6e67a",
+        "ce45009dc46889"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTVIteEVMQUlaNXV6M0pfN2tRUGY0aUhseGg5NFBPNGxKbzZ4NFd3cHYwWVdSWkNiLTExT3p5LVo1d3Bic3NXSnJlakNRVjB6UUZVbC1VM2lyVm5WUzRXaVJXRHc3cmNiVThKZEtoenhlUkZlWmhCeUhkdUd5SlVxWmZsVW5QbDQ?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdkF3ODc5QkRTWGZsUkl4RHV5cTBuSnV0eTMyeEZGeFdkRWY3SWhUX0NHZHdoRlJybGdNd1FJNUx5bExROFpzMHB0WlZkMkN2cGdkSDU4cEM3SzJhS1JZ?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "Credit"
+      ],
+      "countries": [],
+      "sectors": [
+        "TMT",
+        "Other"
+      ]
+    },
+    {
+      "headline": "Daishi Hokuetsu-Gunma Bank and Chiba Bank-Chiba Kogyo Bank mergers both clear shareholder votes for April 2027",
+      "summary": "Shareholders of Daishi Hokuetsu Financial Group and Gunma Bank approved their planned merger at extraordinary general meetings, confirming an April 2027 integration into a new holding company. Separately, Chiba Bank and Chiba Kogyo Bank shareholders approved their own merger, also targeting an April 2027 integration. Both votes clear a key step toward completing the respective tie-ups.",
+      "why_it_matters": "Two separate regional-bank mergers clearing shareholder votes on the same day underscores how far Japan's regional banking consolidation has progressed, as smaller lenders combine to cut costs, share back-office systems and build scale to compete with the national megabanks.",
+      "summary_ja": "第四北越フィナンシャルグループと群馬銀行の株主がそれぞれ臨時株主総会で経営統合議案を承認し、2027年4月の統合が正式に固まった。別件として、千葉銀行と千葉興業銀行の株主も経営統合を承認し、同じく2027年4月の統合を目指す。いずれも統合実現に向けた重要な一歩となる。",
+      "why_it_matters_ja": "同じ日に二つの地銀統合が株主総会で承認されたことは、日本の地方銀行再編がどれだけ進んでいるかを示す。規模の小さい銀行がコスト削減やシステム共通化を進め、メガバンクに対抗できる規模を築こうとしている。",
+      "status": "new",
+      "prev": null,
+      "key": "japan-regional-bank-mergers-approved",
+      "ids": [
+        "a84241b0fcb172",
+        "97dbbff90af710",
+        "fbd05822e17bd8"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0ydEc1bGtOMXZTVkthbGNjanFIb0hWZlRGYVU5QkJOeXM2LVVsaGtfeEtpU0xEUUxZNVBoT3Z4VmFRZ2pTQnZDYW5YV1I5SHJCS09xQnFjMEstckVWSnBSMEJXcDBabzU5MTRMRQ?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tUzI3enIyTmJKTUp2dktkUTU4SUc2TDFncDNQeHd1MGIxaldEV3FUbm5mT1EtTmFzR1RnbVRjeGItcldTbnpCX3JlWC1GcHdXNGQyYmdhUlItZnVtY1FwVVBQOHdQNlhId3pyUDAwcnNUMGFITERrMkpRU0RiUmc?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94MlBLRnlqSjJBbGJfekc5UUgtX1NMWGRuRldkbE5tQUtXV3dTRktVQ1dJclJYNW4yUEtTdHJGRllZUHpsdzA0VUhpV0N6ci1kRGpHN0ZB?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Financials",
+        "Other"
+      ]
+    },
+    {
+      "headline": "Investor group lifts Yamada Holdings stake to 17.48%, floats taking it private",
+      "summary": "An investor group raised its stake in Yamada Holdings to 17.48% and said it is also considering taking the company private, Japanese media reported.",
+      "why_it_matters": "A stake approaching a fifth of the company, combined with an explicit mention of going private, raises the prospect of an activist-led buyout push at Yamada and could pressure the board to respond with its own strategic review.",
+      "summary_ja": "ある投資家グループがヤマダホールディングス株の保有比率を17.48％に引き上げ、非公開化も選択肢として掲げていると日本のメディアが報じた。",
+      "why_it_matters_ja": "保有比率が2割に迫る水準まで上昇し、非公開化にまで言及していることは、ヤマダに対するアクティビスト主導の買収圧力が強まっていることを示唆し、取締役会が独自の戦略見直しで対応を迫られる可能性がある。",
+      "status": "new",
+      "prev": null,
+      "key": "yamada-holdings-activist-stake-raise",
+      "ids": [
+        "90e5ac05f14d30"
+      ],
+      "links": [
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGZqaUNpMkFkaWI2dlBYUzRPWHJ6MEwyMjBVRU53eG95ZnNmUXVLY19KTmpDeG5lZEZ6MkNCMEdZNE93ei02ZFZ2RWI2Z1N2OXFaUmlkQ1ozWi1XZldmeE42emdRemw2cndmWmJOVkZvWmZqQ3lTNTN5UFVnMThjcmd2NzBqeFFnTEYyZXd1anFndHJl?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "PE"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Asahi Kasei Homes launches tender offer for builder Morikumi",
+      "summary": "Asahi Kasei Homes has launched a tender offer for Morikumi, a Japanese construction company, Japanese media reported.",
+      "why_it_matters": "A housebuilder absorbing a construction contractor points to continued consolidation in Japan's building industry, as companies look to secure building capacity and broaden their service offering.",
+      "summary_ja": "旭化成ホームズが建設会社の森組に対してTOB（株式公開買付け）を実施したと日本のメディアが報じた。",
+      "why_it_matters_ja": "住宅メーカーが建設会社を取り込む動きは、建設能力の確保やサービス領域の拡大を狙った日本の建設業界における再編が続いていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "asahi-kasei-homes-morikumi-tob",
+      "ids": [
+        "0555cbd0f4eb12"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUREFFeDNDUE1NMDBmR0J5bXEtSGdIYTB2eW1PVl91M1pjcFpkREZiU0VCYndZRDZxWXV0bmtQV2o0NUxURmg4U2JlX0taM1hLV0p5WnlYS2VqaXM5eW5ZOUFjREZSQ241SHBLSQ?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Singapore's CCS grants conditional approval for SUTL to buy Marina at Keppel Bay",
+      "summary": "Singapore's Competition and Consumer Commission gave conditional clearance for SUTL to acquire Marina at Keppel Bay, with final commitments including a cap on wet-berthing rate increases.",
+      "why_it_matters": "A rate-cap condition shows Singapore's competition regulator actively shaping marina-sector consolidation rather than simply waving it through, a template that could apply to future tie-ups in the city-state's marine infrastructure.",
+      "summary_ja": "シンガポールの競争・消費者委員会（CCS）は、SUTLによるマリーナ・アット・ケッペル・ベイの買収に条件付きで承認を与えた。最終的なコミットメントには、係留（ウェットバース）料金の値上げに上限を設ける条件が含まれる。",
+      "why_it_matters_ja": "料金上限という条件を付けたことは、シンガポールの競争当局がマリーナ業界の統合を単純に通すのではなく、積極的に関与して形作っていることを示す。今後のマリン・インフラ分野の統合にも同様の枠組みが適用され得る。",
+      "status": "new",
+      "prev": null,
+      "key": "sutl-marina-keppel-bay-approval",
+      "ids": [
+        "228392356732fa"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/singapore-competition-watchdog-grants-conditional-approval-sutl-buy-marina-keppel-bay"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Public / Macro"
+      ]
+    },
+    {
+      "headline": "TransDigm's Extant Aerospace completes acquisition of Woodward's hydraulic actuation product lines",
+      "summary": "TransDigm's operating unit Extant Aerospace completed its acquisition of certain hydraulic actuation and motion-control product lines and related assets from Woodward, the companies said.",
+      "why_it_matters": "The deal lets TransDigm, a frequent acquirer of niche aerospace component lines, add to its proprietary aftermarket portfolio, consistent with its long-running strategy of buying highly specialized, defensible product lines rather than whole companies.",
+      "summary_ja": "トランスダイム傘下のエクスタント・エアロスペースが、ウッドワードから油圧作動（ハイドロリック・アクチュエーション）およびモーションコントロール関連の製品ラインと関連資産の買収を完了したと両社が発表した。",
+      "why_it_matters_ja": "この買収により、ニッチな航空宇宙部品事業の買収を重ねてきたトランスダイムは、独自のアフターマーケット事業ポートフォリオをさらに強化する。会社丸ごとではなく専門性が高く模倣されにくい製品ラインを買い取るという、同社が長年続けてきた戦略と整合的だ。",
+      "status": "new",
+      "prev": null,
+      "key": "transdigm-extant-aerospace-woodward-product-lines",
+      "ids": [
+        "3c2b47fcb12128"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/transdigms-extant-aerospace-completes-acquisition-of-woodward-product-lines-302974392.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Industrials"
+      ]
+    },
+    {
+      "headline": "US FCC clears sale of Telecom Italia's subsea cable unit",
+      "summary": "The US Federal Communications Commission cleared the sale of Telecom Italia's subsea cable unit, CNA reported.",
+      "why_it_matters": "FCC sign-off removes a key US regulatory hurdle for the deal, a reminder that even largely European telecoms transactions can hinge on approval from US authorities once undersea cable infrastructure touching American jurisdiction is involved.",
+      "summary_ja": "米連邦通信委員会（FCC）は、テレコム・イタリアの海底ケーブル事業の売却を承認したとCNAが報じた。",
+      "why_it_matters_ja": "FCCの承認により、米国の規制上の大きなハードルが一つ取り除かれた形となる。海底ケーブルインフラが米国の管轄に関わる場合、欧州中心の通信案件であっても米当局の承認が成否を左右し得ることを改めて示す。",
+      "status": "new",
+      "prev": null,
+      "key": "fcc-clears-telecom-italia-subsea-sale",
+      "ids": [
+        "1b87d3d03522b9"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/us-fcc-clears-sale-telecom-italias-subsea-unit-6733841"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "TMT"
+      ]
+    }
+  ]
+}
