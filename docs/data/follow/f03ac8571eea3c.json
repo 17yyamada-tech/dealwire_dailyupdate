@@ -4,23 +4,19 @@
  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tXzM0a0JmZHp6NWIwR202UTJHUl9jVnRXMTFsd2JtNWxwMXlxdllaQU5yZkd4NFpPXzNYYktRam5xbFJMbkU3dHBMY3JpM3NQdWx6dmthMHMwUzFqX0VoZlphd3Jad3dTRDdPRQ?oc=5",
  "source": "Japan M&A",
  "published": "2026-11-09T13:24:04Z",
- "checked_at": "2026-12-23T07:48:27Z",
+ "checked_at": "2026-12-24T00:52:49Z",
  "status": {
-  "as_of": "2026-12-19",
-  "text": "Integral raised its maximum Kadoya tender offer (with full shareholder cooperation) to ¥3,380/share, topping rival Advantage Partners' ¥3,200 cap; Integral's base offer stands at ¥3,045, with the contest's Dec 24, 2026 deadline unchanged.",
-  "text_ja": "インテグラルは全株主協力時の最高TOB価格を3,380円に引き上げ、アドバンテッジの3,200円を上回った。基本価格は3,045円、期限12月24日は据え置き。",
+  "as_of": "2026-12-24",
+  "text": "Integral's ITG-G raised its Kadoya offer to \u00a53,045/share (up to \u00a53,380 with full shareholder support) and extended the tender deadline to Jan 7, 2027; rival AP95 (Advantage Partners) holds Mitsubishi/Mitsui's ~48% stake.",
+  "text_ja": "インテグラルはかどやTOB価格を3,045円(全株主協力時3,380円)へ引上げ、期限を27年1月7日に延長。対抗のAP95(アドバンテッジ系)は三菱・三井の計約48%を押さえる。",
   "refs": [
    {
     "list": "since",
+    "url": "https://japanir.jp/en/company/company-2612/ir/2612-20261218-02_wp_tender_offer/"
+   },
+   {
+    "list": "since",
     "url": "https://minkabu.jp/news/4687061"
-   },
-   {
-    "list": "since",
-    "url": "https://www.nikkei.com/article/DGXZQOUC16B8U0W6A211C2000000/"
-   },
-   {
-    "list": "since",
-    "url": "https://finance.biggo.jp/news/jpx_tdnet_140120261210594874"
    }
   ]
  },
@@ -59,6 +55,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-18",
+   "headline": "Integral's ITG-G raises Kadoya tender price to \u00a53,045/share, extends deadline to Jan 7, 2027; rival bidder identified as Advantage Partners affiliate AP95",
+   "summary": "Kadoya Sesame Mills disclosed on Dec 18 that ITG-G Holdings, the Integral-backed bidder, raised its tender offer price to \u00a53,045 per share from \u00a52,893 and extended the tender period to January 7, 2027, pushing the settlement start date from December 30, 2026 to January 15, 2027 and superseding the prior December 24 deadline; amended filings identified the rival bidder locking in Mitsubishi Corp and Mitsui & Co.'s roughly 48% combined stake as AP95, an entity linked to Advantage Partners.",
+   "summary_ja": "かどや製油は12月18日、インテグラル系のITG-Gホールディングスが買付価格を2,893円から3,045円に引き上げ、買付期間を2027年1月7日まで延長したと開示した。決済開始日も2026年12月30日から2027年1月15日に変更され、従来の12月24日期限に代わった。三菱商事・三井物産の合計約48%を押さえる対抗買い手は、訂正開示でアドバンテッジパートナーズ系のAP95と特定された。",
+   "source": "Kadoya Sesame Mills (company disclosure)",
+   "url": "https://japanir.jp/en/company/company-2612/ir/2612-20261218-02_wp_tender_offer/"
+  },
   {
    "date": "2026-12-16",
    "headline": "Integral raises maximum conditional Kadoya offer to ¥3,380/share, topping Advantage Partners' ¥3,200 cap",
