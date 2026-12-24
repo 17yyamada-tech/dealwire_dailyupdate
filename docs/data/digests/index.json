@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-24-1230",
+      "label": "24 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-24T04:36:08Z",
+      "items": 7,
+      "headlines": [
+        "Arnault family to launch tender offer for remaining Christian Dior SE stake at €426 a share",
+        "Australian Retirement Trust and Morrison set up A$5bn renewables investment platform",
+        "Palo Alto Networks to acquire AI attack-automation firm Tera Security, folding it into Cortex"
+      ]
+    },
+    {
       "id": "2026-12-24-0830",
       "label": "24 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-24T00:34:42Z",

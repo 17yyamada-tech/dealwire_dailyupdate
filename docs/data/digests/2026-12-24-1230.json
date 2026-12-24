@@ -1,0 +1,221 @@
+{
+  "edition": "2026-12-24-1230",
+  "edition_label": "24 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T04:36:08Z",
+  "reading_minutes": 3,
+  "items": [
+    {
+      "headline": "Arnault family to launch tender offer for remaining Christian Dior SE stake at €426 a share",
+      "summary": "The Arnault family plans to offer €426 per share for the shares of Christian Dior SE's holding company it does not already own, tightening its grip on the vehicle that sits atop LVMH. The offer is set to be filed with France's market regulator, the AMF, in January 2027.",
+      "why_it_matters": "Consolidating full ownership of the holding company removes minority shareholders from the LVMH control structure and gives the Arnault family a freer hand over the world's largest luxury group at a time when the sector is navigating a slower Chinese consumer and succession planning across its empire.",
+      "summary_ja": "アルノー家は、LVMHの持株会社であるクリスチャン・ディオールSEのうち保有していない株式について、1株426ユーロでの公開買付を計画している。買付は2027年1月にフランスの証券規制当局AMFに届け出られる予定。",
+      "why_it_matters_ja": "持株会社を完全子会社化すれば、LVMHの支配構造から少数株主を排除でき、中国消費の減速や一族内の後継体制整備が課題となる中、アルノー家は世界最大の高級品グループに対してより自由な裁量を得ることになる。",
+      "status": "new",
+      "prev": null,
+      "key": "arnault-family-dior-tender-offer",
+      "ids": [
+        "041a0bf4db2012",
+        "f887dcd4388a78",
+        "4333b3f5ff68d7"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44cVliQTJUZHJGZUFhQ05OYXRQejY2SUxkNk5QVkV1RUZGR3FpWWVhSHFONy10OU9yelhDbThhTnd4eGpxVW1ockhmZEtLQW9YV3pWWDgyMk51b016cUMzXzZNZDMxVnlleC16N0N1QkZTc2h5VEx1MWhGY3Z4MW8?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5meDktYkl4c3AzUWRfRFpRUy1ETE9DNnpyX0YtMThGMWk2Q0lSVXVKa3FMbzhtekF4R1hCZGpNblVpRmpiaWtMSzBQMmNvMU5qam43TnpYQ0dlbEl1dFMyRHJlSFNMbkx3Wjk0bHFxUDlaaUgzV1Z1Y3B1aWp3ZVE?oc=5"
+        },
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/arnault-family-offer-426-euros-share-remaining-christian-dior-stake"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Australian Retirement Trust and Morrison set up A$5bn renewables investment platform",
+      "summary": "Australian Retirement Trust and Morrison & Co are establishing a new renewables investment platform with a target size of A$5bn, Infrastructure Investor reported.",
+      "why_it_matters": "A multi-billion-dollar dedicated renewables platform from one of Australia's largest pension funds signals continued institutional capital commitment to energy-transition infrastructure even as higher rates have slowed some green-energy financings elsewhere.",
+      "summary_ja": "オーストラリアン・リタイアメント・トラストとモリソン（Morrison & Co）は、目標規模A$50億豪ドルの再生可能エネルギー投資プラットフォームを新たに設立すると、Infrastructure Investorが報じた。",
+      "why_it_matters_ja": "豊州最大級の年金基金の一つが数十億豪ドル規模の専用再生可能エネルギー・プラットフォームを打ち出したことは、金利上昇で一部のグリーンエネルギー案件の資金調達が鐠る中でも、機関投資家マネーがエネルギー転換インフラへのコミットメントを続けていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "art-morrison-renewables-platform",
+      "ids": [
+        "507edd8bde5863"
+      ],
+      "links": [
+        {
+          "source": "Infrastructure Investor",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcXR4czZaRVVQQ0Q0U2p2a285eXZUb0RvTDhYRDlGbkp1VzFLemFZT1JYdW9hTm9NaFdOeGU0QkZSY3p5YmhTaFRybHk0cWo5Nlk2M1VhRFlPLTJRZDQtZ3hBQlJNeVFxUHNUOUE0RVRpNUxCVWxrMk8zN2p6djgzMFlQX2o1VE92ZzBWemxnM0dwR1ZvZkxXVjhrV3pkS0VPYVVlOFRmc0hhaldXRTNDTGFBREtMQQ?oc=5"
+        }
+      ],
+      "categories": [
+        "Infra"
+      ],
+      "countries": [],
+      "sectors": [
+        "Energy"
+      ]
+    },
+    {
+      "headline": "Palo Alto Networks to acquire AI attack-automation firm Tera Security, folding it into Cortex",
+      "summary": "Palo Alto Networks plans to acquire Tera Security, a company specializing in AI-driven attack automation, and will integrate it into its Cortex defense platform, Japanese trade press reported.",
+      "why_it_matters": "Buying a firm built around automating attacks lets Palo Alto test its own defenses against AI-driven threat techniques and strengthens Cortex at a moment when AI-enabled hacking is becoming a central concern for cybersecurity buyers and insurers alike.",
+      "summary_ja": "パロアルトネットワークスは、AIによる攻撃自動化を手がけるテラ・セキュリティを買収する計画で、防御基盤「Cortex」に統合する方針だと日本の専門メディアが報じた。",
+      "why_it_matters_ja": "攻撃の自動化を専門とする企業を取り込むことで、パロアルトは自社の防御力をAI駆動型の攻撃手法に対して検証できるようになり、AIを悪用したハッキングがセキュリティ購入者や保険会社の中心的な懸念となる中、Cortexの強化につながる。",
+      "status": "new",
+      "prev": null,
+      "key": "paloalto-tera-security-acquisition",
+      "ids": [
+        "27e5a94b94b1e0",
+        "9798dcedd5ee97"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80NmlSNERZWnM1LWpTbGd5djBjMlI0N0wzbGNZNnBkUHJFYzQtTXE0clZ1aDZUWEdZdWlHbmV6Wk85bDk5WXhRSXZGRjhQWnVDdDQ4RGxrZFk2bHpTSkJOS2o2X0JzanliTGdabUFwdzJvVzB0?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tQU5lTUpPRTl0SGNMY25JQ3d3Tmc0dWFxR3hEV1NEQUd2UGloOTJpNmQ3czJSejlqWmJBQWdrRjl2aWVQT0F6X1JTdHd4bXpUZ2tr?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis",
+        "TMT"
+      ]
+    },
+    {
+      "headline": "IHG buys luxury home-rental platform Plum Guide, to roll it out via its own channels in 2027",
+      "summary": "InterContinental Hotels Group has acquired Plum Guide, a luxury home-sharing platform, and plans to make it available through IHG's own booking channels starting in 2027, Japanese trade press reported.",
+      "why_it_matters": "The deal gives a traditional hotel operator a vetted entry into high-end short-term rentals, a category that has increasingly competed with hotels for premium leisure travelers, without IHG having to build the platform itself.",
+      "summary_ja": "IHG（インターコンチネンタル・ホテルズ・グループ）は高級民泊プラットフォーム「Plum Guide」を買収し、2027年から自社の予約チャネルを通じて提供する方針だと日本の専門メディアが報じた。",
+      "why_it_matters_ja": "この買収により、従来型のホテル運営会社であるIHGは、自らプラットフォームを構築することなく、ホテルと顧客を巡って競合を強めてきた高級ショートステイ市場への足がかりを得る。",
+      "status": "new",
+      "prev": null,
+      "key": "ihg-plum-guide-acquisition",
+      "ids": [
+        "9e49e05a95436b"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FVGNLdGg4SUxSM3ZJclh0cTFZVk8tZVg5ZzMxRHpWNTVIMGNmVkVydm9UQU55SnFJcURYcGNOX1RwYlFwUHhMc2VXajNtTVpZQWVIbzU3cw?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Activist investor presses Nomura HD and '100-nen' to review ties with listed unit Sugimura Warehouse",
+      "summary": "An activist shareholder is urging Nomura Holdings and 100-nen to review their relationship with Sugimura Warehouse, a listed subsidiary of the two, Japanese media reported.",
+      "why_it_matters": "The pressure adds to a broader activist and regulatory push in Japan against parent-child listings, where a controlling shareholder's interests can conflict with those of a listed subsidiary's minority investors.",
+      "summary_ja": "物言う株主が、野村ホールディングスと「100年」に対し、両社の上場子会社である杉村倉庫との関係を見直すよう迫っていると日本のメディアが報じた。",
+      "why_it_matters_ja": "この動きは、支配株主の利害が上場子会社の少数株主の利害と対立しうる「親子上場」問題に対する、日本国内でのアクティビストおよび規制面からの圧力の高まりを示す一例となる。",
+      "status": "new",
+      "prev": null,
+      "key": "nomura-sugimura-warehouse-activist",
+      "ids": [
+        "ff15d22d28e667"
+      ],
+      "links": [
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTG1GczBwazRZOFdpa3NtUGtWb0VxSDE3R3lmR3RQVUkyQ0VTbC1fM2dFWnlMSEdCTHhJaGhtUFNuWnJqYUhUR1hNT2ZBVVNLQ3FINUVyQlF1VV9mUDVvakJSY1FnSzhaai1NQWxKZkVQaEpyNXlPQmpGN3pjZzU3Y1ZwNlZBYkhyVFZWWkZ3?oc=5"
+        }
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Tesec to buy chip-test equipment maker Koperu Denshi for about ¥2.1bn, adding power-semiconductor capability",
+      "summary": "Tesec is acquiring Koperu Denshi, a maker of semiconductor measurement and inspection equipment, for about ¥2.1bn, strengthening its line-up of power-semiconductor test tools, Japanese media reported. Tesec shares extended gains on the news.",
+      "why_it_matters": "The bolt-on gives Tesec deeper exposure to power-semiconductor testing, a niche benefiting from the broader capital spending boom in chips tied to AI and electrification.",
+      "summary_ja": "テセックは半導体の測定・検査装置を手がけるコペル電子を約¥21億で買収し、パワー半導体向け検査装置のラインアップを強化すると日本のメディアが報じた。テセック株はこの材料で上昇を続けた。",
+      "why_it_matters_ja": "今回の買収により、テセックはパワー半導体検査という分野での事業基盤を強化する。この分野はAIや電動化に伴う半導体投資拡大の恩恵を受けているニッチ領域だ。",
+      "status": "new",
+      "prev": null,
+      "key": "tesec-koperu-denshi-acquisition",
+      "ids": [
+        "69624ad08c98a0",
+        "c38e83751c479f",
+        "6187b4ab9f6d78"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcUdydUExOFFiaWliMHlGbHU3WjNKbDFmZ1Bhd0VrRWs2VXB6c05KNHVUaUNtTlNuYnRZU09GUDhaczNUREdDN0tBUUU4RTFoeWZ3TWRLd0wyNzBoMEhtRzZjYkN4WWgzRk0wNHRTQTZjdmg1dWNhN1FObDgxY3Z5WFVuS21pRHc?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBadWlvWmdRSHpHVDJTdUJMWkpCZUZwZzk2YWZqMkF1VHRqZ2pUdjl6VWFuWmRhOXUtVzRXQ24xYmJvb1JjLWc?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QeUdlczU0SUQwcXZJVmExMW9YWHNkNW5rbm9KdFNqM3NTYzBtYU8yVzJzZ1RPRDRka0lTUXVfazJHUVp6bHZtcWpsYWRzb3l4WjY4QzhYTQ?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis"
+      ]
+    },
+    {
+      "headline": "Japan's Elephantech raises $68m to target AI server hardware",
+      "summary": "Elephantech, a Japanese hardware startup, raised $68m in new funding aimed at targeting the AI server hardware market, DealStreetAsia reported.",
+      "why_it_matters": "The round shows investors are still willing to back capital-intensive hardware plays tied to AI infrastructure build-out, even as public AI-related valuations have come under scrutiny elsewhere.",
+      "summary_ja": "日本のハードウェア・スタートアップ、エレファンテックはAIサーバー向けハードウェア事業の強化を目指し、6800万ドルを新たに調達したとDealStreetAsiaが報じた。",
+      "why_it_matters_ja": "AI関連銘柄の評価に波及が広がる中でも、投資家がAIインフラ構築に関連する資本集約的なハードウェア事業への投資に依然として前向きであることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "elephantech-funding-round",
+      "ids": [
+        "cff38942647018"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aNTBVaS1rY0RWVElRb1c3LWlqUEZFcXN3bFg0dXVBR1FsampOTnNZb3R2VGsyQXpGZmZsQTFBTHF1YWozS0RDQnRNeUtIakdrUmcwWERPUEZIN2NCeHZoX3lVQVRqYUNMWmMxTlJ3VVpmZm5DanRaVHBqTXREb0k?oc=5"
+        }
+      ],
+      "categories": [],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "AI & Semis",
+        "TMT"
+      ]
+    }
+  ]
+}
