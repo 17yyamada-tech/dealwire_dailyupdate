@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-24-1530",
+      "label": "24 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-24T07:34:58Z",
+      "items": 4,
+      "headlines": [
+        "Imperial Brands board now minded to back Altria-JT's $38bn offer, deadline pushed back",
+        "Nissan in capital-tie-up talks with Honda, also negotiating separately with Toyota",
+        "NSSK to acquire 11% stake in Kobayashi Pharmaceutical as founding family sells down"
+      ]
+    },
+    {
       "id": "2026-12-24-1230",
       "label": "24 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-24T04:36:08Z",

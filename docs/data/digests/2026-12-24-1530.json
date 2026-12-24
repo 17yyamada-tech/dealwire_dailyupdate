@@ -1,0 +1,128 @@
+{
+  "edition": "2026-12-24-1530",
+  "edition_label": "24 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T07:34:58Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "Imperial Brands board now minded to back Altria-JT's $38bn offer, deadline pushed back",
+      "summary": "Imperial Brands' board signaled it is now inclined to recommend Altria and Japan Tobacco's roughly $38bn takeover offer, according to CNA, reversing four earlier rejections. Japanese media reported the ¥6.2tn proposal from JT and its US partner has won the board's backing and that the deadline for Imperial to state its position has been extended from the earlier 24 December cut-off.",
+      "why_it_matters": "A board recommendation would clear the last major hurdle before a scheme document and shareholder vote, turning months of escalating bids into one of the largest cross-border consumer deals of the year. The extended deadline suggests the two sides are still finalising terms rather than racing to a same-day ultimatum.",
+      "summary_ja": "英CNAによると、インペリアル・ブランズの取締役会はアルトリアとJT（日本たばこ産業）による約380億ドルの買収提案を支持する方向に転じた。これまで4度拒否してきた姿勢からの転換となる。日本のメディアも、JTと米パートナーによる6.2兆円規模の提案に取締役会が賛同したと報じ、インペリアル側が立場を表明する期限は12月24日から延長されたと伝えた。",
+      "why_it_matters_ja": "取締役会の支持表明は、スキーム文書の作成や株主総会に向けた最後の大きな関門を越えることを意味し、数カ月にわたる増額合戦を今年最大級のクロスボーダー消費財ディールへと導く可能性がある。期限の延長は、両陣営が即日の最終通告に向かうのではなく、条件の詰めを続けていることを示唆する。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-24-0830",
+        "index": 1
+      },
+      "key": "altria-jt-imperial-brands-bid",
+      "ids": [
+        "52e353a1a13e9e",
+        "4bce1c121f5d7f"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/imperial-brands-minded-back-38-billion-takeover-offer-altria-japan-tobacco-6735721"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9leHN6Z1UzbkFxTXBvMTg4UE5hNFZNZExIZDJhMDUtVGVnTXg5MjhON2pSeG1LcEtyU3VxSDk1NzBWOENYT1JfY0M0YlFCWU9hdHVGUWRuTHA4bE9GNmhzWnVMSlp6VW9ZSkd4bw?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Nissan in capital-tie-up talks with Honda, also negotiating separately with Toyota",
+      "summary": "Nissan is set to hold talks with Honda over a capital tie-up, Japanese media reported, months after last year's plan to make Nissan a Honda subsidiary collapsed. Nissan is also in separate alliance negotiations with Toyota, according to the report.",
+      "why_it_matters": "The reframing from a full subsidiary merger to a capital tie-up, alongside parallel talks with Toyota, suggests Nissan is now weighing multiple partnership structures rather than a single rescue deal, giving it more negotiating leverage but also prolonging uncertainty over its ownership structure.",
+      "summary_ja": "日本メディアの報道によると、日産自動車はホンダとの資本提携について協議に入る見通しだ。日産をホンダの子会社とする計画が昨年破談してから数カ月が経過している。同報道によれば、日産はトヨタ自動車とも別途、提携交渉を進めているという。",
+      "why_it_matters_ja": "完全子会社化から資本提携への枠組みの転換に加え、トヨタとの並行交渉が明らかになったことは、日産が単一の救済策ではなく複数の提携形態を検討していることを示唆する。これは交渉力を高める一方で、資本構成を巡る不透明感を長引かせる可能性もある。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-24-0830",
+        "index": 0
+      },
+      "key": "nissan-honda-merger-talks-resume",
+      "ids": [
+        "441ec92bf05732"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSlpLWDB0UWg2Sll2MkZtNkRKUkR2RGxTUHlkSmxSX3pKeno0ZTVYQ2ZYTlppTzJGd0FCYThabzFObElVRkpDNDFaQkNmYktlWnk2VVF2Vm1fRVRjVHJocWpuRzhSMVdrWUg4eXlWSdIBd0FVX3lxTE53bUNsd0paNzJOMVl6ZnJYVGhvLUxqWmZzakJQa01pbjRhd3JndnJrNnJqelZOQWJuNFBvVWdDT3ZVWExBTkxiMXdodnJtMmpMZVV5LVBRY2pRZW1mTkFpdzFtTEtDV3pWUHR5SWVUQzJHRUxhYW9F?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "NSSK to acquire 11% stake in Kobayashi Pharmaceutical as founding family sells down",
+      "summary": "Japanese buyout firm NSSK, which has proposed acquiring Kobayashi Pharmaceutical, is set to take an 11% stake in the company as the founding family sells part of its holding, Japanese media reported.",
+      "why_it_matters": "A direct stake purchase from the founding family gives NSSK a toehold and a seat at the table ahead of any fuller buyout, a structure increasingly used by Japanese sponsors to build support for take-private deals at founder-controlled companies.",
+      "summary_ja": "小林製薬の買収を提案している日本のバイアウトファンド、NSSKが同社株式の11％を取得する見通しであると日本のメディアが報じた。创業家が保有株式の一部を売却する。",
+      "why_it_matters_ja": "创業家からの直接的な株式取得により、NSSKはより大規模な買収に先立ち足場と発言権を確保できる。これは创業家が支配する日本企業の非公開化案件で、スポンサーが支持基盤を固めるために近年用いる手法でもある。",
+      "status": "new",
+      "prev": null,
+      "key": "nssk-kobayashi-pharmaceutical-stake",
+      "ids": [
+        "c1f8ca34835de7"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tdENWYlpyaEJId09jZVBkVS1kVV80ZHNScGpfWkxRUU9JeXRwSFpKSnU3dUJRd2pEdzRlbjZycG1talZFZFNzM2RzYkdyV0dpYU1RMHZpV1Q3eHF4bDlES2EzY1J6RmhuUll4ZA?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Healthcare"
+      ]
+    },
+    {
+      "headline": "World and TSI Holdings shareholders approve management integration, push for brand consolidation",
+      "summary": "Shareholders of Japanese apparel groups World and TSI Holdings approved their management integration at an extraordinary general meeting, Japanese media reported. Some shareholders used the meeting to press the combined group to consolidate overlapping brands.",
+      "why_it_matters": "Shareholder approval clears the last formal hurdle for the tie-up, but the public call to rationalise brands signals investors will be watching closely for cost and portfolio synergies once the two apparel retailers combine.",
+      "summary_ja": "日本のアパレル大手、ワールドとTSIホールディングスの臨時株主総会で、両社の経営統合が承認されたと日本のメディアが報じた。一部の株主は総会の場で、重複するブランドの統廃合を進めるよう経営陣に求めた。",
+      "why_it_matters_ja": "株主承認により統合に向けた最後の正式手続きは完了したが、ブランドの統廃合を求める声が公の場で上がったことで、両社統合後にコストやブランドポートフォリオの面でどれほどのシナジーを示せるか、投資家が注視することになる。",
+      "status": "new",
+      "prev": null,
+      "key": "world-tsi-holdings-merger-approval",
+      "ids": [
+        "53112d00dfc1f4"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PbkVoSUgyZF8wR19tUEVuaDNzNk4zZTVnRFY2dEdZUHU2RmlTaGVoVUtjTU84SmNBUUZ2WmF4NzhSUk5qM2pKZ2FnU0NHaGlXNFpaeWR4cXlYeFpEZjRzMXNhZDN0SGpkaG1ReA?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}
