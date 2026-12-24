@@ -4,11 +4,11 @@
  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Lc3RjdmdYb3pWWG9zN1ljaWU2ZE00alZ3QmpOaG1aekJBcXpBM3Fja0d1a1JjY2hWSmlmemlXbVI0azR3dURvQUx6NGtZbVZhMkpDSnJ2cTA2NUdMLUR4NU9ha181YXllZkJnb0xZV0JndFVGWWV4T19lOHphWTQ?oc=5",
  "source": "Japan M&A",
  "published": "2026-09-27T10:00:23Z",
- "checked_at": "2026-12-24T04:49:56Z",
+ "checked_at": "2026-12-24T07:50:00Z",
  "status": {
-  "as_of": "2026-12-12",
-  "text": "Expanding into banking via multiple pending deals: Payward won conditional OCC approval (Dec 4) to charter a digital-asset trust bank, while its Saldo Bank and Tribe Capital acquisitions remain unclosed, expected in 2027.",
-  "text_ja": "Paywardは複数の銀行関連買収を進行中。12月4日に米OCCから信託銀行設立の条件付き認可を取得。サルドバンクとトライブ・キャピタルの買収は未完了で2027年中の完了を見込む。",
+  "as_of": "2026-12-24",
+  "text": "Expanding into banking via multiple pending deals: OCC gave conditional approval Dec 4 for a digital-asset trust bank charter; Saldo Bank and Tribe Capital purchases remain unclosed, expected in 2027.",
+  "text_ja": "Paywardは複数の銀行買収を進行中。12月4日にOCCから信託銀行設立の条件付き認可を取得。サルドバンクとトライブ・キャピタルの買収は未完了で2027年中の完了を見込む。",
   "refs": [
    {
     "list": "since",
@@ -67,6 +67,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-14",
+   "headline": "Payward exits as sponsor of KRAKacquisition SPAC; Nasdaq ticker to shift from KRAQ to NTAQ",
+   "summary": "Kraken parent Payward stepped down as sponsor of the KRAKacquisition Corp SPAC through a reorganization dated December 14, 2026, receiving 750,000 private placement warrants exercisable at $11.50 and selling its Class B sponsor units to NC Sponsor 2 LLC for $8,333; the SPAC's Nasdaq ticker changed from KRAQ to NTAQ effective December 16, 2026, and Payward CFO Robert Moore left its board.",
+   "summary_ja": "クラーケン親会社Paywardは2026年12月14日付の組織再編を通じ、SPAC「KRAKacquisition」のスポンサーから退いた。対価として行使価格11.50ドルの私募ワラント75万株を受領し、クラスB スポンサー持分をNC Sponsor 2 LLCに8333ドルで売却した。同SPACのナスダック銘柄コードは12月16日付でKRAQからNTAQに変更され、Payward CFOのロバート・ムーア氏も取締役を退任した。",
+   "source": "CryptoBriefing (citing The Block)",
+   "url": "https://cryptobriefing.com/payward-exits-krakacquisition-spac-sponsor/"
+  },
   {
    "date": "2026-12-08",
    "headline": "Kraken goes live for UAE clients with AED spot and margin trading after VARA Full Market Approval",
