@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-25-0830",
+      "label": "25 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-25T00:33:00Z",
+      "items": 10,
+      "headlines": [
+        "Imperial Brands board formally endorses Altria-JT's ¥6.2tn bid, confirms plan to leave London market",
+        "NSSK weighs full tender offer for Kobayashi Pharmaceutical after founding family hands over shares",
+        "Ares to acquire XPLR Infrastructure for about $1bn, at $11 a unit in roughly 100% premium"
+      ]
+    },
+    {
       "id": "2026-12-24-1530",
       "label": "24 Dec 2026 · 15:30 SGT",
       "generated_at": "2026-12-24T07:34:58Z",
