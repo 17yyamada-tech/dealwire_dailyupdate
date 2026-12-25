@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-25-1530",
+      "label": "25 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-25T07:36:10Z",
+      "items": 4,
+      "headlines": [
+        "Goldman Sachs Alternatives agrees to take control of Korea's TMAP Mobility in $449m deal",
+        "Arcland and Joyful Honda sign final agreement to merge, set new holding company for June 2027",
+        "EQT-backed Straive files for an IPO in India"
+      ]
+    },
+    {
       "id": "2026-12-25-1230",
       "label": "25 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-25T04:34:00Z",
