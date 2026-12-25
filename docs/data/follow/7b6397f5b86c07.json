@@ -4,19 +4,19 @@
   "link": "https://www.businesstimes.com.sg/companies-markets/us-dollar-dips-oil-eases-yen-jumps-japan-remarks",
   "source": "The Business Times",
   "published": "2026-09-27T13:31:03Z",
-  "checked_at": "2026-12-25T04:51:02Z",
+  "checked_at": "2026-12-25T07:51:27Z",
   "status": {
-    "as_of": "2026-12-19",
-    "text": "BOJ raised rates 25bp to 1.5% on Dec 18, its third 2026 hike; USD/JPY moved just 63 pips as markets had priced it in, while yen nears a fourth weekly loss.",
-    "text_ja": "日銀は12月18日、0.25%利上げし政策金利を1.5%に、2026年で3回目の利上げとなった。利上げは織り込み済みでドル円の値動きは63pipsにとどまり、円は4週連続安目前。",
+    "as_of": "2026-12-25",
+    "text": "BOJ's Dec 18 hike to 1.5% left yen weak; USD/JPY hit 161.95 on Dec 23 as hot US core PCE inflation data boosted Fed-hike bets, easing near 162 on intervention caution.",
+    "text_ja": "日銀は12月18日に1.5%へ利上げ。12月23日、米コアPCE急伸でFRB利上げ観測が強まりドル円は161.95円まで上昇も、162円手前で介入警戒から伸び悩んだ。",
     "refs": [
       {
         "list": "since",
-        "url": "https://www.fxstreet.com/analysis/the-boj-hiked-to-15-and-usd-jpy-moved-just-63-pips-heres-why-the-yen-didnt-rally-202612181403"
+        "url": "https://www.zaikei.co.jp/article/20261224/884084.html"
       },
       {
         "list": "since",
-        "url": "https://investing.com/news/economy-news/instant-view-investors-react-to-bojs-interest-rate-hike-3545031"
+        "url": "https://www.fxstreet.com/analysis/the-boj-hiked-to-15-and-usd-jpy-moved-just-63-pips-heres-why-the-yen-didnt-rally-202612181403"
       }
     ]
   },
@@ -87,6 +87,14 @@
     }
   ],
   "since": [
+    {
+      "date": "2026-12-23",
+      "headline": "USD/JPY jumps to 161.95 as hot US core PCE inflation hits three-year high, pulls back near 162 on intervention caution",
+      "summary": "USD/JPY rose to an intraday high of 161.95 in New York trading on Dec 23, 2026, after US core PCE inflation accelerated to a three-year high of 3.4% year-on-year versus a 3.3% forecast, lifting bets on a 2027 Fed rate hike. The pair pared gains to close near 161.57 after weaker US new home sales data, as traders grew wary of possible Japanese intervention near the 162 level.",
+      "summary_ja": "2026年12月23日のNY市場でドル円は、米11月コアPCE価格指数が予想の3.3%を上回る前年比3.4%と3年ぶりの高水準に加速し、2027年のFRB利上げ観測が強まったことで一時161.95円まで上昇した。その後、米新築住宅販売件数の悪化や162円手前での介入警戒感から伸び悩み、161.57円近辺で引けた。",
+      "source": "Zaikei",
+      "url": "https://www.zaikei.co.jp/article/20261224/884084.html"
+    },
     {
       "date": "2026-12-18",
       "headline": "BOJ's third 2026 hike to 1.5% leaves USD/JPY barely moved, just 63 pips on the day",
