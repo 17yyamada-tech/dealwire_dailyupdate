@@ -1,0 +1,190 @@
+{
+  "edition": "2026-12-25-1230",
+  "edition_label": "25 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T04:34:00Z",
+  "reading_minutes": 5,
+  "items": [
+    {
+      "headline": "SAP's Pigment deal now put at about ¥372.6bn ($2.4bn), below the ¥485bn figure reported two days ago",
+      "summary": "SAP's planned acquisition of Paris-based AI planning software maker Pigment is now valued at about ¥372.6bn ($2.4bn), according to Japanese reporting, below the ¥485bn ($3.1bn) figure a U.S. media report gave two days earlier. SAP framed the deal as adding an AI-driven management-planning platform to accelerate what it calls the \"autonomous enterprise.\"",
+      "why_it_matters": "The lower figure narrows the gap between the earlier unofficial estimate and what is now being reported as SAP's actual outlay, and the \"autonomous enterprise\" framing shows how central AI-driven planning software has become to SAP's enterprise-software roadmap.",
+      "summary_ja": "SAPによる仏パリ拠点のAI企画ソフト企業ピグメントの買収について、日本側の報道では買収額が約3726億円（約24億ドル）とされた。これは2日前に米メディアが伝えた4850億円（約31億ドル）という数字を下回る水準だ。SAPはこの買収を、AI主導の経営計画基盤を取り込み「自律型企業」の実現を加速させるものと位置づけている。",
+      "why_it_matters_ja": "買収額が下方修正された形となったことで、従来の非公式な推定値と現在報じられている実際の買収額との差が縮まる。また「自律型企業」という打ち出し方は、AI主導の経営計画ソフトがSAPのエンタープライズソフト戦略の中核になりつつあることを示している。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-23-1230",
+        "index": 0
+      },
+      "key": "sap-pigment-acquisition",
+      "ids": [
+        "e94a84a037821b"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52Mlo0RDlZZ05ENDRJQkpYb0J2RGt2YkxfV09IbkZFRjIyeGplTWswbWpGZW94RDlmeFBkeERCOXd2b1pVT2NORTktcFduLWliSklpZkVWWnZYd2kxZG9mVnBrQUxSbUk3d09ISzBTUUR1cmlCU1ZaN1BfT2FrNTQ?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis",
+        "TMT"
+      ]
+    },
+    {
+      "headline": "Sanritsu shares trade above Uwagumi's ¥3,300 tender price on rival-bid speculation",
+      "summary": "Shares in Sanritsu, the target of Uwagumi's ¥19.2bn tender offer, traded above the ¥3,300-a-share offer price and hit their daily limit up, as investors speculated a rival bidder could make a competing tender offer. Sanritsu stock had earlier also hit a temporary limit-up on the same rival-bid speculation.",
+      "why_it_matters": "Shares trading through the existing offer price signals investors see room for a higher bid, and a competing tender would test how far strategic buyers are willing to go for logistics scale in Japan after Uwagumi's already-steep 2.7-times premium.",
+      "summary_ja": "上組による1株3300円、総額192億円のTOBの対象となっているサンリツの株価は、提示価格の3300円を上回って推移しストップ高となった。対抗TOBを出す買い手が現れるとの思惑が背景にあるとみられる。サンリツ株は同様の思惑で、以前にも一時ストップ高となっている。",
+      "why_it_matters_ja": "既存のTOB価格を上回って株価が推移していること自体が、投資家がさらなる高値での提案余地を見込んでいる兆候だ。対抗TOBが実際に出れば、上組がすでに2.7倍という高いプレミアムを提示した後、日本の物流事業の規模拡大のために戦略的買い手がどこまで価格をつり上げるかを試すことになる。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-23-0830",
+        "index": 7
+      },
+      "key": "uwagumi-sanritsu-tob",
+      "ids": [
+        "085c2ecd093e4e",
+        "447b90eb86f11f"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM3YzZTdPaUttcHhlQzhZT0kycGh1bmtTdjlDR0MzMzltemg3UWlsd0FqeFdJSnBPcFdwRGl3RXFyNlBacDctVXV2NzIteTNpTGFGODd2cWFuV2xTZEI0b3MxTEZ2VUV6RjRTUmZnWnNKcGcyTmMyN2FtRnBmSU85NHA1OC03OFE?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5GLUlWZ29PN0VuOFozcWtMZng4ZXBSNU10MV85dE1zZTMtbG4ySDBhUW9oZkJDQmw1ODhYMk1kLWVDMGxmNXNxMA?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "TV Iwate and Iwate Menkoi TV to merge under holding company, Japan's first same-market two-channel tie-up",
+      "summary": "TV Iwate and Iwate Menkoi TV have agreed to integrate management, forming a joint holding company by April next year. The tie-up marks Japan's first case of a single company operating two over-the-air television channels in the same market.",
+      "why_it_matters": "A nationwide first of this kind could become a template for other regional broadcasters facing shrinking local ad markets and succession pressure, testing how far Japan's media regulator will let same-market TV consolidation go.",
+      "summary_ja": "テレビ岩手と岩手めんこいテレビが経営統合に合意し、来年4月をめどに共同持株会社を設立する。同一市場で1社が地上波テレビ2波を運営する形態としては全国初の事例となる。",
+      "why_it_matters_ja": "全国初のこの枠組みは、地方広告市場の縮小や後継者難に直面する他の地方局にとってひな型となり得るほか、同一市場でのテレビ局再編をどこまで認めるか総務省の姿勢を試す事例ともなる。",
+      "status": "new",
+      "prev": null,
+      "key": "tviwate-menkoitv-merger",
+      "ids": [
+        "3ce2bb59343b3c"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lZFpWdkUzdzB0TTF3QVlyWDhzMUw0eTdOY3huU0xjWGtwb2oxTEJtZEUtNllmaWMxeUp4UTZYRkN2bl9yZnp3c3ZuWWpOdGttejZiQnJoMHFNZw?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "ANA Holdings president leaves door open to taking Skymark and StarFlyer as subsidiaries, Skymark shares jump",
+      "summary": "ANA Holdings' president said making Skymark and StarFlyer subsidiaries is among the options the company has not ruled out, according to a Nikkei report. Skymark's stock jumped on the comments.",
+      "why_it_matters": "ANA already has deals underway to take AirDo and Solaseed Air fully private, so leaving the door open to Skymark and StarFlyer as well points to a broader consolidation of Japan's smaller domestic carriers under the country's dominant airline group.",
+      "summary_ja": "ANAホールディングスの社長は、スカイマークとスターフライヤーの子会社化も排除していない選択肢の一つだと述べたと日本経済新聞が報じた。この発言を受け、スカイマーク株は急伸した。",
+      "why_it_matters_ja": "ANAはすでにエア・ドゥとソラシド航空の完全子会社化を進めており、スカイマークとスターフライヤーについても排除しないという発言は、国内最大手の傘下で中小航空会社の再編がさらに広がる可能性を示唆する。",
+      "status": "new",
+      "prev": null,
+      "key": "ana-skymark-starflyer-subsidiary-comments",
+      "ids": [
+        "9eb52153d9320b",
+        "b2e16ee2b48718"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlWEVPOFRVYV9nM1V4QWVUTTR6djI5U091RTE5SGJ4QThfOGNvejVLWUlYU040dEVla2tHTldVME96TDE1VW5UVDZoRHhfQ25CVGhVV0pTcC1YTXBVMTlJVDducjIxc1ZXTXdLUQ?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSGFkMGV1S1pNbFozLTdpTFcweTllZ1U3ZnVDd3ZBQ2dVR0tlUnI4SE5tcWxGbUszNnZBQUtua2RDTGR0Vk5fc2NFcGN3MzBLaDRFd2tDZ2J6aFprSE1zYzBGRFFyR0ZsTnd1ckZNdWdNcUY5N2g5X3IyQkN6Qk9uMHdqbEFWWlU?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Alfresa Holdings completes acquisition of ENT device maker Nagashima Medical Instruments",
+      "summary": "Alfresa Holdings has completed its acquisition of Nagashima Medical Instruments, making the company, which develops, manufactures and sells medical devices for otolaryngology and head-and-neck surgery, a subsidiary.",
+      "why_it_matters": "The bolt-on adds a specialist surgical-device maker to Alfresa's healthcare distribution business, extending the pharmaceutical wholesaler's push into device manufacturing alongside its recent acquisition of Tanabe Pharma's Asian units.",
+      "summary_ja": "アルフレッサホールディングスは、耳鼻咽喉科・頭頸部外科領域の医療機器を開発・製造・販売する永島医科器械の株式取得を完了し、同社を子会社化した。",
+      "why_it_matters_ja": "このボルトオン買収により、アルフレッサのヘルスケア流通事業に専門的な手術機器メーカーが加わる。田辺製薬のアジア子会社取得に続き、医薬品卸大手が医療機器製造分野へ事業を広げる動きとなる。",
+      "status": "new",
+      "prev": null,
+      "key": "alfresa-nagashima-medical-instruments",
+      "ids": [
+        "38122b8cbbb348"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTNjNCNEpDN0RJc3BSRm5lVnFQUGxBb05FX25FM0U2Sm1MRlRwWHpKcFpaMWd5UGpWZ1hXYmxmcjBFdGZPbVpWdGYzVk1PYmVWZHFRVVVjak1mcEVwUzJxUWpCSGc2Wm5XSXc?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Healthcare",
+        "Industrials"
+      ]
+    },
+    {
+      "headline": "PLUSZERO acquires AI firm Okojo for ¥240m to expand generative-AI rollout support",
+      "summary": "PLUSZERO has acquired Okojo for ¥240m, expanding its business of supporting companies' adoption of generative AI. PLUSZERO's own shares rebounded on the news.",
+      "why_it_matters": "The small bolt-on adds capacity to PLUSZERO's generative-AI implementation-support business at a time when Japanese companies are scaling up spending on AI adoption projects.",
+      "summary_ja": "プラスゼロはオコジョを2億4000万円で買収し、企業向けの生成AI導入支援事業を拡大する。買収発表を受けて同社株は反発した。",
+      "why_it_matters_ja": "この小規模な買収により、生成AI導入支援というプラスゼロの事業に新たな体制が加わる。日本企業が生成AI導入への投資を拡大させる中でのタイミングとなる。",
+      "status": "new",
+      "prev": null,
+      "key": "pluszero-okojo-acquisition",
+      "ids": [
+        "11d1e7b9337609"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZnU3NWVJRWFpSloxa241ZllEaHNqLW9rZ3B1SVp4MjEzTlpDWVVlWUlTZEVabWZ5dDUyT1FobFZMUEdNd09iaHBWaXMxVkJDMXR2djVOVFNJNnZMdm1YNVZJSzZHRGZrLUcyQ3dYR1VOeEwzQWotM0gwSUcxQ3kxUmF0bzNVblE?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis",
+        "TMT"
+      ]
+    }
+  ]
+}

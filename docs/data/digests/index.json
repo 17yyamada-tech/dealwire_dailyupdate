@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-25-1230",
+      "label": "25 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-25T04:34:00Z",
+      "items": 6,
+      "headlines": [
+        "SAP's Pigment deal now put at about ¥372.6bn ($2.4bn), below the ¥485bn figure reported two days ago",
+        "Sanritsu shares trade above Uwagumi's ¥3,300 tender price on rival-bid speculation",
+        "TV Iwate and Iwate Menkoi TV to merge under holding company, Japan's first same-market two-channel tie-up"
+      ]
+    },
+    {
       "id": "2026-12-25-0830",
       "label": "25 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-25T00:33:00Z",
