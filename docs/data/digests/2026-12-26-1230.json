@@ -1,0 +1,122 @@
+{
+  "edition": "2026-12-26-1230",
+  "edition_label": "26 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T04:34:36Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "Foreign acquisitions of Japanese companies reach a record ¥8tn as investors steer away from China",
+      "summary": "Foreign buyers' acquisitions of Japanese companies have reached a record high of about ¥8 trillion, a Japanese report says. The report ties the rise to investment money avoiding China and flowing into Japan instead.",
+      "why_it_matters": "The record volume signals that capital which once would have targeted China is increasingly landing in Japan, a trend likely to keep lifting valuations and competition for domestic targets.",
+      "summary_ja": "外資による日本企業の買収額が過去最高の約8兆円に達したと報じられた。中国を敵运する投資マネーの受け皆として日本が選ばれている構図だという。",
+      "why_it_matters_ja": "過去最高の買収規模は、本来中国に向かっていた資金が日本にシフトしていることを示す。国内企業の評価額と買収競争が今後さらに強まる可能性がある。",
+      "status": "new",
+      "prev": null,
+      "key": "foreign-ma-japan-record-8tn",
+      "ids": [
+        "3ce6abea591b24"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "HK/CN",
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tUG5sSElkNlBMTHFZNVljdVFsaDRkSDAzdUVXTEQwZTI2YWoyU0ltVlZGcXY3R0twUFg0bHVhYlJ3SG5uVUlocnR1SWxaaTRMRzE2VXhRb3ZiV2U1TnZDS2J1X3RTa0lpYV9Kdw?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Honda replaces CEO after posting first annual net loss as a listed company, on $2.6bn EV hit",
+      "summary": "Honda has replaced its chief executive after the carmaker posted a $2.6 billion loss tied to its electric-vehicle business. It is the company's first full-year net loss since becoming a listed company.",
+      "why_it_matters": "A leadership change driven by a large EV loss is a rare rupture at one of Japan's largest listed automakers, and will be watched for signs of how the new CEO reshapes Honda's EV strategy.",
+      "summary_ja": "ホンダがEV事業で26億ドルの損失を計上したのを受け、社長を交代した。上場企業となって以来初めてとなる通期での最終赤字だった。",
+      "why_it_matters_ja": "大手自動車メーカーでEV損失を理由とするトップ交代は異例の事态であり、新体制がEV戦略をどう見直すかが注目される。",
+      "status": "new",
+      "prev": null,
+      "key": "honda-ceo-replacement-ev-loss",
+      "ids": [
+        "cd89d212c1babc"
+      ],
+      "categories": [],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Industrials"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/honda-replaces-ceo-following-us2-6-billion-loss-electric-cars"
+        }
+      ]
+    },
+    {
+      "headline": "Yaruki Switch Group completes full acquisition of 'Suma-ryu' study-abroad operator, names Yoko Nakai chairman",
+      "summary": "Yaruki Switch Group Holdings has completed the acquisition of all shares in the operator of 'Suma-ryu,' a study-abroad service brand. Yoko Nakai has been named chairman of the acquired company.",
+      "why_it_matters": "The completed buyout extends Yaruki Switch's push beyond its core after-school tutoring business into study-abroad services, adding an adjacent education brand to its portfolio.",
+      "summary_ja": "やる気スイッチグループホールディングスが、留学サービス「スマ留」の運営会社の全株式取得を完了した。買収した会社の会長には中井陽子氏が就任する。",
+      "why_it_matters_ja": "学習塔を中核とするやる気スイッチが留学サービスに参入したことは、教育関連事業領域を隣接領域へ広げる動きの一例となる。",
+      "status": "new",
+      "prev": null,
+      "key": "yarukiswitch-sumaryu-acquisition",
+      "ids": [
+        "0ba501863563e6"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50c2s0b0ktZDBwU000SVpOZlBfZ0tZR0Y0VlhBaGdIU0U1VU42Q3padGdTdU1Cc1B5dWZMeFRteEl4T2NhNkFOZ2M1MkU2bmp2VkE?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Fukushima's Kyowa Protec buys Hamamatsu caterer Mikasa, taking it as a wholly-owned subsidiary",
+      "summary": "Kyowa Protec, based in Fukushima, has acquired Hamamatsu-based Mikasa and made it a wholly-owned subsidiary. The companies say the deal is aimed at strengthening their catering operations.",
+      "why_it_matters": "The bolt-on adds regional catering capacity for Kyowa Protec, part of a steady run of small, strategic roll-ups among Japanese food-service operators.",
+      "summary_ja": "福島のキョワプロテックが、浜松のミカサを買収し完全子会社化した。両社はケータリング業務の強化を狙いとしている。",
+      "why_it_matters_ja": "規模は小さいが、地域内ボルトオン買収の一例であり、日本の給食・ケータリング業界で続く小規模再編の一例となる。",
+      "status": "new",
+      "prev": null,
+      "key": "kyowaprotec-mikasa-acquisition",
+      "ids": [
+        "63c72089357308",
+        "f0afec7902ef61"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpTEFUZlpXdnhJWThXOUtENXYzeHZUQk1uVzQ3TmxSS3Z6c1RrZVpzM3BXblk5VDRSenFJUU5EelVlOFhyZDBFamVHX1VlbzBnZHc2T0ltb2xGZktBZkFvV3Bza25xWmVx?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XX3dKeElyWFhtS2dmYVNxMFM4SG8wYW5CWU5IcWU0cUZFVjUzRVlfc21VZ2plNUlrUjFIVzd4VTE3LXRHdDRMcXJ0UTBZQzg?oc=5"
+        }
+      ]
+    }
+  ]
+}

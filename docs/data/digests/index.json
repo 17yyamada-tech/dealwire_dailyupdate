@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-26-1230",
+      "label": "26 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-26T04:34:36Z",
+      "items": 4,
+      "headlines": [
+        "Foreign acquisitions of Japanese companies reach a record ¥8tn as investors steer away from China",
+        "Honda replaces CEO after posting first annual net loss as a listed company, on $2.6bn EV hit",
+        "Yaruki Switch Group completes full acquisition of 'Suma-ryu' study-abroad operator, names Yoko Nakai chairman"
+      ]
+    },
+    {
       "id": "2026-12-26-0830",
       "label": "26 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-26T00:34:43Z",
