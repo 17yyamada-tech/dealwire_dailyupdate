@@ -4,19 +4,19 @@
   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HQWozdFU2NHdnUjV0dm9xS1NqeEZWelRXQ0YwcXMtUEF6Sm1BTDBtRDZwUGowdnlCSGtKOTBVYXVKN253aF9naGNZWU1QZ05lUHdRVGR3aUZjcl9NdnZFVEZIcDdONlVIR25NejZoN3o4T2FDNC1V0gF8QVVfeXFMTktFcXBZNlRPNUxGWjYyRkVTMGNBcTlYVjc3LTlvZHA2b2dwaHV2QnVrZFdUdk1TM0VEdGo1Qy1xaHNqa3hFWEpUMkR3eV9DREZWMzFZZW9hTWFxVEJDR014M0tBbW5LamJBMmw4VGtqV3NtYVBVY3k0WHFSTA?oc=5",
   "source": "Japan M&A",
   "published": "2026-09-25T20:21:58Z",
-  "checked_at": "2026-12-25T07:51:27Z",
+  "checked_at": "2026-12-26T00:56:59Z",
   "status": {
-    "as_of": "2026-12-06",
-    "text": "Unsettled: CVC has withdrawn from its ¥500bn+ take-private bid for Kobayashi (Dec 3); partner NSSK is seeking a new co-investor, as top shareholder Oasis continues pushing for open, competitive bidding.",
-    "text_ja": "CVCは12月3日、5000億円超の小林製薬非公開化案から撤退。NSSKは新たな提携先を探す。筆頭株主オアシスは依然、競争的な公開入札を求める。",
+    "as_of": "2026-12-26",
+    "text": "NSSK advanced solo after CVC's exit: on Dec 24 it agreed to buy an 11.89% founding-family stake at ¥7,500/share, lifting its cooperation ratio to ~27.29%, and may launch a tender offer within about three months.",
+    "text_ja": "CVC撤退後、NSSKは単独で前進。。12月24日、創業家株1株7500円で取得合意し、協力比率は約27.29％に上昇。数カ月内にTOBも検討するとみられる。",
     "refs": [
       {
         "list": "since",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-03/cvc-said-to-exit-kobayashi-buyout-plan-nssk-seeks-partner"
+        "url": "https://www.media-ir.com/news/?p=192668"
       },
       {
         "list": "since",
-        "url": "https://www.bloomberg.com/news/articles/2026-10-15/oasis-urges-competition-in-bids-for-scandal-tainted-kobayashi"
+        "url": "https://www.bloomberg.com/news/articles/2026-12-03/cvc-said-to-exit-kobayashi-buyout-plan-nssk-seeks-partner"
       }
     ]
   },
@@ -63,6 +63,14 @@
     }
   ],
   "since": [
+    {
+      "date": "2026-12-24",
+      "headline": "NSSK agrees to buy 11.89% of Kobayashi Pharmaceutical from founding family at ¥7,500/share",
+      "summary": "An NSSK-affiliated entity agreed to acquire roughly 11.89% of Kobayashi Pharmaceutical's voting rights (about 8.82 million shares) from founding-family shareholders at ¥7,500 per share in an off-market deal worth about ¥66.2 billion, settling December 28, 2026. NSSK also signed a cooperation agreement with founding-family members, raising the combined cooperation ratio to about 27.29%, and said it may launch a tender offer within roughly three months once financing and approvals are in place, though no tender price or firm timeline has been set.",
+      "summary_ja": "NSSK系の主体が小林製薬の議決権ベース約11.89％（約882万株）を創業家株主から1株7500円、総額約662億円で相対取得することに合意した。決済は12月28日。創業家との協力契約も締結し、協力比率は合計約27.29％となる見込み。資金調達や許認可が整えば数カ月程度でTOBに踏み切る可能性もあるとされるが、価格や時期は未定のままである。",
+      "source": "Media-IR",
+      "url": "https://www.media-ir.com/news/?p=192668"
+    },
     {
       "date": "2026-12-03",
       "headline": "CVC Capital exits Kobayashi Pharmaceutical take-private bid; NSSK searches for new partner",

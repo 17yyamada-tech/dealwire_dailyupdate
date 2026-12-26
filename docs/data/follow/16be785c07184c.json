@@ -4,19 +4,19 @@
   "link": "https://www.channelnewsasia.com/business/goldman-apollo-seek-buyers-40-billion-spacex-ai-chip-deal-bloomberg-news-reports-6525526",
   "source": "CNA Business",
   "published": "2026-11-04T21:54:23Z",
-  "checked_at": "2026-12-25T07:51:27Z",
+  "checked_at": "2026-12-26T00:56:59Z",
   "status": {
-    "as_of": "2026-12-10",
-    "text": "SpaceX signed a definitive up-to-$51.3bn Apollo GPU lease (Dec 1, disclosed Dec 4) with ~$43.6bn financed at ~8.28%, building on the $44bn Apollo-Goldman notes priced Nov 20.",
-    "text_ja": "スペースXは12月1日、アポロ系事業体とGPUリース契約(上限約513億ドル)に署名し12月4日に開示。融資額約436億ドル、利率約8.28%、11月の440億ドル債券に続く動き。",
+    "as_of": "2026-12-26",
+    "text": "SpaceX is on track to spend ~$250bn on Nvidia chips in 2027 (about a third of Nvidia's projected sales), per NYT (Dec 23), atop its up-to-$51.3bn Apollo GPU lease signed Dec 1.",
+    "text_ja": "スペースXは2027年、エヌビディア製チップに約2500億ドル(予想売上の約3分の1)を支出する見通しとNYT報道。最大513億ドルのGPUリースに続く。",
     "refs": [
       {
         "list": "since",
-        "url": "https://247wallst.com/investing/2026/12/05/spacex-signs-a-gpu-lease-for-up-to-51-3-billion-in-ai-chips/"
+        "url": "https://tribune.com.pk/story/2647097/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report"
       },
       {
         "list": "since",
-        "url": "https://apollo.com/insights-news/pressreleases/2026/11/apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing-3407671"
+        "url": "https://247wallst.com/investing/2026/12/05/spacex-signs-a-gpu-lease-for-up-to-51-3-billion-in-ai-chips/"
       }
     ]
   },
@@ -47,6 +47,14 @@
     }
   ],
   "since": [
+    {
+      "date": "2026-12-23",
+      "headline": "SpaceX reportedly on track to buy ~$250bn of Nvidia chips in 2027, becoming Nvidia's largest customer",
+      "summary": "The New York Times reported, cited by multiple outlets, that SpaceX is on track to spend roughly $250 billion on Nvidia AI chips in 2027, nearly a third of Nvidia's projected 2027 sales, citing a person familiar with Nvidia's finances who called SpaceX Nvidia's largest customer; the report said Nvidia had given SpaceX discounts and in some cases earlier component access, which Nvidia partly disputed.",
+      "summary_ja": "ニューヨーク・タイムズの報道（他紙も引用）によれば、スペースXは2027年にエヌビディア製 AIチップを約2500億ドル購入する見通しで、これはエヌビディアの2027年予想売上高の約3分の1に相当し、スペースXは同社最大の顧客になるとされる。値引きや部品への優先アクセスがあったとも報じられたが、エヌビディアは一部を否定した。",
+      "source": "New York Times (via Express Tribune and others)",
+      "url": "https://tribune.com.pk/story/2647097/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report"
+    },
     {
       "date": "2026-12-01",
       "headline": "SpaceX signs definitive $51.3bn Apollo GPU lease at 8.28%, financed cost ~$43.6bn, 15% upfront per tranche",
