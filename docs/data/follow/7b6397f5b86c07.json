@@ -4,19 +4,19 @@
   "link": "https://www.businesstimes.com.sg/companies-markets/us-dollar-dips-oil-eases-yen-jumps-japan-remarks",
   "source": "The Business Times",
   "published": "2026-09-27T13:31:03Z",
-  "checked_at": "2026-12-27T04:52:04Z",
+  "checked_at": "2026-12-27T07:46:00Z",
   "status": {
-    "as_of": "2026-12-25",
-    "text": "BOJ's Dec 18 hike to 1.5% left yen weak; USD/JPY hit 161.95 on Dec 23 as hot US core PCE inflation data boosted Fed-hike bets, easing near 162 on intervention caution.",
-    "text_ja": "日銀は12月18日に1.5%へ利上げ。12月23日、米コアPCE急伸でFRB利上げ観測が強まりドル円は161.95円まで上昇も、162円手前で介入警戒から伸び悩んだ。",
+    "as_of": "2026-12-27",
+    "text": "BOJ's Dec 18 hike to 1.5% left yen weak; Dec 24 US Q3 GDP data (4.3% annualized) lifted Fed January-hike odds to 86.1%, keeping USD/JPY near 162 amid intervention caution.",
+    "text_ja": "日銀は12月18日に1.5%へ利上げも円安継続。12月24日の米Q3GDP確定値(年率4.3%)で1月利上げ観測が86.1%に上昇し、ドル円は介入警戒の中162円付近で推移。",
     "refs": [
       {
         "list": "since",
-        "url": "https://www.zaikei.co.jp/article/20261224/884084.html"
+        "url": "https://www.fxstreet.com/news/japanese-yen-dips-towards-16200-as-us-data-backs-fed-tightening-bets-202612241132"
       },
       {
         "list": "since",
-        "url": "https://www.fxstreet.com/analysis/the-boj-hiked-to-15-and-usd-jpy-moved-just-63-pips-heres-why-the-yen-didnt-rally-202612181403"
+        "url": "https://www.zaikei.co.jp/article/20261224/884084.html"
       }
     ]
   },
@@ -87,6 +87,14 @@
     }
   ],
   "since": [
+    {
+      "date": "2026-12-24",
+      "headline": "USD/JPY holds near 161.75 in early Asian trade as hot US Q3 GDP, inflation data lift Fed January-hike odds to 86.1%",
+      "summary": "USD/JPY traded around 161.75 in early Asian hours on Dec 24, 2026, after the final US Q3 GDP reading was confirmed at a 4.3% annualized pace and other hot inflation data raised the odds of a Fed rate hike in January 2027; fed funds futures priced an 86.1% probability of a January hike, up from about 83% before the data, with Christmas-thinned trading seen as a risk window for possible Japanese intervention.",
+      "summary_ja": "2026年12月24日のアジア早朝取引でドル円は161.75円近辺で推移した。米7-9月期GDP確定値が年率4.3%と確認されたほか、強いインフレ指標を受け27年1月のFRB利上げ観測が強まり、FF先物市場は利上げ確率を発表前の約83%から86.1%に引き上げた。クリスマスで薄商いとなる中、日本当局による介入への警戒も意識された。",
+      "source": "FXStreet",
+      "url": "https://www.fxstreet.com/news/japanese-yen-dips-towards-16200-as-us-data-backs-fed-tightening-bets-202612241132"
+    },
     {
       "date": "2026-12-23",
       "headline": "USD/JPY jumps to 161.95 as hot US core PCE inflation hits three-year high, pulls back near 162 on intervention caution",
@@ -318,14 +326,6 @@
       "summary_ja": "財務省は11月9日、7月30日の円買い介入が過去最大の7入88〉5756億円だったと公表し、4月30日の6入82〉7787億円を超えた。同日の資料では、7月31日の日米協調介入が5入55〉5523億円、8月3日が1入87〉1714億円だったことも示された。",
       "source": "Reuters (via Newsweek Japan)",
       "url": "https://www.newsweekjapan.jp/articles/-/339419"
-    },
-    {
-      "date": "2026-11-02",
-      "headline": "Katayama says Japan-US joint FX statement 'remains alive', warns against disorderly yen moves as yen slips toward 158",
-      "summary": "Finance Minister Katayama said the joint Japan-US FX statement remains in force and that Tokyo would act against disorderly moves, after the yen weakened toward 158 per dollar on Nov 2, ending a three-day winning streak despite the renewed verbal warning.",
-      "summary_ja": "片山財務相は、日米の共同為替声明は「生きている」として無秩序な円相場の動きには対応すると警告したが、円は11月2日に1ドル=158円近辺まで下落し、3日続いた上昇の流れが止まった。",
-      "source": "InvestingLive",
-      "url": "https://investinglive.com/forex/japan-s-katayama-says-us-japan-fx-statement-alive-warns-on-disorderly-yen-moves/"
     }
   ]
 }
