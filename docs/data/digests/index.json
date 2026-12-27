@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-27-1230",
+      "label": "27 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-27T04:36:34Z",
+      "items": 5,
+      "headlines": [
+        "Mastercard agrees to buy crypto infrastructure firm BVNK for $1.8bn, in year's largest digital-asset M&A deal",
+        "SK Hynix starts HBM4E AI memory chip production, moving ahead of Samsung in next-generation memory race",
+        "Livin Technologies takes real-estate brokerage E-TRUST as a wholly owned subsidiary"
+      ]
+    },
+    {
       "id": "2026-12-27-0830",
       "label": "27 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-27T00:31:00Z",

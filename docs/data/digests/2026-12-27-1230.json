@@ -1,0 +1,148 @@
+{
+  "edition": "2026-12-27-1230",
+  "edition_label": "27 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T04:36:34Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "Mastercard agrees to buy crypto infrastructure firm BVNK for $1.8bn, in year's largest digital-asset M&A deal",
+      "summary": "Mastercard has agreed to acquire stablecoin and crypto-payments infrastructure provider BVNK for $1.8 billion, according to new reporting, in what is described as the largest merger-and-acquisition deal in the digital-asset sector so far this year.",
+      "why_it_matters": "A major card network paying $1.8bn for crypto-payments infrastructure signals that mainstream financial incumbents are now willing to make top-of-market bets on stablecoin rails rather than build them in-house.",
+      "summary_ja": "Mastercardがステーブルコイン・暗号資産決済インフラを手がけるBVNKを18億ドルで買収することに合意したと新たに報じられた。今年の仮想資産分野におけるM&Aとしては最大規模とされる。",
+      "why_it_matters_ja": "大手カードネットワークが暗号資産決済インフラに18億ドルを投じたことは、既存の金融大手が自前開発ではなくステーブルコイン基盤そのものに市場最高水準の金額を賭け始めたことを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "mastercard-bvnk-acquisition",
+      "ids": [
+        "378b938055f459"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hdmk0ejJ4aW12RXU1eWY2SUZWWFN6ZFM5YXZUa0x0dVk1SzRmb1M0d05GTzUwQWxmV3pRQUd3dDJkME9DMFNTOThRWTJkYmZ3cUlaQzdMMWlzZUg3elBMUHktTXVkYmszZEJOcVNMRlp2elVf?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "SK Hynix starts HBM4E AI memory chip production, moving ahead of Samsung in next-generation memory race",
+      "summary": "SK Hynix has started production of its next-generation HBM4E memory chips, according to new reporting, as rival Samsung works to close the gap. SK Hynix, a key memory supplier to Nvidia, says the HBM4E chips will let AI processors handle complex workloads faster and more efficiently.",
+      "why_it_matters": "Being first to volume production of the next HBM generation lets SK Hynix defend pricing and allocation with AI-chip customers at a moment when Samsung is racing to catch up, a lead that will shape memory supply contracts across the AI buildout.",
+      "summary_ja": "SK Hynixが次世代HBM4Eメモリチップの生産を開始したと新たに報じられた。サムスンが追い上げを図る中での先行となる。Nvidiaにメモリを供給するSK Hynixは、HBM4EチップによりAIプロセッサーが複雑な処理をより速く効率的にこなせるようになるとしている。",
+      "why_it_matters_ja": "次世代HBMの量産を先行させることで、サムスンが追い上げる局面でもAIチップ顧客との価格・供給配分交渉において優位に立てる。この先行度合いが、AI関連投資全体におけるメモリ供給契約のあり方を左右することになる。",
+      "status": "new",
+      "prev": null,
+      "key": "skhynix-hbm4e-production",
+      "ids": [
+        "57854b16cda1d5",
+        "d08725f61adf61"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946"
+        },
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/sk-hynix-starts-making-next-generation-ai-memory-chips-samsung-closes"
+        }
+      ],
+      "categories": [],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "AI & Semis",
+        "TMT"
+      ]
+    },
+    {
+      "headline": "Livin Technologies takes real-estate brokerage E-TRUST as a wholly owned subsidiary",
+      "summary": "Livin Technologies has made real estate sales and brokerage firm E-TRUST a wholly owned subsidiary, according to new reporting.",
+      "why_it_matters": "Folding a brokerage directly into Livin Technologies' platform points to continued consolidation among Japan's smaller property-transaction and agency businesses.",
+      "summary_ja": "リビン・テクノロジーズが不動産売買・仲介を手がけるE-TRUSTを完全子会社化したと新たに報じられた。",
+      "why_it_matters_ja": "仲介会社を自社プラットフォームに直接取り込む今回の動きは、日本の中小規模の不動産売買・仲介事業者の間で統合が続いていることを示している。",
+      "status": "new",
+      "prev": null,
+      "key": "livintech-etrust-subsidiary",
+      "ids": [
+        "868b5371968ae6"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1aG91M24zUngwOUN2R3UtZFI0aUVrZnlkUW9ROXRGRjVyMldHMTJqQzNvd29iMnNYaUVtVGFEVExNaUszOWJWd1U2UVFVVGFRSFBlVTctaTJhZXJyY25v?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Real Estate"
+      ]
+    },
+    {
+      "headline": "Lester takes semiconductor sales firm Toshiba Device as a subsidiary",
+      "summary": "Lester has made Toshiba Device, a semiconductor sales company, its subsidiary, according to new reporting.",
+      "why_it_matters": "The deal adds a dedicated chip-sales channel to Lester's business, part of a broader pattern of smaller players consolidating around Japan's semiconductor distribution chain.",
+      "summary_ja": "レスターが半導体販売会社の東芝デバイスを子会社化したと新たに報じられた。",
+      "why_it_matters_ja": "半導体専門の販売チャネルを取り込む今回の買収は、日本の半導体流通網をめぐり中小事業者の統合が進む動きの一例といえる。",
+      "status": "new",
+      "prev": null,
+      "key": "lester-toshibadevice-subsidiary",
+      "ids": [
+        "cf67280e4a7dcc"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YVGhVbWpuRzJES0VPSFQzT19CSHpJd3M0c2U1bi1RWlN1VXdIQUNwcDdXdGhoSHJneGc1ZGYtVi1kN1Y5SnRqQmJhX2ZJelVxRElhS0p4cS1CNFZRVklj?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis"
+      ]
+    },
+    {
+      "headline": "Gifu Zoen becomes wholly owned subsidiary of Sekisui House affiliate as it targets becoming Japan's top landscaping firm",
+      "summary": "Landscaping company Gifu Zoen has become a wholly owned subsidiary of homebuilder Sekisui House, with Gifu Zoen chairman Tatsuhiro Oguri discussing the aim behind the move as part of a push to become Japan's leading landscaping company, according to new reporting.",
+      "why_it_matters": "A homebuilder absorbing a landscaping specialist points to continued roll-up of smaller trade contractors into larger housing-related groups in Japan.",
+      "summary_ja": "造園会社の岐阜造園が積水ハウスの完全子会社となったと新たに報じられた。岐阜造園の小栗達弘会長は、日本一の造園会社を目指す取り組みの一環として今回の子会社化の狙いを語っている。",
+      "why_it_matters_ja": "住宅会社の傘下に造園専門会社が入る今回の動きは、日本国内で住宅関連の小規模専門工事業者の統合が続いていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "gifuzoen-sekisuihouse-subsidiary",
+      "ids": [
+        "d2384d955ff6dc"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VQmlRR1Y3dHdUenBUNEl3OFJsQVVidkU3bVBBemFSU3JETFhZd1didFJya1Q1dGFaclR1d0YwN2xCcXpjMkthQWQ1MHgtVjF3MW94NnB3?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}
