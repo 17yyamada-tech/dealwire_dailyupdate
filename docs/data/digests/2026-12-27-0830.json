@@ -1,0 +1,97 @@
+{
+  "edition": "2026-12-27-0830",
+  "edition_label": "27 Dec 2026 · 08:30 SGT",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T00:31:00Z",
+  "reading_minutes": 1,
+  "items": [
+    {
+      "headline": "TV Iwate and Iwate Menkoi TV set sights on eventual full merger after holding-company tie-up",
+      "summary": "TV Iwate and Iwate Menkoi TV, which agreed in December to integrate management under a joint holding company, are now also looking at fully merging into a single company within a few years, according to new reporting on the tie-up. The two commercial broadcasters, formerly rivals in the same Iwate prefecture market, are now described as having a cooperative rather than competitive relationship.",
+      "why_it_matters": "A deeper, eventual full merger would go beyond the holding-company structure already announced and could set a precedent for how far regulators let same-market broadcasters consolidate as regional advertising revenue shrinks.",
+      "summary_ja": "経営統合に向けて持株会社設立に合意したテレビ岩手と岩手めんこいテレビについて、新たな報道では数年後をめどに完全に一体の会社となる可能性も視野に入っていると伝えられた。同一市場で競合してきた両局は、現在は競争関係ではなく協力関係にあるとされる。",
+      "why_it_matters_ja": "持株会社化にとどまらず将来的な一社化まで視野に入れば、既発表の統合計画を一段と踏み込んだ形となり、広告収入が細る地方局の経営統合をどこまで認めるかという当局の姿勢を試す新たな論点となる。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-25-1230",
+        "index": 2
+      },
+      "key": "tviwate-menkoitv-merger",
+      "ids": [
+        "6edbe54b867ca4",
+        "278b5801b4b6e5"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyRlVJd0RIdnp5T2Z4VjZoSUhhYjhPamtqeEh3aldKd3VacFlCMGlOV29UQzZCeERaNVFWdXVkWHhJX0dxZXR0TWxNNGpGdU1NUHEtYUFsb25FckdnMmhPaFhEbkc?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WVHVQcmp0WWRjT1FhT3U3MGl4LXdDWVFSRjg4Wlh2OERuTEJXTTZtNmpDSHRDYXRtSWVxXzQ2SG5QUDRlS1BYQXJWeEx5ZEtZZ3pSdjhHUXN4SnlZUWlheVlPdjRHUE1KNVktRHo3aWVlMktDazhLaUpJbzhDS28?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "U-NEXT Holdings moves to take full control of USEN Financial, ending seven-year joint ownership with SBI Shinsei Bank",
+      "summary": "U-NEXT Holdings is moving to acquire all shares of USEN Financial, ending roughly seven years of joint ownership with SBI Shinsei Bank, according to new reporting. USEN Financial had been held jointly by the two companies since that arrangement began.",
+      "why_it_matters": "Full ownership would let U-NEXT fold USEN Financial's operations more tightly into its own platform without coordinating with an outside bank partner, a step several ageing Japanese joint ventures have taken as their original strategic rationale fades.",
+      "summary_ja": "U-NEXTホールディングスがUSEN FINANCIALの全株式取得に動いていると新たに報じられた。同社はSBI新生銀行との共同出資により、約7年にわたり両社で保有されてきた。",
+      "why_it_matters_ja": "完全子会社化が実現すれば、外部の銀行パートナーと調整せずにUSEN FINANCIALの事業をU-NEXTの基盤により深く組み込めるようになる。当初の出資の狙いが薄れた日本の合弁事業で近年みられる動きの一例である。",
+      "status": "new",
+      "prev": null,
+      "key": "unext-usen-financial-buyout",
+      "ids": [
+        "f03d73ccca884b"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OVDlnS2dXeWdZNHJoamNrMDBXMUNVbm9RZ29FYVBwbEk4cFJvQ2tRSVl6bmdiZklxSjBheHNyWExOSk9Va296VDBFU2hOOG8?oc=5"
+        }
+      ],
+      "categories": [],
+      "countries": [],
+      "sectors": [
+        "TMT",
+        "Financials"
+      ]
+    },
+    {
+      "headline": "Labor union opposition to Nippon Steel's US Steel takeover reported easing",
+      "summary": "Labor union opposition to Nippon Steel's acquisition of US Steel is easing, according to new reporting on the deal's progress. The union had previously taken a harsh stance toward the takeover.",
+      "why_it_matters": "Softer union resistance would remove one of the last points of friction around one of the most closely watched cross-border steel deals in recent years, moving it closer to a clean resolution.",
+      "summary_ja": "日本製鉄によるUSスチール買収をめぐり、労働組合の反対姿勢が和らいでいると新たに報じられた。同労組はこれまで買収に対して厳しい姿勢を示してきた。",
+      "why_it_matters_ja": "労組の抵抗が和らげば、近年最も注目を集めた国境を越えた鉄鋼業界の買収案件の一つで最後まで残っていた摩擦の一つが取り除かれ、決着に一歩近づくことになる。",
+      "status": "new",
+      "prev": null,
+      "key": "nipponsteel-ussteel-acquisition",
+      "ids": [
+        "eb03201f43a5a7"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mdGRCQ3hTRnRXejgwWDhtTFV1TmEzWXhhQnc2S1JxcnJLa3lIbXIteXJtM3pvRWdKUUl1MThXNXhSQ0hHSm5PeGM5TURPMjBXTG9iNk50eUlLVlFOdkE?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US",
+        "JP"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-27-0830",
+      "label": "27 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-27T00:31:00Z",
+      "items": 3,
+      "headlines": [
+        "TV Iwate and Iwate Menkoi TV set sights on eventual full merger after holding-company tie-up",
+        "U-NEXT Holdings moves to take full control of USEN Financial, ending seven-year joint ownership with SBI Shinsei Bank",
+        "Labor union opposition to Nippon Steel's US Steel takeover reported easing"
+      ]
+    },
+    {
       "id": "2026-12-26-1230",
       "label": "26 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-26T04:34:36Z",
