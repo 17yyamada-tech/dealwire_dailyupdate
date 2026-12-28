@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-28-0830",
+      "label": "28 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-28T00:36:20Z",
+      "items": 6,
+      "headlines": [
+        "Sumitomo Mitsui Financial Group to raise stake in India's Yes Bank above 60% with ¥800bn top-up, taking total investment past ¥1.3tn in one of Japan's largest-ever bank deals",
+        "Data-vendor Micro1 buys AI-coding startup OpenHands for more than $100m in a data-for-AI-access deal",
+        "Taiwan's Nanshan Life pays NT$6.35bn for large warehouse in Taoyuan"
+      ]
+    },
+    {
       "id": "2026-12-27-1230",
       "label": "27 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-27T04:36:34Z",
