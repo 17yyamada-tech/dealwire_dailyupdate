@@ -1,0 +1,154 @@
+{
+  "edition": "2026-12-28-1230",
+  "edition_label": "28 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T04:37:46Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "Singapore becomes first country to charge Megaspeed over alleged illegal transfer of Nvidia chips",
+      "summary": "Singapore has charged Megaspeed with conspiring to illegally transfer Nvidia-chip servers, according to reports, becoming the first country to bring criminal charges against the company in the broader chip-smuggling scandal.",
+      "why_it_matters": "The charges turn a long-running chip-smuggling scandal into a live criminal case, testing how far Singapore will go to enforce export controls on advanced AI chips passing through its jurisdiction.",
+      "summary_ja": "シンガポール当局がMegaspeedをNvidia製チップサーバーの不正な転売を共謀した容疑で起訴したと報じられた。同社をめぐるチップ密輸疑惑で刑事訴追に踏み切った国は同国が初めてとなる。",
+      "why_it_matters_ja": "長期化していたチップ密輸疑惑が実際の刑事事件へと移行したことを意味し、シンガポールが自国を経由する先端AIチップの輸出規制をどこまで厳格に執行するかが問われる。",
+      "status": "new",
+      "prev": null,
+      "key": "megaspeed-nvidia-charge",
+      "ids": [
+        "71b2f96523e0c4",
+        "eddee7f5efe7a8"
+      ],
+      "categories": [],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "AI & Semis",
+        "TMT"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers"
+        },
+        {
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "headline": "Nichirei calls Oasis's disclosure of possible tender offer 'unilateral' as stock hits record high, up 19%",
+      "summary": "Nichirei said Oasis Management's disclosure that it is considering a tender offer for the company was \"unilateral\", and that it will confirm Oasis's intentions before responding, according to new reporting. Nichirei shares jumped 19% to a record high on the news.",
+      "why_it_matters": "The public pushback from Nichirei's management against an activist investor's own disclosure signals a more contested stand-off, even as the prospect of a takeover has already driven the target's shares to a record.",
+      "summary_ja": "ニチレイは、オアシス・マネジメントが同社に対するTOBの検討を公表したことについて「一方的」だとし、オアシスの意図を確認した上で対応する考えを示したと新たに報じられた。この報道を受けニチレイ株は19%上昇し、上場来高値をつけた。",
+      "why_it_matters_ja": "アクティビストが自ら公表した内容に経営陣が公然と反発している構図であり、買収の思惑だけで対象企業の株価がすでに最高値まで押し上げられている中、対立が一段と先鋭化していることを示す。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-26-0830",
+        "index": 1
+      },
+      "key": "oasis-nichirei-tob",
+      "ids": [
+        "ede444e4dd954d",
+        "8924cbb150fdc0"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtZDFlaHhRdHFhSUYyWGJzRG9hNzFJOGx2OHB0UFhlWERuaF9VWGwtTDJILTlVdDdNRVd4X05BQnZWWnRNX05PX0M0T05XWTVQWEZEakxXX0p6ZjU5M1lRd3hDbTV3bFpEMDMzUGNB?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JUVNqMnZ3MXUxclpnTzJzTy1EOFpJODk2cGdWYi1uWU05NVFIcldwNWk5dUtUSXVYWjFKbmIxU1owa19IazRkS1BjUko4QWliTUdZN3d0aHpGN2FTOUpDZDNMbXlSeXZtOXdlcw?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Hokuto Bank to be renamed Fidea Bank as Akita Bank moves toward management integration with three northern Tohoku banks",
+      "summary": "Akita's regional banks are entering a major reorganization: Hokuto Bank will be renamed Fidea Bank, while Akita Bank is moving toward a management integration with three banks in the northern Tohoku region, according to a report. The heads of both banks discussed the outlook for the region's economy.",
+      "why_it_matters": "The moves add to a fresh wave of consolidation among Japan's regional banks, as lenders in a shrinking local economy combine to cut costs and strengthen their balance sheets.",
+      "summary_ja": "秋田の地方銀行が大きな転換点を迎えている。北都銀行は「フィデア銀行」に名称を変更し、秋田銀行は北東北の3行との経営統合に向けて動いていると報じられた。両行の頭取は地域経済の展望について語ったという。",
+      "why_it_matters_ja": "地方銀行の再編が新たな局面に入ったことを示す動きであり、縮小する地域経済の中で各行がコスト削減と財務基盤の強化を図るために統合を進めている。",
+      "status": "new",
+      "prev": null,
+      "key": "akita-banks-merger",
+      "ids": [
+        "c97f91a04ecefe"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Financials"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oRzU2UzU0SnRLcXJZdERCUzlmcHF1MTZ6eC1iSDN0SHpnY2dFNEY2RzVfaURSZ0NQcVJjMlQ5M0VtV2lsOUFRX3U5VllvbFNWOTl1X28ybHU5VWtvZmItZl9vNjlqZzFxZjNtVjRVczctY1BydWp5VlZib0RMa1k?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Nippon Steel Trading to merge with Yoko Kou Bussan and take over Santoku Seiken, expanding stainless-steel bar business",
+      "summary": "Nippon Steel Trading plans to integrate with fellow trading firm Yoko Kou Bussan and make steel processor Santoku Seiken a subsidiary, according to a report, as it expands its stainless-steel bar and rod business.",
+      "why_it_matters": "Bringing trading and processing functions together under one roof gives Nippon Steel Trading tighter control of its stainless-steel supply chain as it scales up that business.",
+      "summary_ja": "日鉄物産が、同業の陽鋼物産と統合するとともに、鋼材加工会社のサントク精研を子会社化する方針だと報じられた。ステンレス棒鋼事業の拡充が狙いだという。",
+      "why_it_matters_ja": "商社機能と加工機能を一体化することで、日鉄物産はステンレス棒鋼事業を拡大する中でサプライチェーンへの関与を強めることになる。",
+      "status": "new",
+      "prev": null,
+      "key": "nippon-steel-trading-stainless",
+      "ids": [
+        "7859b5313d1638"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xRlNpa1dsN3FpX05JYTZCSkhSRkc2aTF6NzlKNm1ZR2xJaGlLeDdUTVlmWHlldUJPZzVOUklrekpxQUpYcDNzdkJwVWliYVNibXRsb20tN3NxVDMycGZBNXNfZEg5aWhNang5bkZQSlVCcGpaaDFLeGM3SzFPOHM?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Thailand approves $400mn in new investment from Taiwan's Delta Electronics",
+      "summary": "Thailand's government has approved $400 million in new investment by Delta Electronics, according to a report, expanding the Taiwanese power-electronics maker's manufacturing presence in the country.",
+      "why_it_matters": "The approval adds to a wave of electronics-manufacturing capacity moving into Thailand, as Taiwan-based suppliers scale up Southeast Asian production amid shifting global supply chains.",
+      "summary_ja": "タイ政府が、台湾の電子機器大手デルタ・エレクトロニクスによる4億ドル規模の新規投資を承認したと報じられた。同社のタイでの製造拠点がさらに拡大することになる。",
+      "why_it_matters_ja": "台湾系メーカーがサプライチェーンの分散を背景に東南アジアでの生産能力を積み増す流れが続いており、タイへの電子機器製造投資の波が一段と強まっていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "thailand-delta-electronics-investment",
+      "ids": [
+        "9debc9b495e466"
+      ],
+      "categories": [],
+      "countries": [
+        "SEA"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/thailand-approves-400-million-in-new-investment-delta-electronics-6739096"
+        }
+      ]
+    }
+  ]
+}
