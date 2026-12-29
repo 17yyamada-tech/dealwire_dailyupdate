@@ -4,12 +4,16 @@
   "link": "https://www.channelnewsasia.com/business/spacex-tesla-merger-talks-progress-bloomberg-news-reports-6547466",
   "source": "CNA Business",
   "published": "2026-11-12T20:42:41Z",
-  "checked_at": "2026-12-29T01:00:00Z",
+  "checked_at": "2026-12-29T04:52:13Z",
   "status": {
-    "as_of": "2026-12-20",
-    "text": "Merger talks remain collapsed; Morgan Stanley's Dec 10 note says reviving them may require a $1 trillion SpaceX-Tesla valuation gap, versus roughly $490bn as of Dec 9, citing political risk into 2028.",
-    "text_ja": "合併協議は破談のまま。モルガン・スタンレーは12月10日、再開には時価総額差が最大1兆ドル必要と指摘(9日時点で約4900億ドル)、2028年大統領選まで長期化するリスクも示唆。",
+    "as_of": "2026-12-29",
+    "text": "Talks remain collapsed since Dec 7; Morgan Stanley (Dec 10) says reviving them may need a $1tn valuation gap. Wedbush's Ives (Dec 23) still expects a merger in 2027 despite the breakdown.",
+    "text_ja": "合併協議は12月7日に破談。モルガン・スタンレーは12月10日、再開には時価総額差1兆ドルが必要と指摘。ウェドブッシュのアイブス氏は12月23日、27年中の合併を予想。",
     "refs": [
+      {
+        "list": "since",
+        "url": "https://247wallst.com/investing/2026/12/23/dan-ives-raises-his-spacex-stock-price-target-to-250-and-still-expects-a-tesla-merger-in-2027/"
+      },
       {
         "list": "since",
         "url": "https://www.benzinga.com/node/64021727"
@@ -63,6 +67,14 @@
     }
   ],
   "since": [
+    {
+      "date": "2026-12-23",
+      "headline": "Wedbush's Ives raises SpaceX price target to $250, still expects a Tesla-SpaceX merger in 2027",
+      "summary": "Wedbush analyst Dan Ives raised his SpaceX price target to $250 from $225, citing Starship's first full recovery, kept an Outperform rating, and reiterated that he still expects a Tesla-SpaceX merger to happen in 2027 despite the December collapse of merger talks.",
+      "summary_ja": "ウェドブッシュのアナリスト、ダン・アイブス氏はスターシップ初の完全回収を受け、SpaceXの目標株価を225ドルから250ドルに引き上げ、アウトパフォーム評価を維持した。12月の合併協議決裂後も、2027年中にテスラとの合併が実現するとの見方を変えていない。",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/23/dan-ives-raises-his-spacex-stock-price-target-to-250-and-still-expects-a-tesla-merger-in-2027/"
+    },
     {
       "date": "2026-12-10",
       "headline": "Morgan Stanley's Jonas says reviving Tesla-SpaceX merger may need $1 trillion valuation gap, flags 2028 election risk",
