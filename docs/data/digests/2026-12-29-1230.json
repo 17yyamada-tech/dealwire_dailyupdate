@@ -1,0 +1,77 @@
+{
+  "edition": "2026-12-29-1230",
+  "edition_label": "29 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T04:35:07Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "Nichirei says cold-chain logistics outearns processed foods in response to Oasis's TOB review",
+      "summary": "Nichirei set out its view on Oasis Management's consideration of a tender offer for the company, according to Japanese reports, saying its low-temperature logistics business generates more profit than its processed-foods operations. The statement follows Oasis's move last week to become Nichirei's largest shareholder with a 10.71% voting stake.",
+      "why_it_matters": "By stressing that its highest-margin business is logistics rather than its better-known foods brand, Nichirei appears to be shaping the narrative around its own value ahead of any formal Oasis approach.",
+      "summary_ja": "ニチレイは、オアシス・マネジメントによるTOB検討について自社の見解を示し、加工食品事業よりも低温物流事業の方が利益が大きいと説明したと日本メディアが報じた。この発表は、オアシスが先週ニチレイの議決権ベースで10.71%を保有し筆頭株主となったことを受けたものだ。",
+      "why_it_matters_ja": "知名度の高い食品事業ではなく物流事業こそが最も利益率が高いと強調する姿勢は、オアシスが正式な提案を行う前に自社の企業価値に関する論点を主導しようとするニチレイの狙いを示している。",
+      "status": "update",
+      "prev": {"edition": "2026-12-28-1530", "index": 1},
+      "key": "oasis-nichirei-tob",
+      "ids": ["74a709f4e7c3d2"],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Consumer", "Industrials"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aX1NBRUtCV3JfNHBLcFlrRU9TR0FYbW9zSndQMVpoc1NJc1IwR1lPb1M4Qk12c1hYVDBZRVZuT1p6Vkl5akdVMjlRTUV4Vi1JWkU0LQ?oc=5"}
+      ]
+    },
+    {
+      "headline": "Activist investor's large shareholding in Tokyo Seimitsu sends shares up as much as 10.2%",
+      "summary": "An activist investor made a large shareholding disclosure in precision-equipment maker Tokyo Seimitsu, sending its shares up as much as 10.2% intraday, according to Japanese reports. Shares in DCM also rose in related trading, though the investor's identity and stake size were not given in the report.",
+      "why_it_matters": "The disclosure adds another large-shareholding filing to Japan's wave of activist-investor activity, even without confirmation yet of the investor's identity or intentions.",
+      "summary_ja": "物言う株主が精密機器大手の東京精密の株式を大量保有していることが開示され、同社株は一時10.2%高となったと日本メディアが報じた。関連してDCM株も上昇したが、投資家の氏名や保有比率は報道されていない。",
+      "why_it_matters_ja": "投資家の身元や意図がまだ明らかでない段階でも、大量保有報告の開示が日本で相次ぐアクティビスト関連の動きに新たな一件を加えた形だ。",
+      "status": "new",
+      "prev": null,
+      "key": "tokyo-seimitsu-activist-stake",
+      "ids": ["057c7559fdff0c"],
+      "categories": ["PE"],
+      "countries": ["JP"],
+      "sectors": ["Other"],
+      "links": [
+        {"source": "Japan PE & activists", "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMXzNJR3JJWVhzdm1NcnF6UFhSMjNQMVM1VGNLWEZLaHpRNFBrYzBPanhXVk9xQXpNWmdCOGpZNlZQdTZRQXFMajNQREh2d2E1NjZ0UVFVcTRxaFI1ZElVN29mMEduVEM4ejNJMw?oc=5"}
+      ]
+    },
+    {
+      "headline": "Kankyo Friendly Holdings extends loan deadline to 29 January for Misawa-Hosoya solar stake sale",
+      "summary": "Kankyo Friendly Holdings has extended to 29 January the loan deadline tied to its planned transfer of its equity stake in the Misawa-Hosoya solar power project, according to Japanese reports. No further terms of the transaction were disclosed.",
+      "why_it_matters": "The extension points to financing timing pressure around the renewable-asset sale, a reminder that solar-project stake transfers in Japan often depend on tightly scheduled bridge financing.",
+      "summary_ja": "環境フレンドリーホールディングスは、三沢細谷太陽光発電事業の持分譲渡に関連する融資期限を1月29日まで延長したと日本メディアが報じた。取引のその他の条件は開示されていない。",
+      "why_it_matters_ja": "今回の期限延長は、再生可能エネルギー資産の譲渡案件が融資のタイミングに左右されやすいことを示しており、日本の太陽光案件では短期のつなぎ融資の期限設定が案件進行の制約になりやすい点を物語っている。",
+      "status": "new",
+      "prev": null,
+      "key": "kankyo-friendly-misawa-hosoya-solar",
+      "ids": ["d6ccb55d955854"],
+      "categories": ["Credit", "Infra"],
+      "countries": [],
+      "sectors": ["Other"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85UVJ5TXdDbjBDNUtyOTZmM1ZLQzRoRkllMmp5dW5fN0FMbU1uNUpoSHYwei16a3RHMUQxdVVIMjFzeGNDVHM1cWtNSWp4Z0dPWlFBLVkxWTV3dEJ1YXhNRElma0ktcklxV183VjNIN3g5MmFOTG9NZ1Zibw?oc=5"}
+      ]
+    },
+    {
+      "headline": "Sockets to make social-media marketing firm chat monster a subsidiary",
+      "summary": "Sockets has moved to make chat monster, a social-media marketing company, a subsidiary, according to Japanese reports. No transaction value was disclosed.",
+      "why_it_matters": "The deal adds social-media marketing capability to Sockets' business, part of a broader pattern of Japanese technology and media firms bolting on digital-marketing units.",
+      "summary_ja": "ソケッツは、SNSマーケティング企業のchat monsterを子会社化する方針だと日本メディアが報じた。取引金額は開示されていない。",
+      "why_it_matters_ja": "今回の買収は、ソケッツの事業にSNSマーケティング機能を加えるものであり、日本のテック・メディア企業がデジタルマーケティング関連事業を取り込む動きの一例といえる。",
+      "status": "new",
+      "prev": null,
+      "key": "sockets-chatmonster-subsidiary",
+      "ids": ["b244b634e13222"],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5saWQtbFhfTk55cm1sbW1La0JtWUlsYk5vWFR2Y1lNYVo2WVptVC1pdk0zdnoxUTNlN004NzY1eEh5ZDRnVmRySGowaXpoTzJGcmZoa3JwV1FWb1VlNUxn?oc=5"}
+      ]
+    }
+  ]
+}

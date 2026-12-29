@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-29-1230",
+      "label": "29 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-29T04:35:07Z",
+      "items": 4,
+      "headlines": [
+        "Nichirei says cold-chain logistics outearns processed foods in response to Oasis's TOB review",
+        "Activist investor's large shareholding in Tokyo Seimitsu sends shares up as much as 10.2%",
+        "Kankyo Friendly Holdings extends loan deadline to 29 January for Misawa-Hosoya solar stake sale"
+      ]
+    },
+    {
       "id": "2026-12-29-0830",
       "label": "29 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-29T00:35:56Z",
