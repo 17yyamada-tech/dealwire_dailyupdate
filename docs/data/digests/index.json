@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-29-0830",
+      "label": "29 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-29T00:35:56Z",
+      "items": 6,
+      "headlines": [
+        "Oasis Management takes 5.15% stake in Namura Shipbuilding, pushes for board and dividend changes",
+        "EQT raises Kakaku.com tender price a further ¥1 to ¥3,751 in 11th increase, extends offer to 18 January",
+        "Prysmian agrees to buy TKH Group's optical-fibre business for $240m (€225m)"
+      ]
+    },
+    {
       "id": "2026-12-28-1530",
       "label": "28 Dec 2026 · 15:30 SGT",
       "generated_at": "2026-12-28T07:30:00Z",

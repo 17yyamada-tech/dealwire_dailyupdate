@@ -1,0 +1,203 @@
+{
+  "edition": "2026-12-29-0830",
+  "edition_label": "29 Dec 2026 · 08:30 SGT",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T00:35:56Z",
+  "reading_minutes": 3,
+  "items": [
+    {
+      "headline": "Oasis Management takes 5.15% stake in Namura Shipbuilding, pushes for board and dividend changes",
+      "summary": "Hong Kong-based activist fund Oasis Management has built a 5.15% stake in Namura Shipbuilding and is proposing changes to the company's board composition and dividend policy, according to Japanese media reports. The disclosure follows Oasis's separate tender-offer approaches this week at Nichirei and three J-REITs, underscoring the fund's broadening activist campaign in Japan.",
+      "why_it_matters": "Oasis is running several live activist positions in Japan simultaneously, adding pressure on boards across sectors from food processing to shipbuilding to revisit capital-return and governance practices.",
+      "summary_ja": "香港拠点のアクティビストファンド、オアシス・マネジメントが名村造船の株式5.15%を取得したと日本メディアが報じた。オアシスは取締役の構成および配当方針の変更を提案する方針だという。オアシスは今週、ニチレイおよびJリート3法人に対してもTOB検討を表明しており、日本国内でのアクティビスト活動を拡大している。",
+      "why_it_matters_ja": "オアシスは食品から造船まで複数の業種で同時にアクティビストポジションを保有しており、各社の取締役会に資本政策およびガバナンスの見直しを迫る圧力が強まっている。",
+      "status": "new",
+      "prev": null,
+      "key": "oasis-namura-shipbuilding-stake",
+      "ids": [
+        "ba88a9d3542764",
+        "5580fa692f8e86",
+        "9046d8f65e33c9"
+      ],
+      "categories": [
+        "PE",
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJWlZDdFREdzdWNzZjandoWVFabTRHT2JVUVRQZ3F2RXNqWFhnLXBsTW5rYmVCeVJJRFFwanhsam1PMl93Ukk2eTh2eHhGeFVrRkd4X05lcGZmOHB6VjJmMExPWGFoTHRScHNTVE1fV1Z0aXA5?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5YnNubi1RV2gyRE95SEg4RkduSmZ0OWRqcVBhVFpNLS00ZGZGejdqbFlnbHFmVFZjN21PeVdfYjYyYTF2T19PNmttNHJEYnN5R091aTE2amlWcEI1SjhCRg?oc=5"
+        },
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTN2E4dEhDbkFmdmI3cVFYazZ1OEo5ak1Hak10NkF6SE9yRk1xQWNsT0RKVVNiUHlLNTR5dWN5Vl9lamMxdGg0a2ZtV0tNaWRjZE1NX2xySGNnTldfVFpZQWdDN0NORDJycVRBTg?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "EQT raises Kakaku.com tender price a further ¥1 to ¥3,751 in 11th increase, extends offer to 18 January",
+      "summary": "EQT's bidding vehicle has lifted its tender-offer price for Kakaku.com by ¥1 to ¥3,751 a share, its 11th increase in the contest, and extended the offer period to 18 January. The move keeps EQT in the bidding war even as the rival LINE Yahoo camp's standing offer, raised to about ¥3,900 a share last week, remains higher.",
+      "why_it_matters": "Repeated small increments rather than a decisive jump suggest EQT is stretching out the process rather than matching LINE Yahoo's price outright, leaving the outcome of Japan's highest-profile takeover contest still open.",
+      "summary_ja": "EQT系の買付主体がカカクコムへのTOB価格を1円引き上げ3751円とし、争奪戦における11回目の引き上げとなった。公開買付期間も1月18日まで延長された。一方、LINEヤフー陣営が先週引き上げた約3900円の対抗提案は依然としてEQT側の価格を上回っている。",
+      "why_it_matters_ja": "大幅な引き上げではなく小刻みな増額を繰り返している点は、EQTがLINEヤフーの提示額に正面から対抗するのではなく、プロセスを引き延ばす戦術を取っていることを示唆しており、日本で最も注目される買収争いの行方は依然として見通せない。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-24-0830",
+        "index": 2
+      },
+      "key": "lineyahoo-eqt-kakaku-bidding-war",
+      "ids": [
+        "f8579bb25b8454",
+        "df7f58bc46e82c",
+        "c1edaa0363f460"
+      ],
+      "categories": [
+        "M&A",
+        "PE"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other",
+        "TMT"
+      ],
+      "links": [
+        {
+          "source": "Japan disclosures",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vNmY3aUd5QW1VNFBSSFJFQmJ4eDVUYWF0U05hY2M2MGRKaWNJcVlvSmk3U3VzZndJQ0JmakRBZkxlUk1LZUdWNzFyY0NFUWZ6N0F1dF90NldfX0NWbExMcHZZaXF1cVNHQ05oaW80QXFZMXdIS3hQdm9MMA?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BMjM3RlRaaVdoRWswN3RpWldVeG5oTjRMRFFSaDlMdDdGaDFtNWk5b1dWSmRxSDFkanpuMVRPYlIxckVvYnlicER5S2ZHMzY4TE11V1k5bm5BbjhZbDJWTnI3YkdzTGc?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU0NhSHJYbXlaVnpkZTZWY05WMGFRcXZ4MVZubDdlYURrT1VPVWtDZGI4V0ZIb2xJWWRKQmRySHk1OVhrVHE1dzNOVmNaR3A1QXhscmJtcTZ1bHpWMDJRcW5vSkNvN0V3RlJxUGJvaUhlU1dLWThzLW52b1RDQk5NcjdZME1DZDA?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Prysmian agrees to buy TKH Group's optical-fibre business for $240m (€225m)",
+      "summary": "Italian cable maker Prysmian has agreed to acquire TKH Group's optical-fibre business for $240m, reported as €225m in Japanese coverage. The deal adds fibre-optic manufacturing capacity to Prysmian's portfolio as data-centre and telecoms operators continue to expand network build-outs.",
+      "why_it_matters": "The acquisition extends Prysmian's position in a connectivity segment tied directly to AI-driven data-centre and grid infrastructure spending, a theme now central to infrastructure dealmaking.",
+      "summary_ja": "イタリアのケーブル大手プリズミアンが、TKHグループの光ファイバー事業を2億4000万ドル（日本側報道では2.25億ユーロ）で買収することで合意した。データセンターおよび通信事業者によるネットワーク増設が続く中、プリズミアンは光ファイバー製造能力を拡大する。",
+      "why_it_matters_ja": "今回の買収は、AI主導のデータセンターおよび送電網インフラ投資と直結する通信分野でのプリズミアンの地位を強化するものであり、インフラ分野のM&Aにおいて中心的なテーマとなっている。",
+      "status": "new",
+      "prev": null,
+      "key": "prysmian-tkh-opticalfibre-acquisition",
+      "ids": [
+        "00fff4ac80d07c",
+        "d7394c88c7b93b"
+      ],
+      "categories": [
+        "M&A",
+        "Infra"
+      ],
+      "countries": [],
+      "sectors": [
+        "Infrastructure",
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KLXRYWGJFSXEyNjlOS29XeXBlRjU0NWlMZGVPOFAwa0VpZmJobXVJdHRRS0JOVThZbm15U2RMWFNFVTkzMjlLMGQ5RXg2WHRRcGtJb2lubnZWVXpXNHZnZTVyaGYxemdYM3gyMlptMHE3dnIy?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "EigenQ completes SPAC merger with Silicon Valley Acquisition Corp, to list on Nasdaq as EIGQ",
+      "summary": "EigenQ Holdings has completed its business combination with Silicon Valley Acquisition Corp and expects to begin trading on Nasdaq under the ticker EIGQ on 29 December 2026. The company describes itself as an applied quantum technology business developing cybersecure, trusted digital infrastructure.",
+      "why_it_matters": "The listing adds a quantum-security name to the recent run of SPAC-driven public debuts, testing investor appetite for early-stage quantum and infrastructure-security plays outside traditional IPO channels.",
+      "summary_ja": "EigenQ Holdingsは、Silicon Valley Acquisition Corpとの事業統合（SPAC合併）を完了し、2026年12月29日からナスダックにティッカー「EIGQ」で売買を開始する見通しだ。同社はサイバーセキュアで信頼性の高いデジタルインフラを開発する応用量子技術企業と自らを位置付けている。",
+      "why_it_matters_ja": "今回の上場は、最近相次ぐSPAC主導の新規上場に量子セキュリティ銘柄が加わることを意味し、従来型のIPO以外の経路で初期段階の量子・インフラセキュリティ関連株に対する投資家の需要を試す材料となる。",
+      "status": "new",
+      "prev": null,
+      "key": "eigenq-spac-nasdaq-listing",
+      "ids": [
+        "7fc92ac384a086"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "TMT",
+        "Infrastructure"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/eigenq-completes-business-combination-with-silicon-valley-acquisition-corp-announces-nasdaq-trading-commencement-302975456.html"
+        }
+      ]
+    },
+    {
+      "headline": "TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say",
+      "summary": "Telecom Italia's board has dropped its review of Italy's bid to host a European Union-backed AI gigafactory, according to people familiar with the matter. The move ends TIM's consideration of a direct role in the EU-backed data-centre initiative.",
+      "why_it_matters": "TIM's retreat signals limited appetite among European telcos for committing balance-sheet capital to AI infrastructure bids, even as the EU pushes to build out sovereign AI compute capacity.",
+      "summary_ja": "テレコム・イタリア（TIM）の取締役会が、EUが支援するAIギガファクトリー誘致へのイタリアの入札に関する検討を取り下げたと、関係者が明らかにした。これにより、TIMがEU支援のデータセンター構想に直接関与する可能性は消えた。",
+      "why_it_matters_ja": "TIMの撤退は、EUが自前のAI計算基盤の構築を推進する中でも、欧州の通信会社がAIインフラ案件にバランスシート上の資本を投じることに消極的であることを示している。",
+      "status": "new",
+      "prev": null,
+      "key": "tim-italy-ai-gigafactory-bid-withdrawal",
+      "ids": [
+        "c37e426bf1b50b"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis",
+        "TMT"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-6740121"
+        }
+      ]
+    },
+    {
+      "headline": "Nagoya Railroad (Meitetsu) to make GIS firm Informatix a subsidiary, expanding aviation and information businesses",
+      "summary": "Nagoya Railroad has moved to make Informatix, a geographic-information-systems company, a subsidiary, according to Japanese media. The move is aimed at strengthening Meitetsu's aviation and information-services businesses; no transaction value was disclosed.",
+      "why_it_matters": "The deal shows a traditional Japanese rail and transport conglomerate continuing to diversify into data and information-services units to build recurring, non-rail revenue streams.",
+      "summary_ja": "名古屋鉄道（名鉄）が、地理情報システム（GIS）企業のインフォマティクスを子会社化する方針だと日本メディアが報じた。航空事業および情報事業の強化が狙いとされ、取引金額は開示されていない。",
+      "why_it_matters_ja": "伝統的な鉄道・運輸グループが、鉄道事業に依存しない安定収益源を築くため、データ・情報サービス事業への多角化を続けている姿勢を示す事例だ。",
+      "status": "new",
+      "prev": null,
+      "key": "meitetsu-informatix-subsidiary",
+      "ids": [
+        "adaa020280f257"
+      ],
+      "categories": [
+        "M&A",
+        "Infra"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMaXNra292UlNobEVQTWRwT1ZZbWh2Mk1qSFZ6NmtiQnplR0ZDZnRtNkNxQ1c5WC10Y0xCSVZtd0RQUDVSdTBRYXQyYnc1cFlPMWc?oc=5"
+        }
+      ]
+    }
+  ]
+}
