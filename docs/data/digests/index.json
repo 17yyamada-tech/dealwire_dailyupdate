@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-29-1530",
+      "label": "29 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-29T07:35:25Z",
+      "items": 5,
+      "headlines": [
+        "Tokyo Electric Power Holdings weighs going private, with Japan's government to keep majority control",
+        "Disney emerges as potential buyer for sports streamer DAZN, valued at about ¥3.3tn",
+        "PAG confirmed as top shareholder of Chinese coffee chain M Stand, valuing it at about RMB2.5bn"
+      ]
+    },
+    {
       "id": "2026-12-29-1230",
       "label": "29 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-29T04:35:07Z",
