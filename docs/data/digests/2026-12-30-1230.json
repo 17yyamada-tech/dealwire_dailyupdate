@@ -1,0 +1,144 @@
+{
+  "edition": "2026-12-30-1230",
+  "edition_label": "30 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T04:36:37Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "South Korea blocks Naver's $11bn bid for a crypto exchange operator",
+      "summary": "South Korean regulators have blocked Naver's $11 billion bid to acquire a cryptocurrency exchange operator, according to CNA. Further details on the grounds for the rejection were not included in the report.",
+      "why_it_matters": "The regulatory block signals greater scrutiny in South Korea of big tech's expansion into crypto infrastructure, a caution that strategic acquirers eyeing digital-asset platforms in the region will need to weigh.",
+      "summary_ja": "CNAの報道によると、韓国当局はネイバーによる暗号資産取引所運営会社への110億ドル規模の買収提案を差し止めた。報道では差し止めの具体的な理由までは明らかにされていない。",
+      "why_it_matters_ja": "今回の差し止めは、ビッグテック企業による暗号資産インフラへの進出に対し韓国当局がより厳格な審査姿勢を強めていることを示しており、同地域でデジタル資産プラットフォームの買収を狙う戦略的な買い手にとって考慮すべき新たなハードルとなる。",
+      "status": "new",
+      "prev": null,
+      "key": "naver-crypto-exchange-blocked",
+      "ids": [
+        "ba79ae45184bd1"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Financials"
+      ]
+    },
+    {
+      "headline": "Oracle lines up to borrow up to $16bn to fund OpenAI chip purchase, report says",
+      "summary": "Oracle is arranging to borrow as much as $16 billion to finance its purchase of OpenAI's custom \"jalapeño\" AI chips, the Information reported, according to CNA. The scale of the financing underscores how much capital Oracle is committing to secure AI chip supply.",
+      "why_it_matters": "A debt-funded chip purchase of this size shows how AI infrastructure demand is pushing hyperscalers to take on more leverage, a trend credit investors are tracking closely as chip-supply and counterparty risk builds up on balance sheets.",
+      "summary_ja": "CNAが伝えたThe Informationの報道によると、オラクルはOpenAIの独自AIチップ「ハラペーニョ」の購入資金として最大160億ドルを借り入れる方向で準備を進めている。この調達規模の大きさは、AIチップの供給を確保するためにオラクルがどれほどの資金を投じているかを示している。",
+      "why_it_matters_ja": "これほどの規模の債務による調達でAIチップを購入する動きは、AIインフラ需要の拡大がハイパースケーラーのレバレッジ拡大を促していることを示しており、チップ供給リスクや取引先リスクがバランスシート上に積み上がる中、信用投資家が注視すべき傾向だ。",
+      "status": "new",
+      "prev": null,
+      "key": "oracle-openai-chip-financing",
+      "ids": [
+        "358a27286b02c0"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis",
+        "TMT"
+      ]
+    },
+    {
+      "headline": "Bukit Sembawang buys Lee Rubber's Kallang site for S$1bn total land cost",
+      "summary": "Bukit Sembawang has bought the Lee Rubber site in Kallang at a total land cost of S$1 billion. The developer plans to build a waterfront residential project with first-storey commercial space on part of the site.",
+      "why_it_matters": "The S$1 billion price tag makes this one of Singapore's larger recent land deals, pointing to continued developer appetite for waterfront residential sites even as the market absorbs a wave of recent launches.",
+      "summary_ja": "ブキ・センバワンは、カランにあるリー・ラバーの土地を総額10億シンガポールドルで取得した。同社は敷地の一部でウォーターフロントの住宅開発を行い、1階部分に商業スペースを設ける計画だ。",
+      "why_it_matters_ja": "総額10億シンガポールドルという規模は、シンガポールにおける最近の大型地所取引の一つに数えられ、足元で住宅供給が相次ぐ中でもウォーターフロント立地への開発会社の意欲が衰えていないことを示している。",
+      "status": "new",
+      "prev": null,
+      "key": "bukit-sembawang-lee-rubber-kallang",
+      "ids": [
+        "cc21977e7b7201"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/property/bukit-sembawang-buys-lee-rubber-kallang-site-s1-billion-total-land-cost"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Real Estate"
+      ]
+    },
+    {
+      "headline": "Indonesia's MEJA prepares Rp1.34 trillion to acquire Trimata Coal in mine buyout",
+      "summary": "MEJA is preparing Rp1.34 trillion toward a mine acquisition, moving to acquire Trimata Coal. Further terms of the transaction were not included in the headline report.",
+      "why_it_matters": "A mine purchase of this size would extend MEJA's footprint in Indonesian coal production, at a time when regional buyers continue to bet on coal assets despite the broader energy-transition push.",
+      "summary_ja": "MEJAは鉱山買収に向け、Trimata Coalの取得に向けて1兆3400億ルピアを準備している。取引条件の詳細は見出し情報には含まれていない。",
+      "why_it_matters_ja": "この規模の鉱山買収が実現すれば、エネルギー転換の流れが進む中でも地域の買い手が石炭資産に賭け続けていることを示す一例として、MEJAのインドネシア石炭生産における存在感が広がることになる。",
+      "status": "new",
+      "prev": null,
+      "key": "meja-trimata-coal-acquisition",
+      "ids": [
+        "f4ebbb6758063c"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR0RVQTREMWNBWl9zYUxJUVVTQ21KWlExcURzWWZLQnBMbklnMVRyVFMyTndIMnFjLVpSQnhFY1pQeGF0cGJzaEQ2blJ0c1pKaDhoQkFuVEp3ZFViVGVPcFA4UE5rMm5tN3JQTjRiWWZyVWNpd3luTU9GNzVHcHRxOXJISXREVHF4bW9GN3JUNEtQM1QzSlVpVUhYUkU3TFQzWFV6dVEzME9QbjdjSksw?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Energy"
+      ]
+    },
+    {
+      "headline": "Wolters Kluwer completes acquisition of AgileMD, adding AI to clinical workflow tools",
+      "summary": "Wolters Kluwer has completed its acquisition of AgileMD, embedding AI into clinical workflow tools. Financial terms of the deal were not disclosed in the report.",
+      "why_it_matters": "The deal adds AI-driven clinical-decision tooling to Wolters Kluwer's health business, part of a broader push by established health-information providers to acquire AI capability rather than build it in-house.",
+      "summary_ja": "Wolters KluwerはAgileMDの買収を完了し、臨床ワークフローツールにAIを組み込んだ。取引の財務条件は報道では開示されていない。",
+      "why_it_matters_ja": "今回の買収により、Wolters Kluwerのヘルスケア事業にAIを活用した臨床意思決定支援ツールが加わる。これは、既存のヘルスケア情報プロバイダーが自社開発ではなく買収によってAI機能を取り込もうとする、より広い動きの一端である。",
+      "status": "new",
+      "prev": null,
+      "key": "wolters-kluwer-agilemd-acquisition",
+      "ids": [
+        "b542f048a2252e"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVWl4QW44SC1KRTRheU81LWpuaWYwbEtnYm40aldwdWFrbV9yeWdOaFA5d2x4VHBieml1bFpEVU5hV0pUWmdtdWdaYXVvM2Q0dU1fdmV5SG9Lb2hYY2pMamNJdlNpRmZlbzdxMjcwYXdPM0lEaWRGOWlVQkUydDZvcjhYaEVLaGwxekpOcm5BcEFoVEs4aExQcw?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis",
+        "TMT"
+      ]
+    }
+  ]
+}
