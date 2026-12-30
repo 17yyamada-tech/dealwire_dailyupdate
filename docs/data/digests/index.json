@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-30-0830",
+      "label": "30 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-30T00:34:57Z",
+      "items": 10,
+      "headlines": [
+        "Watami's ¥23.8bn MBO tender offer succeeds, Watanabe family's stake rises to 70.75% as Suntory reinvests",
+        "Orix buys all shares of 305-store capsule-toy chain Toshin, its second such deal after Lulu Ark",
+        "AstraZeneca to acquire Rhythm for about KRW16tn, triggering cut in LG Chem's royalty to 1%"
+      ]
+    },
+    {
       "id": "2026-12-29-1530",
       "label": "29 Dec 2026 · 15:30 SGT",
       "generated_at": "2026-12-29T07:35:25Z",
