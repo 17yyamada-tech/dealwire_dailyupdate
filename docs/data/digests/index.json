@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-30-1530",
+      "label": "30 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-30T07:37:50Z",
+      "items": 4,
+      "headlines": [
+        "Wemade's Chinese-capital buyout completes; founder Park Kwang-ho exits after 26 years",
+        "CVA Innovation, XTX Technology shares jump in first-day Hong Kong listing debuts",
+        "Unichem shares surge 21% on report of about ₩86bn deal for US robotic tactile-sensor maker"
+      ]
+    },
+    {
       "id": "2026-12-30-1230",
       "label": "30 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-30T04:36:37Z",
