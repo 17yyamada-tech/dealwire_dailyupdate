@@ -1,0 +1,150 @@
+{
+  "edition": "2026-12-31-1530",
+  "edition_label": "31 Dec 2026 · 15:30 SGT",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T07:35:10Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "Seoul's antitrust watchdog formally bans Naver's bid for Dunamu, operator of crypto exchange Upbit",
+      "summary": "South Korea's Fair Trade Commission has formally prohibited Naver's attempted acquisition of Dunamu, the operator of crypto exchange Upbit, according to Japan M&A. The ruling names the regulator and the target company behind the $11bn bid that was reported as blocked days earlier.",
+      "why_it_matters": "The named decision confirms the scope of Seoul's crackdown on big-tech expansion into crypto infrastructure, a precedent strategic acquirers eyeing Asian digital-asset platforms will need to factor into deal timelines.",
+      "summary_ja": "韓国公正取引委員会は、ネイバーによる暗号資産取引所アップビット運営会社Dunamu買収の試みを正式に禁止したと、Japan M&Aが報じた。この決定は、数日前に差し止めが報じられていた110億ドル規模の買収提案について、規制当局名と対象企業名を明らかにするものだ。",
+      "why_it_matters_ja": "名指しでの決定は、ビッグテックによる暗号資産インフラ進出に対するソウル当局の取り締まり範囲を裏付けるものであり、アジアのデジタル資産プラットフォーム買収を狙う戦略的買い手は、この判断を今後の取引スケジュールに織り込む必要がある。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-30-1230",
+        "index": 0
+      },
+      "key": "naver-crypto-exchange-blocked",
+      "ids": [
+        "8fb1727f387bd5",
+        "09e91c0a2a4526"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Financials",
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTlNBRnY0YjRfS3Fqb0FsWEZrZHpBUUgxSm9FNHo0UUtzVVJMR3djX2Ffa0RQLTN0LXIydjRteTVJOFNJRzhEOGZ2OEtjRHd2TEVGMkRRVzBPWHpjRVJLajQwQ2N0X3RlQV9vbUdjM0RwQUNaTHFQRVgwQThBVUFCQQ?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EWk1rMHB2Ykx0LVJFTnlucEhfZ05XbkNWWDE3M1phR21nek5zemY3Tk0yVnZZUEdtWEwyc0o3eExOb2tBS1RzUE9qNXVZU0RVSWNVcXJGUERHVUZGcUppOVJha2Z4YXhNUDhV?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Intel in talks to acquire AI-chip startup RosaicLabs as part of Lip-Bu Tan's CPU turnaround push",
+      "summary": "Intel is reportedly in talks to acquire AI-chip startup RosaicLabs, according to Japan M&A. The approach is framed as part of chief executive Lip-Bu Tan's strategy to rebuild Intel's CPU business.",
+      "why_it_matters": "A deal would give Intel another inorganic lever in AI silicon just as rivals accelerate chip M&A, underscoring how central dealmaking has become to its turnaround plan.",
+      "summary_ja": "インテルはAIチップ新興企業RosaicLabsの買収交渉を進めていると、Japan M&Aが報じた。この買収提案は、陳立武(リップ・ブー・タン)CEOによるCPU事業再建策の一環と位置付けられている。",
+      "why_it_matters_ja": "買収が成立すれば、競合各社がチップM&Aを加速させる中でインテルにAI半導体分野での新たな外部成長の手段を与えることになり、同社の再建計画においてM&Aがいかに中心的な位置を占めているかを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "intel-rosaiclabs-ai-chip-talks",
+      "ids": [
+        "0a2b5e45a36d24"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis",
+        "TMT"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZcTMtOGhyR3pZVFVPa0U3TDdkZzZYT3pyTUN3RDZwZVREb1UtOVlrbV9uR3MzZjZfNlBTdWFxVV9LS0lmMXdmZDhhOVJpc3NmSTBKTmtTTnh4dWlSWkxIbmFidktmNDJJMnlxWU91X0Z0NkpN?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Entrust to acquire identity-security firm PlainID to tighten control over AI-agent permissions",
+      "summary": "Entrust has agreed to acquire identity-security firm PlainID, with the deal positioned to strengthen permission controls over AI agents, according to Japan M&A. Financial terms were not disclosed in the report.",
+      "why_it_matters": "The purchase adds to a wave of identity-security consolidation as enterprises rush to govern autonomous AI agents' access rights, a fast-growing niche for strategic buyers.",
+      "summary_ja": "EntrustはID管理セキュリティ企業PlainIDの買収に合意し、AIエージェントの権限管理強化を図ると、Japan M&Aが報じた。財務条件は開示されていない。",
+      "why_it_matters_ja": "企業が自律型AIエージェントのアクセス権限統制を急ぐ中、ID管理セキュリティ分野の統合が進んでおり、今回の買収はその急成長ニッチ市場における戦略的買い手の動きを示す一例となる。",
+      "status": "new",
+      "prev": null,
+      "key": "entrust-plainid-acquisition",
+      "ids": [
+        "cd42b5968345d2"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis",
+        "TMT"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQlZEQk5RZEw5UjBLMU1QQm42aXVhclQ5YWZpTFNJQzYyUHZMbFQ5YldIQ1JRN1FKVkM2N3ZEZzEtbGRLYjNVYkpWaklwVTlDNGZpZVZiVUZ2Tm9VemR3OWZ1VjdYb1poYjg3VjBuTmN4U1FDTEo2STh4dHRkWExfb3Z2Tkw?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Jimmy Choo receives acquisition approach from Nexroc Group and SVCV",
+      "summary": "Luxury shoemaker Jimmy Choo has received an acquisition proposal from Nexroc Group and SVCV, according to Japan M&A. No deal terms were disclosed in the report.",
+      "why_it_matters": "A successful approach would shift ownership of one of the few remaining independent luxury footwear brands, a sector that has drawn steady private-equity interest.",
+      "summary_ja": "高級シューズブランドのジミー チュウに、Nexroc GroupおよびSVCVから買収提案が持ちかけられたと、Japan M&Aが報じた。取引条件は明らかにされていない。",
+      "why_it_matters_ja": "提案が成立すれば、数少ない独立系高級シューズブランドの一つの経営権が移ることになり、プライベートエクイティが根強く関心を寄せてきた分野での動きとなる。",
+      "status": "new",
+      "prev": null,
+      "key": "jimmy-choo-acquisition-proposal",
+      "ids": [
+        "6c336ceb12c216"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRm5NcVNacU0zVzJ1S2xCdkJsazlXcGZsbFhsRnAwb05KQnluMlRLTm0xdllIcGljMDFaYmJKd0UtTm1qOFctMmRYMDFTOFhSTDU1a19hdjBqNXAyZmtOcXU4UDJTR2RXWWV5S1ZwU2tZV2phWFRlbFd1RTBMQjNZeEtKU285WmNqOGJFWUd3MGhLMUk1WDc4eWFoSGxSbzlRT1g3ZF91LVdPY2FOMHRmMw?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Samsung Biologics pushes back Swiss CDMO acquisition by one month",
+      "summary": "Samsung Biologics has delayed its planned acquisition of a Swiss contract development and manufacturing organisation by one month, according to Japan M&A. The report gave no reason for the delay and no new terms.",
+      "why_it_matters": "Even a short delay in a pharma-services acquisition can signal financing or regulatory friction, details dealmakers will want clarified before the revised timeline closes.",
+      "summary_ja": "サムスンバイオロジクスは、スイスの受託開発製造(CDMO)企業の買収計画を1カ月延期したと、Japan M&Aが報じた。延期の理由や新たな条件については報じられていない。",
+      "why_it_matters_ja": "製薬受託サービス分野の買収におけるわずかな延期であっても、資金調達や規制上の摩擦を示唆し得るため、ディールメーカーは修正後のスケジュールが確定する前に詳細の確認を求めるだろう。",
+      "status": "new",
+      "prev": null,
+      "key": "samsung-biologics-swiss-cdmo-delay",
+      "ids": [
+        "aa72b216d169d1"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Healthcare"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ0g3a01wT1hJZWxNdkZwUGhYbm1oekZ5cXhsemk2OTNRUHBGaDBwcHRVVUdJdlVXM0pKdDhnMHVLSmViZGg4OWRjdE1DQjRReFFkOU9uRzNZYVB0MEQ5ek44VVQ5OGMtYU51ZXpxekhObXNRa015cnpiQ2tqVmJJS9IBlAFBVV95cUxQMS0zaHdqamdaaDh4TUN5Q3Y0aTNTQW5tWHNXT2lXUHdteE4tSWZ5cEhRZzE1MXd1Y3dINnMtZXA4V0E2R3pGS195MFRYcGpwU1h4QVFZQlJza002bnZkdzFIU3otZWhGWk9LamRUUi1teGdFdnJldEx3Ui1TY1didFBnTHFmYWtpRllWRnZzaVBjaHda?oc=5"
+        }
+      ]
+    }
+  ]
+}

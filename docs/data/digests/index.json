@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-31-1530",
+      "label": "31 Dec 2026 · 15:30 SGT",
+      "generated_at": "2026-12-31T07:35:10Z",
+      "items": 5,
+      "headlines": [
+        "Seoul's antitrust watchdog formally bans Naver's bid for Dunamu, operator of crypto exchange Upbit",
+        "Intel in talks to acquire AI-chip startup RosaicLabs as part of Lip-Bu Tan's CPU turnaround push",
+        "Entrust to acquire identity-security firm PlainID to tighten control over AI-agent permissions"
+      ]
+    },
+    {
       "id": "2026-12-31-1230",
       "label": "31 Dec 2026 · 12:30 SGT",
       "generated_at": "2026-12-31T04:34:03Z",
