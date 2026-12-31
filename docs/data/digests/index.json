@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-31-0830",
+      "label": "31 Dec 2026 · 08:30 SGT",
+      "generated_at": "2026-12-31T00:39:06Z",
+      "items": 10,
+      "headlines": [
+        "SMFG confirms ¥1.3tn investment in India's Yes Bank, raising stake past 62% in record outbound bank deal",
+        "SK Hynix to spend up to $7bn on ASML DUV chipmaking tools over two years",
+        "Samsung SDI to buy out Stellantis's stake in US battery joint venture for $812mn"
+      ]
+    },
+    {
       "id": "2026-12-30-1530",
       "label": "30 Dec 2026 · 15:30 SGT",
       "generated_at": "2026-12-30T07:37:50Z",

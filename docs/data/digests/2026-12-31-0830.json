@@ -1,0 +1,313 @@
+{
+  "edition": "2026-12-31-0830",
+  "edition_label": "31 Dec 2026 · 08:30 SGT",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T00:39:06Z",
+  "reading_minutes": 5,
+  "items": [
+    {
+      "headline": "SMFG confirms ¥1.3tn investment in India's Yes Bank, raising stake past 62% in record outbound bank deal",
+      "summary": "Sumitomo Mitsui Financial Group has formally announced a further investment of up to ¥870bn (about $5.7bn) in India's Yes Bank, lifting its stake from 24.9% to more than 62% and taking total investment past ¥1.3tn, according to Japanese wire services and CNA, which described it as a record cross-border deal. SMFG will fold the stake into its Indian banking unit, completing what is described as the largest overseas acquisition ever undertaken by a Japanese bank.",
+      "why_it_matters": "The move converts what SMFG had only acknowledged as a stake-building consideration two days earlier into a finalised, majority-controlling deal, removing the uncertainty that had been weighing on its shares and underlining Japanese banks' growing appetite for Indian financial assets.",
+      "summary_ja": "三井住友フィナンシャルグループ（SMFG）は、インドのイエス銀行への追加出資（最大8700億円、約57億ドル）を正式発表した。出資比率を24.9%から62%超に引き上げ、総投資額は1兆3000億円を超える。CNAはこれを国境を越えた取引としては異例の規模だと報じた。インドの銀行拠点と合併する形で子会社化し、邦銀による海外買収として過去最大となる。",
+      "why_it_matters_ja": "2日前には出資拡大の検討を認めたにとどまっていたが、今回で過半数を握る最終合意に進んだことになる。株価の重荷となっていた不確実性が取り除かれ、インドの金融資産に対する邦銀の意欲の強さが改めて浮き彫りになった。",
+      "status": "update",
+      "prev": {
+        "edition": "2026-12-28-1530",
+        "index": 0
+      },
+      "key": "smfg-yesbank-acquisition",
+      "ids": [
+        "afc59c3162699b",
+        "d7fe5f2cf5ed71",
+        "a9ac9a0bf01503"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "JP"
+      ],
+      "sectors": [
+        "Financials",
+        "TMT"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/japans-smbc-invest-57-billion-in-indias-yes-bank-take-controlling-stake-6742986"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORWpueWpGT1g4emlyNHVkZThHYlFidkdJeDZjWHBRRTUtejJiZ09UeXZnZ3BFWmNKRzQwc2owdWtTaldMX1FzQzZGUkFwQXo4SjdUbHI2LWFfbzNpOHBmVFd1Y00tTk9jc1RFRUtEdWxMTHdaenhwci1EZHBZYmttRktla1Y2T2M?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSk9SSmw1T3lPNWtFbDloemZVeDRPM0NmQ0xVSUdwUW14YnpqbV9VX3hONUNOQWUxSFB1Y25EYVU5eU1yRDlPb1RjU1NlcVZwT1VvTE9Mcm8wVVRpakw2UTRyOG5IRjZUOXBSMHZCckFoUGhNUzlvMzQ0a2NrdVdsLXJHVk1zSnM?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "SK Hynix to spend up to $7bn on ASML DUV chipmaking tools over two years",
+      "summary": "SK Hynix has agreed to buy deep ultraviolet (DUV) lithography scanners from ASML in a deal worth $6.9bn-$7bn, valid over two years, according to CNA and The Business Times. The purchase adds lithography capacity for the South Korean memory maker.",
+      "why_it_matters": "Locking in multi-year DUV capacity at this scale signals SK Hynix expects sustained memory demand from the AI buildout to continue, and gives ASML multi-year revenue visibility even as cutting-edge EUV tools dominate headlines.",
+      "summary_ja": "SKハイニックスは、ASMLから深紫外線（DUV）露光装置を69億～70億ドル規模で購入する契約を結んだ。契約期間は2年間で、CNAおよびThe Business Timesが報じた。韓国のメモリーメーカーの露光処理能力が増強される。",
+      "why_it_matters_ja": "この規模の複数年契約を結んだことは、SKハイニックスがAI向け需要の拡大が今後も続くと見込んでいることを示す。ASMLにとっても、最先端のEUV装置が話題を集める中で複数年にわたる収益の見通しが得られる。",
+      "status": "new",
+      "prev": null,
+      "key": "sk-hynix-asml-duv-tools",
+      "ids": [
+        "35b15b2d70ce5b",
+        "533e1506806d3b"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "AI & Semis"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-6742796"
+        },
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/sk-hynix-plans-spend-us7-billion-asml-chipmaking-gear"
+        }
+      ]
+    },
+    {
+      "headline": "Samsung SDI to buy out Stellantis's stake in US battery joint venture for $812mn",
+      "summary": "Samsung SDI has agreed to buy out Stellantis's stake in their US battery joint venture for $812mn, taking full control of the plant, according to CNA. The deal hands the South Korean battery maker sole ownership of the venture's manufacturing operations.",
+      "why_it_matters": "An automaker selling out of a battery JV rather than expanding it points to Stellantis retrenching from US battery capacity as EV demand cools, leaving Samsung SDI alone to carry the capital commitment and utilisation risk.",
+      "summary_ja": "サムスンSDIは、米国の電池合弁会社におけるステランティスの持分を8億1200万ドルで買い取り、同合弁を完全子会社化することで合意した。CNAが報じた。これにより、同社は合弁事業の製造拠点を単独で保有することになる。",
+      "why_it_matters_ja": "自動車メーカーが合弁を拡大するのではなく持分を売却した格好であり、EV需要の減速を背景にステランティスが米国での電池生産能力から後退している動きを示す。設備投資負担と稼働率リスクはサムスンSDIが単独で負うことになる。",
+      "status": "new",
+      "prev": null,
+      "key": "samsung-sdi-stellantis-battery-buyout",
+      "ids": [
+        "aecd06c6581e0d",
+        "c7725df4236f31"
+      ],
+      "categories": [],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/samsung-sdi-take-full-control-us-battery-venture-stellantis-6742771"
+        },
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/stellantis-sell-us-battery-jv-stake-samsung-sdi-812-million-6742771"
+        }
+      ]
+    },
+    {
+      "headline": "American Industrial Technologies to go public via $450mn all-stock SPAC merger",
+      "summary": "American Industrial Technologies has signed a definitive merger agreement to go public on Nasdaq through an all-stock deal with SIM Acquisition Corp. I that values its equity at $450mn, according to a company release. AIT holders will receive 45 million SIMA shares at $10 each, and the combined company will be renamed AIT Group.",
+      "why_it_matters": "The deal adds to a thin but persistent pipeline of industrial SPAC mergers, testing whether public-market investors will underwrite a mid-market industrial platform at the valuation it is claiming through the combination.",
+      "summary_ja": "American Industrial Technologies（AIT）は、SIM Acquisition Corp. Iとの全株式交換によりナスダックへの上場を目指す最終合併契約を締結したと発表した。AITの株式価値は4億5000万ドルと評価される。AIT株主は1株10ドルで発行されるSIMA株4500万株を受け取り、統合後の社名はAIT Groupとなる。",
+      "why_it_matters_ja": "件数こそ少ないものの底堅く続く産業セクターのSPAC合併案件の一つであり、今回の統合で主張する評価額を公開市場の投資家が受け入れるかどうかが試される。",
+      "status": "new",
+      "prev": null,
+      "key": "ait-sim-acquisition-spac-merger",
+      "ids": [
+        "d27a9c72dcc13c"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Industrials"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/american-industrial-technologies-executes-definitive-merger-agreement-to-go-public-on-nasdaq-through-450-million-merger-with-sim-acquisition-corp-i-302976632.html"
+        }
+      ]
+    },
+    {
+      "headline": "China-focused PE firm FountainVest takes stake in coffee chain M Stand amid sector buyout wave",
+      "summary": "Private equity firm FountainVest has struck a deal for Chinese coffee chain M Stand, joining a wave of buyouts under way across China's coffee sector, according to DealStreetAsia. Terms of the transaction were not disclosed.",
+      "why_it_matters": "Sponsor capital converging on one sub-sector at the same time usually signals consolidation ahead, and a credible PE name backing M Stand adds weight to the broader bet that China's coffee chains can scale profitably.",
+      "summary_ja": "プライベートエクイティ（PE）のFountainVestは、中国のコーヒーチェーンM Standをめぐる取引をまとめた。中国のコーヒー業界で相次ぐバイアウトの波に加わった形だ。DealStreetAsiaが報じた。取引条件は明らかにされていない。",
+      "why_it_matters_ja": "一つのサブセクターにスポンサー資金が同時に集中するのは、業界再編が今後進む兆しであることが多い。信頼のおけるPEファームがM Standを支援することは、中国のコーヒーチェーンが採算を取りながら規模を拡大できるという見方に説得力を加える。",
+      "status": "new",
+      "prev": null,
+      "key": "fountainvest-mstand-coffee-buyout",
+      "ids": [
+        "4fe6a61d4d1cf8"
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Other"
+      ],
+      "links": [
+        {
+          "source": "DealStreetAsia",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdGwycTN3STRMWXN3YnRrNkxzS0RwTUJJZEdFa2hfckxHMjlUTjlPYzV6bEY4ZkVtLXpCZVNHMjJfZDB0MEJiV3RjYjRwVTNqTTVyYkFaOV9sdWtGa3dFY0o2TEw2emF2ZElNYnhBR3otZmJyME53cGpxLXVKNFVHQzN1QW5YVXJoelB5SHl3?oc=5"
+        }
+      ]
+    },
+    {
+      "headline": "Singapore's KTC Group prices IPO at S$0.53, targets S$48.3mn in net proceeds",
+      "summary": "KTC Group, a Singapore civil engineering company, has launched its IPO with 31 million shares priced at S$0.53 each, according to The Business Times. It expects to raise S$48.3mn in net proceeds for business expansion.",
+      "why_it_matters": "A domestic civil-engineering contractor coming to market shows continued appetite for small-cap Singapore listings even as broader regional IPO volumes stay muted, a read-through for bankers assessing the SGX pipeline.",
+      "summary_ja": "シンガポールの土木工事会社KTCグループは、1株0.53シンガポールドルで3100万株を発行するIPOを開始した。The Business Timesが報じた。事業拡大に向けた手取り額は4830万シンガポールドルを見込む。",
+      "why_it_matters_ja": "地場の土木請負会社が上場に踏み切ったことは、域内のIPO件数全体が低調な中でも、シンガポールの小型株上場への需要が根強く続いていることを示す。SGXの上場パイプラインを見極める引受会社にとっても参考材料となる。",
+      "status": "new",
+      "prev": null,
+      "key": "ktc-group-sgx-ipo",
+      "ids": [
+        "9369c9324383e4"
+      ],
+      "categories": [],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Industrials"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/ktc-group-launches-ipo-31-million-shares-s0-53-each"
+        }
+      ]
+    },
+    {
+      "headline": "BGL advises on sale of military-relocation logistics platform Total Military Management to Third Harbor Partners",
+      "summary": "Investment bank Brown Gibbons Lang & Company has announced the sale of Total Military Management, a tech-enabled logistics platform supporting U.S. servicemember relocation programs, to Third Harbor Partners, according to a company release. Deal terms were not disclosed.",
+      "why_it_matters": "A niche logistics platform serving a captive, government-adjacent customer base is a classic profile for buyers seeking resilient, recurring-revenue cashflow rather than cyclical exposure to broader freight demand.",
+      "summary_ja": "投資銀行のBrown Gibbons Lang & Company（BGL）は、米軍関係者の転居プログラムを支えるテック活用型物流プラットフォームのTotal Military ManagementをThird Harbor Partnersに売却したと発表した。同社のリリースによる。取引条件は明らかにされていない。",
+      "why_it_matters_ja": "政府関連の固定顧客基盤を持つニッチな物流プラットフォームは、幅広い貨物需要の循環的な変動にさらされるより、安定した経常収益キャッシュフローを求める買い手にとって典型的な投資対象といえる。",
+      "status": "new",
+      "prev": null,
+      "key": "bgl-totalmilitarymanagement-sale-thirdharbor",
+      "ids": [
+        "cd3ff661617af0"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Financials",
+        "Industrials"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/bgl-announces-the-sale-of-total-military-management-to-third-harbor-partners-302976623.html"
+        }
+      ]
+    },
+    {
+      "headline": "Huhtamaki to acquire Spain-Portugal packaging supplier Cemosa, expanding European molded-fibre footprint",
+      "summary": "Finland's Huhtamaki has entered a binding agreement to acquire Grupo Celulosas Moldeadas (Cemosa), a supplier of recyclable molded-fibre egg and fruit packaging with operations in Spain and Portugal, according to a company release. The deal expands Huhtamaki's European molded-fibre manufacturing base.",
+      "why_it_matters": "Packaging groups are still building out recyclable molded-fibre capacity ahead of EU rules phasing out single-use plastics, making bolt-ons like Cemosa a low-risk way to add capacity rather than build new plants from scratch.",
+      "summary_ja": "フィンランドのHuhtamaki（フタマキ）は、スペインとポルトガルで事業を展開する再生可能なモールドファイバー製の卵・果物用包装サプライヤーGrupo Celulosas Moldeadas（Cemosa）を買収する拘束力のある契約を締結したと発表した。この買収により、欧州におけるモールドファイバーの製造拠点が拡大する。",
+      "why_it_matters_ja": "使い捨てプラスチックを段階的に廃止するEU規制を前に、包装各社は再生可能なモールドファイバーの生産能力の拡充を続けている。Cemosaのようなボルトオン買収は、新工場を一から建設するよりもリスクを抑えて能力を積み増す手段となる。",
+      "status": "new",
+      "prev": null,
+      "key": "huhtamaki-cemosa-molded-fiber-acquisition",
+      "ids": [
+        "633b1e23d2122a"
+      ],
+      "categories": [
+        "M&A",
+        "Infra"
+      ],
+      "countries": [],
+      "sectors": [
+        "Infrastructure"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/huhtamaki-expands-european-molded-fiber-footprint-with-the-acquisition-of-grupo-celulosas-moldeadas-302976356.html"
+        }
+      ]
+    },
+    {
+      "headline": "Valvoline Global completes acquisition of Luval S.A., expanding Latin America presence",
+      "summary": "Valvoline Global Operations, which describes itself as a worldwide leader in automotive and industrial solutions, has completed its acquisition of Luval S.A., which it said strengthens its presence in Latin America and advances its international growth strategy, according to a company release.",
+      "why_it_matters": "Consolidating distribution through bolt-on acquisitions rather than greenfield entry reflects how fragmented lubricant and automotive-services markets in Latin America still favour buying incumbent brands and relationships over building from scratch.",
+      "summary_ja": "自動車・産業向けソリューションで世界的なリーダーを自任するValvoline Global Operationsは、Luval S.A.の買収を完了したと発表した。同社によれば、これによりラテンアメリカでの事業基盤が強化され、国際的な成長戦略が前進する。",
+      "why_it_matters_ja": "グリーンフィールドでの新規参入ではなくボルトオン買収を通じて販売網を統合する動きは、ラテンアメリカの潤滑油・自動車サービス市場がなお細分化されており、既存ブランドや取引関係を買う方が有利であることを映している。",
+      "status": "new",
+      "prev": null,
+      "key": "valvoline-luval-latam-acquisition",
+      "ids": [
+        "f7ec0eeb4b0a26"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Energy",
+        "Industrials"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/valvoline-global-operations-completes-acquisition-of-luval-sa-302976495.html"
+        }
+      ]
+    },
+    {
+      "headline": "NESR completes majority acquisition of DyVaR water treatment technology",
+      "summary": "National Energy Services Reunited Corp. has completed a majority acquisition of DyVaR water technology, according to a company release. NESR is a Nasdaq-listed provider of integrated energy services across the Middle East and North Africa.",
+      "why_it_matters": "Adding water-treatment technology to an energy-services platform focused on MENA points to oilfield services firms broadening into water management as a recurring-revenue adjacency to core drilling and production work.",
+      "summary_ja": "National Energy Services Reunited Corp.（NESR）は、水処理技術のDyVaRの過半数株式取得を完了したと発表した。NESRは中東・北アフリカ（MENA）地域で統合エネルギーサービスを手がけるナスダック上場企業である。",
+      "why_it_matters_ja": "MENA地域に強みを持つエネルギーサービス基盤に水処理技術を加える動きは、油田サービス各社が中核の掘削・生産業務に加えて、経常収益の見込める水処理事業へ事業領域を広げていることを映す。",
+      "status": "new",
+      "prev": null,
+      "key": "nesr-dyvar-water-technology-acquisition",
+      "ids": [
+        "1b1d9eb573e394"
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "TMT",
+        "Energy"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/nesr-completes-majority-acquisition-of-dyvar-water-technology-302976365.html"
+        }
+      ]
+    }
+  ]
+}
