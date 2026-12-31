@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "id": "2026-12-31-1230",
+      "label": "31 Dec 2026 · 12:30 SGT",
+      "generated_at": "2026-12-31T04:34:03Z",
+      "items": 5,
+      "headlines": [
+        "SIIC Environment's controlling shareholder offers HK$2 a share to take company private, at 91.8% premium",
+        "China's Laser X seeks $307m in Shanghai IPO",
+        "BNCCORP and OppFi mutually terminate acquisition agreement"
+      ]
+    },
+    {
       "id": "2026-12-31-0830",
       "label": "31 Dec 2026 · 08:30 SGT",
       "generated_at": "2026-12-31T00:39:06Z",

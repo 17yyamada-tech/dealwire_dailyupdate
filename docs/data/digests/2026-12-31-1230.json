@@ -1,0 +1,154 @@
+{
+  "edition": "2026-12-31-1230",
+  "edition_label": "31 Dec 2026 · 12:30 SGT",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T04:34:03Z",
+  "reading_minutes": 2,
+  "items": [
+    {
+      "headline": "SIIC Environment's controlling shareholder offers HK$2 a share to take company private, at 91.8% premium",
+      "summary": "SIIC Environment's controlling shareholder has launched a privatisation offer at HK$2 a share, a 91.8% premium to the stock's SGX closing price on 27 November. Shares in the Singapore-listed company jumped 18.9% after the offer was announced.",
+      "why_it_matters": "The large premium signals the controlling shareholder's confidence in taking the company private cheaply relative to its depressed share price, and will test minority shareholders' appetite to sell versus holding out for a higher offer.",
+      "summary_ja": "SIICエンバイロメントの支配株主は、1株HK$2での非公開化提案を発表した。これは11月27日のSGX終値に対して91.8%のプレミアムに相当する。発表を受けて同社株価は18.9%上昇した。",
+      "why_it_matters_ja": "大幅なプレミアムは、支配株主が割安な株価水準での非公開化に自信を持っていることを示す。少数株主がこの条件で応じるか、より高い提案を待つかが今後の焦点となる。",
+      "status": "new",
+      "prev": null,
+      "key": "siic-environment-privatisation",
+      "ids": [
+        "d7d1910ac90645",
+        "417dc0a39afe50"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/siic-environments-controlling-shareholder-launches-privatisation-offer-hk2-share"
+        },
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/siic-environment-18-9-after-controlling-shareholder-launches-privatisation-offer-hk2-share"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "China's Laser X seeks $307m in Shanghai IPO",
+      "summary": "Chinese optical equipment maker Laser X is seeking to raise $307 million in an initial public offering in Shanghai.",
+      "why_it_matters": "The filing adds to a wave of mainland listings this year and signals continued investor appetite for Chinese optics and hardware suppliers.",
+      "summary_ja": "中国の光学機器メーカー、Laser Xは上海での新規株式公開(IPO)で3億700万ドルの調達を目指している。",
+      "why_it_matters_ja": "本件は今年相次ぐ中国本土上場の一角であり、中国の光学・ハードウェア関連企業への投資家需要が続いていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "laserx-shanghai-ipo",
+      "ids": [
+        "7c4d386ce4a059"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/chinese-optical-equipment-maker-laser-x-seeks-307-million-in-shanghai-ipo-6743961"
+        }
+      ],
+      "categories": [],
+      "countries": [
+        "HK/CN"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "BNCCORP and OppFi mutually terminate acquisition agreement",
+      "summary": "BNCCORP, Inc. (OTCQX: BNCC) and OppFi, Inc. have mutually terminated their acquisition agreement, signing a termination and release agreement that also involved merger vehicle Birch Merger Sub, LLC.",
+      "why_it_matters": "The collapse removes a pending bank-fintech tie-up from the pipeline and leaves OppFi without its planned acquirer, a reminder that signed agreements this cycle can still unwind before closing.",
+      "summary_ja": "BNCCORP(OTCQX:BNCC)とOppFiは買収契約を相互に解除し、合併子会社のBirch Merger Sub, LLCも関係する解除・権利放棄契約を締結した。",
+      "why_it_matters_ja": "この解消により、銀行とフィンテックの統合案件がパイプラインから外れ、OppFiは想定していた買収者を失う形となった。契約締結後でも合意が破談に至る例が今サイクルでも起きていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "bnccorp-oppfi-termination",
+      "ids": [
+        "32cbe1dc8aa0f8"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/bnccorp-and-oppfi-mutually-terminate-acquisition-agreement-302976697.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Luminate Bank agrees to acquire strategic assets of Interlinc Mortgage",
+      "summary": "Minneapolis-based Luminate Bank has entered into an agreement to acquire strategic assets of Interlinc Mortgage Services, LLC, a Houston-based national mortgage lender known for its loan originator network and customer-satisfaction record.",
+      "why_it_matters": "The acquisition expands Luminate's mortgage-lending footprint nationally, as community banks consolidate origination platforms to compete with larger lenders.",
+      "summary_ja": "ミネアポリスを拠点とするLuminate Bankは、ヒューストンを拠点とする全米規模の住宅ローン会社Interlinc Mortgage Servicesのローンオリジネーターネットワークを含む戦略的資産を買収する契約を締結した。同社は顧客満足度の高さで知られる。",
+      "why_it_matters_ja": "地銀が大手金融機関に対抗するためローン組成プラットフォームの統合を進める中、Luminateは全米規模の住宅ローン事業基盤を拡大する。",
+      "status": "new",
+      "prev": null,
+      "key": "luminate-interlinc-mortgage",
+      "ids": [
+        "c36663e333ebdd"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "Credit"
+      ],
+      "countries": [],
+      "sectors": [
+        "Financials"
+      ]
+    },
+    {
+      "headline": "E-sports group DRX files for Catalist IPO, first South Korean firm to list directly in Singapore",
+      "summary": "South Korean e-sports group DRX has lodged papers to list on Singapore's Catalist board, becoming the first South Korean company to seek a direct Singapore listing. The filing is the sixth Catalist lodgement in just over a week since 22 December.",
+      "why_it_matters": "The listing tests Singapore's appeal to South Korean issuers and adds to a recent surge in Catalist filings, a sign of renewed momentum on the exchange's smaller-company board.",
+      "summary_ja": "韓国のeスポーツグループDRXは、シンガポールのCatalist市場への上場申請を行い、韓国企業として初めてシンガポールへの直接上場を目指すことになった。この申請は12月22日以降の1週間余りで6件目のCatalist上場申請となる。",
+      "why_it_matters_ja": "今回の上場申請は韓国企業にとってのシンガポール市場の魅力を試す試金石であり、直近のCatalistへの申請急増はこの中小型企業向け市場の勢いの高まりを示している。",
+      "status": "new",
+      "prev": null,
+      "key": "drx-catalist-ipo",
+      "ids": [
+        "128f743ad3cb32",
+        "e1ac166c68de8a"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/e-sports-group-drx-eyes-catalist-ipo-its-first-s-korean-firm-seek-direct-singapore-listing"
+        },
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/e-sports-group-drx-eyes-catalist-ipo-first-south-korean-firm-seek-direct-singapore-listing"
+        }
+      ],
+      "categories": [],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}
