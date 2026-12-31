@@ -4,15 +4,19 @@
  "link": "https://www.channelnewsasia.com/business/goldman-apollo-seek-buyers-40-billion-spacex-ai-chip-deal-bloomberg-news-reports-6525526",
  "source": "CNA Business",
  "published": "2026-11-04T21:54:23Z",
- "checked_at": "2026-12-30T08:00:00Z",
+ "checked_at": "2026-12-31T00:51:47Z",
  "status": {
-  "as_of": "2026-12-26",
-  "text": "SpaceX is on track to spend ~$250bn on Nvidia chips in 2027 (about a third of Nvidia's projected sales), per NYT (Dec 23), atop its up-to-$51.3bn Apollo GPU lease signed Dec 1.",
-  "text_ja": "スペースXは2027年、エヌビディア製チップに約2500億ドル(予想売上の約3分の1)を支出する見通しとNYT報道。最大513億ドルのGPUリースに続く。",
+  "as_of": "2026-12-31",
+  "text": "Lease financing signed Dec 1 ($51.3bn); Musk said Dec 30 SpaceX's AI operations now run over 1.2m Nvidia Blackwell chips, after rebutting a Dec 23 NYT report of special Nvidia pricing on Dec 29.",
+  "text_ja": "リースは12月1日調印(513億ドル)。マスクは12月30日、AI基盤のブラックウェル系チップが120万個超と説明、前日は特別値引き報道に反論した。",
   "refs": [
    {
     "list": "since",
-    "url": "https://tribune.com.pk/story/2647097/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report"
+    "url": "https://teslanorth.com/2026/12/30/spacex-1-2-million-nvidia-blackwell-chips-musk/"
+   },
+   {
+    "list": "since",
+    "url": "https://www.benzinga.com/markets/tech/26/12/64470585/elon-musk-pushes-back-on-report-of-nvidia-giving-spacex-special-treatment-were-paying-the-same-price-as-everyone-else"
    },
    {
     "list": "since",
@@ -47,6 +51,22 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-30",
+   "headline": "Musk says SpaceX's AI operations now run more than 1.2 million Nvidia Blackwell-generation chips",
+   "summary": "Elon Musk said SpaceX's AI computing operation now runs more than 1.2 million Nvidia Blackwell-generation chips, including roughly 1 million GB300 units, as the company continues deploying hardware funded in part by its Apollo- and Goldman Sachs-arranged Nvidia chip financing.",
+   "summary_ja": "イーロン・マスク氏は、スペースXのAI計算基盤で稼働するエヌビディア製ブラックウェル系チップが120万個を超えたと述べた。うちGB300が約100万個を占め、アポロやゴールドマン・サックスが組成した調達資金を活用した導入が続いているとした。",
+   "source": "TeslaNorth",
+   "url": "https://teslanorth.com/2026/12/30/spacex-1-2-million-nvidia-blackwell-chips-musk/"
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Musk disputes NYT report of special Nvidia chip pricing, says large-cluster GPU rental costs are rising",
+   "summary": "Responding to the Dec 23 New York Times report that Nvidia gave SpaceX discounts and priority component access, Elon Musk said SpaceX's average rental price for Nvidia GPUs in large AI clusters is actually rising, though he acknowledged smaller clusters have seen price cuts.",
+   "summary_ja": "イーロン・マスク氏は、エヌビディアがスペースXに値引きや部材の優先供給を行っているとする12月23日付NYT報道に反論し、大規模クラスター向けGPUのレンタル価格はむしろ上昇していると述べた。一方、小規模クラスターでは値下げがあったことを認めた。",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64470585/elon-musk-pushes-back-on-report-of-nvidia-giving-spacex-special-treatment-were-paying-the-same-price-as-everyone-else"
+  },
   {
    "date": "2026-12-23",
    "headline": "SpaceX reportedly on track to buy ~$250bn of Nvidia chips in 2027, becoming Nvidia's largest customer",
