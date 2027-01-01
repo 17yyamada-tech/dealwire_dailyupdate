@@ -1,0 +1,45 @@
+{
+  "edition": "2027-01-01-1230",
+  "edition_label": "1 Jan 2027 · 12:30 SGT",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T04:35:45Z",
+  "reading_minutes": 1,
+  "items": [
+    {
+      "headline": "NBA's Los Angeles Lakers sold for record \u00a52tn, deal formally signed",
+      "summary": "The Los Angeles Lakers have been sold in a deal valued at roughly \u00a52 trillion, the highest price ever paid for a professional sports franchise, according to Japanese-language wire reports. The agreement has been formally signed, the reports said, without identifying the buyer.",
+      "why_it_matters": "A \u00a52tn sale price resets the ceiling for marquee sports-franchise valuations, a benchmark sponsors, media-rights buyers and stadium-infrastructure investors will use to gauge appetite for future trophy-asset deals.",
+      "summary_ja": "NBAのロサンゼルス・レイカーズが、プロスポーツ史上最高額となる約2兆円で売却されたと、日本語のニュース各社が報じた。買収契約は正式に締結されたとされるが、買い手の名称は明らかにされていない。",
+      "why_it_matters_ja": "2兆円という売却額は、有名プロスポーツ球団の評価額の上限を押し上げるものであり、スポンサーやメディア権利の買い手、スタジアム関連インフラへの投資家にとって、今後のトロフィー資産案件への投資意欲を測る基準となる。",
+      "status": "new",
+      "prev": null,
+      "key": "lakers-record-sale",
+      "ids": ["137ebc57576513", "6eed7f3cddbce5", "be906cff3c4608"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3c3JKcHJmY1pFWVlBMHJPbTlQdlJTUnIyRkRpeVlaclpTM0ZCVU0wWEJtN243VUpWYi1OeE41RC1IVjR0ZHB5NE02LWJNaE9pLXpEemNhY3p1b3MxX3dzaHdfQm1Va2ZnRVN1V20yUXdrdy10WGc?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpcXFUeUIwZjQ5YmtNUWpwcUpTWGFhMWFwOHFvbzRERHY5b04wa3dXdEVIVFBtaWEtdXQ0bjQ4TlBpeG1OYm9vV2d6OW1lQzlYWi1xazhlNjNxcUZISVdJX3JiNFR4aVN0b2hkcg?oc=5"},
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54eVJuWlA4aERhTDhOeFlJX3NvNzJaVm9CM2F2TmFCQkFUN2I0ZE81NnFKMEZ3dGJ1eWp1d3ZfVkRFZm5ZZkExQjgxSTdzZlVpd2tyVWR6UmJxYTFHZ1E?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["Other", "TMT"]
+    },
+    {
+      "headline": "Doosan chairman orders 'well-timed' AI-era investment, spotlighting SK Siltron deal and gas-turbine orders",
+      "summary": "Doosan chairman Park Jeong-won has instructed the group to make well-timed investments for the AI era, directing focus toward its SK Siltron acquisition and winning gas-turbine orders, according to Japanese-language wire reports.",
+      "why_it_matters": "The directive signals a major Korean industrial conglomerate sharpening its bet on chip materials and power-generation equipment as AI-driven capex broadens beyond hyperscalers, a theme credit and industrials investors are tracking closely.",
+      "summary_ja": "韓国Doosanのパク・チョンウォン会長は、AI時代に向けて「適期の投資」を行うようグループに指示し、SK Siltron買収とガスタービン受注の獲得に注力するよう求めたと、日本語のニュースが報じた。",
+      "why_it_matters_ja": "この指示は、韓国の大手産業グループが半導体材料と発電設備への賭けを強めていることを示すもので、AI関連の設備投資がハイパースケーラーの枠を超えて広がる中、クレジットおよび資本財投資家が注視するテーマとなっている。",
+      "status": "new",
+      "prev": null,
+      "key": "doosan-ai-era-investment-sk-siltron",
+      "ids": ["7c6462baa949dd"],
+      "links": [
+        {"source": "Japan M&A", "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DRWh5Wm5CdndSNlNDMG5yU0M0d0V4dUU5QjR0S3phT3hseEswMnY4NFI2d1RVbDZDQkVadmNDSkh2eXJXMVlWNVJPX2lvYXFIazRNNHppVWhvVlJ4eHhXc3VyV3kxTllkMTRqWDJDVlJlVWc1?oc=5"}
+      ],
+      "categories": ["M&A"],
+      "countries": [],
+      "sectors": ["AI & Semis", "TMT", "Energy"]
+    }
+  ]
+}
