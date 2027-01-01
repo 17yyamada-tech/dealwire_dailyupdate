@@ -1,0 +1,219 @@
+{
+  "edition": "2027-01-01-1530",
+  "edition_label": "1 Jan 2027 · 15:30 SGT",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T07:36:15Z",
+  "reading_minutes": 4,
+  "items": [
+    {
+      "headline": "TotalEnergies adds $166mn to Adani Green joint venture, set to more than double 1,150MW capacity",
+      "summary": "TotalEnergies has agreed to invest a further $166 million in its joint venture with India's Adani Green Energy. The new agreement will more than double the venture's existing 1,150MW capacity.",
+      "why_it_matters": "The top-up underscores continued Western energy-major appetite for renewables exposure in India even as some sponsors pull back from clean-power commitments elsewhere. Expanding an existing joint venture rather than pursuing a new site also signals confidence in the partnership's execution to date.",
+      "summary_ja": "トタルエナジーズはインドのアダニ・グリーン・エナジーとの合弁事業に1億6600万ドルを追加出資することで合意した。新契約により、合弁の既存発電容量1,150MWは2倍以上に拡大する見通し。",
+      "why_it_matters_ja": "一部のスポンサーが他地域でクリーンエネルギー投資を縮小する中、欧米エネルギー大手が引き続きインドの再生可能エネルギー案件に資本を振り向けている構図を示す。新規案件ではなく既存の合弁に追加出資する判断は、これまでのパートナーの実行力への信頼の表れでもある。",
+      "status": "new",
+      "prev": null,
+      "key": "totalenergies-adanigreen-jv-topup",
+      "ids": [
+        "0b6a69e5e5ae60"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/totalenergies-invest-another-us166-million-jv-indias-adani-green"
+        }
+      ],
+      "categories": [],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Macquarie's Korea infrastructure fund commits $599mn to Seoul sports complex",
+      "summary": "Macquarie's Korea-focused fund has committed $599 million to a sports complex project in Seoul.",
+      "why_it_matters": "The commitment adds to a run of large real-asset allocations by Macquarie's Korean infrastructure platform and signals continued institutional appetite for Seoul urban-development projects. Sports and leisure infrastructure remains a relatively under-penetrated niche for large pension-backed vehicles, making the ticket size notable.",
+      "summary_ja": "マッコーリーの韓国特化ファンドが、ソウルのスポーツ複合施設プロジェクトに5億9900万ドルを拠出することを決めた。",
+      "why_it_matters_ja": "マッコーリーの韓国インフラ運用部門による大型の実物資産投資が続いており、ソウルの都市開発案件に対する機関投資家の需要が引き続き強いことを示す。スポーツ・レジャー関連インフラは大型年金系ビークルにとって比較的手薄な分野であり、案件規模の大きさが目を引く。",
+      "status": "new",
+      "prev": null,
+      "key": "macquarie-korea-seoul-sports-complex",
+      "ids": [
+        "ee5a88d5b66997"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/macquaries-korea-fund-commits-599-million-seoul-sports-complex-6744246"
+        }
+      ],
+      "categories": [],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Samyang Holdings buys Korea's G2N for ₩43.4bn, expanding into semiconductor CMP pads",
+      "summary": "South Korea's Samyang Holdings has agreed to acquire G2N for KRW43.4 billion. The deal expands Samyang into semiconductor materials, specifically chemical mechanical polishing (CMP) pads.",
+      "why_it_matters": "The bolt-on shows a traditional Korean industrial conglomerate broadening into semiconductor supply-chain materials as chipmakers seek domestic sourcing alternatives. It also points to consolidation pressure on smaller, independent CMP-pad suppliers as larger industrial groups move into the niche.",
+      "summary_ja": "韓国のサムヤン・ホールディングスがG2Nを434億ウォンで買収することに合意した。今回の買収によりサムヤンは半導体材料分野、具体的にはCMPパッド（化学機械研磨パッド）事業に進出する。",
+      "why_it_matters_ja": "半導体メーカーが国内調達先の多様化を求める中、韓国の伝統的な産業系企業が半導体サプライチェーン材料分野へ事業を広げる動きを示す一例。大手産業グループの参入により、独立系の小規模CMPパッドメーカーには統合圧力がかかることにもなる。",
+      "status": "new",
+      "prev": null,
+      "key": "samyang-g2n-cmp-pad-acquisition",
+      "ids": [
+        "ed0907b7fc98e7"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vcy1lUFhXN2dfd3RDdElmMVc3M0N2b0hmS1RWeGs3dUJkblVwam5aSmY4SWZMVmJ1T2Y2eGtZVGpxc0VPOFU2b2tfLS1odjJoLVNTTDhTOFRSSmI4bHpqU2NuWGRFczZ6YnNjM1NQT1NfMVBw?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis"
+      ]
+    },
+    {
+      "headline": "Renesas buys Sharp's Kameyama plant for ¥85bn",
+      "summary": "Renesas Electronics has agreed to acquire Sharp's Kameyama plant for ¥85 billion.",
+      "why_it_matters": "The purchase gives Renesas additional manufacturing capacity in Japan at a time when chipmakers are racing to secure domestic fabrication sites. Buying an existing plant rather than building one from scratch also shortens the timeline to additional output.",
+      "summary_ja": "ルネサスエレクトロニクスはシャープの亀山工場を850億円で買収することに合意した。",
+      "why_it_matters_ja": "半導体各社が国内生産拠点の確保を急ぐ中、ルネサスは国内の製造能力を積み増すことになる。既存工場を取得する形をとることで、新設よりも増産までの時間を短縮できる。",
+      "status": "new",
+      "prev": null,
+      "key": "renesas-sharp-kameyama-plant",
+      "ids": [
+        "7c003b3b714a50"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91eTlxOXFYV2RaSmwwNlRVVDdwQlg3LWR4bHlPLUtRMTBoTl9ZUGFkVWhLbXc1MVR3Rnl2OUtySDdPMXJQTEtCVVR4SURIMkNCQWhqWl96OHFpMVZZdFR1bTFMbmY?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "FAA finalises deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports",
+      "summary": "The US Federal Aviation Administration has finalised a deal for a potential 10% stake in AI startup Air Space Intelligence, according to the Wall Street Journal.",
+      "why_it_matters": "A federal regulator taking direct equity in an AI vendor to its own sector would be an unusual structure, raising questions about oversight independence even as it signals Washington's push to modernise air-traffic technology.",
+      "summary_ja": "米連邦航空局（FAA）は、AIスタートアップのAir Space Intelligenceに最大10％出資する契約を締結した。ウォール・ストリート・ジャーナルが報じた。",
+      "why_it_matters_ja": "規制当局が自らの監督対象分野のAIベンダーに直接出資するのは異例の構造であり、監督の独立性に疑問を投げかける一方、航空管制技術の近代化を急ぐ米政府の姿勢を示す。",
+      "status": "new",
+      "prev": null,
+      "key": "faa-airspace-intelligence-stake",
+      "ids": [
+        "eee1ce07baedce"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/faa-finalizes-deal-potential-10-stake-in-ai-startup-air-space-intelligence-wsj-reports-6745221"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "AI & Semis",
+        "TMT"
+      ]
+    },
+    {
+      "headline": "Mizuho's stake in Vietcombank rises to 16.56% after capital raise",
+      "summary": "Vietcombank has carried out a capital increase that lifts Mizuho Bank's ownership stake in the Vietnamese lender to 16.56%.",
+      "why_it_matters": "The higher stake deepens Mizuho's existing strategic tie-up with Vietcombank, one of its key footholds in Vietnam's banking sector.",
+      "summary_ja": "ベトコムバンクが増資を実施し、みずほ銀行の同行に対する出資比率は16.56％に上昇した。",
+      "why_it_matters_ja": "出資比率の引き上げは、みずほがベトナム銀行セクターで持つ重要な足場であるベトコムバンクとの既存の戦略提携を一段と深めるものとなる。",
+      "status": "new",
+      "prev": null,
+      "key": "vietcombank-mizuho-stake-increase",
+      "ids": [
+        "0230ff7be85d46"
+      ],
+      "links": [
+        {
+          "source": "Japan disclosures",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jTDFTa3VjOU9nRGtyU09rbDk2OVhMNHBCWUhZUXpkcXFJYmg0WFNtank4MVE1R04xZWlnUTI3M1VzVDBLX3IzYTR5b1JiTWRaUHh6WkU3Y1o0cGE4MTBmbHNPaw?oc=5"
+        }
+      ],
+      "categories": [
+        "PE"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Getty Images to exit Chapter 11 and go private in January",
+      "summary": "Getty Images is set to exit Chapter 11 bankruptcy protection and go private in January.",
+      "why_it_matters": "A Chapter 11 exit paired with a take-private would mark a rapid turnaround for Getty, moving the photo-licensing group out of public markets and creditor oversight in one step. It would also test whether private ownership is now seen as the more viable path for legacy stock-photo licensing businesses.",
+      "summary_ja": "ゲッティイメージズは1月に連邦破産法11条の適用から脱し、非公開化する見通しとなった。",
+      "why_it_matters_ja": "破産法11条からの脱却と非公開化が一体で進めば、ゲッティは一度に公開市場と債権者管理の双方から離れることになり、急速な再建を印象づける。これは、老舗のストックフォト事業にとって非公開化が今なお有効な道なのかを占う試金石にもなる。",
+      "status": "new",
+      "prev": null,
+      "key": "getty-images-chapter11-exit-privatization",
+      "ids": [
+        "5e3cc968efb5bf"
+      ],
+      "links": [
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDbzV2Sk42dU8wUGJDTmtRTW9kejQxb28wZS1tWVRqcl95Z0hlcndFalFhckdUMWhxVDRDRjY0S0RtRW5sM3JsUjQ5QndCWTNtelB1VFc1cVBRcEozSEhSLTYxb1RrRmpqcmJ2VlQwZl9DZWFYY3A3aA?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "Credit",
+        "PE"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Pool Corp completes Team Horner acquisition, expects $200mn in added revenue",
+      "summary": "Pool Corporation has completed its acquisition of Team Horner and expects the deal to contribute about $200 million in revenue, according to Investing.com.",
+      "why_it_matters": "The bolt-on extends Pool Corp's distribution scale in pool and outdoor-living products ahead of the 2027 selling season, and signals continued appetite for roll-up M&A in building-products distribution heading into the new year.",
+      "summary_ja": "プール・コーポレーションはチーム・ホーナーの買収を完了し、同案件により売上高が約2億ドル積み上がると見込んでいる。Investing.comが報じた。",
+      "why_it_matters_ja": "今回のボルトオン買収により、プール・コーポレーションはプール・屋外生活用品の流通規模を2027年の販売シーズンを前に拡大することになる。建材流通業界における年明けのロールアップ型M&Aへの意欲の強さも示している。",
+      "status": "new",
+      "prev": null,
+      "key": "pool-corp-team-horner-acquisition",
+      "ids": [
+        "f218b27b5b2156"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44TWRha29ZbE1RTUxlN3NLSTJ2U29TRENlVTU2aXIwNlVWVWdzaGlPel9NLS1jVkQwUm42c0NseGROV0lWNlpLVmd2SERBbVBZbHpKSkpTY0EwelJjbDA4MTI4UmdkMDZUczBNSWVmNXo?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}
