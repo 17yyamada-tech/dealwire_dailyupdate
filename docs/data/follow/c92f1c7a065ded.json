@@ -4,11 +4,11 @@
   "link": "https://www.businesstimes.com.sg/companies-markets/blackstone-reit-buys-amazon-data-centres-us5-billion-deal",
   "source": "The Business Times",
   "published": "2026-11-16T13:11:42Z",
-  "checked_at": "2026-12-31T07:48:46Z",
+  "checked_at": "2027-01-01T00:50:32Z",
   "status": {
-    "as_of": "2026-12-23",
-    "text": "Completed Dec 21: BXDC closed its $5bn purchase of a 75% stake in two AWS data-centre joint ventures, its first investment since May's IPO, after a $720m CMBS financed part of the purchase.",
-    "text_ja": "BXDCは12月21日、AWSとの合弁2件の75%権益取得(50億ドル)を完了。5月上場後初の投資案件。購入資金の一部は7.2億ドルCMBSで調達した。",
+    "as_of": "2027-01-01",
+    "text": "Completed Dec 21: BXDC closed its $5bn purchase of AWS data-centre joint ventures. KBRA assigned final ratings Dec 29 to the $720m CMBS financing part of the purchase, with a 61.6% loan-to-value.",
+    "text_ja": "BXDCは12月21日、AWS合弁2件の75%権益取得(50億ドル)を完了。一部資金を賄う7.2億ドルCMBSにKBRAが12月29日、最終格付けを付与。LTVは61.6%。",
     "refs": [
       {
         "list": "since",
@@ -16,7 +16,7 @@
       },
       {
         "list": "since",
-        "url": "https://www.morningstar.com/news/business-wire/20261211244620/kbra-assigns-preliminary-ratings-to-bxdct-2026-jan"
+        "url": "https://www.kbra.com/publications/grNmxVRp"
       }
     ]
   },
@@ -63,6 +63,14 @@
     }
   ],
   "since": [
+    {
+      "date": "2026-12-29",
+      "headline": "KBRA assigns final ratings to $720m BXDCT 2026-JAN CMBS backing Blackstone's AWS data-centre purchase",
+      "summary": "KBRA assigned final ratings to two classes of BXDCT 2026-JAN, the $720 million single-borrower CMBS backed by Blackstone Digital Infrastructure Trust's Canton, Mississippi data-centre campus fully leased to Amazon Data Services through December 2038; KBRA valued the property at about $1.17 billion, 17.6% below the sponsor's purchase price, producing an in-trust loan-to-value of 61.6%.",
+      "summary_ja": "KBRAは、ブラックストーン・デジタル・インフラストラクチャー・トラストがアマゾン・データ・サービスに2038年12月までリースするミシシッピ州キャントンのデータセンターを担保とする7.2億ドルの単一借り手CMBS「BXDCT 2026-JAN」の2クラスに最終格付けを付与した。KBRAは物件価値を買収価格より17.6%低い約11.7億ドルと評価し、信託内LTVは61.6%とした。",
+      "source": "KBRA",
+      "url": "https://www.kbra.com/publications/grNmxVRp"
+    },
     {
       "date": "2026-12-21",
       "headline": "Blackstone's BXDC completes $5bn acquisition of 75% stake in AWS data-centre joint ventures",
