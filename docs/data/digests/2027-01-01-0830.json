@@ -1,0 +1,238 @@
+{
+  "edition": "2027-01-01-0830",
+  "edition_label": "1 Jan 2027 · 08:30 SGT",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T00:36:00Z",
+  "reading_minutes": 4,
+  "items": [
+    {
+      "headline": "North Carolina regulator approves American Water–Essential Utilities merger, clearing a key state hurdle",
+      "summary": "The North Carolina Utilities Commission has approved the proposed merger of American Water Works (NYSE: AWK) and Essential Utilities (NYSE: WTRG), the companies said, removing one of the state-level regulatory conditions needed to close the deal.",
+      "why_it_matters": "The approval brings the two largest US-listed water utilities closer to combining, a deal that would create one of the country's largest regulated water and wastewater operators and tests investor appetite for utility consolidation amid heavy infrastructure capex needs.",
+      "summary_ja": "米水道大手アメリカン・ウォーター・ワークス（NYSE: AWK）とエッセンシャル・ユーティリティーズ（NYSE: WTRG）の合併計画について、ノースカロライナ州公益事業委員会が承認したと両社が発表した。クロージングに必要な州レベルの規制条件の一つがクリアされた。",
+      "why_it_matters_ja": "米国上場水道会社で最大手同士の統合が一歩前進し、実現すれば米国最大級の水道・下水処理事業者が誕生する。インフラ投資負担が重い中、公益事業セクターの再編に対する投資家の受け止めを占う試金石となる。",
+      "status": "new",
+      "prev": null,
+      "key": "american-water-essential-utilities-merger",
+      "ids": [
+        "f32bca52a929ce"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/american-water-and-essential-utilities-proposed-merger-progresses-with-approval-from-the-north-carolina-utilities-commission-302977135.html"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "Infra"
+      ],
+      "countries": [
+        "US"
+      ],
+      "sectors": [
+        "Energy"
+      ]
+    },
+    {
+      "headline": "Xcel Energy signs AI data-centre power deal with hyperscaler, commits to $8bn investment",
+      "summary": "Xcel Energy has signed a power-supply agreement with a hyperscale cloud computing customer to support AI data-centre demand and will invest $8bn in generation and grid infrastructure to serve it, the company said.",
+      "why_it_matters": "The deal adds Xcel to a growing list of US regulated utilities locking in long-term AI-driven power demand, a trend investors are watching closely even as financing strains surface elsewhere in AI infrastructure.",
+      "summary_ja": "米電力大手Xcel Energyは、AIデータセンター需要に対応するためハイパースケーラー顧客と電力供給契約を締結したと発表した。必要な発電・送配電インフラの整備に80億ドルを投じる。",
+      "why_it_matters_ja": "AI主導の長期的な電力需要を取り込む米規制電力会社が増える中、Xcelもその一角に加わった。AIインフラ向け資金調達に各所で軋みが出ている中、こうした長期契約の広がりは投資家が注視するポイントとなる。",
+      "status": "new",
+      "prev": null,
+      "key": "xcel-energy-ai-datacenter-power-deal",
+      "ids": [
+        "d647667ff4d990"
+      ],
+      "links": [
+        {
+          "source": "CNA Business",
+          "url": "https://www.channelnewsasia.com/business/xcel-energy-signs-ai-data-center-power-deal-hyperscaler-invest-8-billion-6744761"
+        }
+      ],
+      "categories": [],
+      "countries": [],
+      "sectors": [
+        "AI & Semis",
+        "TMT",
+        "Energy"
+      ]
+    },
+    {
+      "headline": "Carlyle and FM launch €435m take-private proposal for Italy's GPI",
+      "summary": "Carlyle and Italian investor FM have opened a take-private proposal for Italy's GPI valued at about €435m, according to Japanese-language wire reports citing Investing.com.",
+      "why_it_matters": "A euro-denominated club take-private by Carlyle signals continued sponsor appetite for Italian mid-cap targets even as financing conditions for take-privates stay tight elsewhere in Europe.",
+      "summary_ja": "カーライルとイタリアの投資会社FMが、イタリアのGPIを非公開化する買収提案を開始したと、Investing.comを引用する日本語ニュースが報じた。提案額は約4億3500万ユーロ。",
+      "why_it_matters_ja": "カーライルによるユーロ建ての共同非公開化案は、欧州の他の地域で非公開化向け資金調達が引き締まる中でも、イタリアの中堅企業に対するスポンサーの投資意欲が続いていることを示す。",
+      "status": "new",
+      "prev": null,
+      "key": "carlyle-fm-gpi-takeprivate",
+      "ids": [
+        "2afc49d14ca7dc",
+        "5f334394b8c297"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81WEk3SVdnM1paTHBNcDVtQWNXX3JDQUpzYkVGamlUTDJGR3JwdHhJTnptaDRBa0Z6RldLbVdEZ3pPMnFmRlczZDBPUWNHcDlzVjNJdGxMdWdxMlNrQWphMjN4a0Nrd2lpd1UyR1RBTkR0Q0JXQkJRdg?oc=5"
+        },
+        {
+          "source": "Japan PE & activists",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qVXFQR2pLQWtXYzB4azFZRnYwZzRHMjUzZ2VaeFlKdmNpYUJwTmpmalprLWxZOElFbk5BaTdwNmFXcUIzVHE2YnlQa0hWQVMwZ3Myc3BSdVA0bzhCQkR4dFdzM3R5cldFbU9ZRUtlUWw5OU45R1I4?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A",
+        "PE"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Marco Polo Marine's shipbuilding unit launches reverse takeover of Catalist-listed Fuji Offset",
+      "summary": "Marco Polo Marine's shipbuilding and repair business has launched a reverse takeover of Catalist-listed Fuji Offset Plates Manufacturing. The enlarged entity will be renamed MPSE and is expected to remain listed on the Catalist board, the companies said.",
+      "why_it_matters": "The transaction gives Marco Polo Marine's shipyard arm a public listing via a Singapore shell company, a familiar low-cost route to capital-markets access for mid-sized regional operators.",
+      "summary_ja": "Marco Polo Marineの造船・修繕事業が、Catalist上場のFuji Offset Plates Manufacturingに対する逆さ合併（RTO）を開始したと両社が発表した。存続会社はMPSEに社名変更し、引き続きCatalist市場での上場を維持する見込み。",
+      "why_it_matters_ja": "この取引により、Marco Polo Marineの造船事業はシンガポールのシェル企業を通じて上場することになる。中堅の地域事業者が低コストで資本市場へアクセスする際によく使われる手法だ。",
+      "status": "new",
+      "prev": null,
+      "key": "marco-polo-marine-fuji-offset-rto",
+      "ids": [
+        "708b9689b47a63"
+      ],
+      "links": [
+        {
+          "source": "The Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/marco-polo-marines-shipbuilding-and-repair-business-launches-reverse-takeover-catalist-listed-fuji"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Industrials"
+      ]
+    },
+    {
+      "headline": "Blueport Acquisition shareholders approve SINGAUTO combination, entity to be renamed NeoCryo",
+      "summary": "Shareholders of Nasdaq-listed SPAC Blueport Acquisition have approved its business combination with SINGAUTO, the companies said. The combined entity, to be named NeoCryo, is expected to trade on Nasdaq under the ticker 'NYO' once the deal closes, subject to listing approval.",
+      "why_it_matters": "The vote clears a key hurdle for one of the relatively few SPAC mergers still working through Nasdaq's listing process, keeping a Singapore-linked target on track for a US listing in a thin SPAC market.",
+      "summary_ja": "ナスダック上場のSPAC、Blueport Acquisitionの株主が、SINGAUTOとの事業統合を承認したと両社が発表した。統合後の会社はNeoCryoに改称し、上場承認を条件にナスダックでティッカー「NYO」として取引される見込み。",
+      "why_it_matters_ja": "この株主承認により、ナスダックの上場審査が続く数少ないSPAC統合案件の一つが大きな関門を越えた。SPAC市場が低調な中、シンガポール関連銘柄の米国上場実現に向けた道筋が維持される。",
+      "status": "new",
+      "prev": null,
+      "key": "blueport-singauto-neocryo-spac",
+      "ids": [
+        "2922bee26c454f"
+      ],
+      "links": [
+        {
+          "source": "PR Newswire M&A",
+          "url": "https://www.prnewswire.com/news-releases/blueport-acquisition-ltd-and-singauto-inc-announce-shareholder-approval-of-business-combination-302976778.html"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [
+        "US",
+        "SG",
+        "SEA"
+      ],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Patterson-UTI to buy Ensign's Argentina drilling business for $45m cash",
+      "summary": "Patterson-UTI has agreed to acquire Ensign Energy Services' Argentina land-drilling operations for $45m in cash, according to Japanese-language wire reports.",
+      "why_it_matters": "The deal lets Ensign exit a non-core Latin American market while adding international rig capacity for Patterson-UTI, part of a broader wave of portfolio-pruning among oilfield-services providers.",
+      "summary_ja": "Patterson-UTIは、Ensign Energy Servicesのアルゼンチン陸上掘削事業を現金4500万ドルで買収することで合意したと、日本語ニュースが報じた。",
+      "why_it_matters_ja": "Ensignにとっては非中核的な中南米事業からの撤退となり、Patterson-UTIにとっては海外のリグ保有能力の積み増しとなる。油田サービス業界で進む事業の選別・整理の流れの一環だ。",
+      "status": "new",
+      "prev": null,
+      "key": "patterson-uti-ensign-argentina",
+      "ids": [
+        "2039eec3a3f33c"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92SEJhbW96TEs2RWxZcDU2U0JWU0ZZclV3OHRoclRfT29xUEZ6eVJ1MGxKOXYzM3NJU25CeGR5TjNVMzhTdTR1MUlEQjVwUk1xb0YwZ2hwdTdtOERwNGFRZ3JnMF93ZGMxTWFSMVVtTFl0LWN2?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    },
+    {
+      "headline": "Ondas wins German regulatory clearance for Stemme acquisition",
+      "summary": "Ondas Holdings has received approval from a German regulator for its planned acquisition of aircraft maker Stemme, clearing a condition needed to close the deal, according to Japanese-language wire reports.",
+      "why_it_matters": "Regulatory clearance removes one of the last obstacles to Ondas folding a German aircraft manufacturer into its drone and autonomous-systems business, part of its push to build out in-house hardware manufacturing.",
+      "summary_ja": "Ondas Holdingsは、航空機メーカーStemmeの買収計画についてドイツの規制当局から承認を取得したと、日本語ニュースが報じた。クロージングに必要な条件の一つをクリアした形。",
+      "why_it_matters_ja": "規制当局の承認により、OndasがドイツのStemmeをドローン・自律システム事業に組み込む上での最後の障壁の一つが取り除かれた。自社でのハードウェア製造能力拡大を進める同社の戦略の一環となる。",
+      "status": "new",
+      "prev": null,
+      "key": "ondas-stemme-acquisition-approval",
+      "ids": [
+        "b95eb1daf4ee49"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcVhGc3ltOXduWHdHbmRnZEFmMnExeGxYRWNSUGxHclNFbFJVWmVId0FIREw5NGFNR2pLaEYwc2FIV09vNUFlNk9ELTFIWVNUSl9OWmNuRXpzRVpFc0RhQk1GUGtqM3lpQ2V2NHFZNU92OXBNa3NvM1Nudm1LTnk0eE9vblNTV1JHTzdyQlVJeTlzODdCcDAtS1FZOGcyb0tkZnBENTkzS05NOGZtcm82dw?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Public / Macro"
+      ]
+    },
+    {
+      "headline": "HYBE named preferred bidder to acquire Baeksang Arts Awards organiser HLL Jung-ang",
+      "summary": "South Korea's HYBE has been selected as the preferred negotiating party in the sale process for HLL Jung-ang, the company that organises the Baeksang Arts Awards, according to Japanese-language wire reports citing Kstyle.",
+      "why_it_matters": "Winning preferred-bidder status would give the K-pop agency control of one of Korea's most prominent entertainment-awards franchises, extending HYBE's push beyond music into broader media and IP ownership.",
+      "summary_ja": "韓国のHYBEが、百想芸術大賞を主催するHLL中央の売却プロセスにおいて優先交渉対象者に選定されたと、Kstyleを引用する日本語ニュースが報じた。",
+      "why_it_matters_ja": "優先交渉権を得たことで、HYBEは韓国を代表する芸能賞ブランドの一つを傘下に収める可能性が出てきた。音楽事業にとどまらず、メディア・IP保有へと事業領域を広げるHYBEの戦略を象徴する動きだ。",
+      "status": "new",
+      "prev": null,
+      "key": "hybe-hll-jungang-baeksang-awards",
+      "ids": [
+        "a8e4e440446e90",
+        "b35cae24210482"
+      ],
+      "links": [
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xTFQ3REp4Y3VfRTAyNGlDY0Fub2VRODlwUTRnZzd5Um12WGljOE8tYWxYaTk1a2ZjdkV1VEU3WlVsZ1pXWkx4dmVaMGtvQ3FDNlZiNlFGdlpTUGRaZHA1dW9mQ09hWGEwRFRjWUhXYTRCaWpNekRQWmJsREtrSU0?oc=5"
+        },
+        {
+          "source": "Japan M&A",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kWEhxeVJ1Q2VDUWZCbGJuQ1d2dk5BZlVicmFHMmtxb3dLYUpzY0Z2cGlFVktUZmJ4VXM1QmhFdXg4TGxZS2hNYkpGMF9JcHc?oc=5"
+        }
+      ],
+      "categories": [
+        "M&A"
+      ],
+      "countries": [],
+      "sectors": [
+        "Other"
+      ]
+    }
+  ]
+}
