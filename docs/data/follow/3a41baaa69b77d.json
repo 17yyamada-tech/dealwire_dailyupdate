@@ -4,23 +4,19 @@
  "link": "https://www.channelnewsasia.com/business/spacex-tesla-merger-talks-progress-bloomberg-news-reports-6547466",
  "source": "CNA Business",
  "published": "2026-11-12T20:42:41Z",
- "checked_at": "2027-01-02T04:48:26Z",
+ "checked_at": "2027-01-02T07:52:03Z",
  "status": {
-  "as_of": "2026-12-30",
-  "text": "Talks remain collapsed since Dec 7. Tesla rose 9% to $394.87 in the week to Dec 24 as Gary Black said talks could resume after the New Year.",
-  "text_ja": "合併協議は12月7日に破談したまま。ゲイリー・ブラック氏は12月24日、協議が年明け以降に再開し得ると述べ、テスラ株はその週に9%上昇し394.87ドルに達した。",
+  "as_of": "2027-01-02",
+  "text": "Talks remain collapsed since Dec 7. ARK's Winton said Dec 29 talks could resume in 3-6 months as the valuation gap widened to $573bn from $170bn.",
+  "text_ja": "合併協議は12月7日の破談のまま。アークのウィントン氏は12月29日、評価額差が1700億ドルから5730億ドルへ拡大する中、協議は3〜6カ月以内に再開し得ると述べた。",
   "refs": [
    {
     "list": "since",
+    "url": "https://247wallst.com/investing/2026/12/29/combined-they-would-be-a-more-powerful-force-says-arks-brett-winton-tesla-has-sunk-14-this-year-heres-when-he-expects-merger-talks-to-resume/"
+   },
+   {
+    "list": "since",
     "url": "https://247wallst.com/investing/2026/12/24/we-could-see-deal-talks-resume-after-the-new-year-says-the-future-funds-gary-black-of-a-spacex-merger-tesla-is-up-9-in-a-week/"
-   },
-   {
-    "list": "since",
-    "url": "https://247wallst.com/investing/2026/12/23/dan-ives-raises-his-spacex-stock-price-target-to-250-and-still-expects-a-tesla-merger-in-2027/"
-   },
-   {
-    "list": "since",
-    "url": "https://www.benzinga.com/node/64021727"
    }
   ]
  },
@@ -67,6 +63,14 @@
   }
  ],
  "since": [
+  {
+   "date": "2026-12-29",
+   "headline": "ARK's Brett Winton says SpaceX-Tesla merger talks likely to resume within three to six months as valuation gap widens to $573 billion",
+   "summary": "ARK Invest chief futurist Brett Winton said on Dec 29, 2026 that he expects SpaceX and Tesla to resume merger talks within roughly three to six months, arguing the companies would be better off combined; he said the valuation gap between them had widened to about $573 billion from roughly $170 billion since the Dec 7 breakdown, and called Tesla's China operations a manageable issue that could be ring-fenced.",
+   "summary_ja": "アークインベストのチーフフューチャリスト、ブレット・ウィントン氏は2026年12月29日、スペースXとテスラの合併協議が3〜6カ月以内に再開する可能性が高いと述べた。統合すれば両社はより強くなるとし、12月7日の協議決裂以降、両社の評価額差は約1700億ドルから約5730億ドルに拡大したと指摘。テスラの中国事業は切り離し可能な課題だとした。",
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/29/combined-they-would-be-a-more-powerful-force-says-arks-brett-winton-tesla-has-sunk-14-this-year-heres-when-he-expects-merger-talks-to-resume/"
+  },
   {
    "date": "2026-12-24",
    "headline": "Gary Black says SpaceX-Tesla merger talks could resume after the New Year as Tesla rises 9% in a week to $394.87",
